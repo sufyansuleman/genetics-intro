@@ -1,25 +1,25 @@
 # Inheritance: the rules of the game
 
-## Hook
+## Opening
 
 <!-- TODO -->
 
-## Remember?
+## Review
 
 <!-- TODO -->
 
-## You will learn
+## Learning objectives
 
 <!-- TODO -->
 
-## Explain
+<!-- Core concept sections: one ## heading per concept (topic name, e.g. "Base pairing"), ≤250 words each, one diagram each -->
 
 <!-- TODO -->
 
-## Try it
+## Explore
 
 <!-- DEMO: replace -->
-::: {.callout-tip title="Try it"}
+::: {.callout-tip title="Explore"}
 Choose a genotype for each parent and watch the grid change.
 :::
 
@@ -36,10 +36,10 @@ punnett()
 *Try the interactive version online: TODO(URL)*
 :::
 
-## Hands-on
+## Activity
 
 <!-- DEMO: replace -->
-::: {.hands-on safety="Flip coins over a table or tray so they do not roll away, and keep small coins away from young children."}
+::: {.activity safety="Flip coins over a table or tray so they do not roll away, and keep small coins away from young children."}
 **Materials**
 
 - Two coins (one for each parent)
@@ -48,7 +48,7 @@ punnett()
 Heads means allele A and tails means allele a. Flip both coins 20 times. Each pair of flips is one child. Tally AA, Aa and aa.
 :::
 
-## Check
+## Self-assessment
 
 <!-- DEMO: replace -->
 ::: {.quiz #q3-1}
@@ -62,17 +62,17 @@ Two carriers (Aa × Aa) have one affected child. What is the chance their next c
   : That would be the chance of being a carrier, not of being affected.
 :::
 
-## Myth-buster
+## Common misconception
 
 <!-- DEMO: replace -->
-::: {.callout-warning title="Myth-buster"}
+::: {.callout-warning title="Common misconception"}
 **Myth:** "After one affected child, the next children are safe." **Fact:** each pregnancy has the same chance, whatever happened before.
 :::
 
-## Go deeper
+## In depth
 
 <!-- DEMO: replace -->
-::: {.callout-note title="Go deeper" collapse="true"}
+::: {.callout-note title="In depth" collapse="true"}
 A chi-square test compares observed counts with the counts you expect from a 3:1 ratio.
 :::
 
@@ -91,11 +91,11 @@ Two parents do not have a condition, but their first child does. The condition i
 :::
 :::
 
-## Key points
+## Summary
 
 <!-- TODO -->
 
-## Next
+## Looking ahead
 
 <!-- TODO -->
 

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="740" viewBox="0 0 760 740" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Zoom into you: seven levels from body to base pairs</title>
+  <desc id="d">Seven schematic drawings from largest to smallest: body, heart, white blood cell, nucleus, chromosome, DNA double helix, base pairs. Each has its size and a unit comparison.</desc>
+  <g id="level-1" transform="translate(0 10)">
+    <g transform="translate(10 0) scale(.65)" stroke-linejoin="round"><circle cx="100" cy="28" r="14" fill="#E69F00" stroke="#000" stroke-width="2"/>
+   <line x1="100" y1="42" x2="100" y2="92" stroke="#000" stroke-width="2"/>
+   <line x1="100" y1="52" x2="68" y2="78" stroke="#000" stroke-width="2"/><line x1="100" y1="52" x2="132" y2="78" stroke="#000" stroke-width="2"/>
+   <line x1="100" y1="92" x2="76" y2="128" stroke="#000" stroke-width="2"/><line x1="100" y1="92" x2="124" y2="128" stroke="#000" stroke-width="2"/></g>
+    <rect x="10" y="0" width="130" height="91" fill="none" stroke="#adb5bd"/>
+    <text x="160" y="22" font-size="13" fill="#333">Level 1 of 7</text>
+    <text x="160" y="44" font-size="18" font-weight="700">Body</text>
+    <text x="160" y="64" font-size="14">About the height of a person (meters)</text>
+    <text x="160" y="82" font-size="13" font-style="italic" fill="#333">A meter is 100 centimeters.</text>
+  </g>
+  <line x1="75" y1="101" x2="75" y2="114" stroke="#000" stroke-width="2"/>
+  <g id="level-2" transform="translate(0 114)">
+    <g transform="translate(10 0) scale(.65)" stroke-linejoin="round"><path d="M100 120 C40 80 40 30 78 30 C92 30 100 40 100 48 C100 40 108 30 122 30 C160 30 160 80 100 120 Z" fill="#D55E00" stroke="#000" stroke-width="2"/></g>
+    <rect x="10" y="0" width="130" height="91" fill="none" stroke="#adb5bd"/>
+    <text x="160" y="22" font-size="13" fill="#333">Level 2 of 7</text>
+    <text x="160" y="44" font-size="18" font-weight="700">Organ (heart)</text>
+    <text x="160" y="64" font-size="14">Centimeters</text>
+    <text x="160" y="82" font-size="13" font-style="italic" fill="#333">A centimeter is 10 millimeters.</text>
+  </g>
+  <line x1="75" y1="205" x2="75" y2="218" stroke="#000" stroke-width="2"/>
+  <g id="level-3" transform="translate(0 218)">
+    <g transform="translate(10 0) scale(.65)" stroke-linejoin="round"><circle cx="100" cy="70" r="55" fill="#e6f1f8" stroke="#000" stroke-width="2"/>
+   <path d="M70 60 C70 40 95 42 98 56 C108 44 128 52 120 68 C134 76 122 98 104 90 C96 104 70 98 76 80 C64 78 62 66 70 60 Z" fill="#56B4E9" stroke="#000" stroke-width="2"/></g>
+    <rect x="10" y="0" width="130" height="91" fill="none" stroke="#adb5bd"/>
+    <text x="160" y="22" font-size="13" fill="#333">Level 3 of 7</text>
+    <text x="160" y="44" font-size="18" font-weight="700">Cell (white blood cell)</text>
+    <text x="160" y="64" font-size="14">About 7 micrometers (µm) across</text>
+    <text x="160" y="82" font-size="13" font-style="italic" fill="#333">A thousand micrometers make one millimeter.</text>
+  </g>
+  <line x1="75" y1="309" x2="75" y2="322" stroke="#000" stroke-width="2"/>
+  <g id="level-4" transform="translate(0 322)">
+    <g transform="translate(10 0) scale(.65)" stroke-linejoin="round"><circle cx="100" cy="70" r="55" fill="#56B4E9" stroke="#000" stroke-width="2"/>
+   <path d="M62 60 C80 40 90 80 110 60 S140 50 140 70" fill="none" stroke="#000" stroke-width="3"/>
+   <path d="M64 88 C84 70 96 108 118 88 S136 84 138 96" fill="none" stroke="#000" stroke-width="3"/>
+   <circle cx="118" cy="52" r="8" fill="#0072B2" stroke="#000" stroke-width="2"/></g>
+    <rect x="10" y="0" width="130" height="91" fill="none" stroke="#adb5bd"/>
+    <text x="160" y="22" font-size="13" fill="#333">Level 4 of 7</text>
+    <text x="160" y="44" font-size="18" font-weight="700">Nucleus</text>
+    <text x="160" y="64" font-size="14">About 5–10 µm across</text>
+    <text x="160" y="82" font-size="13" font-style="italic" fill="#333">A micrometer is one thousandth of a millimeter.</text>
+  </g>
+  <line x1="75" y1="413" x2="75" y2="426" stroke="#000" stroke-width="2"/>
+  <g id="level-5" transform="translate(0 426)">
+    <g transform="translate(10 0) scale(.65)" stroke-linejoin="round"><path d="M70 14 C90 14 96 40 100 60 C104 40 110 14 130 14 C142 14 142 34 124 62 C116 74 116 66 124 78 C142 106 142 126 130 126 C110 126 104 100 100 80 C96 100 90 126 70 126 C58 126 58 106 76 78 C84 66 84 74 76 62 C58 34 58 14 70 14 Z" fill="#CC79A7" stroke="#000" stroke-width="2"/>
+   <circle cx="100" cy="70" r="6" fill="#fff" stroke="#000" stroke-width="2"/></g>
+    <rect x="10" y="0" width="130" height="91" fill="none" stroke="#adb5bd"/>
+    <text x="160" y="22" font-size="13" fill="#333">Level 5 of 7</text>
+    <text x="160" y="44" font-size="18" font-weight="700">Chromosome</text>
+    <text x="160" y="64" font-size="14">Visible under a light microscope only when tightly packed</text>
+    <text x="160" y="80" font-size="14">before cell division</text>
+    <text x="160" y="96" font-size="13" font-style="italic" fill="#333">A thousand nanometers make one micrometer.</text>
+  </g>
+  <line x1="75" y1="517" x2="75" y2="530" stroke="#000" stroke-width="2"/>
+  <g id="level-6" transform="translate(0 530)">
+    <g transform="translate(10 0) scale(.65)" stroke-linejoin="round"><path d="M20 70.0L24 78.7L28 86.5L32 92.7L36 96.6L40 98.0L44 96.6L48 92.7L52 86.5L56 78.7L60 70.0L64 61.3L68 53.5L72 47.3L76 43.4L80 42.0L84 43.4L88 47.3L92 53.5L96 61.3L100 70.0L104 78.7L108 86.5L112 92.7L116 96.6L120 98.0L124 96.6L128 92.7L132 86.5L136 78.7L140 70.0L144 61.3L148 53.5L152 47.3L156 43.4L160 42.0L164 43.4L168 47.3L172 53.5L176 61.3L180 70.0" fill="none" stroke="#0072B2" stroke-width="4"/><path d="M20 70.0L24 61.3L28 53.5L32 47.3L36 43.4L40 42.0L44 43.4L48 47.3L52 53.5L56 61.3L60 70.0L64 78.7L68 86.5L72 92.7L76 96.6L80 98.0L84 96.6L88 92.7L92 86.5L96 78.7L100 70.0L104 61.3L108 53.5L112 47.3L116 43.4L120 42.0L124 43.4L128 47.3L132 53.5L136 61.3L140 70.0L144 78.7L148 86.5L152 92.7L156 96.6L160 98.0L164 96.6L168 92.7L172 86.5L176 78.7L180 70.0" fill="none" stroke="#D55E00" stroke-width="4"/>
+   <line x1="20" y1="70.0" x2="20" y2="70.0" stroke="#000" stroke-width="2"/><line x1="60" y1="70.0" x2="60" y2="70.0" stroke="#000" stroke-width="2"/><line x1="100" y1="70.0" x2="100" y2="70.0" stroke="#000" stroke-width="2"/><line x1="140" y1="70.0" x2="140" y2="70.0" stroke="#000" stroke-width="2"/><line x1="180" y1="70.0" x2="180" y2="70.0" stroke="#000" stroke-width="2"/>
+   <line x1="196" y1="42" x2="196" y2="98" stroke="#000" stroke-width="2"/>
+   <line x1="190" y1="42" x2="200" y2="42" stroke="#000" stroke-width="2"/><line x1="190" y1="98" x2="200" y2="98" stroke="#000" stroke-width="2"/></g>
+    <rect x="10" y="0" width="130" height="91" fill="none" stroke="#adb5bd"/>
+    <text x="160" y="22" font-size="13" fill="#333">Level 6 of 7</text>
+    <text x="160" y="44" font-size="18" font-weight="700">DNA double helix</text>
+    <text x="160" y="64" font-size="14">About 2 nanometers (nm) wide</text>
+    <text x="160" y="82" font-size="13" font-style="italic" fill="#333">A nanometer is one thousandth of a micrometer.</text>
+  </g>
+  <line x1="75" y1="621" x2="75" y2="634" stroke="#000" stroke-width="2"/>
+  <g id="level-7" transform="translate(0 634)">
+    <g transform="translate(10 0) scale(.65)" stroke-linejoin="round"><rect x="50" y="22" width="30" height="24" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="65" y="40" font-size="16" font-weight="700" text-anchor="middle" style="fill:#fff">A</text>
+    <line x1="80" y1="34" x2="120" y2="34" stroke="#000" stroke-width="2"/>
+    <rect x="120" y="22" width="30" height="24" fill="#E69F00" stroke="#000" stroke-width="2"/><text x="135" y="40" font-size="16" font-weight="700" text-anchor="middle" >T</text><rect x="50" y="62" width="30" height="24" fill="#009E73" stroke="#000" stroke-width="2"/><text x="65" y="80" font-size="16" font-weight="700" text-anchor="middle" style="fill:#fff">G</text>
+    <line x1="80" y1="74" x2="120" y2="74" stroke="#000" stroke-width="2"/>
+    <rect x="120" y="62" width="30" height="24" fill="#D55E00" stroke="#000" stroke-width="2"/><text x="135" y="80" font-size="16" font-weight="700" text-anchor="middle" >C</text><rect x="50" y="102" width="30" height="24" fill="#E69F00" stroke="#000" stroke-width="2"/><text x="65" y="120" font-size="16" font-weight="700" text-anchor="middle" >T</text>
+    <line x1="80" y1="114" x2="120" y2="114" stroke="#000" stroke-width="2"/>
+    <rect x="120" y="102" width="30" height="24" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="135" y="120" font-size="16" font-weight="700" text-anchor="middle" style="fill:#fff">A</text>
+   <line x1="170" y1="34" x2="170" y2="74" stroke="#000" stroke-width="2"/>
+   <line x1="164" y1="34" x2="176" y2="34" stroke="#000" stroke-width="2"/><line x1="164" y1="74" x2="176" y2="74" stroke="#000" stroke-width="2"/></g>
+    <rect x="10" y="0" width="130" height="91" fill="none" stroke="#adb5bd"/>
+    <text x="160" y="22" font-size="13" fill="#333">Level 7 of 7</text>
+    <text x="160" y="44" font-size="18" font-weight="700">Base pairs</text>
+    <text x="160" y="64" font-size="14">About 0.34 nm apart</text>
+    <text x="160" y="82" font-size="13" font-style="italic" fill="#333">Less than one nanometer separates one base pair from the next.</text>
+  </g>
+</svg>

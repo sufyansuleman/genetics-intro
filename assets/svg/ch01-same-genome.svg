@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="430" viewBox="0 0 780 430" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Every cell has the same DNA but uses different genes</title>
+  <desc id="d">Three cells side by side: a skin cell, a heart muscle cell and a cell in the eye. Each contains the same DNA icon. Under each cell is a row of four gene boxes; different boxes are filled with a bold outline to show genes in use.</desc>
+  <text x="390" y="28" font-size="16" font-weight="700" text-anchor="middle">Same DNA in every cell</text>
+  <g id="cell-1">
+    <rect x="50" y="60" width="180" height="120" rx="14" fill="#e6f1f8" stroke="#000" stroke-width="2"/>
+    <circle cx="140" cy="120" r="34" fill="#fff" stroke="#000" stroke-width="2"/>
+    <path d="M118 120.0L120 125.4L122 129.1L124 129.9L126 127.6L128 122.8L130 117.2L132 112.4L134 110.1L136 110.9L138 114.6L140 120.0L142 125.4L144 129.1L146 129.9L148 127.6L150 122.8L152 117.2L154 112.4L156 110.1L158 110.9L160 114.6L162 120.0" fill="none" stroke="#0072B2" stroke-width="3"/><path d="M118 120.0L120 114.6L122 110.9L124 110.1L126 112.4L128 117.2L130 122.8L132 127.6L134 129.9L136 129.1L138 125.4L140 120.0L142 114.6L144 110.9L146 110.1L148 112.4L150 117.2L152 122.8L154 127.6L156 129.9L158 129.1L160 125.4L162 120.0" fill="none" stroke="#D55E00" stroke-width="3"/><line x1="118" y1="120.0" x2="118" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="129" y1="120.0" x2="129" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="140" y1="120.0" x2="140" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="151" y1="120.0" x2="151" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="162" y1="120.0" x2="162" y2="120.0" stroke="#000" stroke-width="1.5"/>
+    <text x="140" y="206" font-size="16" font-weight="700" text-anchor="middle">Skin cell</text>
+    <g><rect x="48" y="230" width="40" height="36" fill="#009E73" stroke="#000" stroke-width="4"/><text x="68" y="254" font-size="14" font-weight="700" text-anchor="middle" fill="#000">1</text></g>
+    <g><rect x="96" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="116" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">2</text></g>
+    <g><rect x="144" y="230" width="40" height="36" fill="#009E73" stroke="#000" stroke-width="4"/><text x="164" y="254" font-size="14" font-weight="700" text-anchor="middle" fill="#000">3</text></g>
+    <g><rect x="192" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="212" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">4</text></g>
+    <text x="140" y="290" font-size="13" text-anchor="middle">genes in use: 1 and 3</text>
+  </g>
+  <g id="cell-2">
+    <rect x="290" y="75" width="200" height="90" rx="30" fill="#fbe9dd" stroke="#000" stroke-width="2"/><line x1="310" y1="82" x2="310" y2="158" stroke="#000" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="330" y1="82" x2="330" y2="158" stroke="#000" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="450" y1="82" x2="450" y2="158" stroke="#000" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="470" y1="82" x2="470" y2="158" stroke="#000" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <circle cx="390" cy="120" r="34" fill="#fff" stroke="#000" stroke-width="2"/>
+    <path d="M368 120.0L370 125.4L372 129.1L374 129.9L376 127.6L378 122.8L380 117.2L382 112.4L384 110.1L386 110.9L388 114.6L390 120.0L392 125.4L394 129.1L396 129.9L398 127.6L400 122.8L402 117.2L404 112.4L406 110.1L408 110.9L410 114.6L412 120.0" fill="none" stroke="#0072B2" stroke-width="3"/><path d="M368 120.0L370 114.6L372 110.9L374 110.1L376 112.4L378 117.2L380 122.8L382 127.6L384 129.9L386 129.1L388 125.4L390 120.0L392 114.6L394 110.9L396 110.1L398 112.4L400 117.2L402 122.8L404 127.6L406 129.9L408 129.1L410 125.4L412 120.0" fill="none" stroke="#D55E00" stroke-width="3"/><line x1="368" y1="120.0" x2="368" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="379" y1="120.0" x2="379" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="390" y1="120.0" x2="390" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="401" y1="120.0" x2="401" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="412" y1="120.0" x2="412" y2="120.0" stroke="#000" stroke-width="1.5"/>
+    <text x="390" y="206" font-size="16" font-weight="700" text-anchor="middle">Heart muscle cell</text>
+    <g><rect x="298" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="318" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">1</text></g>
+    <g><rect x="346" y="230" width="40" height="36" fill="#009E73" stroke="#000" stroke-width="4"/><text x="366" y="254" font-size="14" font-weight="700" text-anchor="middle" fill="#000">2</text></g>
+    <g><rect x="394" y="230" width="40" height="36" fill="#009E73" stroke="#000" stroke-width="4"/><text x="414" y="254" font-size="14" font-weight="700" text-anchor="middle" fill="#000">3</text></g>
+    <g><rect x="442" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="462" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">4</text></g>
+    <text x="390" y="290" font-size="13" text-anchor="middle">genes in use: 2 and 3</text>
+  </g>
+  <g id="cell-3">
+    <ellipse cx="640" cy="120" rx="85" ry="62" fill="#e0f4ee" stroke="#000" stroke-width="2"/>
+    <circle cx="640" cy="120" r="34" fill="#fff" stroke="#000" stroke-width="2"/>
+    <path d="M618 120.0L620 125.4L622 129.1L624 129.9L626 127.6L628 122.8L630 117.2L632 112.4L634 110.1L636 110.9L638 114.6L640 120.0L642 125.4L644 129.1L646 129.9L648 127.6L650 122.8L652 117.2L654 112.4L656 110.1L658 110.9L660 114.6L662 120.0" fill="none" stroke="#0072B2" stroke-width="3"/><path d="M618 120.0L620 114.6L622 110.9L624 110.1L626 112.4L628 117.2L630 122.8L632 127.6L634 129.9L636 129.1L638 125.4L640 120.0L642 114.6L644 110.9L646 110.1L648 112.4L650 117.2L652 122.8L654 127.6L656 129.9L658 129.1L660 125.4L662 120.0" fill="none" stroke="#D55E00" stroke-width="3"/><line x1="618" y1="120.0" x2="618" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="629" y1="120.0" x2="629" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="640" y1="120.0" x2="640" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="651" y1="120.0" x2="651" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="662" y1="120.0" x2="662" y2="120.0" stroke="#000" stroke-width="1.5"/>
+    <text x="640" y="206" font-size="16" font-weight="700" text-anchor="middle">Cell in the eye</text>
+    <g><rect x="548" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="568" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">1</text></g>
+    <g><rect x="596" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="616" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">2</text></g>
+    <g><rect x="644" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="664" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">3</text></g>
+    <g><rect x="692" y="230" width="40" height="36" fill="#009E73" stroke="#000" stroke-width="4"/><text x="712" y="254" font-size="14" font-weight="700" text-anchor="middle" fill="#000">4</text></g>
+    <text x="640" y="290" font-size="13" text-anchor="middle">genes in use: 4</text>
+  </g>
+  <g id="key" font-size="13">
+    <rect x="200" y="330" width="28" height="24" fill="#009E73" stroke="#000" stroke-width="4"/><text x="238" y="347">filled, bold outline = gene in use</text>
+    <rect x="480" y="330" width="28" height="24" fill="#fff" stroke="#000" stroke-width="1"/><text x="518" y="347">plain box = gene not in use</text>
+  </g>
+  <text x="390" y="395" font-size="13" text-anchor="middle" fill="#333">The DNA icon is identical in all three cells. Only the set of genes in use differs.</text>
+</svg>

@@ -1,38 +1,38 @@
 # Editing life: the future and its questions
 
-## Hook
+## Opening
 
 <!-- TODO -->
 
-## Remember?
+## Review
 
 <!-- TODO -->
 
-## You will learn
+## Learning objectives
 
 <!-- TODO -->
 
-## Explain
+<!-- Core concept sections: one ## heading per concept (topic name, e.g. "Base pairing"), ≤250 words each, one diagram each -->
 
 <!-- TODO -->
 
-## Try it
+## Explore
 
 <!-- TODO -->
 
-## Hands-on
+## Activity
 
 <!-- TODO -->
 
-## Check
+## Self-assessment
 
 <!-- TODO -->
 
-## Myth-buster
+## Common misconception
 
 <!-- TODO -->
 
-## Go deeper
+## In depth
 
 <!-- TODO -->
 
@@ -40,11 +40,11 @@
 
 <!-- TODO -->
 
-## Key points
+## Summary
 
 <!-- TODO -->
 
-## Next
+## Looking ahead
 
 <!-- TODO -->
 

@@ -1,46 +1,251 @@
 # DNA: the instruction book in every cell
 
-## Hook
+## Opening
 
-<!-- TODO -->
+Stretched out end to end, the DNA inside one of your cells would be about 2 meters long. You can check this figure yourself. A typical cell holds two copies of the genome, about 6 billion letters in total [@nhgri_variation], and neighboring letters sit about 0.34 nanometers apart [@watson1953]. Yet the nucleus that holds all this DNA is only 5–10 micrometers across [@bionumbers_nucleus], far too small to see without a microscope. Every time a cell divides, it must also copy all of it. How does a cell pack so much DNA into so little space, and how does it copy it accurately?
 
-## You will learn
+## Learning objectives
 
-<!-- TODO -->
+After this chapter, you should be able to:
 
-## Explain
+1. Trace the levels of organization from the body to cells, the nucleus, chromosomes, DNA and base pairs.
+2. Describe the structure of DNA: four bases, two strands, and the base-pairing rules.
+3. State that most human cells carry 46 chromosomes in 23 pairs, one set inherited from each parent.
+4. Explain how base pairing allows DNA to be copied.
+5. Explain why nearly every cell carries the same genome, and name the exceptions.
 
-<!-- TODO -->
+## From body to base pair
 
-## Try it
+Your body is built from organs such as the heart, lungs and skin. Each organ is made of **cells**, the smallest units that can live on their own. Human cells are tiny. A white blood cell, for example, is about 7 micrometers (µm) across [@bionumbers_lymphocyte], and a micrometer is a thousandth of a millimeter.
 
-<!-- TODO -->
+Most human cells contain a **nucleus**, a compartment enclosed by a membrane. The nucleus holds the cell's DNA, packed into structures called **chromosomes**. Each chromosome is a single, very long DNA molecule wrapped around proteins.
 
-## Hands-on
+DNA itself is a **double helix**: two strands twisted around each other, like a twisted ladder. The helix is about 2 nanometers (nm) wide, and a nanometer is a thousandth of a micrometer. The rungs of the ladder are pairs of chemical units called **bases**. Neighboring base pairs sit about 0.34 nm apart [@watson1953].
 
-<!-- TODO -->
+Each step from the body down to a base pair is many times smaller than the one before. The diagram summarizes the levels, and the Explore section below lets you move through them.
 
-## Check
+```{mermaid}
+%%| fig-cap: "Levels of organization, from the whole body to a single base pair."
+%%| fig-alt: "A top-to-bottom chain of seven boxes: body, about the height of a person; organ, centimeters; cell, about 7 micrometers; nucleus, 5 to 10 micrometers; chromosome, visible only when tightly packed; DNA double helix, about 2 nanometers wide; base pairs, about 0.34 nanometers apart."
+%%{init: {"themeVariables": {"fontSize": "18px"}}}%%
+flowchart TB
+  A["Body · about the height of a person"] --> B["Organ · centimeters"]
+  B --> C["Cell · about 7 µm (white blood cell)"]
+  C --> D["Nucleus · about 5–10 µm"]
+  D --> E["Chromosome · visible only when tightly packed"]
+  E --> F["DNA double helix · about 2 nm wide"]
+  F --> G["Base pairs · about 0.34 nm apart"]
+```
 
-<!-- TODO -->
+## Chromosomes
 
-## Myth-buster
+Most human cells contain **46 chromosomes**, arranged in **23 pairs**. One chromosome of each pair comes from the mother, through the egg, and the other from the father, through the sperm. The two chromosomes of a pair carry the same genes in the same order, although they may carry different variants of those genes.
 
-<!-- TODO -->
+Twenty-two of the pairs are numbered 1 to 22 and are called **autosomes**. They are numbered roughly from largest to smallest. The remaining pair are the **sex chromosomes**. Most females have two X chromosomes (XX), and most males have one X and one Y (XY). There is natural variation in sex chromosomes and in sex development, which the advanced track touches on.
 
-## Go deeper
+An image of all the chromosomes of a cell, sorted into pairs, is called a **karyotype**. Clinical laboratories use karyotypes to check whether a person has the usual number and structure of chromosomes.
 
-<!-- TODO -->
+To fit into the nucleus, the DNA of each chromosome is wrapped around proteins called **histones**, like thread on spools, and the spools are folded further. This packed combination of DNA and protein is called **chromatin**. Before a cell divides, its chromatin is packed even more tightly. Only then are chromosomes visible under a light microscope.
+
+![A schematic human karyotype: 22 pairs of autosomes, numbered roughly from largest to smallest, and one pair of sex chromosomes, XX or XY.](../assets/svg/ch01-karyotype.svg){#fig-ch1-karyotype fig-alt="Schematic drawing of 22 numbered pairs of chromosomes, decreasing roughly in size, followed by a sex-chromosome pair shown as XX or XY."}
+
+## The four letters and base pairing
+
+Each strand of DNA is a chain of building blocks called **nucleotides**. Every nucleotide has three parts: a sugar, a phosphate group, and one of four **bases**: adenine (A), cytosine (C), guanine (G) or thymine (T). The sugars and phosphates link up to form a **backbone**, and the bases project from it like the teeth of a comb.
+
+The two strands are held together by their bases, which pair in a fixed way: **A pairs with T, and G pairs with C**. This rule is called **complementary base pairing**. Because of it, if you know the sequence of one strand, you can work out the other. If one strand reads ATGC, its partner reads TACG.
+
+James Watson and Francis Crick published the double-helix model in 1953 [@watson1953]. Their model depended on X-ray diffraction images of DNA produced by Rosalind Franklin and Raymond Gosling, published in the same issue of *Nature* [@franklin1953]. A few years earlier, Erwin Chargaff had found that DNA contains roughly equal amounts of A and T, and of G and C [@chargaff1950]. Base pairing explains this pattern.
+
+The order of the bases along a strand is called the **DNA sequence**. The sequence, not the shape of the molecule, carries the genetic information.
+
+![DNA as a ladder (left) and as a double helix (right). The backbones form the sides; base pairs (A–T and G–C) form the rungs.](../assets/svg/ch01-base-pairing.svg){#fig-ch1-pairing fig-alt="Left: a straight ladder of six base pairs, A–T, G–C, T–A, C–G, A–T and G–C, between two labelled sugar-phosphate backbones. Right: the same ladder twisted into a double helix."}
+
+## How DNA copies itself
+
+Before a cell divides, it must copy its entire genome so that each new cell receives a complete set. This process is called **DNA replication**.
+
+Base pairing makes replication possible. The two strands of the helix separate, much like a zipper opening. Each separated strand then serves as a **template**. Enzymes read the template and build a new partner strand by placing the matching base opposite each letter: A opposite T, and G opposite C. The result is two DNA molecules, each with the same sequence as the original.
+
+Each new molecule contains one original strand and one newly built strand. Biologists call this **semiconservative replication**, because half of each original molecule is kept. Matthew Meselson and Franklin Stahl demonstrated it experimentally in bacteria in 1958 [@meselson1958]; the In depth box below describes how.
+
+Replication is highly accurate, but not perfect. Rare copying errors are one source of new variants, a topic for Chapter 5.
+
+![DNA replication. The two strands separate, and each acts as a template for a new strand. Each daughter molecule keeps one original strand.](../assets/svg/ch01-replication.svg){#fig-ch1-replication fig-alt="One double-stranded DNA molecule unzips into two. Each of the two resulting molecules has one solid original strand and one dashed new strand."}
+
+## One genome, many cell types
+
+Your body contains many kinds of cells: skin cells, muscle cells, nerve cells, blood cells and more. They look and behave very differently. Yet nearly all of them carry the same genome, copied from the single fertilized egg from which you developed.
+
+What differs between cell types is which genes they *use*. Developing red blood cells use the genes for hemoglobin. Cells in the eye use genes for light-sensitive proteins. Heart muscle cells use genes for contraction. In each cell type, most other genes are present but switched off. Chapter 2 explains how genes are switched on and off.
+
+There are a few exceptions to “the same genome everywhere”. Mature red blood cells lose their nucleus as they develop, so they carry no nuclear DNA. Eggs and sperm carry one copy of each chromosome instead of two: 23 chromosomes rather than 46. And small changes arise in individual cells during life, so the genome is not perfectly identical in every cell, a theme of Chapter 5.
+
+![Three cell types with the same genome. Each uses a different set of genes.](../assets/svg/ch01-same-genome.svg){#fig-ch1-same-genome fig-alt="A skin cell, a heart muscle cell and a cell in the eye, each containing the same DNA icon. Below each, a row of four gene boxes with different boxes highlighted as genes in use."}
+
+## Explore
+
+::: {.callout-tip title="Explore: Zoom into you"}
+Move the slider from the whole body down to a single base pair. At each level, note the size and how it compares with the level above.
+:::
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {zoom} from "../components/zoom.js"
+zoom()
+```
+:::
+
+::: {.content-visible unless-format="html"}
+![Static version of the widget: seven levels of organization, from the body to base pairs, with approximate sizes.](../assets/fallback/zoom.svg)
+
+*Try the interactive version online: TODO(URL)*
+:::
+
+::: {.callout-tip title="Explore: Complete the strand"}
+Type the partner strand for the sequence shown. The model checks each letter against the base-pairing rules.
+:::
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {completeStrand} from "../components/complete-strand.js"
+completeStrand()
+```
+:::
+
+::: {.content-visible unless-format="html"}
+![Static version of the widget: the template strand ATGCCGTA paired with its partner strand TACGGCAT.](../assets/fallback/complete-strand.svg)
+
+*Try the interactive version online: TODO(URL)*
+:::
+
+## Activity
+
+::: {.activity safety="Rubbing alcohol is flammable and poisonous if swallowed. Keep it away from flames, do not drink it, and have an adult handle it when children take part."}
+**Extract DNA from strawberries.** This activity is adapted from teaching protocols published by the National Human Genome Research Institute and the US Department of Agriculture [@nhgri_strawberry; @usda_strawberry].
+
+**Materials:** 2–3 strawberries; a sealable plastic bag; 2 teaspoons of dish detergent; 1 teaspoon of salt; ½ cup of water; a coffee filter; a clear glass or cup; rubbing alcohol, chilled in the freezer beforehand; a wooden skewer or toothpick.
+
+1. Mix the water, detergent and salt. This is the extraction solution.
+2. Put the strawberries in the bag, add 2 tablespoons of the solution, seal the bag and mash the fruit thoroughly for a minute or two.
+3. Pour the mash through the coffee filter into the glass.
+4. Slowly pour an equal volume of cold rubbing alcohol down the side of the glass so that it forms a layer on top. Do not stir.
+5. Wait a few minutes. White, cloudy strands form where the two layers meet. Lift them out with the skewer.
+
+**What is happening?** The detergent breaks open the cell and nuclear membranes. The salt helps the DNA molecules clump together. DNA does not dissolve in alcohol, so it comes out of solution at the boundary. The strands you see are not single DNA molecules: each is a tangle of millions of them, mixed with other cell material.
+:::
+
+## Self-assessment
+
+::: {.quiz #q1-1}
+How many chromosomes does a human sperm cell normally carry?
+
+- [x] 23
+  : Correct. Eggs and sperm carry one chromosome from each pair, so that fertilization restores the full set of 46.
+- [ ] 46
+  : 46 is the number in most body cells. If sperm and eggs each carried 46, the fertilized egg would have 92.
+- [ ] 92
+  : That would be double the usual number in body cells. Eggs and sperm carry half, not double.
+:::
+
+::: {.quiz #q1-2}
+One strand of DNA reads **ATTGCA**. What does its partner strand read?
+
+- [ ] ATTGCA
+  : The partner is not a copy of the same letters. Each base pairs with a different base: A with T, G with C.
+- [x] TAACGT
+  : Correct. A pairs with T, T with A, G with C and C with G.
+- [ ] GCCATG
+  : This swaps A with G and T with C. The rule is A with T, and G with C.
+:::
+
+::: {.quiz #q1-3}
+Does a cell in your heart contain the gene that influences your eye color?
+
+- [x] Yes; nearly every cell carries the whole genome, but heart cells do not use that gene
+  : Correct. Cell types differ in which genes they use, not in which genes they carry.
+- [ ] No; each organ keeps only the genes it needs
+  : This is a common misconception. Nearly every cell carries the same genome, copied from the fertilized egg.
+- [ ] Only if your eyes are brown
+  : Everyone carries genes that influence eye color, whatever their eye color. The variants differ, not the presence of the gene.
+:::
+
+::: {.quiz #q1-4}
+After a DNA molecule is replicated, what does each of the two new molecules contain?
+
+- [ ] Two newly built strands
+  : This would mean the original molecule is kept intact and a completely new one is built. Experiments showed this does not happen.
+- [x] One original strand and one newly built strand
+  : Correct. This is semiconservative replication: each original strand serves as a template for a new partner.
+- [ ] A random mixture of old and new pieces in both strands
+  : Each strand is either entirely original or entirely new, because each original strand serves as a template as a whole.
+:::
+
+## Common misconception
+
+::: {.callout-warning title="Common misconception: “Your heart cells don't have eye-color genes”"}
+It is tempting to think that each organ keeps only the genes it needs. In fact, nearly every cell in your body carries the complete genome, including genes that influence eye color, hair texture and hemoglobin. A heart cell differs from a cell in your eye because it uses a different set of those genes, not because it carries a different set. Studies of genetics students have found that this misconception can persist even after instruction [@smith2012].
+:::
+
+## In depth
+
+::: {.callout-note title="In depth: strand direction and the Meselson–Stahl experiment" collapse="true"}
+**Strand direction.** Each DNA strand has a direction, set by how its sugars are linked. The two ends are called the **5′ end** and the **3′ end** (“five prime” and “three prime”), after numbered carbon atoms in the sugar. The two strands of a double helix run in opposite directions, so they are **antiparallel**. By convention, sequences are written from 5′ to 3′. The partner of 5′-ATGC-3′ is therefore written 5′-GCAT-3′: the complementary letters, read in reverse. New strands are always built in the 5′-to-3′ direction.
+
+**The Meselson–Stahl experiment.** Meselson and Stahl grew bacteria in a medium containing a heavy form of nitrogen (^15^N), so that their DNA became denser than usual. They then moved the bacteria to a medium with ordinary nitrogen (^14^N) and measured the density of the DNA after each round of replication [@meselson1958]. After one round, all the DNA had an intermediate density: each molecule had one heavy strand and one light strand. After two rounds, half the molecules were intermediate and half were light. This is exactly the pattern that semiconservative replication predicts.
+:::
 
 ## Practice cases
 
-<!-- TODO -->
+::: {.practice-case #pc1-1 tag="Real"}
+Erwin Chargaff found that DNA contains roughly equal amounts of A and T, and roughly equal amounts of G and C [@chargaff1950]. These regularities are known as **Chargaff's rules**.
 
-## Key points
+A DNA sample is analyzed and found to be 30% adenine (A).
 
-<!-- TODO -->
+1. What percentage is thymine (T)?
+2. What percentages are guanine (G) and cytosine (C)?
+3. Explain your reasoning using base pairing.
 
-## Next
+::: answer
+1. 30%, because every A is paired with a T.
+2. A and T together make up 60%, leaving 40% for G and C. Because G pairs with C, each is 20%.
+3. In double-stranded DNA, every A is matched by a T and every G by a C, so the amounts must be equal in pairs.
+:::
+:::
 
-<!-- TODO -->
+::: {.practice-case #pc1-2 tag="Hypothetical"}
+A student is asked to write the partner strand of **ATGCGTACCTAG**. Their answer is **TACGCATGGATG**.
+
+1. Is the answer correct? If not, at which position is the first error?
+2. Write the correct partner strand.
+
+::: answer
+1. No. The first eleven letters are correct. The error is at position 12: the template has G, so the partner should have C, not G.
+2. TACGCATGGATC.
+:::
+:::
+
+::: {.practice-case #pc1-3 tag="Real"}
+Mature red blood cells lose their nucleus as they develop, yet genetic tests are routinely performed on blood samples.
+
+1. Where does the DNA in a blood sample come from?
+2. Why does this not contradict the statement that nearly every cell carries the same genome?
+
+::: answer
+1. From white blood cells, which keep their nucleus.
+2. “Nearly every cell” allows for exceptions. Red blood cells lost their DNA during development; the white blood cells in the same sample still carry the complete genome.
+:::
+:::
+
+## Summary
+
+- The body is organized in levels: organs, cells, the nucleus, chromosomes, DNA and base pairs, each far smaller than the one before.
+- Most human cells carry **46 chromosomes** in **23 pairs**: 22 pairs of autosomes and one pair of sex chromosomes. One chromosome of each pair comes from each parent.
+- DNA is a double helix of two strands held together by **complementary base pairing**: A with T, and G with C.
+- In **replication**, each strand serves as a template for a new partner, so each new molecule keeps one original strand.
+- Nearly every cell carries the same genome; cell types differ in which genes they use.
+
+## Looking ahead
+
+Every cell carries the same instructions, but how does a cell read them? The human insulin used by many people with diabetes is made by bacteria reading a human gene. Chapter 2 shows how that is possible.
 

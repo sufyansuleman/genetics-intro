@@ -1,5 +1,5 @@
--- Boxes filter: .hands-on (safety="...") and .practice-case (tag="Real|Hypothetical"),
--- with a nested .answer div (collapsed <details> in HTML, printed after the case in print formats).
+-- Boxes filter: .activity (safety="...") and .practice-case (tag="Real|Hypothetical"),
+-- with a nested .answer div (collapsed <details> in HTML, omitted in print formats and collected in the answer key).
 
 local ext_dir = PANDOC_SCRIPT_FILE and PANDOC_SCRIPT_FILE:match("^(.*)[/\\][^/\\]*$") or "."
 
@@ -18,7 +18,7 @@ local function load_strings()
     end
   end
   quarto.log.error("boxes: could not read 'boxes' strings from components/strings.js")
-  return { handsOn = "Hands-on", safety = "Safety", practiceCase = "Practice case",
+  return { activity = "Activity", safety = "Safety", practiceCase = "Practice case",
            real = "Real", hypothetical = "Hypothetical", workedAnswer = "Worked answer" }
 end
 local S = load_strings()
@@ -36,14 +36,14 @@ end
 local function hands_on(el)
   local safety = el.attributes["safety"]
   if not safety or safety == "" then
-    quarto.log.warning("hands-on: missing safety=\"...\" attribute")
+    quarto.log.warning("activity: missing safety=\"...\" attribute")
   end
   el.attributes["safety"] = nil
   local out = pandoc.List({})
   local safety_line = safety and pandoc.Para({ pandoc.Strong({ pandoc.Str(S.safety .. ":") }),
     pandoc.Space(), pandoc.Str(safety) }) or nil
   if is_html() then
-    out:insert(pandoc.RawBlock("html", '<p class="box-title">' .. esc(S.handsOn) .. '</p>'))
+    out:insert(pandoc.RawBlock("html", '<p class="box-title">' .. esc(S.activity) .. '</p>'))
     out:extend(el.content)
     if safety_line then
       out:insert(pandoc.Div({ safety_line }, pandoc.Attr("", { "safety" })))
@@ -52,7 +52,7 @@ local function hands_on(el)
     return el
   end
   if is_typst() then out:insert(typst_open("#009E73")) end
-  out:insert(pandoc.Para({ pandoc.Strong({ pandoc.Str(S.handsOn) }) }))
+  out:insert(pandoc.Para({ pandoc.Strong({ pandoc.Str(S.activity) }) }))
   out:extend(el.content)
   if safety_line then out:insert(safety_line) end
   if is_typst() then out:insert(pandoc.RawBlock("typst", "]")) end
@@ -89,16 +89,13 @@ local function practice_case(el)
   if is_typst() then out:insert(typst_open("#0072B2")) end
   out:insert(pandoc.Para({ pandoc.Strong({ pandoc.Str(S.practiceCase .. " [" .. tag_label .. "]") }) }))
   out:extend(body)
-  for _, a in ipairs(answers) do
-    out:insert(pandoc.Para({ pandoc.Strong({ pandoc.Str(S.workedAnswer .. ".") }) }))
-    out:extend(a.content)
-  end
+  -- Print formats: worked answers are collected in appendices/answers.qmd (scripts/build-answers.ts).
   if is_typst() then out:insert(pandoc.RawBlock("typst", "]")) end
   return out
 end
 
 function Div(el)
-  if el.classes:includes("hands-on") then return hands_on(el) end
+  if el.classes:includes("activity") then return hands_on(el) end
   if el.classes:includes("practice-case") then return practice_case(el) end
   return nil
 end

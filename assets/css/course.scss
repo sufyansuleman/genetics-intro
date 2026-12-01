@@ -11,8 +11,8 @@ $oi-vermillion: #D55E00;
 $oi-purple: #CC79A7;
 
 /*-- scss:rules --*/
-// Callouts: Try it (tip), Myth-buster (warning), Go deeper (note).
-// Authors set the title, e.g. ::: {.callout-tip title="Try it"}.
+// Callouts: Explore (tip), Common misconception (warning), In depth (note).
+// Authors set the title, e.g. ::: {.callout-tip title="Explore"}.
 // Meaning is carried by the title text and icon, not colour alone.
 .callout {
   border-radius: 3px;
@@ -22,8 +22,8 @@ $oi-purple: #CC79A7;
   .callout-title-container { font-weight: 600; }
 }
 
-// Shared box look for hands-on and practice case
-.hands-on, .practice-case {
+// Shared box look for activity and practice case
+.activity, .practice-case {
   border: 1px solid #adb5bd;
   border-left-width: 5px;
   border-radius: 3px;
@@ -32,7 +32,7 @@ $oi-purple: #CC79A7;
   .box-title { font-weight: 700; margin: 0 0 .5rem; }
   > :last-child { margin-bottom: 0; }
 }
-.hands-on {
+.activity {
   border-left-color: $oi-green;
   .safety {
     margin-top: .75rem;
