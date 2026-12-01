@@ -1,0 +1,65 @@
+
+/*-- scss:defaults --*/
+// Okabe-Ito colourblind-safe palette
+$oi-black: #000000;
+$oi-orange: #E69F00;
+$oi-skyblue: #56B4E9;
+$oi-green: #009E73;
+$oi-yellow: #F0E442;
+$oi-blue: #0072B2;
+$oi-vermillion: #D55E00;
+$oi-purple: #CC79A7;
+
+/*-- scss:rules --*/
+// Callouts: Try it (tip), Myth-buster (warning), Go deeper (note).
+// Authors set the title, e.g. ::: {.callout-tip title="Try it"}.
+// Meaning is carried by the title text and icon, not colour alone.
+.callout {
+  border-radius: 3px;
+  &.callout-style-default.callout-tip { border-left-color: $oi-blue !important; }
+  &.callout-style-default.callout-warning { border-left-color: $oi-vermillion !important; }
+  &.callout-style-default.callout-note { border-left-color: $oi-green !important; }
+  .callout-title-container { font-weight: 600; }
+}
+
+// Shared box look for hands-on and practice case
+.hands-on, .practice-case {
+  border: 1px solid #adb5bd;
+  border-left-width: 5px;
+  border-radius: 3px;
+  padding: .75rem 1rem;
+  margin: 1.5rem 0;
+  .box-title { font-weight: 700; margin: 0 0 .5rem; }
+  > :last-child { margin-bottom: 0; }
+}
+.hands-on {
+  border-left-color: $oi-green;
+  .safety {
+    margin-top: .75rem;
+    padding: .4rem .6rem;
+    border: 1px dashed $oi-vermillion;
+  }
+  .safety p { margin: 0; }
+}
+.practice-case {
+  border-left-color: $oi-blue;
+  .case-badge {
+    display: inline-block;
+    padding: 0 .5rem;
+    margin-right: .25rem;
+    border: 2px solid currentColor;
+    border-radius: 3px;
+    font-size: .8rem;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+  }
+  .case-real { color: $oi-blue; }
+  .case-hypothetical { color: $oi-vermillion; border-style: dashed; }
+  details.answer {
+    margin-top: .75rem;
+    border-top: 1px solid #adb5bd;
+    padding-top: .5rem;
+    summary { cursor: pointer; font-weight: 600; }
+    summary:focus-visible { outline: 3px solid $oi-blue; outline-offset: 2px; }
+  }
+}

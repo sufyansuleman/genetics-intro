@@ -1,0 +1,48 @@
+project:
+  type: book
+  pre-render: scripts/build-answers.ts
+  output-dir: _book
+
+lang: en-US
+
+book:
+  title: "TITLE TBD"
+  author: "Sufyan Suleman"
+  repo-url: https://github.com/sufyansuleman/genetics-intro
+  repo-actions: [issue]
+  downloads: [pdf]
+  chapters:
+    - index.qmd
+    - chapters/01-dna.qmd
+    - chapters/02-gene-to-protein.qmd
+    - chapters/03-inheritance.qmd
+    - chapters/04-family-trees.qmd
+    - chapters/05-variants.qmd
+    - chapters/06-many-genes.qmd
+    - chapters/07-populations.qmd
+    - chapters/08-genetics-in-your-life.qmd
+    - chapters/09-editing-life.qmd
+    - chapters/10-case-study.qmd
+    - part: "Advanced track (optional)"
+      chapters:
+        - advanced/a1-rare-monogenic.qmd
+        - advanced/a2-rare-to-common.qmd
+  appendices:
+    - appendices/glossary.qmd
+    - appendices/answers.qmd
+    - appendices/teacher-guide.qmd
+    - appendices/about.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: [cosmo, assets/css/course.scss]
+    toc: true
+    number-sections: false
+  typst:
+    toc: true
+
+filters:
+  - quiz
+  - boxes

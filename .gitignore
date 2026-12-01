@@ -1,0 +1,14 @@
+# Local AI tooling — never published
+CLAUDE.md
+.claude/
+.githooks/
+
+# Planning notes — local only
+course-build-spec.md
+_book/
+.quarto/
+_freeze/
+*_files/
+
+/.quarto/
+**/*.quarto_ipynb

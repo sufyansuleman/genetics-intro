@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 330" width="420" height="330" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Punnett square: Aa by Aa</title>
+  <desc id="d">Parent 1 is Aa and parent 2 is Aa. The four equally likely children are AA, Aa, Aa and aa. Genotype ratio 1 AA : 2 Aa : 1 aa. Phenotype ratio 3 dominant : 1 recessive.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#ffffff"/>
+      <rect width="4" height="8" fill="#f4d3bd"/>
+    </pattern>
+  </defs>
+  <g id="labels" font-size="22" font-weight="700" text-anchor="middle">
+    <text x="165" y="26" font-size="14" font-weight="400">Parent 2 gametes</text>
+    <text x="165" y="58">A</text>
+    <text x="275" y="58">a</text>
+    <text x="85" y="122">A</text>
+    <text x="85" y="222">a</text>
+    <text x="28" y="170" font-size="14" font-weight="400" transform="rotate(-90 28 170)">Parent 1 gametes</text>
+  </g>
+  <g id="grid" stroke="#000" stroke-width="2">
+    <rect x="115" y="70" width="100" height="90" fill="#cfe3f1"/>
+    <rect x="225" y="70" width="100" height="90" fill="#cfe3f1"/>
+    <rect x="115" y="170" width="100" height="90" fill="#cfe3f1"/>
+    <rect x="225" y="170" width="100" height="90" fill="url(#hatch)"/>
+  </g>
+  <g id="cells" text-anchor="middle" fill="#000">
+    <text x="165" y="112" font-size="22" font-weight="700">AA</text>
+    <text x="165" y="136" font-size="13">Dominant</text>
+    <text x="275" y="112" font-size="22" font-weight="700">Aa</text>
+    <text x="275" y="136" font-size="13">Dominant</text>
+    <text x="165" y="212" font-size="22" font-weight="700">Aa</text>
+    <text x="165" y="236" font-size="13">Dominant</text>
+    <text x="275" y="212" font-size="22" font-weight="700">aa</text>
+    <text x="275" y="236" font-size="13">Recessive</text>
+  </g>
+  <g id="ratios" font-size="14">
+    <text x="20" y="288">Genotypes: 1 AA : 2 Aa : 1 aa</text>
+    <text x="20" y="310">Phenotypes: 3 dominant : 1 recessive (hatched)</text>
+  </g>
+</svg>
