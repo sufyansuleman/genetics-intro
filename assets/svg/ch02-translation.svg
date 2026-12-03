@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Translation: a ribosome reads mRNA and builds a protein chain</title>
+  <desc id="d">A red mRNA strand reads AUG GGU GAA AAC, with each three-letter codon bracketed. A ribosome sits over the mRNA. Above it a growing chain of amino-acid beads reads Met, Gly, Glu, Asn, matching the four codons.</desc>
+<g id="ribosome"><path d="M230 270 Q230 150 510 150 Q790 150 790 270 Z" fill="#fdecc8" stroke="#000" stroke-width="3"/>
+  <path d="M260 350 Q260 395 510 395 Q760 395 760 350 Z" fill="#f8d98d" stroke="#000" stroke-width="3"/>
+  <text x="710" y="215" font-size="22" font-weight="700" text-anchor="middle">ribosome</text></g>
+<path id="mrna" d="M40 330 H860" stroke="#D55E00" stroke-width="6" fill="none"/>
+<text x="40" y="316" font-size="20" font-weight="700" fill="#a34100">mRNA</text>
+<g id="codon-1"><text x="303" y="320" font-size="24" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">AUG</text>
+  <path d="M254 348 v 10 H360 v -10" fill="none" stroke="#000" stroke-width="2"/></g>
+<g id="codon-2"><text x="433" y="320" font-size="24" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">GGU</text>
+  <path d="M384 348 v 10 H490 v -10" fill="none" stroke="#000" stroke-width="2"/></g>
+<g id="codon-3"><text x="563" y="320" font-size="24" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">GAA</text>
+  <path d="M514 348 v 10 H620 v -10" fill="none" stroke="#000" stroke-width="2"/></g>
+<g id="codon-4"><text x="693" y="320" font-size="24" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">AAC</text>
+  <path d="M644 348 v 10 H750 v -10" fill="none" stroke="#000" stroke-width="2"/></g>
+<text x="498" y="425" font-size="18" text-anchor="middle">each codon = three letters</text>
+<path d="M170 100 L255 62 L340 62 L628 215" fill="none" stroke="#000" stroke-width="4"/>
+<g id="bead-Met"><circle cx="170" cy="100" r="30" fill="#e0f4ee" stroke="#009E73" stroke-width="5"/><text x="170" y="106" font-size="18" font-weight="700" text-anchor="middle">Met</text></g>
+<g id="bead-Gly"><circle cx="255" cy="62" r="30" fill="#d6ebf8" stroke="#0072B2" stroke-width="3"/><text x="255" y="68" font-size="18" font-weight="700" text-anchor="middle">Gly</text></g>
+<g id="bead-Glu"><circle cx="340" cy="62" r="30" fill="#d6ebf8" stroke="#0072B2" stroke-width="3"/><text x="340" y="68" font-size="18" font-weight="700" text-anchor="middle">Glu</text></g>
+<g id="bead-Asn"><circle cx="628" cy="215" r="30" fill="#d6ebf8" stroke="#0072B2" stroke-width="3"/><text x="628" y="221" font-size="18" font-weight="700" text-anchor="middle">Asn</text></g>
+<text x="140" y="155" font-size="18">start: first amino acid</text>
+<text x="430" y="40" font-size="20" font-weight="700">growing chain: Met–Gly–Glu–Asn</text>
+
+</svg>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Alleles on a pair of chromosomes</title>
+  <desc id="d">A homologous chromosome pair: one chromosome from the mother and one from the father. At the same gene location on both, the mother's chromosome carries allele A (blue square) and the father's carries allele a (orange hatched square). The genotype is Aa, heterozygous. Below, three examples: AA homozygous, Aa heterozygous, aa homozygous.</desc>
+  <defs>
+    <pattern id="hatchO" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#E69F00"/>
+      <rect width="2.5" height="8" fill="#6b4a00"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#ffffff"/>
+      <rect width="4" height="8" fill="#f4d3bd"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#000"/></marker>
+  </defs>
+  <g id="chr-mother">
+    <text x="150" y="60" font-size="18" font-weight="700">from mother</text>
+    <rect x="150" y="70" width="450" height="40" rx="20" fill="#e9ecef" stroke="#000" stroke-width="2"/>
+  </g>
+  <g id="chr-father">
+    <text x="150" y="160" font-size="18" font-weight="700">from father</text>
+    <rect x="150" y="170" width="450" height="40" rx="20" fill="#e9ecef" stroke="#000" stroke-width="2"/>
+  </g>
+  <rect id="locus" x="345" y="52" width="70" height="176" rx="6" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="360" y="70" width="40" height="40" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="380" y="99" font-size="26" font-weight="700" text-anchor="middle" fill="#fff">A</text>
+  <rect x="360" y="170" width="40" height="40" fill="url(#hatchO)" stroke="#000" stroke-width="2"/><rect x="365" y="175" width="30" height="30" fill="#fff" fill-opacity="0.85"/><text x="380" y="199" font-size="26" font-weight="700" text-anchor="middle">a</text>
+  <text x="380" y="248" font-size="16" text-anchor="middle">gene locus (same place on both)</text>
+  <text x="615" y="96" font-size="18" font-weight="700">allele A</text>
+  <text x="615" y="196" font-size="18" font-weight="700">allele a</text>
+  <line x1="408" y1="90" x2="608" y2="90" stroke="#000" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="408" y1="190" x2="608" y2="190" stroke="#000" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="360" y="296" font-size="22" font-weight="700" text-anchor="middle">genotype: Aa (heterozygous)</text>
+  <line x1="20" y1="318" x2="700" y2="318" stroke="#adb5bd" stroke-width="1.5"/>
+  <g id="inset-AA">
+    <rect x="20" y="334" width="210" height="34" rx="17" fill="#e9ecef" stroke="#000" stroke-width="2"/>
+    <rect x="20" y="378" width="210" height="34" rx="17" fill="#e9ecef" stroke="#000" stroke-width="2"/>
+    <rect x="111" y="337" width="28" height="28" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="125" y="358" font-size="19" font-weight="700" text-anchor="middle" fill="#fff">A</text>
+    <rect x="111" y="381" width="28" height="28" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="125" y="402" font-size="19" font-weight="700" text-anchor="middle" fill="#fff">A</text>
+    <text x="125" y="440" font-size="20" font-weight="700" text-anchor="middle">AA</text>
+    <text x="125" y="464" font-size="16" text-anchor="middle">homozygous</text>
+  </g>
+  <g id="inset-Aa">
+    <rect x="255" y="334" width="210" height="34" rx="17" fill="#e9ecef" stroke="#000" stroke-width="2"/>
+    <rect x="255" y="378" width="210" height="34" rx="17" fill="#e9ecef" stroke="#000" stroke-width="2"/>
+    <rect x="346" y="337" width="28" height="28" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="360" y="358" font-size="19" font-weight="700" text-anchor="middle" fill="#fff">A</text>
+    <rect x="346" y="381" width="28" height="28" fill="url(#hatchO)" stroke="#000" stroke-width="2"/><rect x="349" y="384" width="22" height="22" fill="#fff" fill-opacity="0.85"/><text x="360" y="402" font-size="19" font-weight="700" text-anchor="middle">a</text>
+    <text x="360" y="440" font-size="20" font-weight="700" text-anchor="middle">Aa</text>
+    <text x="360" y="464" font-size="16" text-anchor="middle">heterozygous</text>
+  </g>
+  <g id="inset-aa">
+    <rect x="490" y="334" width="210" height="34" rx="17" fill="#e9ecef" stroke="#000" stroke-width="2"/>
+    <rect x="490" y="378" width="210" height="34" rx="17" fill="#e9ecef" stroke="#000" stroke-width="2"/>
+    <rect x="581" y="337" width="28" height="28" fill="url(#hatchO)" stroke="#000" stroke-width="2"/><rect x="584" y="340" width="22" height="22" fill="#fff" fill-opacity="0.85"/><text x="595" y="358" font-size="19" font-weight="700" text-anchor="middle">a</text>
+    <rect x="581" y="381" width="28" height="28" fill="url(#hatchO)" stroke="#000" stroke-width="2"/><rect x="584" y="384" width="22" height="22" fill="#fff" fill-opacity="0.85"/><text x="595" y="402" font-size="19" font-weight="700" text-anchor="middle">a</text>
+    <text x="595" y="440" font-size="20" font-weight="700" text-anchor="middle">aa</text>
+    <text x="595" y="464" font-size="16" text-anchor="middle">homozygous</text>
+  </g>
+</svg>

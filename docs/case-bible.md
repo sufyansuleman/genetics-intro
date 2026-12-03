@@ -44,7 +44,7 @@ The SVG pedigree for Ch 10 is drawn from this list and the cast table.
 | III-6 | Laura | Mark's wife, unrelated | 44 | — |
 | III-7 | Helen | Sarah's sister | 47 | Ben's mother; carrier status unknown (prior 1/2) |
 | III-8 | David | Helen's husband, unrelated | 50 | — |
-| IV-1 | Lily | Thomas & Sarah's daughter | 8 months | Transfusion-dependent β-thalassemia (Ch 1–5, 8, A1) |
+| IV-1 | Lily | Thomas & Sarah's daughter | 8 months | Transfusion-dependent β-thalassemia (Ch 3–5, 8, A1); family first introduced in Ch 3 |
 | IV-2 | Jack | Thomas & Sarah's son | 6 | Unaffected; carrier probability 2/3 (Ch 4); **blue eyes** (Ch 6) |
 | IV-3 | Oliver | Emma & Paul's son | 17 | Tall (Ch 6); MODY question (A2) |
 | IV-4 | Grace | Emma & Paul's daughter | 14 | Short (Ch 6) |
@@ -62,7 +62,7 @@ The SVG pedigree for Ch 10 is drawn from this list and the cast table.
 
 | Thread | Gene / locus | Draws on chapters | Proposed choice |
 |---|---|---|---|
-| Thalassemia | *HBB* | 1–5, 8, 10, A1 | One specific β⁰ variant, homozygous in Lily. Candidate: codon 39 nonsense, `c.118C>T p.(Gln40Ter)`. A nonsense variant ties Ch 5 (nonsense; Go-deeper NMD) to A1 classification. TODO(verify) |
+| Thalassemia | *HBB* | 3–5, 8, 10, A1 | One specific β⁰ variant, homozygous in Lily. Candidate: codon 39 nonsense, `c.118C>T p.(Gln40Ter)`. A nonsense variant ties Ch 5 (nonsense; Go-deeper NMD) to A1 classification. TODO(verify) |
 | Eye color | *HERC2/OCA2* (rs12913832) | 6 | Margaret homozygous for the blue-associated allele; Thomas and Anne carry it, so Sarah does too; Jack homozygous. TODO(verify) the allele naming |
 | Lactase persistence | *MCM6* enhancer upstream of *LCT* | 7 | Peter carries a persistence allele. Several different alleles arose independently (European −13910T; Arabian −13915G; East African variants), so the choice depends on the family's unstated background. Use this to teach convergent selection. TODO(verify) |
 | Height | polygenic | 6 | No genotypes; Oliver and Grace illustrate segregation of many alleles + environment |

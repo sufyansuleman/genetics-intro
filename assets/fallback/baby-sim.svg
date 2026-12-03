@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" width="420" height="340" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Make 100 babies: example result</title>
+  <desc id="d">Two Aa parents had 100 babies. Observed counts were 23 AA, 52 Aa and 25 aa. Expected counts were 25, 50 and 25. Solid bars show observed counts; dashed boxes with a diamond show expected counts. 75 babies showed the dominant trait and 25 the recessive trait.</desc>
+  <text x="20" y="28" font-size="16">Aa × Aa, n = 100</text>
+  <g id="bar-AA">
+    <rect x="43.3" y="157.6" width="80" height="72.4" fill="#0072B2" stroke="#000" stroke-width="2"/>
+    <rect x="37.3" y="151.3" width="92" height="78.7" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M83.3 143.3 L91.3 151.3 L83.3 159.3 L75.3 151.3 Z" fill="#E69F00" stroke="#000" stroke-width="2"/>
+    <text x="83.3" y="254" font-size="20" font-weight="700" text-anchor="middle">AA</text>
+    <text x="83.3" y="276" font-size="16" text-anchor="middle">23 / 25</text>
+  </g>
+  <g id="bar-Aa">
+    <rect x="170" y="66.4" width="80" height="163.6" fill="#0072B2" stroke="#000" stroke-width="2"/>
+    <rect x="164" y="72.7" width="92" height="157.3" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M210 64.7 L218 72.7 L210 80.7 L202 72.7 Z" fill="#E69F00" stroke="#000" stroke-width="2"/>
+    <text x="210" y="254" font-size="20" font-weight="700" text-anchor="middle">Aa</text>
+    <text x="210" y="276" font-size="16" text-anchor="middle">52 / 50</text>
+  </g>
+  <g id="bar-aa">
+    <rect x="296.7" y="151.3" width="80" height="78.7" fill="#0072B2" stroke="#000" stroke-width="2"/>
+    <rect x="290.7" y="151.3" width="92" height="78.7" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M336.7 143.3 L344.7 151.3 L336.7 159.3 L328.7 151.3 Z" fill="#E69F00" stroke="#000" stroke-width="2"/>
+    <text x="336.7" y="254" font-size="20" font-weight="700" text-anchor="middle">aa</text>
+    <text x="336.7" y="276" font-size="16" text-anchor="middle">25 / 25</text>
+  </g>
+  <line x1="20" y1="230" x2="400" y2="230" stroke="#000" stroke-width="2"/>
+  <g id="key" font-size="16">
+    <rect x="20" y="288" width="16" height="16" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="44" y="302">observed</text>
+    <rect x="150" y="288" width="16" height="16" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="4 3"/><text x="174" y="302">expected (dashed box, diamond)</text>
+  </g>
+  <text x="20" y="328" font-size="16">Dominant: 75   Recessive: 25   (expected 75 : 25)</text>
+</svg>

@@ -33,13 +33,81 @@ In the online version, each quiz question gives instant feedback on every option
 - B. One original strand and one newly built strand — Correct. This is semiconservative replication: each original strand serves as a template for a new partner.
 - C. A random mixture of old and new pieces in both strands — Each strand is either entirely original or entirely new, because each original strand serves as a template as a whole.
 
+## From gene to protein {.unnumbered}
+
+**Question 2.1.** Correct answer: A.
+
+- A. CCGTA — Correct. G pairs with C, C with G, A with T and T with A.
+- B. GGCAT — The partner is not a copy. Each base pairs with its complementary base.
+- C. TTACG — This pairs G with T, which does not happen. G pairs with C, and A pairs with T.
+
+**Question 2.2.** Correct answer: A.
+
+- A. They carry the same genome but use different genes — Correct. Nearly every cell carries the same genome; cell types differ in which genes they use.
+- B. Each carries only the genes for its own job — This is the misconception from Chapter 1. Both cells carry the full genome.
+- C. They have different numbers of chromosomes — Both are body cells with 46 chromosomes. Only eggs and sperm carry 23.
+
+**Question 2.3.** Correct answer: B.
+
+- A. Adenine (A) — Adenine is present in both DNA and RNA. It pairs with the base that replaces thymine.
+- B. Uracil (U) — Correct. Uracil pairs with adenine, as thymine does in DNA.
+- C. Guanine (G) — Guanine is present in both DNA and RNA and pairs with cytosine.
+
+**Question 2.4.** Correct answer: C.
+
+- A. 1 — With one base per codon, four bases could specify only four amino acids, but proteins use twenty.
+- B. 2 — Two bases give only 4 × 4 = 16 combinations, too few for twenty amino acids plus stop signals.
+- C. 3 — Correct. Three bases give 64 combinations, enough for twenty amino acids and three stop signals.
+
+**Question 2.5.** Correct answer: A.
+
+- A. Nothing; the same amino acid is added — Correct. Because the code is redundant, some changes in DNA do not change the protein. Chapter 5 calls these silent variants.
+- B. Translation stops at this codon — GAG is not a stop codon. The stop codons are UAA, UAG and UGA.
+- C. A different amino acid is added — Look up GAG in the codon table: it specifies glutamate, the same as GAA.
+
+**Question 2.6.** Correct answer: B.
+
+- A. The rod cell does not carry the insulin gene — This is a common misconception. Both cells carry the full genome, including *INS*.
+- B. Different transcription factors switch the insulin gene on in beta cells but not in rod cells — Correct. Cell types differ in which genes they use, not in which genes they carry.
+- C. The insulin gene has been damaged in rod cells — The gene is intact in rod cells. It is simply not switched on.
+
 ## Inheritance: the rules of the game {.unnumbered}
 
 **Question 3.1.** Correct answer: B.
 
-- A. 0% — they've "used up" the risk — Each pregnancy is independent; the coin has no memory.
-- B. 25% — Right — every pregnancy has the same 1 in 4 chance.
-- C. 50% — That would be the chance of being a carrier, not of being affected.
+- A. 23, one from each parent — 23 is the number in an egg or sperm. A body cell has two of each, one from each parent.
+- B. 46, arranged in 23 pairs — Correct. One chromosome of each pair comes from the mother and one from the father.
+- C. 46, all different from each other — There are 46, but they form 23 matching pairs.
+
+**Question 3.2.** Correct answer: B.
+
+- A. Nothing, because one letter is too small to matter — One letter can change a codon, and so an amino acid, and so the protein.
+- B. It can change a codon, and so possibly the protein — Correct. Because of the code's redundancy, some changes leave the protein the same, but others alter it.
+- C. It changes every protein in the cell — A change in one gene affects that gene's product, not every protein.
+
+**Question 3.3.** Correct answer: B.
+
+- A. Homozygous — Homozygous means two identical alleles, such as *BB* or *bb*.
+- B. Heterozygous — Correct. The two alleles are different.
+- C. Recessive — Recessive describes an allele, not a genotype.
+
+**Question 3.4.** Correct answer: B.
+
+- A. 1 in 4 — That is the answer for two *Aa* parents. Here, the *aa* parent always passes on *a*.
+- B. 1 in 2 — Correct. The *aa* parent always passes on *a*, and the *Aa* parent passes on *a* half the time.
+- C. 0 — The *Aa* parent can pass on *a*, so an *aa* child is possible.
+
+**Question 3.5.** Correct answer: B.
+
+- A. 0, because the family has already had its affected child — Each pregnancy is independent. Meiosis has no memory of earlier children.
+- B. 1 in 4 — Correct. The chance is 1 in 4 for every pregnancy, whatever happened before.
+- C. 1 in 2 — 1 in 2 is the chance of a child being a carrier, not of being affected.
+
+**Question 3.6.** Correct answer: B.
+
+- A. Each sibling gets new mutations, and that is the only reason — New variants do arise, but they are few. Most differences come from how meiosis shuffles the parents' chromosomes.
+- B. Independent assortment and crossing over give each egg and sperm a different mix — Correct. Each child receives a different combination of each parent's DNA.
+- C. The older sibling receives more of the father's DNA — Every child receives one set of chromosomes from each parent, whatever their birth order.
 
 ## Practice case answers {.unnumbered}
 
@@ -61,11 +129,44 @@ In the online version, each quiz question gives instant feedback on every option
 1. From white blood cells, which keep their nucleus.
 2. “Nearly every cell” allows for exceptions. Red blood cells lost their DNA during development; the white blood cells in the same sample still carry the complete genome.
 
+### From gene to protein {.unnumbered}
+
+**Practice case 1** (Adult hemoglobin is made of four protein chains: two α-globin chain...)
+
+1. Three: *HBA1*, *HBA2* and *HBB*.
+2. Yes. Skin cells carry the full genome, including *HBB*, but the gene is not switched on in skin cells.
+3. It is transcribed in the nucleus, and the mRNA is translated on ribosomes outside the nucleus.
+
+**Practice case 2** (The coding strand of a short gene reads **ATG AAA TGG TAG**.)
+
+1. AUG AAA UGG UAG.
+2. Met–Lys–Trp, then stop.
+3. AUG starts translation; UAG is a stop codon and ends it.
+
+**Practice case 3** (The first human insulin made in bacteria came from chemically synth...)
+
+1. Bacteria and humans use the same genetic code, so the same codons specify the same amino acids.
+2. The introns would remain in the mRNA and be translated as if they were coding sequence. The protein would contain extra amino acids or stop early, and would almost certainly not work.
+
 ### Inheritance: the rules of the game {.unnumbered}
 
-**Practice case 1** (Two parents do not have a condition, but their first child does. Th...)
+**Practice case 1** (In his seed-shape experiment, Mendel grew 253 first-generation plan...)
 
-1. Each parent must carry one copy of the recessive allele (Aa).
-2. 1 in 4 (25%).
+1. 5,474 ÷ 1,850 ≈ 2.96, so about 2.96 round seeds for every wrinkled seed.
+2. 3:1. One in four seeds is *rr* (wrinkled); the other three (*RR*, *Rr*, *Rr*) are round.
+3. Each seed receives its alleles by chance, like a coin toss. Real counts scatter around the expected ratio, and the scatter becomes smaller, relative to the total, as the number of seeds grows.
+
+**Practice case 2** (Mendel also followed two traits at once: seed shape (round *R* is d...)
+
+1. Round: 315 + 108 = 423. Wrinkled: 101 + 32 = 133. 423 ÷ 133 ≈ 3.2, close to 3:1.
+2. Yellow: 315 + 101 = 416. Green: 108 + 32 = 140. 416 ÷ 140 ≈ 3.0.
+3. Round and yellow: 9/16. Round and green: 3/4 × 1/4 = 3/16. Wrinkled and yellow: 3/16. Wrinkled and green: 1/4 × 1/4 = 1/16. This is the 9:3:3:1 ratio. For 556 seeds, it predicts about 313, 104, 104 and 35.
+4. The observed counts are close to 9:3:3:1, so the shape a seed inherits does not affect the color it inherits. The two genes assort independently. (Genes that sit close together on the same chromosome are an exception: they tend to be inherited together.)
+
+**Practice case 3** (Thomas and Sarah are both healthy. Their baby daughter, Lily, has j...)
+
+1. Both must be *Bb*. Lily is *bb*, so she received one *b* from each parent. Since neither parent has the condition, each must also carry a *B*.
+2. 1 in 4, as for every pregnancy of two carriers. Lily's diagnosis does not change it.
+3. A recessive allele is hidden when a working copy is present. Carriers usually have no symptoms or only mild anemia, so the allele can pass silently through several generations.
 
 :::

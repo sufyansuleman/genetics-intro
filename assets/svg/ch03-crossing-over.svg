@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" width="700" height="470" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Crossing over: chromosomes swap pieces</title>
+  <desc id="d">Before: two matching chromosomes lie side by side, a solid blue one from one parent and a hatched orange one from the other. Crossing over: they touch at an X and swap pieces. After: each chromosome is a mix of blue and orange segments, giving new combinations.</desc>
+  <defs>
+    <pattern id="hatchO" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#E69F00"/>
+      <rect width="2.5" height="8" fill="#6b4a00"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#ffffff"/>
+      <rect width="4" height="8" fill="#f4d3bd"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#000"/></marker>
+  </defs>
+  <g id="before"><text x="20" y="30" font-size="22" font-weight="700">Before</text>
+    <rect x="190" y="48" width="460" height="26" fill="#0072B2" stroke="#000" stroke-width="2"/><rect x="190" y="92" width="460" height="26" fill="url(#hatchO)" stroke="#000" stroke-width="2"/><text x="20" y="67" font-size="16">from parent 1</text><text x="20" y="111" font-size="16">from parent 2</text></g>
+  <line x1="60" y1="130" x2="60" y2="160" stroke="#000" stroke-width="2.5" marker-end="url(#arr)"/>
+  <g id="during"><text x="20" y="190" font-size="22" font-weight="700">Crossing over</text>
+    <rect x="190" y="208" width="460" height="26" fill="#0072B2" stroke="#000" stroke-width="2"/><rect x="190" y="234" width="460" height="26" fill="url(#hatchO)" stroke="#000" stroke-width="2"/>
+    <path d="M394 196 L446 276 M446 196 L394 276" stroke="#000" stroke-width="7" stroke-linecap="round"/>
+    <path d="M394 196 L446 276 M446 196 L394 276" stroke="#D55E00" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="420" y="304" font-size="16" text-anchor="middle">pieces swap at the X</text></g>
+  <line x1="60" y1="318" x2="60" y2="348" stroke="#000" stroke-width="2.5" marker-end="url(#arr)"/>
+  <g id="after"><text x="20" y="378" font-size="22" font-weight="700">After: new combinations</text>
+    <rect x="190" y="396" width="230" height="26" fill="#0072B2" stroke="#000" stroke-width="2"/><rect x="420" y="396" width="230" height="26" fill="url(#hatchO)" stroke="#000" stroke-width="2"/><rect x="190" y="436" width="230" height="26" fill="url(#hatchO)" stroke="#000" stroke-width="2"/><rect x="420" y="436" width="230" height="26" fill="#0072B2" stroke="#000" stroke-width="2"/>
+    <text x="20" y="415" font-size="16">new 1</text><text x="20" y="455" font-size="16">new 2</text></g>
+</svg>

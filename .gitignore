@@ -12,3 +12,7 @@ _freeze/
 
 /.quarto/
 **/*.quarto_ipynb
+
+# Stray single-file render output
+/chapters/*.html
+/appendices/*.html
