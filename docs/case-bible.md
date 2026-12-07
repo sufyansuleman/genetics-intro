@@ -2,7 +2,7 @@
 
 Internal reference for the hypothetical family in Ch 10 (integrative case study) and its revisits in A1–A2.
 Ch 10 and A1–A2 are checked against this file. The family is hypothetical; first names only, no surname.
-Status: **DRAFT 1, pedigree only.** Genotype tables come after the structure is approved.
+Status: **Pedigree approved 2026-12-07** (4 generations; Chloe and Ben both John's grandchildren). Genotype tables come after the structure is approved.
 
 ## 1. Pedigree
 

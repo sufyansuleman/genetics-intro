@@ -109,6 +109,44 @@ In the online version, each quiz question gives instant feedback on every option
 - B. Independent assortment and crossing over give each egg and sperm a different mix — Correct. Each child receives a different combination of each parent's DNA.
 - C. The older sibling receives more of the father's DNA — Every child receives one set of chromosomes from each parent, whatever their birth order.
 
+## Family trees: reading the evidence {.unnumbered}
+
+**Question 4.1.** Correct answer: B.
+
+- A. 1 in 2 — 1 in 2 is the chance that a child is a carrier (*Aa*) like the parents.
+- B. 1 in 4 — Correct. One box in four of the Punnett square is *aa*.
+- C. 0, because neither parent is affected — Unaffected carriers can both pass on *a*. That is how two healthy parents can have an affected child.
+
+**Question 4.2.** Correct answer: A.
+
+- A. It shows its effect when only one copy is present — Correct. One copy is enough for a dominant allele to show.
+- B. It is the most common allele in the population — This is the misconception from Chapter 3. Dominance says nothing about how common an allele is.
+- C. It is always the healthy version of a gene — Huntington disease is caused by a dominant allele. Dominant alleles can be harmful or harmless.
+
+**Question 4.3.** Correct answer: B.
+
+- A. An affected female — An affected person is shown with a filled symbol.
+- B. A female carrier — Correct. The dot marks a person who carries one copy of a recessive allele but is unaffected.
+- C. A female who has died — A person who has died is shown with a diagonal line through the symbol.
+
+**Question 4.4.** Correct answer: A.
+
+- A. Autosomal dominant — Correct. It appears in every generation, and father-to-son transmission rules out X-linked inheritance.
+- B. Autosomal recessive — A recessive condition usually skips generations, because carriers are unaffected.
+- C. X-linked recessive — A father passes his Y chromosome, not his X, to his son. An X-linked condition cannot pass from father to son.
+
+**Question 4.5.** Correct answer: B.
+
+- A. The clotting factor genes are on the Y chromosome — The genes are on the X chromosome. Girls have no Y, so a Y-linked condition could never affect them.
+- B. Boys have only one X chromosome, so one non-working copy is enough — Correct. Girls usually have a working copy on their second X.
+- C. Hemophilia alleles are dominant in boys and recessive in girls — The allele is the same in both. What differs is the number of X chromosomes.
+
+**Question 4.6.** Correct answer: B.
+
+- A. 1 in 2 — 1 in 2 is the chance for any child of two carriers. But we know Jack is unaffected, which rules out the *bb* box.
+- B. 2 in 3 — Correct. Of the three remaining boxes (*BB*, *Bb*, *Bb*), two are carriers.
+- C. 1 in 4 — 1 in 4 is the chance of being affected, not of being a carrier.
+
 ## Practice case answers {.unnumbered}
 
 ### DNA: the instruction book in every cell {.unnumbered}
@@ -168,5 +206,25 @@ In the online version, each quiz question gives instant feedback on every option
 1. Both must be *Bb*. Lily is *bb*, so she received one *b* from each parent. Since neither parent has the condition, each must also carry a *B*.
 2. 1 in 4, as for every pregnancy of two carriers. Lily's diagnosis does not change it.
 3. A recessive allele is hidden when a working copy is present. Carriers usually have no symptoms or only mild anemia, so the allele can pass silently through several generations.
+
+### Family trees: reading the evidence {.unnumbered}
+
+**Practice case 1** (Look at the simplified royal pedigree (@fig-ch4-victoria). Queen Vi...)
+
+1. Each had an affected son, and each had a daughter whose son was affected. An unaffected woman with an affected son must have passed him an X carrying the variant.
+2. Not to a son, who receives his father's Y chromosome. Every daughter receives his X, so every daughter is a carrier. His daughter Alice was a carrier, and her son Rupert was affected.
+3. 1 in 2 for each son. Alix was a carrier, so each son had an equal chance of receiving her X with the variant or her X without it. Her only son, Alexei, was affected. DNA from the family's remains later confirmed the pattern: Alexandra (Alix) carried one copy of the *F9* variant, and Alexei carried only the variant copy [@rogaev2009].
+
+**Practice case 2** (Huntington disease is a dominant condition that affects nerve cells...)
+
+1. 1 in 2. His father is almost certainly heterozygous, so he passed on the allele with a 1 in 2 chance.
+2. Very unlikely. A dominant allele usually shows itself, and his mother does not have the condition. (Because symptoms begin in adulthood, a young mother's status can be uncertain.)
+3. Each affected and unaffected relative is a test: does the candidate stretch of DNA travel with the disease or not? The more relatives, the more tests, and the stronger the evidence that the gene lies nearby.
+
+**Practice case 3** (Look at Lily's extended family tree (@fig-ch4-case). Assume that th...)
+
+1. From her father, John. Anne married into the family, and we assume she is not a carrier. John is Peter's brother, so he could have inherited the allele from the shared great-grandparents, as Thomas's side did.
+2. 1 in 2. John is a carrier (*Bb*) and Anne is not (*BB*), so each of their children had a 1 in 2 chance of receiving the *b* allele.
+3. 1 in 4. Her father Mark has a 1 in 2 chance of being a carrier. If he is, he passes the allele to Chloe with a 1 in 2 chance. 1/2 × 1/2 = 1/4. Ben's chance is also 1/4, through his mother Helen. Chapter 8 returns to Chloe and Ben.
 
 :::

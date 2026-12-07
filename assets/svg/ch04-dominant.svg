@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 478 312" width="478" height="312" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">A dominant pedigree</title>
+<desc id="d">Pedigree with three generations. Generation I: an affected father and an unaffected mother. Generation II: an unaffected son and an affected daughter, who has an unaffected husband. Generation III: their children, an affected son, an affected daughter and an unaffected daughter.</desc>
+<g id="numerals" fill="#000">
+<text x="8" y="39" font-size="22" font-weight="700">I</text>
+<text x="8" y="159" font-size="22" font-weight="700">II</text>
+<text x="8" y="279" font-size="22" font-weight="700">III</text>
+</g>
+<g id="partner-lines" fill="none">
+<line x1="154" y1="32" x2="210" y2="32" stroke="#000" stroke-width="2"/>
+<line x1="304" y1="152" x2="360" y2="152" stroke="#000" stroke-width="2"/>
+</g>
+<g id="sibship-lines" fill="none">
+<line x1="182" y1="32" x2="182" y2="114" stroke="#000" stroke-width="2"/>
+<line x1="82" y1="114" x2="282" y2="114" stroke="#000" stroke-width="2"/>
+<line x1="82" y1="114" x2="82" y2="130" stroke="#000" stroke-width="2"/>
+<line x1="282" y1="114" x2="282" y2="130" stroke="#000" stroke-width="2"/>
+<line x1="332" y1="152" x2="332" y2="234" stroke="#000" stroke-width="2"/>
+<line x1="232" y1="234" x2="432" y2="234" stroke="#000" stroke-width="2"/>
+<line x1="232" y1="234" x2="232" y2="250" stroke="#000" stroke-width="2"/>
+<line x1="332" y1="234" x2="332" y2="250" stroke="#000" stroke-width="2"/>
+<line x1="432" y1="234" x2="432" y2="250" stroke="#000" stroke-width="2"/>
+</g>
+<g id="symbols">
+<g id="a1">
+<rect x="110" y="10" width="44" height="44" fill="#000" stroke="#000" stroke-width="2"/>
+</g>
+<g id="a2">
+<circle cx="232" cy="32" r="22" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="b1">
+<rect x="60" y="130" width="44" height="44" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="b2">
+<circle cx="282" cy="152" r="22" fill="#000" stroke="#000" stroke-width="2"/>
+</g>
+<g id="b3">
+<rect x="360" y="130" width="44" height="44" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="c1">
+<rect x="210" y="250" width="44" height="44" fill="#000" stroke="#000" stroke-width="2"/>
+</g>
+<g id="c2">
+<circle cx="332" cy="272" r="22" fill="#000" stroke="#000" stroke-width="2"/>
+</g>
+<g id="c3">
+<circle cx="432" cy="272" r="22" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+</g>
+<g id="names" fill="#000">
+</g>
+</svg>

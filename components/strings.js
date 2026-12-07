@@ -236,6 +236,94 @@ export const strings =
     "note": "Real results bounce around the expected numbers. More babies means a closer match, in proportion.",
     "genotypes": { "AA": "AA", "Aa": "Aa", "aa": "aa" },
     "counts": { "10": "10", "100": "100", "1000": "1,000" }
+  },
+  "siblingChance": {
+    "title": "The healthy sibling's chances",
+    "back": "Back",
+    "next": "Next",
+    "stepOf": "Step {n} of {total}",
+    "parentTop": "Parent 2 (Bb) gives",
+    "parentSide": "Parent 1 (Bb) gives",
+    "gridCaption": "Possible children of two carriers (each box is equally likely)",
+    "tagAffected": "Affected",
+    "tagRuledOut": "Ruled out",
+    "tagCarrier": "Carrier",
+    "tagNotCarrier": "Not a carrier",
+    "tagOpen": "Possible",
+    "steps": [
+      "Both parents are carriers (Bb). Each child: 1/4 BB, 1/2 Bb, 1/4 bb.",
+      "Jack is unaffected, so he cannot be bb. The bb box is crossed out.",
+      "Of the 3 possibilities left, 2 are carriers: Jack's chance of being a carrier is 2/3, not 1/2."
+    ],
+    "answer": "Jack's chance of being a carrier: 2/3"
+  },
+  "pedigreeDetective": {
+    "title": "Pedigree detective",
+    "puzzleOf": "Puzzle {n} of {total}",
+    "prompt": "Which inheritance pattern fits this family?",
+    "previous": "Previous puzzle",
+    "next": "Next puzzle",
+    "correct": "Correct.",
+    "incorrect": "Not this one.",
+    "choose": "Choose an answer to see why it fits or does not fit.",
+    "key": "Square = male. Circle = female. Black = affected.",
+    "options": {
+      "ar": "Autosomal recessive",
+      "ad": "Autosomal dominant",
+      "xlr": "X-linked recessive"
+    },
+    "puzzles": [
+      {
+        "answer": "ar",
+        "alt": "Pedigree. Generation I: an unaffected couple. Generation II: four children, a son, an affected daughter, an unaffected daughter and a son. Only the one daughter is affected.",
+        "clue": "Two unaffected parents have an affected child, so both must carry a hidden (recessive) allele.",
+        "feedback": {
+          "ar": "Correct. Two unaffected parents have an affected child, so both must carry a hidden (recessive) allele.",
+          "ad": "A dominant allele always shows. If it were dominant, at least one parent of the affected daughter would be affected too. Both parents are unaffected, so this cannot be dominant.",
+          "xlr": "An affected daughter needs an affected father, because he must pass her an X that carries the allele. Her father is unaffected, so this cannot be X-linked recessive."
+        }
+      },
+      {
+        "answer": "ad",
+        "alt": "Pedigree with three generations. Generation I: an affected father and an unaffected mother. Generation II: an unaffected son and an affected daughter, who has an unaffected husband. Generation III: their children, an affected son, an affected daughter and an unaffected daughter.",
+        "clue": "Appears in every generation, and every affected person has an affected parent.",
+        "feedback": {
+          "ad": "Correct. It appears in every generation, and every affected person has an affected parent.",
+          "ar": "A recessive condition needs two carrier parents, so it often skips generations. Here it appears in every generation, and the people who marry in would all have to be carriers. A dominant pattern explains this more simply.",
+          "xlr": "The affected daughter in generation III has an unaffected father. An X-linked recessive daughter needs an affected father, so this cannot be X-linked recessive."
+        }
+      },
+      {
+        "answer": "xlr",
+        "alt": "Pedigree with three generations. Generation I: an affected father and an unaffected mother. Generation II: an unaffected son, and an unaffected daughter with an unaffected husband. Generation III: five children, with two affected sons, one unaffected son and two unaffected daughters.",
+        "clue": "Only males are affected, and the condition passes from an affected grandfather through his unaffected daughter to her sons.",
+        "feedback": {
+          "xlr": "Correct. Only males are affected, and the condition passes from an affected grandfather through his unaffected daughter to her sons.",
+          "ar": "An autosomal recessive condition affects sons and daughters about equally. Here only males are affected. It would also need the husband who married in to be a carrier.",
+          "ad": "A dominant allele always shows. The grandfather's daughter is unaffected, yet her sons are affected. A dominant allele cannot skip a generation like this."
+        }
+      },
+      {
+        "answer": "ad",
+        "alt": "Pedigree with three generations. Generation I: an affected father and an unaffected mother. Generation II: an unaffected daughter, and an affected son with an unaffected wife. Generation III: the couple's children, two affected sons and an unaffected daughter.",
+        "clue": "Appears in every generation, and an affected father has an affected son.",
+        "feedback": {
+          "ad": "Correct. It appears in every generation, and an affected father has an affected son.",
+          "ar": "A recessive condition needs two carrier parents. Here it appears in every generation, and both people who married in would have to be carriers. A dominant pattern explains this more simply.",
+          "xlr": "Mostly males are affected here, but an affected father passes it to his son. A father gives his son a Y, not an X, so this cannot be X-linked."
+        }
+      },
+      {
+        "answer": "ar",
+        "alt": "Pedigree with four generations. Generation I: an unaffected couple. Generation II: two of their children, each with an unaffected partner. Generation III: one child from each family, a first-cousin couple joined by a double line, both unaffected. Generation IV: their three children, an affected son, an affected daughter and an unaffected son.",
+        "clue": "Unaffected, related parents have affected children of both sexes. Related parents are more likely to carry the same rare recessive allele.",
+        "feedback": {
+          "ar": "Correct. Unaffected, related parents have affected children of both sexes. Related parents are more likely to carry the same rare recessive allele.",
+          "ad": "A dominant allele always shows. Both parents of the affected children are unaffected, so neither can carry a dominant allele. This cannot be dominant.",
+          "xlr": "The affected daughter has an unaffected father. An X-linked recessive daughter needs an affected father, so this cannot be X-linked recessive."
+        }
+      }
+    ]
   }
 }
 ;

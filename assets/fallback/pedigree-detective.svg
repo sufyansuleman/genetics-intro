@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 416" width="440" height="416" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Pedigree detective, puzzle 1</title>
+<desc id="d">Pedigree. Generation I: an unaffected couple. Generation II: four children, a son, an affected daughter, an unaffected daughter and a son. Only the one daughter is affected. Three answer buttons: Autosomal recessive, Autosomal dominant, X-linked recessive.</desc>
+<text x="220" y="26" font-size="18" font-weight="700" text-anchor="middle">Puzzle 1 of 5</text>
+<g transform="translate(79,40)">
+<g id="numerals" fill="#000">
+<text x="8" y="33" font-size="20" font-weight="700">I</text>
+<text x="8" y="117" font-size="20" font-weight="700">II</text>
+</g>
+<g id="partner-lines" fill="none">
+<line x1="138" y1="26" x2="166" y2="26" stroke="#000" stroke-width="2"/>
+</g>
+<g id="sibship-lines" fill="none">
+<line x1="152" y1="26" x2="152" y2="78" stroke="#000" stroke-width="2"/>
+<line x1="62" y1="78" x2="242" y2="78" stroke="#000" stroke-width="2"/>
+<line x1="62" y1="78" x2="62" y2="94" stroke="#000" stroke-width="2"/>
+<line x1="122" y1="78" x2="122" y2="94" stroke="#000" stroke-width="2"/>
+<line x1="182" y1="78" x2="182" y2="94" stroke="#000" stroke-width="2"/>
+<line x1="242" y1="78" x2="242" y2="94" stroke="#000" stroke-width="2"/>
+</g>
+<g id="symbols">
+<g id="a1">
+<rect x="106" y="10" width="32" height="32" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="a2">
+<circle cx="182" cy="26" r="16" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="b1">
+<rect x="46" y="94" width="32" height="32" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="b2">
+<circle cx="122" cy="110" r="16" fill="#000" stroke="#000" stroke-width="2"/>
+</g>
+<g id="b3">
+<circle cx="182" cy="110" r="16" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="b4">
+<rect x="226" y="94" width="32" height="32" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+</g>
+<g id="names" fill="#000">
+</g>
+</g>
+<text x="20" y="204" font-size="16">Square = male. Circle = female. Black = affected.</text>
+<text x="20" y="238" font-size="18" font-weight="700">Which inheritance pattern fits this family?</text>
+<rect x="20" y="254" width="400" height="42" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="220" y="281" font-size="18" font-weight="700" text-anchor="middle">Autosomal recessive</text>
+<rect x="20" y="306" width="400" height="42" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="220" y="333" font-size="18" font-weight="700" text-anchor="middle">Autosomal dominant</text>
+<rect x="20" y="358" width="400" height="42" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="220" y="385" font-size="18" font-weight="700" text-anchor="middle">X-linked recessive</text>
+</svg>

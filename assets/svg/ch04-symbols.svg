@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 474" width="740" height="474" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Pedigree symbols</title>
+<desc id="d">Legend of pedigree symbols: square male, circle female, black fill affected, central dot carrier, slash deceased, line between partners, double line between related partners, line down to children, proband arrow with the letter P, and Roman numerals for generations.</desc>
+<rect x="22" y="22" width="36" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="76" y="46" font-size="16">Male</text>
+<circle cx="40" cy="104" r="18" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="76" y="110" font-size="16">Female</text>
+<rect x="22" y="150" width="36" height="36" fill="#000" stroke="#000" stroke-width="2"/>
+<text x="76" y="174" font-size="16">Affected male</text>
+<circle cx="40" cy="232" r="18" fill="#000" stroke="#000" stroke-width="2"/>
+<text x="76" y="238" font-size="16">Affected female</text>
+<rect x="22" y="278" width="36" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="40" cy="296" r="4.3" fill="#000"/>
+<text x="76" y="302" font-size="16">Carrier male (dot)</text>
+<circle cx="40" cy="360" r="18" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="40" cy="360" r="4.3" fill="#000"/>
+<text x="76" y="366" font-size="16">Carrier female (dot)</text>
+<rect x="22" y="406" width="36" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="17" y1="447" x2="63" y2="401" stroke="#000" stroke-width="2"/>
+<text x="76" y="430" font-size="16">Deceased (slash)</text>
+<rect x="380" y="22" width="36" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="472" cy="40" r="18" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="416" y1="40" x2="454" y2="40" stroke="#000" stroke-width="2"/>
+<text x="510" y="46" font-size="16">Partners</text>
+<rect x="380" y="86" width="36" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="472" cy="104" r="18" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="416" y1="101" x2="454" y2="101" stroke="#000" stroke-width="2"/>
+<line x1="416" y1="107" x2="454" y2="107" stroke="#000" stroke-width="2"/>
+<text x="510" y="110" font-size="16">Related partners</text>
+<text x="510" y="132" font-size="16">(double line)</text>
+<rect x="380" y="164" width="36" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="472" cy="182" r="18" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="416" y1="182" x2="454" y2="182" stroke="#000" stroke-width="2"/>
+<line x1="435" y1="182" x2="435" y2="214" stroke="#000" stroke-width="2"/>
+<line x1="405" y1="214" x2="465" y2="214" stroke="#000" stroke-width="2"/>
+<line x1="405" y1="214" x2="405" y2="234" stroke="#000" stroke-width="2"/>
+<line x1="465" y1="214" x2="465" y2="234" stroke="#000" stroke-width="2"/>
+<circle cx="405" cy="252" r="18" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="447" y="234" width="36" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="510" y="216" font-size="16">Parents and children</text>
+<text x="510" y="238" font-size="16">(children hang from</text>
+<text x="510" y="258" font-size="16">a line, oldest at left)</text>
+<circle cx="420" cy="322" r="18" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="380" y1="362" x2="401" y2="341" stroke="#000" stroke-width="2"/>
+<polygon points="404,338 393,341 401,349" fill="#000"/>
+<text x="374" y="374" font-size="16" font-weight="700" text-anchor="middle">P</text>
+<text x="510" y="328" font-size="16">Proband (arrow and P)</text>
+<text x="380" y="406" font-size="20" font-weight="700">I</text>
+<text x="406" y="406" font-size="20" font-weight="700">II</text>
+<text x="440" y="406" font-size="20" font-weight="700">III</text>
+<text x="510" y="406" font-size="16">Generation numerals</text>
+</svg>

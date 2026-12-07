@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 372" width="440" height="372" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">The healthy sibling's chances</title>
+<desc id="d">Punnett square for two Bb carriers: BB, Bb, Bb, bb. The bb box is crossed out because Jack is unaffected. Two of the three remaining boxes, both Bb, are carriers, so Jack's chance of being a carrier is 2/3.</desc>
+<text x="220" y="26" font-size="16" text-anchor="middle">Parent 2 (Bb) gives</text>
+<text x="195" y="60" font-size="22" font-weight="700" text-anchor="middle">B</text>
+<text x="345" y="60" font-size="22" font-weight="700" text-anchor="middle">b</text>
+<text x="105" y="124" font-size="22" font-weight="700" text-anchor="middle">B</text>
+<text x="105" y="224" font-size="22" font-weight="700" text-anchor="middle">b</text>
+<text x="30" y="170" font-size="16" text-anchor="middle" transform="rotate(-90 30 170)">Parent 1 (Bb) gives</text>
+<rect x="125" y="76" width="140" height="90" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="195" y="118" font-size="26" font-weight="700" text-anchor="middle" fill="#000">BB</text>
+<text x="195" y="148" font-size="16" text-anchor="middle">Not a carrier</text>
+<rect x="275" y="76" width="140" height="90" fill="#cfe3f1" stroke="#0072B2" stroke-width="4"/>
+<text x="345" y="118" font-size="26" font-weight="700" text-anchor="middle" fill="#000">Bb</text>
+<text x="345" y="148" font-size="16" text-anchor="middle">Carrier</text>
+<rect x="125" y="176" width="140" height="90" fill="#cfe3f1" stroke="#0072B2" stroke-width="4"/>
+<text x="195" y="218" font-size="26" font-weight="700" text-anchor="middle" fill="#000">Bb</text>
+<text x="195" y="248" font-size="16" text-anchor="middle">Carrier</text>
+<rect x="275" y="176" width="140" height="90" fill="#e3e3e3" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="345" y="218" font-size="26" font-weight="700" text-anchor="middle" fill="#555">bb</text>
+<line x1="320" y1="209" x2="370" y2="209" stroke="#555" stroke-width="3"/>
+<text x="345" y="248" font-size="16" text-anchor="middle">Ruled out</text>
+<text x="20" y="296" font-size="18" font-weight="700">Jack is unaffected, so he is not bb.</text>
+<text x="20" y="324" font-size="18" font-weight="700">2 of the 3 left are carriers:</text>
+<text x="20" y="352" font-size="18" font-weight="700">his chance is 2/3, not 1/2.</text>
+</svg>

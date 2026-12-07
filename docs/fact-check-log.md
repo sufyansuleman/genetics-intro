@@ -40,7 +40,19 @@ Every number and factual claim in learner-facing text. Sources are in `reference
 | 3 | Chi-square 0.26 (1 df), p ≈ 0.61 for 5,474/1,850 vs 3:1 | Calculation | 2026-12-03 |
 | 3 | Wrinkled pea = transposon-like insertion in SBEI gene; less starch, more sugar, water uptake, wrinkles on drying | Bhattacharyya et al. 1990 (Crossref metadata verified); mechanism from John Innes Centre summary `[@bhattacharyya1990]` | 2026-12-03 |
 | 3 | Huntington disease autosomal dominant; 3–7 per 100,000 European ancestry | MedlinePlus Genetics `[@medlineplus_hd]` | 2026-12-03 |
-| 3 | O allele recessive; O most common group in most populations | Dean 2005 NBK2267 (page blocked; quotes via search summary) `[@dean2005]` | 2026-12-03, recheck |
+| 3 | O allele recessive (A and B "inherited codominantly over O"; O allele encodes an enzyme with no function); "Blood group O is the most common phenotype in most populations" | Dean 2005 NBK2267, full text supplied by Sufyan `[@dean2005]` | 2026-12-07 |
 | 3 | ~90% of 1,004 junior high students linked dominance to trait frequency | Yamanoi et al. 2020, J-STAGE abstract read directly `[@yamanoi2020]` | 2026-12-03 |
 | 3 | 2^23 = 8,388,608 combinations per parent | Arithmetic; Britannica | 2026-12-03 |
 | 3 | Carriers of β-thalassemia usually asymptomatic or mild anemia | Standard (thalassemia trait) | 2026-12-03 |
+| 4 | Royal disease = hemophilia B, *F9* variant (splice-site, truncated factor IX), found in Russian royal remains 2009 | Rogaev et al. 2009 (Europe PMC record) `[@rogaev2009]`; variant notation not used in text | 2026-12-07 |
+| 4 | Leopold affected; hemophilia in descendants in German, Spanish, Russian royal families | Retief et al. 2013, full text (Afrikaans) read: Leopold affected (1853–1884) `[@retief2013]` | 2026-12-07 |
+| 4 | Victoria pedigree individuals: Alice, Beatrice carriers; Friedrich, Leopold of Battenberg, Alexei, Rupert, Alfonso affected; Alix, Alice of Albany, Victoria Eugenie carriers | Retief et al. 2013 full text: Alice and Beatrice carriers; Frederik (1870–1873) affected; Alexandra → Aleksei affected; Leopold's daughter Alice carrier → Rupert affected; Beatrice's sons Leopold and Maurice affected; Victoria Eugenia carrier → Alfonso affected | 2026-12-07 |
+| 4 | Standard pedigree symbols (NSGC) | Bennett et al. 2008; 2022 update on sex and gender `[@bennett2008; @bennett2022]` | 2026-12-07 |
+| 4 | First-cousin couples: +1.7–2.8 percentage points above background; US background 3–4% major birth defects in 1st year (Wilcox & Marks 1999, CDC); about twice the risk in Bradford | Bennett et al. 2002 full text (Table II, Table III, Summary) `[@bennett2002]`; Sheridan et al. 2013 `[@sheridan2013]` | 2026-12-07 |
+| 4 | First cousins share ~1/8 of DNA by descent; children F = 1/16 | Bennett et al. 2002 full text p. 100 | 2026-12-07 |
+| 4 | HD linked to chromosome 4 marker 1983; Venezuelan family included | Gusella et al. 1983; Chao et al. 2018 (full text): mapping used "in part" Venezuelan families `[@gusella1983; @chao2018]` | 2026-12-07 |
+| 4 | *HTT* identified 1993 | HDCRG 1993 `[@hdcrg1993]` | 2026-12-07 |
+| 4 | Students use male/female imbalance as argument for sex linkage | Timm et al. 2022 (full text read via Europe PMC) `[@timm2022]` | 2026-12-07 |
+| 4 | X-linked hypophosphatemia = X-linked dominant; LHON = mitochondrial | Standard textbook examples | 2026-12-07 |
+| 4 | Royal hemophilia wrongly cited as harm of inbreeding; X-linked spread independent of cousin marriages | Bennett et al. 2002 full text p. 112 `[@bennett2002]` | 2026-12-07 |
+| 4 | F9 IVS3-3A>G; Alexandra and putative Anastasia heterozygous carriers; Alexei hemizygous; severe hemophilia B | Rogaev et al. 2009 full text `[@rogaev2009]` | 2026-12-07 |

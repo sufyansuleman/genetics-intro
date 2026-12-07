@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 782 460" width="782" height="460" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Hemophilia in Queen Victoria's descendants</title>
+<desc id="d">Simplified pedigree of hemophilia. Queen Victoria is a carrier. Her children shown are Alice (carrier), Leopold (affected) and Beatrice (carrier). Their grandsons Friedrich, Leopold, and great-grandsons Alexei, Rupert and Alfonso are affected, and granddaughters Alix, Alice of Albany and Victoria Eugenie are carriers. All partners who married in are unaffected. Other children are not shown.</desc>
+<text font-size="15" font-style="italic" text-anchor="middle">
+<tspan x="489" y="145">other children</tspan>
+<tspan x="489" dy="17">not shown</tspan>
+</text>
+<g id="numerals" fill="#000">
+<text x="8" y="34" font-size="19" font-weight="700">I</text>
+<text x="8" y="154" font-size="19" font-weight="700">II</text>
+<text x="8" y="274" font-size="19" font-weight="700">III</text>
+<text x="8" y="394" font-size="19" font-weight="700">IV</text>
+</g>
+<g id="partner-lines" fill="none">
+<line x1="380" y1="27" x2="430" y2="27" stroke="#000" stroke-width="2"/>
+<line x1="86" y1="147" x2="136" y2="147" stroke="#000" stroke-width="2"/>
+<line x1="338" y1="147" x2="388" y2="147" stroke="#000" stroke-width="2"/>
+<line x1="590" y1="147" x2="640" y2="147" stroke="#000" stroke-width="2"/>
+<line x1="170" y1="267" x2="220" y2="267" stroke="#000" stroke-width="2"/>
+<line x1="380" y1="267" x2="430" y2="267" stroke="#000" stroke-width="2"/>
+<line x1="674" y1="267" x2="724" y2="267" stroke="#000" stroke-width="2"/>
+</g>
+<g id="sibship-lines" fill="none">
+<line x1="405" y1="27" x2="405" y2="114" stroke="#000" stroke-width="2"/>
+<line x1="153" y1="114" x2="657" y2="114" stroke="#000" stroke-width="2"/>
+<line x1="153" y1="114" x2="153" y2="130" stroke="#000" stroke-width="2"/>
+<line x1="321" y1="114" x2="321" y2="130" stroke="#000" stroke-width="2"/>
+<line x1="657" y1="114" x2="657" y2="130" stroke="#000" stroke-width="2"/>
+<line x1="111" y1="147" x2="111" y2="234" stroke="#000" stroke-width="2"/>
+<line x1="69" y1="234" x2="153" y2="234" stroke="#000" stroke-width="2"/>
+<line x1="69" y1="234" x2="69" y2="250" stroke="#000" stroke-width="2"/>
+<line x1="153" y1="234" x2="153" y2="250" stroke="#000" stroke-width="2"/>
+<line x1="363" y1="147" x2="363" y2="234" stroke="#000" stroke-width="2"/>
+<line x1="363" y1="234" x2="363" y2="250" stroke="#000" stroke-width="2"/>
+<line x1="615" y1="147" x2="615" y2="234" stroke="#000" stroke-width="2"/>
+<line x1="573" y1="234" x2="657" y2="234" stroke="#000" stroke-width="2"/>
+<line x1="573" y1="234" x2="573" y2="250" stroke="#000" stroke-width="2"/>
+<line x1="657" y1="234" x2="657" y2="250" stroke="#000" stroke-width="2"/>
+<line x1="195" y1="267" x2="195" y2="354" stroke="#000" stroke-width="2"/>
+<line x1="195" y1="354" x2="195" y2="370" stroke="#000" stroke-width="2"/>
+<line x1="405" y1="267" x2="405" y2="354" stroke="#000" stroke-width="2"/>
+<line x1="405" y1="354" x2="405" y2="370" stroke="#000" stroke-width="2"/>
+<line x1="699" y1="267" x2="699" y2="354" stroke="#000" stroke-width="2"/>
+<line x1="699" y1="354" x2="699" y2="370" stroke="#000" stroke-width="2"/>
+</g>
+<g id="symbols">
+<g id="albert">
+<rect x="346" y="10" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="victoria">
+<circle cx="447" cy="27" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="447" cy="27" r="4.1" fill="#000"/>
+</g>
+<g id="louis">
+<rect x="52" y="130" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="alice">
+<circle cx="153" cy="147" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="153" cy="147" r="4.1" fill="#000"/>
+</g>
+<g id="leopold">
+<rect x="304" y="130" width="34" height="34" fill="#000" stroke="#000" stroke-width="2"/>
+</g>
+<g id="helena">
+<circle cx="405" cy="147" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="henry">
+<rect x="556" y="130" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="beatrice">
+<circle cx="657" cy="147" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="657" cy="147" r="4.1" fill="#000"/>
+</g>
+<g id="friedrich">
+<rect x="52" y="250" width="34" height="34" fill="#000" stroke="#000" stroke-width="2"/>
+</g>
+<g id="alix">
+<circle cx="153" cy="267" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="153" cy="267" r="4.1" fill="#000"/>
+</g>
+<g id="nicholas">
+<rect x="220" y="250" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="aoa">
+<circle cx="363" cy="267" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="363" cy="267" r="4.1" fill="#000"/>
+</g>
+<g id="alexander">
+<rect x="430" y="250" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="leopold2">
+<rect x="556" y="250" width="34" height="34" fill="#000" stroke="#000" stroke-width="2"/>
+</g>
+<g id="ve">
+<circle cx="657" cy="267" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="657" cy="267" r="4.1" fill="#000"/>
+</g>
+<g id="alfonso">
+<rect x="724" y="250" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="alexei">
+<rect x="178" y="370" width="34" height="34" fill="#000" stroke="#000" stroke-width="2"/>
+</g>
+<g id="rupert">
+<rect x="388" y="370" width="34" height="34" fill="#000" stroke="#000" stroke-width="2"/>
+</g>
+<g id="alfonso2">
+<rect x="682" y="370" width="34" height="34" fill="#000" stroke="#000" stroke-width="2"/>
+</g>
+</g>
+<g id="names" fill="#000">
+<text x="363" y="62" font-size="15" text-anchor="middle">
+<tspan x="363" dy="0">Albert</tspan>
+</text>
+<text x="447" y="62" font-size="15" text-anchor="middle">
+<tspan x="447" dy="0">Victoria</tspan>
+</text>
+<text x="69" y="182" font-size="15" text-anchor="middle">
+<tspan x="69" dy="0">Louis of</tspan>
+<tspan x="69" dy="17">Hesse</tspan>
+</text>
+<text x="153" y="182" font-size="15" text-anchor="middle">
+<tspan x="153" dy="0">Alice</tspan>
+</text>
+<text x="321" y="182" font-size="15" text-anchor="middle">
+<tspan x="321" dy="0">Leopold</tspan>
+</text>
+<text x="405" y="182" font-size="15" text-anchor="middle">
+<tspan x="405" dy="0">Helena of</tspan>
+<tspan x="405" dy="17">Waldeck</tspan>
+</text>
+<text x="573" y="182" font-size="15" text-anchor="middle">
+<tspan x="573" dy="0">Henry of</tspan>
+<tspan x="573" dy="17">Battenberg</tspan>
+</text>
+<text x="657" y="182" font-size="15" text-anchor="middle">
+<tspan x="657" dy="0">Beatrice</tspan>
+</text>
+<text x="69" y="302" font-size="15" text-anchor="middle">
+<tspan x="69" dy="0">Friedrich</tspan>
+</text>
+<text x="153" y="302" font-size="15" text-anchor="middle">
+<tspan x="153" dy="0">Alix</tspan>
+</text>
+<text x="237" y="302" font-size="15" text-anchor="middle">
+<tspan x="237" dy="0">Nicholas</tspan>
+<tspan x="237" dy="17">II</tspan>
+</text>
+<text x="363" y="302" font-size="15" text-anchor="middle">
+<tspan x="363" dy="0">Alice of</tspan>
+<tspan x="363" dy="17">Albany</tspan>
+</text>
+<text x="447" y="302" font-size="15" text-anchor="middle">
+<tspan x="447" dy="0">Alexander</tspan>
+<tspan x="447" dy="17">of Teck</tspan>
+</text>
+<text x="573" y="302" font-size="15" text-anchor="middle">
+<tspan x="573" dy="0">Leopold</tspan>
+</text>
+<text x="657" y="302" font-size="15" text-anchor="middle">
+<tspan x="657" dy="0">Victoria</tspan>
+<tspan x="657" dy="17">Eugenie</tspan>
+</text>
+<text x="741" y="302" font-size="15" text-anchor="middle">
+<tspan x="741" dy="0">Alfonso</tspan>
+<tspan x="741" dy="17">XIII</tspan>
+</text>
+<text x="195" y="422" font-size="15" text-anchor="middle">
+<tspan x="195" dy="0">Alexei</tspan>
+</text>
+<text x="405" y="422" font-size="15" text-anchor="middle">
+<tspan x="405" dy="0">Rupert</tspan>
+</text>
+<text x="699" y="422" font-size="15" text-anchor="middle">
+<tspan x="699" dy="0">Alfonso</tspan>
+</text>
+</g>
+</svg>

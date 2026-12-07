@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 474" width="768" height="474" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">The case family</title>
+<desc id="d">Four-generation family. Generation I: a deceased couple. Generation II: their sons Peter and John with wives Margaret and Anne. Generation III: Peter's children Emma and Thomas, John's children Sarah, Mark and Helen, with partners Paul, Laura and David. Thomas and Sarah are first cousins joined by a double line, drawn as carriers. Generation IV: Oliver and Grace, Jack and Lily (affected, the proband), Chloe and Ben, who are engaged (dashed line). A pale blue band marks the shared ancestors.</desc>
+<g id="shared-ancestors">
+<polyline points="356,30 356,122 264,122 264,158 218,158 218,250 264,250 264,286 356,286 356,250 494,250 494,158 448,158 448,122 356,122" fill="none" stroke="#56B4E9" stroke-opacity="0.35" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="604" y="22" width="30" height="16" rx="8" fill="#56B4E9" fill-opacity="0.35"/>
+<text x="642" y="36" font-size="16">shared ancestors</text>
+</g>
+<g id="numerals" fill="#000">
+<text x="8" y="37" font-size="20" font-weight="700">I</text>
+<text x="8" y="165" font-size="20" font-weight="700">II</text>
+<text x="8" y="293" font-size="20" font-weight="700">III</text>
+<text x="8" y="421" font-size="20" font-weight="700">IV</text>
+</g>
+<g id="partner-lines" fill="none">
+<line x1="330" y1="30" x2="382" y2="30" stroke="#000" stroke-width="2"/>
+<line x1="192" y1="158" x2="244" y2="158" stroke="#000" stroke-width="2"/>
+<line x1="468" y1="158" x2="520" y2="158" stroke="#000" stroke-width="2"/>
+<line x1="100" y1="286" x2="152" y2="286" stroke="#000" stroke-width="2"/>
+<line x1="284" y1="283" x2="336" y2="283" stroke="#000" stroke-width="2"/>
+<line x1="284" y1="289" x2="336" y2="289" stroke="#000" stroke-width="2"/>
+<line x1="468" y1="286" x2="520" y2="286" stroke="#000" stroke-width="2"/>
+<line x1="652" y1="286" x2="704" y2="286" stroke="#000" stroke-width="2"/>
+<line x1="514" y1="414" x2="658" y2="414" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+</g>
+<g id="sibship-lines" fill="none">
+<line x1="356" y1="30" x2="356" y2="122" stroke="#000" stroke-width="2"/>
+<line x1="264" y1="122" x2="448" y2="122" stroke="#000" stroke-width="2"/>
+<line x1="264" y1="122" x2="264" y2="138" stroke="#000" stroke-width="2"/>
+<line x1="448" y1="122" x2="448" y2="138" stroke="#000" stroke-width="2"/>
+<line x1="218" y1="158" x2="218" y2="250" stroke="#000" stroke-width="2"/>
+<line x1="172" y1="250" x2="264" y2="250" stroke="#000" stroke-width="2"/>
+<line x1="172" y1="250" x2="172" y2="266" stroke="#000" stroke-width="2"/>
+<line x1="264" y1="250" x2="264" y2="266" stroke="#000" stroke-width="2"/>
+<line x1="494" y1="158" x2="494" y2="250" stroke="#000" stroke-width="2"/>
+<line x1="356" y1="250" x2="632" y2="250" stroke="#000" stroke-width="2"/>
+<line x1="356" y1="250" x2="356" y2="266" stroke="#000" stroke-width="2"/>
+<line x1="448" y1="250" x2="448" y2="266" stroke="#000" stroke-width="2"/>
+<line x1="632" y1="250" x2="632" y2="266" stroke="#000" stroke-width="2"/>
+<line x1="126" y1="286" x2="126" y2="378" stroke="#000" stroke-width="2"/>
+<line x1="80" y1="378" x2="172" y2="378" stroke="#000" stroke-width="2"/>
+<line x1="80" y1="378" x2="80" y2="394" stroke="#000" stroke-width="2"/>
+<line x1="172" y1="378" x2="172" y2="394" stroke="#000" stroke-width="2"/>
+<line x1="310" y1="286" x2="310" y2="378" stroke="#000" stroke-width="2"/>
+<line x1="264" y1="378" x2="356" y2="378" stroke="#000" stroke-width="2"/>
+<line x1="264" y1="378" x2="264" y2="394" stroke="#000" stroke-width="2"/>
+<line x1="356" y1="378" x2="356" y2="394" stroke="#000" stroke-width="2"/>
+<line x1="494" y1="286" x2="494" y2="378" stroke="#000" stroke-width="2"/>
+<line x1="494" y1="378" x2="494" y2="394" stroke="#000" stroke-width="2"/>
+<line x1="678" y1="286" x2="678" y2="378" stroke="#000" stroke-width="2"/>
+<line x1="678" y1="378" x2="678" y2="394" stroke="#000" stroke-width="2"/>
+</g>
+<g id="symbols">
+<g id="i1">
+<rect x="290" y="10" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="285" y1="55" x2="335" y2="5" stroke="#000" stroke-width="2"/>
+</g>
+<g id="i2">
+<circle cx="402" cy="30" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="377" y1="55" x2="427" y2="5" stroke="#000" stroke-width="2"/>
+</g>
+<g id="margaret">
+<circle cx="172" cy="158" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="peter">
+<rect x="244" y="138" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="john">
+<rect x="428" y="138" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="anne">
+<circle cx="540" cy="158" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="paul">
+<rect x="60" y="266" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="emma">
+<circle cx="172" cy="286" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="thomas">
+<rect x="244" y="266" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="264" cy="286" r="4.8" fill="#000"/>
+</g>
+<g id="sarah">
+<circle cx="356" cy="286" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="356" cy="286" r="4.8" fill="#000"/>
+</g>
+<g id="mark">
+<rect x="428" y="266" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="laura">
+<circle cx="540" cy="286" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="helen">
+<circle cx="632" cy="286" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="david">
+<rect x="704" y="266" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="oliver">
+<rect x="60" y="394" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="grace">
+<circle cx="172" cy="414" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="jack">
+<rect x="244" y="394" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="lily">
+<circle cx="356" cy="414" r="20" fill="#000" stroke="#000" stroke-width="2"/>
+<line x1="314.6" y1="455.4" x2="335.6" y2="434.4" stroke="#000" stroke-width="2"/>
+<polygon points="338.6,431.4 327.6,434.4 335.6,442.4" fill="#000"/>
+<text x="308.6" y="467.4" font-size="16" font-weight="700" text-anchor="middle">P</text>
+</g>
+<g id="chloe">
+<circle cx="494" cy="414" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<g id="ben">
+<rect x="658" y="394" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+</g>
+<g id="names" fill="#000">
+<text x="172" y="197" font-size="16" text-anchor="middle">
+<tspan x="172" dy="0">Margaret</tspan>
+</text>
+<text x="264" y="197" font-size="16" text-anchor="middle">
+<tspan x="264" dy="0">Peter</tspan>
+</text>
+<text x="448" y="197" font-size="16" text-anchor="middle">
+<tspan x="448" dy="0">John</tspan>
+</text>
+<text x="540" y="197" font-size="16" text-anchor="middle">
+<tspan x="540" dy="0">Anne</tspan>
+</text>
+<text x="80" y="325" font-size="16" text-anchor="middle">
+<tspan x="80" dy="0">Paul</tspan>
+</text>
+<text x="172" y="325" font-size="16" text-anchor="middle">
+<tspan x="172" dy="0">Emma</tspan>
+</text>
+<text x="264" y="325" font-size="16" text-anchor="middle">
+<tspan x="264" dy="0">Thomas</tspan>
+</text>
+<text x="356" y="325" font-size="16" text-anchor="middle">
+<tspan x="356" dy="0">Sarah</tspan>
+</text>
+<text x="448" y="325" font-size="16" text-anchor="middle">
+<tspan x="448" dy="0">Mark</tspan>
+</text>
+<text x="540" y="325" font-size="16" text-anchor="middle">
+<tspan x="540" dy="0">Laura</tspan>
+</text>
+<text x="632" y="325" font-size="16" text-anchor="middle">
+<tspan x="632" dy="0">Helen</tspan>
+</text>
+<text x="724" y="325" font-size="16" text-anchor="middle">
+<tspan x="724" dy="0">David</tspan>
+</text>
+<text x="80" y="453" font-size="16" text-anchor="middle">
+<tspan x="80" dy="0">Oliver</tspan>
+</text>
+<text x="172" y="453" font-size="16" text-anchor="middle">
+<tspan x="172" dy="0">Grace</tspan>
+</text>
+<text x="264" y="453" font-size="16" text-anchor="middle">
+<tspan x="264" dy="0">Jack</tspan>
+</text>
+<text x="356" y="453" font-size="16" text-anchor="middle">
+<tspan x="356" dy="0">Lily</tspan>
+</text>
+<text x="494" y="453" font-size="16" text-anchor="middle">
+<tspan x="494" dy="0">Chloe</tspan>
+</text>
+<text x="678" y="453" font-size="16" text-anchor="middle">
+<tspan x="678" dy="0">Ben</tspan>
+</text>
+<text x="586" y="406" font-size="16" text-anchor="middle" font-style="italic">engaged</text>
+</g>
+</svg>
