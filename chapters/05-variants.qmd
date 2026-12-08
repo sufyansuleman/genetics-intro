@@ -2,49 +2,287 @@
 
 ## Opening
 
-<!-- TODO -->
+In 1949, the chemist Linus Pauling and his colleagues compared hemoglobin from people with and without sickle cell anemia. When they placed the two proteins in an electric field, they moved at different speeds: the hemoglobin itself was different. They called sickle cell anemia "a molecular disease", the first disease traced to a change in a specific protein [@pauling1949]. In 1957, Vernon Ingram found the difference. Of nearly 300 amino acids in each half of the hemoglobin molecule, just one had changed: a glutamate had been replaced by a valine [@ingram1957]. How can one changed building block, made by one changed letter of DNA, cause a lifelong disease?
 
 ## Review
 
-<!-- TODO -->
+::: {.quiz #q5-1}
+The codons GAA and GAG both code for the amino acid glutamate. A DNA change turns GAA into GAG. What happens to the protein?
+
+- [x] Nothing changes
+  : Correct. The genetic code is redundant, so this change leaves the protein the same.
+- [ ] One amino acid changes
+  : Both codons code for glutamate, so the amino acid stays the same.
+- [ ] The protein stops early
+  : Neither GAA nor GAG is a stop codon. The stop codons are TAA, TAG and TGA.
+:::
+
+::: {.quiz #q5-2}
+Lily's parents, Thomas and Sarah, are both carriers of β-thalassemia. What is the chance that their next child will have the condition?
+
+- [ ] 0, because they already have an affected child
+  : Each pregnancy is independent. The chance does not change.
+- [x] 1 in 4
+  : Correct. The chance is 1 in 4 for each pregnancy of two carriers.
+- [ ] 2 in 3
+  : 2 in 3 is the chance that an unaffected brother or sister, like Jack, is a carrier.
+:::
 
 ## Learning objectives
 
-<!-- TODO -->
+After this chapter, you should be able to:
 
-<!-- Core concept sections: one ## heading per concept (topic name, e.g. "Base pairing"), ≤250 words each, one diagram each -->
+1. Use the terms variant, mutation and SNP correctly, and explain why most variants are harmless.
+2. Classify a single-letter change as silent, missense or nonsense, and predict its effect on the protein.
+3. Explain why insertions and deletions can cause a frameshift, and why some do not.
+4. Describe how new variants arise and how cells repair damaged DNA.
+5. Distinguish inherited, de novo and somatic variants, and say which can be passed on to children.
 
-<!-- TODO -->
+## What a variant is
+
+Chapter 0 showed that any two people differ at millions of places in their DNA. Each of these differences is a **variant**: a place where a person's DNA sequence differs from a standard **reference sequence** that scientists use for comparison.
+
+You may know the word **mutation**. Geneticists now use it mostly for the *event* that changes DNA, and "variant" for the *result*. In clinics, "variant" has replaced "mutation" because the older word suggests something harmful, and most variants are not [@richards2015].
+
+The simplest variant is a change in a single letter. A single-letter variant that is common in the population is called a **SNP** (pronounced "snip"), short for single-nucleotide polymorphism.
+
+A typical person's genome differs from the reference sequence at 4.1 to 5.0 million places [@kgp2015]. Almost all of these variants are harmless. Many lie outside genes. Others change a gene's sequence without changing what the gene does. Only a small number change a protein in a way that matters for health.
+
+Whether a variant matters depends on two things: where it is, and what it changes. The next two sections look at what a variant can do to a gene that codes for a protein.
+
+## Single-letter changes
+
+Chapter 2 showed that a gene is read three letters at a time, in codons. A change in one letter alters one codon. That can have three different results.
+
+- **Silent:** the new codon codes for the same amino acid. The protein is unchanged.
+- **Missense:** the new codon codes for a different amino acid. The protein has one amino acid swapped for another. The effect can be anything from none to severe, depending on where the change is and how different the new amino acid is.
+- **Nonsense:** the new codon is a stop codon. Translation ends early, and the protein is cut short. A shortened protein usually does not work.
+
+A sentence made of three-letter words shows the idea. In "THE CAT ATE THE RAT", changing one letter can turn RAT into HAT (a missense change: one word different, sentence still readable) or turn a word into a full stop (a nonsense change: sentence cut short).
+
+Both of the hemoglobin conditions in this course start with a single-letter change in *HBB*, the β-globin gene. In sickle cell anemia, the codon GAG becomes GTG. GAG codes for glutamate and GTG for valine: a missense change. In Lily's family, the codon CAG becomes TAG. CAG codes for glutamine, but TAG is a stop codon: a nonsense change.
+
+![Kinds of variant, shown as changes to a sentence of three-letter words.](../assets/svg/ch05-sentence-analogy.svg){#fig-ch5-analogy fig-alt="Five rows of three-letter words. Original: THE CAT ATE THE RAT. Missense: THE CAT ATE THE HAT, with the H highlighted. Nonsense: THE CAT ATE followed by a stop box. Frameshift, after deleting the C of CAT: THE ATA TET HER AT. In-frame deletion, after removing the word ATE: THE CAT THE RAT. A footnote says silent changes have no sentence equivalent."}
+
+## Insertions, deletions and frameshifts
+
+Some variants add letters (**insertions**) or remove them (**deletions**). Their effect depends on how many letters change.
+
+If the number is not a multiple of three, every codon after the change is read in the wrong groups of three. This is a **frameshift**. In the sentence analogy, deleting the C of CAT turns "THE CAT ATE THE RAT" into "THE ATA TET HER AT". Every word after the change is garbled. In a gene, the misread codons usually soon include a stop codon, so the protein is both wrong and short.
+
+If the number is a multiple of three, the rest of the sequence is still read correctly. The protein gains or loses one or a few amino acids, but everything else is intact. This is an **in-frame** insertion or deletion. Removing the whole word ATE gives "THE CAT THE RAT": one word missing, the rest still readable.
+
+The most common variant behind cystic fibrosis is an in-frame deletion. It removes three letters from the *CFTR* gene, so the protein lacks a single amino acid, a phenylalanine, at position 508. Geneticists call it F508del. The protein is almost complete, yet that one missing amino acid stops it folding properly, and the cell destroys most of it.
+
+So the size of a change is a poor guide to its effect. Losing three letters can be less damaging than losing one, and a single letter can change everything.
+
+## One gene, two diseases
+
+*HBB* shows how different variants in one gene can cause different conditions.
+
+In **sickle cell anemia**, the missense change swaps one amino acid in β-globin. The protein is still made, in normal amounts. But when oxygen levels are low, the changed hemoglobin molecules stick together into long fibers. These bend the red blood cells into stiff, curved "sickle" shapes that can block small blood vessels and break down early.
+
+In **β-thalassemia**, the problem is not the shape of β-globin but the amount. Many different variants in *HBB* reduce the amount of β-globin a cell makes, or stop it altogether. More than 200 such variants were known by 2010 [@cao2010]. Without enough β-globin, red blood cells cannot make enough hemoglobin.
+
+Lily's variant is one of the most common causes of β-thalassemia around the Mediterranean. It changes codon 39 of *HBB* from CAG to TAG, a stop codon [@trecartin1981]. No working β-globin is made from a gene with this variant, so geneticists call it a **β⁰** ("beta zero") variant. Thomas and Sarah each carry one copy, and their other copy works. Lily has two copies, so she cannot make the adult form of hemoglobin. That is why she needs regular blood transfusions.
+
+![Two kinds of *HBB* variant. The sickle cell variant changes the shape of β-globin; Lily's variant stops it being made.](../assets/svg/ch05-hbb-two-diseases.svg){#fig-ch5-hbb fig-alt="A table with three columns: typical β-globin, sickle cell variant, and β-zero thalassemia variant at codon 39. Rows: DNA change (none; GAG to GTG at codon 6, now numbered 7; CAG to TAG at codon 39, now numbered 40). Protein made: yes, yes, no. Protein shape: normal; altered, sticks together when oxygen is low; none. Result: healthy red cells; sickled red cells; too little hemoglobin."}
+
+## Where new variants come from
+
+Every variant started as a change in one person's DNA. Changes arise in two main ways.
+
+- **Copying errors.** Before a cell divides, it copies all of its DNA (Chapter 1). The copying enzymes are extremely accurate and check their own work, but with billions of letters to copy, an occasional error slips through.
+- **Damage.** Ultraviolet (UV) light from the sun can fuse neighboring letters together. Some chemicals, including several in tobacco smoke, attach to DNA and distort it.
+
+Cells have teams of **repair enzymes** that find and fix most errors and damage. A variant arises only when a change escapes repair and is then copied into new cells.
+
+New variants arise in every generation. A study of Icelandic families found that each child carries, on average, about 60 new single-letter variants that are present in neither parent [@kong2012]. Most of them arose in the father's sperm. Their number rises by about 1.5 for each extra year of the father's age, compared with about 0.4 for each year of the mother's age [@jonsson2017]. Sperm are made by cells that keep dividing throughout a man's life, and every division is another chance for a copying error.
+
+```{mermaid}
+%%| fig-cap: "Most DNA damage and copying errors are repaired. Those that escape repair become variants."
+%%{init: {"themeVariables": {"fontSize": "18px"}}}%%
+flowchart TB
+  A["Copying error or DNA damage"] --> B{"Repaired?"}
+  B -->|"Yes (most cases)"| C["Original sequence restored"]
+  B -->|"No"| D["Change copied when the cell divides: a new variant"]
+```
+
+## Inherited, de novo or somatic
+
+Where a variant arises decides who carries it and whether it can be passed on.
+
+- An **inherited** variant (also called a **germline** variant) was already present in a parent's egg or sperm. The child carries it in every cell of the body and can pass it on to their own children. Lily's β-thalassemia variants are inherited: one from each parent.
+- A **de novo** variant (Latin for "anew") is new. It arose in one egg or sperm, or very early in the embryo. The child may carry it in every cell, even though neither parent has it, and can pass it on.
+- A **somatic** variant arises in a body cell later in life, for example in a skin cell exposed to sunlight. Only the descendants of that one cell carry it. It is not in the eggs or sperm, so it cannot be passed on to children. Somatic variants that accumulate in one group of cells can lead to cancer.
+
+This explains a puzzle that genetic counselors meet often: a child with a genetic condition whose parents both test negative for the variant. The variant is most likely de novo.
+
+![Where a variant arises decides who carries it and whether it can be passed on.](../assets/svg/ch05-origins.svg){#fig-ch5-origins fig-alt="A flowchart with three paths. A variant already in a parent's egg or sperm cells leads to an inherited variant: in every cell of the child, can be passed on. A new variant in one egg or sperm or the early embryo leads to a de novo variant: in every or most cells of the child, neither parent has it, can be passed on. A variant that arises in one body cell later in life leads to a somatic variant: only in that cell's descendants, such as a tumor, not passed on."}
 
 ## Explore
 
-<!-- TODO -->
+::: {.callout-tip title="Explore"}
+**Edit the gene.** This is the start of the real *HBB* gene. Change, add or delete letters and watch the protein change. Try the presets, including the sickle cell variant.
+:::
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {editGene} from "../components/edit-gene.js"
+editGene()
+```
+:::
+
+::: {.content-visible unless-format="html"}
+![Static version of the widget: the start of *HBB*, before and after the sickle cell change.](../assets/fallback/edit-gene.svg)
+
+*Try the interactive version online: TODO(URL)*
+:::
 
 ## Activity
 
-<!-- TODO -->
+::: {.activity safety="No hazards."}
+**Mutate a message**
+
+**Materials**
+
+- Paper and a pen
+- Six small cards. Write "change one letter" on two, "add one letter" on two and "delete one letter" on two.
+
+1. Write a sentence of five three-letter words, for example THE DOG SAW THE CAT. Do not show it to your partner yet.
+2. Your partner draws a card. Apply it to one letter of your sentence.
+3. Copy the new letters out in blocks of three, starting from the first letter, and read the result.
+4. Together, decide which kind of variant you made: missense, nonsense (if you can make a block that means "stop", for example END), frameshift or in-frame.
+5. Swap roles and repeat. Which kind of change did the most damage to the sentence?
+:::
 
 ## Self-assessment
 
-<!-- TODO -->
+::: {.quiz #q5-3}
+A variant changes the codon CTT to CTC. Both codons code for leucine. What kind of variant is this?
+
+- [x] Silent
+  : Correct. The amino acid is the same, so the protein is unchanged.
+- [ ] Missense
+  : A missense variant changes the amino acid. Here it stays leucine.
+- [ ] Frameshift
+  : A frameshift needs letters to be added or removed. Here one letter is replaced.
+:::
+
+::: {.quiz #q5-4}
+Why does deleting one letter from a gene usually do more harm than deleting three letters in a row?
+
+- [ ] One letter is always more important than three
+  : Any single letter can matter. What matters here is what happens to the letters after the deletion.
+- [x] Deleting one letter shifts the reading frame, so every codon after it is misread
+  : Correct. Deleting three letters removes one codon and leaves the rest of the frame intact.
+- [ ] Deleting three letters is always harmless
+  : Not always. *CFTR* F508del deletes three letters and causes cystic fibrosis, because the missing amino acid matters.
+:::
+
+::: {.quiz #q5-5}
+A long-time smoker develops a lung tumor. The tumor cells carry a variant that the person's other cells do not. Can the person pass this variant on to their children?
+
+- [ ] Yes, all variants can be inherited
+  : Only variants in eggs or sperm can be passed on.
+- [x] No, it is a somatic variant in lung cells, not in eggs or sperm
+  : Correct. Somatic variants are confined to the body cells where they arose.
+- [ ] Only if the children also smoke
+  : Smoking can cause new somatic variants in the children's own cells, but it cannot transfer the parent's variant.
+:::
+
+::: {.quiz #q5-6}
+A baby is born with a dominant condition. Neither parent has the condition, and neither carries the variant in their blood cells. What is the most likely explanation?
+
+- [ ] Both parents are carriers
+  : For a dominant condition, a parent with the variant would usually be affected. And here the parents do not carry it.
+- [x] The variant is de novo
+  : Correct. It arose in an egg, a sperm or the very early embryo.
+- [ ] The variant is somatic in the baby's skin
+  : A somatic variant in one tissue would not usually cause a condition affecting the whole body from birth.
+:::
 
 ## Common misconception
 
-<!-- TODO -->
+::: {.callout-warning title="Common misconception"}
+**"All mutations are bad."** Most variants have no effect at all: each of us carries millions of them and is healthy. Some are harmful, and a few are helpful.
+
+The sickle cell variant shows that the same variant can be both. Two copies cause sickle cell anemia. One copy, the carrier state called **sickle cell trait**, protects strongly against severe malaria. Across many studies, carriers had about one-tenth the odds of severe malaria compared with non-carriers (odds ratio 0.09, 95% confidence interval 0.06 to 0.12) [@taylor2012]. That is why the variant is common in parts of the world where malaria has long been widespread. Chapter 7 returns to this idea, along with another helpful variant: the one that lets many adults digest milk.
+
+Whether a variant is harmful depends on where it is, what it changes, how many copies a person has, and the environment they live in.
+:::
 
 ## In depth
 
-<!-- TODO -->
+::: {.callout-note title="In depth" collapse="true"}
+**What happens to a message with an early stop?**
+
+A nonsense variant does not stop transcription. The gene is still copied into mRNA as usual, and the problem appears only when the mRNA is translated. You might expect the ribosome simply to make a short protein. But cells have a quality-control system, **nonsense-mediated decay**, that recognizes many mRNAs with an early stop codon and destroys them before much protein is made. Lily's codon 39 variant is a textbook example: cells carrying it contain much less β-globin mRNA than normal [@baserga1988; @inacio2004]. So the variant does not lead to a short β-globin; it leads to almost none.
+
+**Why is the sickle cell change at position 6 and also at position 7?**
+
+Older papers number the amino acids of β-globin from the first amino acid of the finished protein. The starting methionine (Chapter 2) is removed after translation, so it was not counted. Today's standard notation, called **HGVS**, counts from the start codon. In it, the sickle cell variant is written `HBB c.20A>T p.(Glu7Val)`: letter 20 of the coding sequence changes from A to T, and amino acid 7 changes from glutamate (Glu) to valine (Val). Lily's variant, "codon 39" in older papers, is `c.118C>T p.(Gln40Ter)`, where Ter means a stop.
+
+**Somatic variants and cancer**
+
+Somatic variants build up in body cells throughout life, from copying errors and from damage such as UV light and tobacco smoke. Most do nothing. But if one cell collects variants in genes that control when cells divide, it can start to multiply out of control. This is why cancer is, at heart, a disease of DNA, and why it becomes more common with age.
+
+**How do geneticists decide whether a variant causes disease?** Most variants found in a genetic test are harmless, and some are uncertain. Advanced chapter A1 explains how laboratories classify them.
+:::
 
 ## Practice cases
 
-<!-- TODO -->
+::: {.practice-case #pc5-1 tag="Real"}
+In the typical *HBB* gene, the codon for amino acid 6 of β-globin (7 in today's numbering) is GAG. In the sickle cell allele, it is GTG.
+
+1. Use the codon table from Chapter 2. Which amino acid does each codon specify?
+2. What type of variant is this?
+3. The protein is still made in normal amounts. Why can one amino acid change cause disease?
+
+::: answer
+1. GAG codes for glutamate (Glu). GTG codes for valine (Val).
+2. A missense variant: one letter changes, and one amino acid is replaced by another.
+3. Glutamate and valine behave very differently. Glutamate carries an electric charge and mixes easily with water; valine does not. On the surface of hemoglobin, the valine makes the molecules stick to each other when oxygen is low. They form long fibers that bend red blood cells into sickle shapes.
+:::
+:::
+
+::: {.practice-case #pc5-2 tag="Real"}
+On the Italian island of Sardinia, β-thalassemia has long been common. In 1981, researchers found that it was caused by a single-letter change at codon 39 of *HBB*: CAG became TAG [@trecartin1981]. A later study of 494 Sardinian carriers found this same variant in 95.4% of them [@rosatelli1987]. Lily has two copies of this variant.
+
+1. CAG codes for glutamine. What does TAG code for? What type of variant is this?
+2. A person with two copies makes no β-globin at all. Why does one changed letter have such a large effect?
+3. Why might a single variant account for almost all cases on one island?
+
+::: answer
+1. TAG is a stop codon. This is a nonsense variant.
+2. Translation would stop at codon 39, long before the end of the 146-amino-acid chain. In addition, most of the mRNA with the early stop is destroyed (see the In depth box), so hardly any protein is made. With two copies, there is no working *HBB* gene left.
+3. One likely reason: a population that grew from a limited number of ancestors can end up with one variant at high frequency, because many people inherit it from the same distant ancestor. Chapter 7 calls this a founder effect.
+:::
+:::
+
+::: {.practice-case #pc5-3 tag="Real"}
+Achondroplasia is a condition that causes short stature, with short arms and legs. It is a dominant condition caused by a variant in the *FGFR3* gene. Almost all affected people have the same change, which swaps a single amino acid (glycine to arginine) in the FGFR3 protein. Most children with achondroplasia are born to parents of average height, and the chance is higher when the father is older [@rousseau1994].
+
+1. A child with achondroplasia has parents of average height who do not carry the variant. Is the child's variant inherited, de novo or somatic?
+2. Why might a father's age matter?
+3. When the child grows up, what is the chance that each of their own children will inherit achondroplasia?
+
+::: answer
+1. De novo. It arose in the egg or sperm that formed the child, so it is in every cell of the child's body, but not in the parents.
+2. Sperm-producing cells keep dividing throughout a man's life. The older the father, the more divisions, and the more chances for a new variant to arise.
+3. 1 in 2. A de novo variant is in every cell of the child, including the cells that will make eggs or sperm. As with any dominant condition, each child of an affected parent has a 1 in 2 chance of inheriting it.
+:::
+:::
 
 ## Summary
 
-<!-- TODO -->
+- A **variant** is a difference from the reference sequence. Most variants are harmless.
+- Single-letter changes can be **silent** (same amino acid), **missense** (different amino acid) or **nonsense** (early stop).
+- Insertions and deletions that are not a multiple of three cause a **frameshift**. Those that are a multiple of three are **in-frame**.
+- Different variants in one gene can cause different conditions: in *HBB*, sickle cell anemia and β-thalassemia.
+- New variants come from copying errors and DNA damage that escape repair.
+- **Inherited** and **de novo** variants are in every cell and can be passed on. **Somatic** variants are not passed on.
 
 ## Looking ahead
 
-<!-- TODO -->
-
+Lily's condition depends on a single gene. Most human traits do not. In about 150 years, the Dutch became one of the tallest nations in the world, far too fast for their genes to have changed much. Chapter 6 asks what did.

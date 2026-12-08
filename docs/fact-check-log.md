@@ -56,3 +56,19 @@ Every number and factual claim in learner-facing text. Sources are in `reference
 | 4 | X-linked hypophosphatemia = X-linked dominant; LHON = mitochondrial | Standard textbook examples | 2026-12-07 |
 | 4 | Royal hemophilia wrongly cited as harm of inbreeding; X-linked spread independent of cousin marriages | Bennett et al. 2002 full text p. 112 `[@bennett2002]` | 2026-12-07 |
 | 4 | F9 IVS3-3A>G; Alexandra and putative Anastasia heterozygous carriers; Alexei hemizygous; severe hemophilia B | Rogaev et al. 2009 full text `[@rogaev2009]` | 2026-12-07 |
+| 5 | Pauling et al. 1949: sickle Hb differs electrophoretically, "molecular disease" | Ingram 1957 full text credits Pauling et al. with "molecular disease" and cites them for HbS having fewer carboxyl (charged) groups `[@pauling1949; @ingram1957]` | 2026-12-07 |
+| 5 | Ingram 1957: of nearly 300 amino acids per half-molecule, one glutamic acid replaced by valine; charge change explains low solubility | Ingram 1957 full text (PDF supplied by Sufyan) `[@ingram1957]` | 2026-12-07 |
+| 5 | β-globin 146 amino acids | Baserga & Benz 1988 abstract (146 codons) `[@baserga1988]` | 2026-12-07 |
+| 5 | Sickle: GAG→GTG = c.20A>T p.(Glu7Val); legacy position 6 | ClinVar 15333 (hooks-and-cases); codon derived from HBB coding sequence ATG GTG CAC CTG ACT CCT GAG (c.19–21 = GAG) | 2026-12-07 |
+| 5 | Typical genome differs from reference at 4.1–5.0 million sites | 1000 Genomes 2015 full text `[@kgp2015]` | 2026-12-07 |
+| 5 | ACMG/AMP recommend replacing "mutation" and "polymorphism" with "variant" | Richards et al. 2015 full text (PMC4544753) `[@richards2015]` | 2026-12-07 |
+| 5 | Codon 39 CAG→UAG nonsense, β⁰, Sardinia | Trecartin et al. 1981 abstract `[@trecartin1981]` | 2026-12-07 |
+| 5 | Codon 39 in 95.4% of 494 Sardinian carriers | Rosatelli et al. 1987 abstract `[@rosatelli1987]` | 2026-12-07 |
+| 5 | Codon 39 mRNA reduced; prototype NMD-sensitive | Baserga & Benz 1988; Inácio et al. 2004 abstracts `[@baserga1988; @inacio2004]` | 2026-12-07 |
+| 5 | >200 β-thalassemia variants known (2010) | Cao & Galanello 2010 abstract `[@cao2010]` | 2026-12-07 |
+| 5 | ~60 de novo SNVs per child (63.2 per trio) | Kong et al. 2012 full text `[@kong2012]` | 2026-12-07 |
+| 5 | Paternal +1.51/yr (95% CI 1.45–1.57); maternal +0.37/yr | Jónsson et al. 2017 abstract `[@jonsson2017]` | 2026-12-07 |
+| 5 | Sickle trait vs severe malaria OR 0.09 (95% CI 0.06–0.12) | Taylor et al. 2012 meta-analysis abstract `[@taylor2012]` | 2026-12-07 |
+| 5 | Achondroplasia: FGFR3 recurrent Gly→Arg; >90% sporadic; paternal age | Rousseau et al. 1994 abstract `[@rousseau1994]` | 2026-12-07 |
+| 5 | UV fuses neighboring bases; tobacco-smoke chemicals bind DNA; repair enzymes | Standard textbook (qualitative, uncited) | 2026-12-07 |
+| 5 | CFTR F508del in-frame, protein misfolds and is degraded | ClinVar 7105 (hooks-and-cases); degradation standard | 2026-12-07 |

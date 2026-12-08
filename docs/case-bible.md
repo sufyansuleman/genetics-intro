@@ -72,5 +72,5 @@ The SVG pedigree for Ch 10 is drawn from this list and the cast table.
 
 1. Is it OK to have **4 generations** in the formal pedigree, with the case text describing three living generations?
 2. Chloe and Ben as **both John's grandchildren**?
-3. *HBB* variant: the **codon 39 nonsense** variant (pedagogically ideal), or leave it unnamed in the core path?
+3. ~~*HBB* variant~~ **Decided 2026-12-07:** codon 39 nonsense, CAG→TAG, `c.118C>T p.(Gln40Ter)`, named from Ch 5.
 4. MODY gene: ***HNF1A*** (shows that the diagnosis changes treatment, e.g. sulfonylureas instead of insulin) or ***GCK*** (mild and stable, often needs no treatment, often found by chance)?

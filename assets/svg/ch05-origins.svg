@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Where a variant can come from: inherited, de novo or somatic</title>
+<desc id="d">Three rows, each an arrow from an origin to an outcome with a small body outline. Row one: a variant already in a parent's egg or sperm cells is inherited (germline): in every cell of the child, and can be passed on. Row two: a new variant in one egg or sperm, or the early embryo, is de novo: in every or most cells of the child, neither parent has it, and it can be passed on. Row three: a variant that arises in one body cell later in life is somatic: only in that cell's descendants, for example a tumor, and not passed on.</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker></defs>
+<g id="origin-1">
+<rect x="14" y="16" width="280" height="100" fill="#f1f3f5" stroke="#000" stroke-width="2"/>
+<text x="26" y="60" font-size="16">Variant already in a parent's</text>
+<text x="26" y="84" font-size="16">egg or sperm cells</text>
+<path d="M296 66 H 332" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="338" y="16" width="340" height="100" fill="#fff" stroke="#0072B2" stroke-width="4"/>
+<text x="350" y="46" font-size="16"><tspan font-weight="700">Inherited (germline)</tspan>: in every cell</text>
+<text x="350" y="70" font-size="16">of the child; can be passed on</text>
+<circle cx="718" cy="38" r="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M692 112 V70 Q692 56 706 56 H730 Q744 56 744 70 V112 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="704" cy="68" r="4.5" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<circle cx="718" cy="68" r="4.5" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<circle cx="732" cy="68" r="4.5" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<circle cx="704" cy="82" r="4.5" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<circle cx="718" cy="82" r="4.5" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<circle cx="732" cy="82" r="4.5" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<circle cx="704" cy="96" r="4.5" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<circle cx="718" cy="96" r="4.5" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<circle cx="732" cy="96" r="4.5" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<circle cx="718" cy="38" r="4.5" fill="#0072B2" stroke="#000" stroke-width="2"/>
+</g>
+<g id="origin-2">
+<rect x="14" y="152" width="280" height="100" fill="#f1f3f5" stroke="#000" stroke-width="2"/>
+<text x="26" y="196" font-size="16">New variant in one egg or</text>
+<text x="26" y="220" font-size="16">sperm, or the early embryo</text>
+<path d="M296 202 H 332" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="338" y="152" width="340" height="100" fill="#fff" stroke="#D55E00" stroke-width="4"/>
+<text x="350" y="182" font-size="16"><tspan font-weight="700">De novo</tspan>: in every (or most) cells</text>
+<text x="350" y="206" font-size="16">of the child; neither parent</text>
+<text x="350" y="230" font-size="16">has it; can be passed on</text>
+<circle cx="718" cy="174" r="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M692 248 V206 Q692 192 706 192 H730 Q744 192 744 206 V248 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="704" cy="204" r="4.5" fill="#D55E00" stroke="#000" stroke-width="2"/>
+<circle cx="718" cy="204" r="4.5" fill="#D55E00" stroke="#000" stroke-width="2"/>
+<circle cx="732" cy="204" r="4.5" fill="#D55E00" stroke="#000" stroke-width="2"/>
+<circle cx="704" cy="218" r="4.5" fill="#D55E00" stroke="#000" stroke-width="2"/>
+<circle cx="718" cy="218" r="4.5" fill="#D55E00" stroke="#000" stroke-width="2"/>
+<circle cx="732" cy="218" r="4.5" fill="#D55E00" stroke="#000" stroke-width="2"/>
+<circle cx="704" cy="232" r="4.5" fill="#D55E00" stroke="#000" stroke-width="2"/>
+<circle cx="718" cy="232" r="4.5" fill="#D55E00" stroke="#000" stroke-width="2"/>
+<circle cx="732" cy="232" r="4.5" fill="#D55E00" stroke="#000" stroke-width="2"/>
+<circle cx="718" cy="174" r="4.5" fill="#D55E00" stroke="#000" stroke-width="2"/>
+</g>
+<g id="origin-3">
+<rect x="14" y="288" width="280" height="100" fill="#f1f3f5" stroke="#000" stroke-width="2"/>
+<text x="26" y="332" font-size="16">Variant arises in one body cell</text>
+<text x="26" y="356" font-size="16">later in life</text>
+<path d="M296 338 H 332" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="338" y="288" width="340" height="100" fill="#fff" stroke="#E69F00" stroke-width="4"/>
+<text x="350" y="318" font-size="16"><tspan font-weight="700">Somatic</tspan>: only in that cell's</text>
+<text x="350" y="342" font-size="16">descendants (e.g., a tumor);</text>
+<text x="350" y="366" font-size="16">not passed on</text>
+<circle cx="718" cy="310" r="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M692 384 V342 Q692 328 706 328 H730 Q744 328 744 342 V384 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="704" cy="340" r="3.5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="718" cy="340" r="3.5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="732" cy="340" r="3.5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="704" cy="354" r="3.5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="718" cy="354" r="6" fill="#E69F00" stroke="#000" stroke-width="3"/>
+<circle cx="732" cy="354" r="3.5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="704" cy="368" r="3.5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="718" cy="368" r="3.5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="732" cy="368" r="3.5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="718" cy="310" r="3.5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+</g>
+<text x="14" y="440" font-size="16">Filled circles on the body outline are cells that carry the variant.</text>
+<text x="14" y="460" font-size="16">Empty circles are cells without it.</text>
+</svg>

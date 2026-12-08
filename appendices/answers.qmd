@@ -147,6 +147,44 @@ In the online version, each quiz question gives instant feedback on every option
 - B. 2 in 3 — Correct. Of the three remaining boxes (*BB*, *Bb*, *Bb*), two are carriers.
 - C. 1 in 4 — 1 in 4 is the chance of being affected, not of being a carrier.
 
+## Variants: typos in the instructions {.unnumbered}
+
+**Question 5.1.** Correct answer: A.
+
+- A. Nothing changes — Correct. The genetic code is redundant, so this change leaves the protein the same.
+- B. One amino acid changes — Both codons code for glutamate, so the amino acid stays the same.
+- C. The protein stops early — Neither GAA nor GAG is a stop codon. The stop codons are TAA, TAG and TGA.
+
+**Question 5.2.** Correct answer: B.
+
+- A. 0, because they already have an affected child — Each pregnancy is independent. The chance does not change.
+- B. 1 in 4 — Correct. The chance is 1 in 4 for each pregnancy of two carriers.
+- C. 2 in 3 — 2 in 3 is the chance that an unaffected brother or sister, like Jack, is a carrier.
+
+**Question 5.3.** Correct answer: A.
+
+- A. Silent — Correct. The amino acid is the same, so the protein is unchanged.
+- B. Missense — A missense variant changes the amino acid. Here it stays leucine.
+- C. Frameshift — A frameshift needs letters to be added or removed. Here one letter is replaced.
+
+**Question 5.4.** Correct answer: B.
+
+- A. One letter is always more important than three — Any single letter can matter. What matters here is what happens to the letters after the deletion.
+- B. Deleting one letter shifts the reading frame, so every codon after it is misread — Correct. Deleting three letters removes one codon and leaves the rest of the frame intact.
+- C. Deleting three letters is always harmless — Not always. *CFTR* F508del deletes three letters and causes cystic fibrosis, because the missing amino acid matters.
+
+**Question 5.5.** Correct answer: B.
+
+- A. Yes, all variants can be inherited — Only variants in eggs or sperm can be passed on.
+- B. No, it is a somatic variant in lung cells, not in eggs or sperm — Correct. Somatic variants are confined to the body cells where they arose.
+- C. Only if the children also smoke — Smoking can cause new somatic variants in the children's own cells, but it cannot transfer the parent's variant.
+
+**Question 5.6.** Correct answer: B.
+
+- A. Both parents are carriers — For a dominant condition, a parent with the variant would usually be affected. And here the parents do not carry it.
+- B. The variant is de novo — Correct. It arose in an egg, a sperm or the very early embryo.
+- C. The variant is somatic in the baby's skin — A somatic variant in one tissue would not usually cause a condition affecting the whole body from birth.
+
 ## Practice case answers {.unnumbered}
 
 ### DNA: the instruction book in every cell {.unnumbered}
@@ -227,4 +265,22 @@ In the online version, each quiz question gives instant feedback on every option
 2. 1 in 2. John is a carrier (*Bb*) and Anne is not (*BB*), so each of their children had a 1 in 2 chance of receiving the *b* allele.
 3. 1 in 4. Her father Mark has a 1 in 2 chance of being a carrier. If he is, he passes the allele to Chloe with a 1 in 2 chance. 1/2 × 1/2 = 1/4. Ben's chance is also 1/4, through his mother Helen. Chapter 8 returns to Chloe and Ben.
 
-:::
+### Variants: typos in the instructions {.unnumbered}
+
+**Practice case 1** (In the typical *HBB* gene, the codon for amino acid 6 of β-globin (...)
+
+1. GAG codes for glutamate (Glu). GTG codes for valine (Val).
+2. A missense variant: one letter changes, and one amino acid is replaced by another.
+3. Glutamate and valine behave very differently. Glutamate carries an electric charge and mixes easily with water; valine does not. On the surface of hemoglobin, the valine makes the molecules stick to each other when oxygen is low. They form long fibers that bend red blood cells into sickle shapes.
+
+**Practice case 2** (On the Italian island of Sardinia, β-thalassemia has long been comm...)
+
+1. TAG is a stop codon. This is a nonsense variant.
+2. Translation would stop at codon 39, long before the end of the 146-amino-acid chain. In addition, most of the mRNA with the early stop is destroyed (see the In depth box), so hardly any protein is made. With two copies, there is no working *HBB* gene left.
+3. One likely reason: a population that grew from a limited number of ancestors can end up with one variant at high frequency, because many people inherit it from the same distant ancestor. Chapter 7 calls this a founder effect.
+
+**Practice case 3** (Achondroplasia is a condition that causes short stature, with short...)
+
+1. De novo. It arose in the egg or sperm that formed the child, so it is in every cell of the child's body, but not in the parents.
+2. Sperm-producing cells keep dividing throughout a man's life. The older the father, the more divisions, and the more chances for a new variant to arise.
+3. 1 in 2. A de novo variant is in every cell of the child, including the cells that will make eggs or sperm. As with any dominant condition, each child of an affected parent has a 1 in 2 chance of inheriting it.

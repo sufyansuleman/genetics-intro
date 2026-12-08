@@ -3,6 +3,77 @@
 // the quiz Lua filter reads it directly, and the ES modules import it.
 export const strings =
 {
+  "editGene": {
+    "title": "Edit the gene",
+    "intro": "This is the start of the human HBB gene, which holds the instructions for β-globin. Select a letter, then type A, C, G or T to change it. The protein updates as you edit.",
+    "help": "Use the left and right arrow keys to move between letters. Type A, C, G or T to change the selected letter. Press Delete to remove it, or Insert to add a letter after it.",
+    "sequenceLabel": "DNA coding sequence, in codons",
+    "proteinLabel": "Amino-acid chain",
+    "chainNone": "No protein",
+    "codonLabel": "Codon {n}",
+    "letterLabel": "Letter {pos}, {base}, in codon {codon}",
+    "letterChanged": "differs from the reference",
+    "aaLabel": "Codon {n}: {name}",
+    "aaStop": "Codon {n}: stop",
+    "aaAfter": "Codon {n}: after the stop, not read",
+    "aaIncomplete": "Letters {n}: incomplete codon, not read",
+    "stop": "STOP",
+    "none": "–",
+    "incomplete": "Incomplete codon",
+    "key": "Orange box with a dark outline: differs from the reference. Dashed grey: not read, because it comes after the stop.",
+    "insertLetter": "Letter to add",
+    "insertBtn": "Insert letter after",
+    "deleteBtn": "Delete letter",
+    "resetBtn": "Reset",
+    "presetsLegend": "Try an example",
+    "presets": {
+      "silent": "Silent",
+      "sickle": "Sickle cell (missense)",
+      "nonsense": "Nonsense",
+      "frameshift": "Frameshift",
+      "inframe": "In-frame deletion"
+    },
+    "selected": "Selected: letter {pos}.",
+    "summary": "The protein has {n} {unit}. The reference has {ref}.",
+    "aminoAcidOne": "amino acid",
+    "aminoAcidMany": "amino acids",
+    "narration": {
+      "subst": "Letter {pos} changed from {from} to {to}.",
+      "same": "Letter {pos} is already {to}.",
+      "insert": "Added {base} after letter {pos}.",
+      "delete": "Deleted letter {pos}, {base}.",
+      "reset": "Sequence reset to the reference.",
+      "preset": "Example loaded: {name}.",
+      "cannotDelete": "The sequence needs at least one codon, so no more letters can be deleted.",
+      "cannotInsert": "The sequence is as long as this tool allows."
+    },
+    "labels": {
+      "unchanged": "No change",
+      "silent": "Silent",
+      "missense": "Missense",
+      "nonsense": "Nonsense",
+      "frameshift": "Frameshift",
+      "inFrameIns": "In-frame insertion",
+      "inFrameDel": "In-frame deletion",
+      "several": "Several changes",
+      "startLost": "Start codon lost",
+      "stopLost": "Stop codon lost"
+    },
+    "explain": {
+      "unchanged": "This is the reference sequence. The protein has {n} amino acids.",
+      "silent": "The DNA changed, but the codon still spells the same amino acid, so the protein is the same.",
+      "missense": "One amino acid changed: {from} → {to} at position {pos}. The protein is the same length.",
+      "nonsense": "A codon changed into a stop codon, so the protein ends after {n} amino acids instead of {ref}.",
+      "frameshiftStop": "The number of letters added or removed is not a multiple of 3. The reading frame shifts, every codon after the change is different, and the protein ends after {n} amino acids at the first new stop (the reference has {ref}).",
+      "frameshiftNoStop": "The number of letters added or removed is not a multiple of 3. The reading frame shifts and every codon after the change is different. No stop codon appears in the part shown.",
+      "inFrameIns": "The number of letters added is a multiple of 3, so the reading frame stays in step. The protein gains {n} {unit}.",
+      "inFrameDel": "The number of letters removed is a multiple of 3, so the reading frame stays in step. The protein loses {n} {unit}.",
+      "several": "More than one change affects the protein. Reset and try one change at a time to see each type.",
+      "startLost": "The first codon is no longer ATG, so there is no start signal and no protein is made.",
+      "stopLost": "The stop codon changed, so nothing stops the protein here and it runs on."
+    },
+    "fallbackAlt": "Two rows of codons for the start of HBB. Reference: ATG GTG CAC CTG ACT CCT GAG GAG AAG TCT GCC TAA, giving Met Val His Leu Thr Pro Glu Glu Lys Ser Ala then stop. Sickle cell variant: the seventh codon GAG becomes GTG, so the seventh amino acid changes from Glu to Val. All other codons are the same."
+  },
   "quiz": {
     "question": "Question",
     "correct": "Correct",
