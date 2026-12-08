@@ -99,3 +99,12 @@ Every number and factual claim in learner-facing text. Sources are in `reference
 | 7 | Concerns about scientific validity of ancestry inference | Royal 2010 abstract `[@royal2010]`; "depends on reference groups" is a logical consequence of the method, full text not read | 2026-12-08 |
 | 7 | ASHG 2018 rejects linking genetics to racial supremacy | Title only `[@ashg2018]` (full text blocked) | 2026-12-08 |
 | 7 | Teaching human genetic variation could reduce racial bias | Donovan 2019, title only `[@donovan2019]` | 2026-12-08 |
+| 8 | Cyprus program from 1973 (education, screening, counseling, antenatal diagnosis); expected 1 in 135 births; 1978: 23 vs 71; 1979: 18 vs 77 | Angastiniotis & Hadjiminas 1981 abstract `[@angastiniotis1981]` | 2026-12-08 |
+| 8 | Cyprus affected births now "less than five" a year from expected 30–50 | Kountouris 2016 full text `[@kountouris2016]` | 2026-12-08 |
+| 8 | Abacavir: 1,956 patients, 19 countries; HLA-B*5701 5.6%; immunologically confirmed HSR 0% vs 2.7%; NPV 100% | Mallal 2008 abstract `[@mallal2008]` | 2026-12-08 |
+| 8 | Five ACMG classification categories | Richards 2015 `[@richards2015]` (logged Ch 5) | 2026-12-08 |
+| 8 | 7.7% of unique VUS reclassified; 91.2% downgraded (one lab, hereditary cancer, 2006–2016) | Mersch 2018 abstract `[@mersch2018]` | 2026-12-08 |
+| 8 | NSGC definition of genetic counseling; three components | Resta 2006 abstract `[@resta2006]`. "Non-directive" term not used (not in abstract) | 2026-12-08 |
+| 8 | Transfusion + chelation transformed thalassemia major into a chronic disease with prolonged life expectancy; HSCT curative for suitable patients | Kattamis 2022 abstract `[@kattamis2022]` | 2026-12-08 |
+| 8 | Beti-cel 20/22 (91%) transfusion independent; exa-cel 32/35 (91%) | Locatelli 2022, 2024 abstracts `[@locatelli2022; @locatelli2024]`. Approval dates left to Ch 9 | 2026-12-08 |
+| 8 | Background 3–4% + 2–3 points for first cousins | Bennett 2002 (logged Ch 4) `[@bennett2002]` | 2026-12-08 |

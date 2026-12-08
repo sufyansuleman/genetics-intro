@@ -258,6 +258,43 @@ In the online version, each quiz question gives instant feedback on every option
 - A. True — Studies find the opposite.
 - B. False — Correct. Most human genetic variation, about 93 to 95%, lies within populations.
 
+## Genetics in your life {.unnumbered}
+
+**Question 8.1.** Correct answer: B.
+
+- A. 1 in 2 — Mark might not be a carrier at all. Multiply his chance by the chance that he passed the variant on.
+- B. 1 in 4 — Correct. 1/2 (Mark is a carrier) × 1/2 (he passed it to Chloe) = 1/4.
+- C. 2 in 3 — 2 in 3 is the chance for an unaffected child of two carriers, like Jack (Chapter 4).
+
+**Question 8.2.** Correct answer: B.
+
+- A. People in Cyprus have more mutations than other people — New mutations happen at about the same rate everywhere.
+- B. Carriers were protected against malaria, which was once common there — Correct. Heterozygote advantage made the variants common (Chapter 7).
+- C. Thalassemia is caused by the Mediterranean climate — Thalassemia is genetic. The climate mattered only because it allowed malaria.
+
+**Question 8.3.** Correct answer: B.
+
+- A. A diagnostic test — A diagnostic test looks for the cause of symptoms.
+- B. A carrier test — Correct. Carriers are healthy, so a test is the only way to know.
+- C. A predictive test — A predictive test asks whether a person will develop a condition later, such as Huntington disease.
+
+**Question 8.4.** Correct answer: B.
+
+- A. Treat it as disease-causing, to be safe — Most uncertain variants that are later reclassified turn out to be benign.
+- B. Do not act on it as if it were harmful; it may be reclassified as evidence builds up — Correct. A VUS means there is not yet enough evidence either way.
+- C. Repeat the test until the result changes — Repeating the test gives the same variant. What changes over time is the evidence about it.
+
+**Question 8.5.** Correct answer: B.
+
+- A. Yes — No test detects every possible variant.
+- B. No, but it is now very small — Correct. A negative result greatly lowers the chance but cannot remove it completely.
+
+**Question 8.6.** Correct answer: C.
+
+- A. Explaining how a condition is inherited — This is a core part of genetic counseling.
+- B. Taking a family history and drawing a pedigree — Counselors do this to work out the chance of a condition.
+- C. Telling a couple which option to choose — Correct. Counselors help people make informed choices of their own.
+
 ## Practice case answers {.unnumbered}
 
 ### DNA: the instruction book in every cell {.unnumbered}
@@ -397,5 +434,25 @@ In the online version, each quiz question gives instant feedback on every option
 1. CC. Persistence is dominant, so anyone with a T could digest milk.
 2. CT. He can digest milk, so he has at least one T. Margaret could only pass on C, so his T came from Peter.
 3. 1 in 2. Thomas passes on either his T or his C. Sarah is CC, so each child who gets the T from Thomas will be able to digest milk as an adult.
+
+### Genetics in your life {.unnumbered}
+
+**Practice case 1** (In Cyprus in the 1970s, about 1 in 135 births was expected to be a ...)
+
+1. 23 instead of 71: about one-third of the expected number, a fall of about two-thirds.
+2. Mainly the number of affected births. Carriers still have children, so the carrier rate changes only slowly.
+3. Decisions about having children are personal, and people's values and beliefs differ. A program that pressured people would harm trust and could be discriminatory. Good programs give information and choices, not instructions.
+
+**Practice case 2** (Before testing, Chloe and Ben each had a 1 in 4 chance of being a c...)
+
+1. 1/4 × 1/4 × 1/4 = 1/64: about 16 in 1,000 couples like them.
+2. Chloe is certainly a carrier, so the chance is 1 (Chloe) × 1/4 (Ben) × 1/4 (child) = 1/16: about 6 in 100.
+3. For example: "Because Ben is not a carrier, your children will not have β-thalassemia from the family variant. Each child has a 1 in 2 chance of being a carrier like Chloe, which does not affect their health. Like every couple, you still have a small background chance of other conditions."
+
+**Practice case 3** (Abacavir is a medicine for HIV. In a trial, 1,956 patients in 19 co...)
+
+1. No. It tests for an allele that changes how the immune system reacts to one medicine. This is pharmacogenetics.
+2. Confirmed reactions happen almost only in people who carry the allele. Not giving abacavir to carriers removed nearly all of the people at risk.
+3. They should be given a different HIV medicine.
 
 :::

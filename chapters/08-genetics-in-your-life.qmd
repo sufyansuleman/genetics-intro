@@ -2,49 +2,291 @@
 
 ## Opening
 
-<!-- TODO -->
+In the 1970s, β-thalassemia was so common in Cyprus that about 1 in every 135 babies was expected to be born with the severe form. In 1973, the island started a prevention program: public education, carrier testing, genetic counseling and testing during pregnancy. By 1978, 23 babies with the condition were born, where 71 had been expected [@angastiniotis1981]. Today, fewer than five are born each year, compared with 30 to 50 expected [@kountouris2016]. How can a test change a whole country's future, and what choices does it bring?
 
 ## Review
 
-<!-- TODO -->
+::: {.quiz #q8-1}
+Chloe's father, Mark, has a 1 in 2 chance of being a carrier of the family's *HBB* variant. Chloe's mother is not from the family. What is Chloe's chance of being a carrier?
+
+- [ ] 1 in 2
+  : Mark might not be a carrier at all. Multiply his chance by the chance that he passed the variant on.
+- [x] 1 in 4
+  : Correct. 1/2 (Mark is a carrier) × 1/2 (he passed it to Chloe) = 1/4.
+- [ ] 2 in 3
+  : 2 in 3 is the chance for an unaffected child of two carriers, like Jack (Chapter 4).
+:::
+
+::: {.quiz #q8-2}
+Why are β-thalassemia variants so common in Cyprus?
+
+- [ ] People in Cyprus have more mutations than other people
+  : New mutations happen at about the same rate everywhere.
+- [x] Carriers were protected against malaria, which was once common there
+  : Correct. Heterozygote advantage made the variants common (Chapter 7).
+- [ ] Thalassemia is caused by the Mediterranean climate
+  : Thalassemia is genetic. The climate mattered only because it allowed malaria.
+:::
 
 ## Learning objectives
 
-<!-- TODO -->
+After this chapter, you should be able to:
 
-<!-- Core concept sections: one ## heading per concept (topic name, e.g. "Base pairing"), ≤250 words each, one diagram each -->
+1. Name the main kinds of genetic test and say what each is for.
+2. Interpret a result as positive, negative or a variant of uncertain significance.
+3. Describe what genetic counselors do.
+4. Calculate a related couple's chance of an affected child before and after carrier testing, and explain it using natural frequencies.
+5. Describe the main treatments for transfusion-dependent β-thalassemia.
 
-<!-- TODO -->
+## Kinds of genetic test
+
+Genetic tests answer different questions for different people. The main kinds are:
+
+| Test | Who it is for | The question it answers |
+|---|---|---|
+| **Diagnostic** | A person with symptoms | Is a genetic condition the cause? |
+| **Carrier** | A healthy person, often planning a family | Do I carry one copy of a recessive variant? |
+| **Prenatal** | A pregnancy | Does the baby have a particular condition? |
+| **Newborn screening** | Every newborn baby | Could this baby have a treatable condition, like PKU (Chapter 6)? |
+| **Predictive** | A healthy person with a family history | Will I develop a condition later in life, like Huntington disease (Chapter 4)? |
+| **Pharmacogenetic** | A person about to take a medicine | Will this medicine work for me, or harm me? |
+| **Direct-to-consumer** | Anyone who buys one | Varies: ancestry (Chapter 7), traits, some health risks |
+
+A **screening test** checks many people who have no symptoms, to find the few who need a closer look. A **diagnostic test** gives a firm answer for one person. A positive screening result is always followed by a diagnostic test.
+
+**Pharmacogenetic** tests are a newer use of genetics. Abacavir is a medicine for HIV. A small share of people who take it have a dangerous allergic reaction. Confirmed reactions happen almost only in people who carry an immune-system allele called *HLA-B\*57:01*. In a large trial, testing people for this allele before prescribing, and giving abacavir only to those without it, prevented every immunologically confirmed reaction [@mallal2008]. The test is not about disease at all. It is about choosing a safe medicine.
+
+## Reading a result
+
+A genetic test report usually gives the gene tested, any variant found, written in the standard notation from Chapter 5, how many copies the person has, and a **classification**: how sure the laboratory is that the variant causes disease. Laboratories use five categories: **pathogenic**, **likely pathogenic**, **uncertain significance**, **likely benign** and **benign** [@richards2015].
+
+The result is often summed up in one of three ways:
+
+- **Positive:** a variant that causes disease (pathogenic or likely pathogenic) was found.
+- **Negative:** no such variant was found. This does not always mean "no risk". No test finds every possible variant, and a test looks only at the genes it was designed to check.
+- **Variant of uncertain significance (VUS):** a variant was found, but there is not yet enough evidence to say whether it causes disease. A VUS should not be treated as if it were harmful.
+
+Uncertain variants are often settled later, as more evidence builds up. In a study of one large laboratory's hereditary cancer tests, 7.7% of the uncertain variants it had found were reclassified over about ten years. Of those, 91% turned out to be benign or likely benign [@mersch2018]. Advanced chapter A1 explains how laboratories weigh the evidence.
+
+Chloe has had a carrier test. The Explore section lets you read her report.
+
+## Genetic counseling
+
+Results like these can be hard to understand and hard to live with. **Genetic counselors** are health professionals trained in both genetics and counseling. One widely used definition says genetic counseling is "the process of helping people understand and adapt to the medical, psychological and familial implications of genetic contributions to disease" [@resta2006].
+
+A counselor usually does three things [@resta2006]:
+
+- takes a family and medical history, often drawing a pedigree (Chapter 4), to work out the chance of a condition;
+- explains how the condition is inherited, which tests exist, and what can be done;
+- helps people make informed choices and adjust to what they have learned.
+
+Genetic counselors do not tell people what to decide. Their job is to make sure people understand their options and choose what fits their own values and circumstances.
+
+## Carrier testing for Chloe and Ben
+
+Chloe and Ben are first cousins, and both are grandchildren of John, who carries the family's *HBB* variant. Before any testing, each of them has a 1 in 4 chance of being a carrier (Chapter 4). The chance that both are carriers is 1/4 × 1/4 = 1/16. If both are carriers, each pregnancy has a 1 in 4 chance of a child with β-thalassemia. So, before testing, the chance for each pregnancy is 1/16 × 1/4 = 1/64.
+
+Fractions like 1/64 are hard to picture. **Natural frequencies** help: of 1,000 couples like Chloe and Ben, about 16 would have a pregnancy affected by β-thalassemia, and about 984 would not. Many people find counts like these easier to picture than fractions or percentages.
+
+Testing replaces these averages with facts about this couple. Chloe's test shows that she carries the family variant. Ben's test finds no disease-causing variant in *HBB*. Since Ben is not a carrier, none of their children will have β-thalassemia from the family variant, though each child has a 1 in 2 chance of being a carrier like Chloe. A very small chance remains that Ben carries a variant the test could not detect.
+
+Like all couples, they still have the background chance of about 3 to 4 in 100 that any baby has a serious birth defect or genetic condition, plus the small extra chance for first cousins from other recessive variants they might share (Chapter 4) [@bennett2002].
+
+## Options for carrier couples
+
+If both partners are carriers of a recessive condition, each pregnancy has a 1 in 4 chance of an affected child. Couples in this situation have several options:
+
+- **Have children without testing**, accepting the chance.
+- **Testing during pregnancy (prenatal diagnosis).** A sample of cells from the placenta or from the fluid around the baby is tested. If the baby is affected, the couple can prepare, or they may decide to end the pregnancy.
+- **IVF with embryo testing.** Embryos are created in a laboratory and tested, and only an unaffected embryo is placed in the womb.
+- **Donor egg or sperm** from someone who is not a carrier.
+- **Adoption**, or deciding not to have children.
+
+There is no "right" choice. People's values, religious beliefs, cultures and circumstances differ, and so do their decisions. Some options are not available or not permitted in every country. Chapter 9 returns to the ethical questions these choices raise.
+
+## Living with thalassemia
+
+Lily has transfusion-dependent β-thalassemia. Her body cannot make enough working hemoglobin, so she will need regular **blood transfusions** all her life. Transfusions bring in iron, which the body cannot get rid of on its own. Over time, the iron builds up and damages the heart, liver and other organs. So people with thalassemia also take **iron chelation** medicines, which bind the extra iron so the body can remove it. Together, transfusions and chelation have turned severe thalassemia into a long-term condition with a much longer life expectancy [@kattamis2022].
+
+![Treatment for transfusion-dependent β-thalassemia: transfusions bring in iron, which chelation medicine removes. A transplant or gene therapy can cure the condition.](../assets/svg/ch08-thal-treatment.svg){#fig-ch8-treatment fig-alt="A flow of three boxes: regular blood transfusions, then iron builds up in the body, then iron chelation medicine removes iron. A separate box lists possible cures: stem cell transplant from a matched donor, and gene therapy using the person's own cells, see Chapter 9."}
+
+Two treatments can do more. A **stem cell transplant**, also called a bone marrow transplant, from a matched donor replaces the cells that make blood. It can cure thalassemia, but it needs a suitable donor and carries serious risks [@kattamis2022]. **Gene therapy** adds a working copy of the β-globin gene, or edits the person's own blood stem cells, and then returns the cells to the body. In trials, about 9 in 10 treated patients no longer needed regular transfusions [@locatelli2022; @locatelli2024]. Chapter 9 explains how these therapies work.
 
 ## Explore
 
-<!-- TODO -->
+::: {.callout-tip title="Explore"}
+**Read the report.** This is Chloe's carrier test report. It is fictional, made for learning. Select each part to see what it means.
+:::
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {readReport} from "../components/read-report.js"
+readReport()
+```
+:::
+
+::: {.content-visible unless-format="html"}
+![Static version of the widget: Chloe's fictional carrier test report, with each part explained.](../assets/fallback/read-report.svg)
+
+*Try the interactive version online: TODO(URL)*
+:::
+
+::: {.callout-tip title="Explore"}
+**Risk in 100.** Each figure is one child. Compare the chances for different couples, shown as counts out of 100 or 1,000.
+:::
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {riskIcons} from "../components/risk-icons.js"
+riskIcons()
+```
+:::
+
+::: {.content-visible unless-format="html"}
+![Static version of the widget: out of 100 children, about 3 for any couple, about 5 for first cousins and 25 for two carriers of the same recessive condition.](../assets/fallback/risk-icons.svg)
+
+*Try the interactive version online: TODO(URL)*
+:::
 
 ## Activity
 
-<!-- TODO -->
+::: {.activity safety="No hazards. Use the cards provided, not your own family's health information."}
+**Draw the risk**
+
+**Materials**
+
+- Three 10 × 10 grids on paper
+- Colored pencils
+- Three scenario cards: "3 in 100", "5 in 100" and "25 in 100"
+
+1. Shade one grid for each card.
+2. Write each number as a percentage and as a fraction under its grid.
+3. In pairs, decide which form (grid, percentage or fraction) makes each chance easiest to understand.
+4. Imagine a friend asks: "Is 5 in 100 a big risk?" Write two sentences you could say that are honest and do not frighten or falsely reassure.
+:::
 
 ## Self-assessment
 
-<!-- TODO -->
+::: {.quiz #q8-3}
+Which test checks a healthy person for one copy of a recessive variant?
+
+- [ ] A diagnostic test
+  : A diagnostic test looks for the cause of symptoms.
+- [x] A carrier test
+  : Correct. Carriers are healthy, so a test is the only way to know.
+- [ ] A predictive test
+  : A predictive test asks whether a person will develop a condition later, such as Huntington disease.
+:::
+
+::: {.quiz #q8-4}
+A report says a variant is "of uncertain significance". What should happen next?
+
+- [ ] Treat it as disease-causing, to be safe
+  : Most uncertain variants that are later reclassified turn out to be benign.
+- [x] Do not act on it as if it were harmful; it may be reclassified as evidence builds up
+  : Correct. A VUS means there is not yet enough evidence either way.
+- [ ] Repeat the test until the result changes
+  : Repeating the test gives the same variant. What changes over time is the evidence about it.
+:::
+
+::: {.quiz #q8-5}
+Ben's carrier test found no disease-causing variant in *HBB*. Is his chance of being a carrier now zero?
+
+- [ ] Yes
+  : No test detects every possible variant.
+- [x] No, but it is now very small
+  : Correct. A negative result greatly lowers the chance but cannot remove it completely.
+:::
+
+::: {.quiz #q8-6}
+Which of these is *not* part of a genetic counselor's job?
+
+- [ ] Explaining how a condition is inherited
+  : This is a core part of genetic counseling.
+- [ ] Taking a family history and drawing a pedigree
+  : Counselors do this to work out the chance of a condition.
+- [x] Telling a couple which option to choose
+  : Correct. Counselors help people make informed choices of their own.
+:::
 
 ## Common misconception
 
-<!-- TODO -->
+::: {.callout-warning title="Common misconception"}
+**"Cousin marriage always means sick children."** Out of 100 babies born to unrelated parents, about 3 or 4 have a serious birth defect or genetic condition. Out of 100 babies born to first cousins, about 2 or 3 more do [@bennett2002]. So most children of first cousins, more than 9 in 10, are born without such a condition.
+
+The extra chance is real, and it is larger in families where a recessive condition is already known, as in Chloe and Ben's family. Carrier testing can then turn a general figure into the couple's own risk, which is often much lower.
+:::
 
 ## In depth
 
-<!-- TODO -->
+::: {.callout-note title="In depth" collapse="true"}
+**When a good test gives mostly false alarms**
+
+Two numbers describe how good a test is. **Sensitivity** is the share of people *with* the condition whom the test correctly flags. **Specificity** is the share of people *without* the condition whom the test correctly clears.
+
+Imagine a newborn screening test with 99% sensitivity and 99% specificity, for a condition that affects 1 in 10,000 babies. (These numbers are made up, to show the idea.) Screen 1,000,000 babies:
+
+- 100 babies have the condition. The test flags 99 of them.
+- 999,900 babies do not. The test wrongly flags 1% of them: 9,999 babies.
+
+So about 10,098 babies are flagged, but only 99 of them have the condition. The share of positive results that are true, called the **positive predictive value**, is about 1 in 100. When a condition is rare, even an excellent test produces many more false alarms than true cases.
+
+This is why a positive screening result is always followed by a diagnostic test, and why families are told that a positive screen is "a reason to check", not a diagnosis.
+:::
 
 ## Practice cases
 
-<!-- TODO -->
+::: {.practice-case #pc8-1 tag="Real"}
+In Cyprus in the 1970s, about 1 in 135 births was expected to be a baby with severe β-thalassemia. A prevention program began in 1973: public education, carrier screening, genetic counseling and testing during pregnancy. In 1978, 23 affected babies were born compared with 71 expected; in 1979, 18 compared with 77 expected [@angastiniotis1981]. Today, fewer than five are born each year, from an expected 30 to 50 [@kountouris2016].
+
+1. By what share did affected births fall in 1978 compared with the number expected?
+2. Did the program mainly change the number of carriers, or the number of affected births? (Think back to practice case 7.1.)
+3. Why is it important that such a program is voluntary, and that it respects people's own decisions?
+
+::: answer
+1. 23 instead of 71: about one-third of the expected number, a fall of about two-thirds.
+2. Mainly the number of affected births. Carriers still have children, so the carrier rate changes only slowly.
+3. Decisions about having children are personal, and people's values and beliefs differ. A program that pressured people would harm trust and could be discriminatory. Good programs give information and choices, not instructions.
+:::
+:::
+
+::: {.practice-case #pc8-2 tag="Hypothetical"}
+Before testing, Chloe and Ben each had a 1 in 4 chance of being a carrier of the family's *HBB* variant.
+
+1. What was the chance that a pregnancy of theirs would be affected by β-thalassemia, before testing? Express it as a fraction and as "about ... in 1,000 couples".
+2. Chloe's test shows she is a carrier. Before Ben is tested, what is the chance for each pregnancy now?
+3. Ben's test is negative. What would you tell them, in two or three sentences?
+
+::: answer
+1. 1/4 × 1/4 × 1/4 = 1/64: about 16 in 1,000 couples like them.
+2. Chloe is certainly a carrier, so the chance is 1 (Chloe) × 1/4 (Ben) × 1/4 (child) = 1/16: about 6 in 100.
+3. For example: "Because Ben is not a carrier, your children will not have β-thalassemia from the family variant. Each child has a 1 in 2 chance of being a carrier like Chloe, which does not affect their health. Like every couple, you still have a small background chance of other conditions."
+:::
+:::
+
+::: {.practice-case #pc8-3 tag="Real"}
+Abacavir is a medicine for HIV. In a trial, 1,956 patients in 19 countries were randomly split into two groups. One group was tested for *HLA-B\*57:01* before treatment and given abacavir only if they did not carry it. The other group was treated without testing. Immunologically confirmed allergic reactions occurred in 0% of the tested group and in 2.7% of the untested group [@mallal2008].
+
+1. Is this a test for a disease? What does it test for?
+2. Why did testing prevent the reactions?
+3. About 5.6% of the patients carried *HLA-B\*57:01*. What should happen for them?
+
+::: answer
+1. No. It tests for an allele that changes how the immune system reacts to one medicine. This is pharmacogenetics.
+2. Confirmed reactions happen almost only in people who carry the allele. Not giving abacavir to carriers removed nearly all of the people at risk.
+3. They should be given a different HIV medicine.
+:::
+:::
 
 ## Summary
 
-<!-- TODO -->
+- Genetic tests include **diagnostic**, **carrier**, **prenatal**, **newborn screening**, **predictive**, **pharmacogenetic** and **direct-to-consumer** tests.
+- Results can be **positive**, **negative** (not always "no risk") or a **variant of uncertain significance**, which should not be treated as harmful.
+- **Genetic counselors** help people understand results and make their own informed choices.
+- **Natural frequencies**, such as "16 in 1,000", make chances easier to understand. Carrier testing can replace a family's general risk with a couple's own.
+- Carrier couples have several options. Values differ, and there is no single right choice.
+- Transfusion-dependent β-thalassemia is treated with transfusions and iron chelation. A stem cell transplant can cure it, and gene therapies have shown strong results in trials.
 
 ## Looking ahead
 
-<!-- TODO -->
-
+Gene therapy for thalassemia already exists, and one form uses CRISPR to edit a patient's own blood stem cells. In 2018, a researcher went much further: he edited human embryos, and babies were born. Chapter 9 looks at how gene editing works, and at the questions it raises.

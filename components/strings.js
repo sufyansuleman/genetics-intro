@@ -450,6 +450,121 @@ export const strings =
         }
       }
     ]
+  },
+  "readReport": {
+    "title": "Read the report",
+    "intro": "This is a made-up carrier-test report. Select each section to see what it means in plain language.",
+    "lab": "Example Genetics Laboratory (fictional)",
+    "banner": "FICTIONAL – FOR LEARNING",
+    "reportTitle": "Carrier screening report",
+    "patient": "Chloe [surname omitted], age 19",
+    "watermark": "FICTIONAL – FOR LEARNING",
+    "opened": "Opened: {label}.",
+    "closed": "Closed: {label}.",
+    "ready": "Select a section of the report to read its explanation.",
+    "note": "This report is invented for teaching. It is not a real person's result.",
+    "sections": [
+      {
+        "id": "test",
+        "label": "Patient and test",
+        "line": "Carrier screening, HBB gene, sequencing of all coding regions",
+        "explain": "Chloe was tested because her cousin has β-thalassemia, so the family history suggests she might carry a variant. A carrier screen looks in a healthy person for one copy of a variant that causes a recessive condition. The test reads the HBB gene, which holds the instructions for β-globin, and checks every part of it that codes for protein."
+      },
+      {
+        "id": "result",
+        "label": "Result",
+        "line": "Heterozygous for HBB c.118C>T p.(Gln40Ter)",
+        "explain": "Heterozygous means Chloe has one changed copy of HBB and one usual copy. The rest is the variant's standard name (Chapter 5). In the DNA, the C at position 118 became a T. In the protein, the glutamine (Gln) at position 40 became Ter, which means a stop signal: the codon CAG changed to TAG, so the protein chain ends too early. The report's numbering counts from the start of the coding sequence, so it differs by one from the older codon 39 name."
+      },
+      {
+        "id": "class",
+        "label": "Classification",
+        "line": "Pathogenic",
+        "explain": "Laboratories sort variants into five categories: pathogenic, likely pathogenic, uncertain significance, likely benign and benign. Pathogenic means the evidence is strong that the variant causes disease. Here, a stop signal early in HBB is a well-known cause of β-thalassemia. A variant of uncertain significance would mean there is not yet enough evidence either way."
+      },
+      {
+        "id": "interp",
+        "label": "Interpretation",
+        "line": "This individual is a carrier of β-thalassemia. Carriers are usually healthy.",
+        "explain": "A carrier has one copy of the variant and one usual copy. The usual copy makes enough β-globin, so carriers are usually healthy, though some have mild anemia. The importance of being a carrier is for the next generation: Chloe can pass the variant to a child."
+      },
+      {
+        "id": "limits",
+        "label": "Limitations",
+        "line": "This test does not detect all possible variants; a negative result reduces but does not remove the chance of being a carrier.",
+        "explain": "No test finds everything. If this test had found nothing, the chance of being a carrier would be lower but not zero. That leftover chance is called the residual risk. The same is true for Ben: a negative result would lower his chance, not erase it."
+      },
+      {
+        "id": "rec",
+        "label": "Recommendation",
+        "line": "Genetic counseling is recommended. Carrier testing of the partner is recommended.",
+        "explain": "A child can have β-thalassemia only if both parents pass on a changed copy. If both parents are carriers, each pregnancy has a 1 in 4 chance of an affected child. So the partner's result matters as much as Chloe's. A genetic counselor can explain the result and the options, and does not tell anyone what to choose."
+      }
+    ]
+  },
+  "riskIcons": {
+    "title": "Risk in 100",
+    "intro": "Each icon is one child. Shaded icons are children with a serious condition. Choose a situation to see the numbers as a picture.",
+    "legend": "Situation",
+    "keyNone": "Not shaded: no condition",
+    "note": "Numbers are rounded. Background figure from Bennett et al. 2002.",
+    "status": "{sentence} {count}",
+    "countOne": "Shaded: {n} of {total}.",
+    "countTwo": "Shaded: {n} of {total} ({a} background and {b} extra).",
+    "chartDesc": "A grid of {total} icons with {n} shaded.",
+    "scenarios": [
+      {
+        "id": "any",
+        "label": "Any couple",
+        "range": "about 3 to 4 in 100",
+        "total": 100,
+        "base": 3,
+        "extra": 0,
+        "sentence": "Out of 100 children of any couple, about 3 to 4 have a serious birth defect or genetic condition.",
+        "keyBase": "Shaded: serious birth defect or genetic condition"
+      },
+      {
+        "id": "cousins",
+        "label": "First cousins",
+        "range": "about 2 to 3 more in 100",
+        "total": 100,
+        "base": 3,
+        "extra": 2,
+        "sentence": "Out of 100 children of first cousins, about 2 to 3 more have a serious condition than in the general population. Most children are healthy.",
+        "keyBase": "Shaded, solid: background chance, as for any couple",
+        "keyExtra": "Shaded, striped: extra chance in first cousins"
+      },
+      {
+        "id": "before",
+        "label": "Chloe and Ben before testing",
+        "range": "about 16 in 1,000",
+        "total": 1000,
+        "base": 16,
+        "extra": 0,
+        "sentence": "Before testing, Chloe and Ben have a 1 in 64 chance of a child with β-thalassemia. Out of 1,000 pregnancies of couples like them, about 16 would be affected.",
+        "keyBase": "Shaded: pregnancy with β-thalassemia"
+      },
+      {
+        "id": "both",
+        "label": "Two carriers",
+        "range": "25 in 100",
+        "total": 100,
+        "base": 25,
+        "extra": 0,
+        "sentence": "If both parents are carriers, each pregnancy has a 1 in 4 chance of β-thalassemia. Out of 100 such pregnancies, about 25 would be affected.",
+        "keyBase": "Shaded: child with β-thalassemia"
+      },
+      {
+        "id": "chloe",
+        "label": "Chloe a carrier, Ben not",
+        "range": "0 in 100",
+        "total": 100,
+        "base": 0,
+        "extra": 0,
+        "sentence": "If Chloe is a carrier and Ben is not, no child would have β-thalassemia from this family variant. Each child has a 1 in 2 chance of being a carrier like Chloe, and carriers are usually healthy.",
+        "keyBase": "Shaded: child with β-thalassemia (none here)"
+      }
+    ]
   }
 }
 ;

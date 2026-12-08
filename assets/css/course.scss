@@ -14,6 +14,11 @@ $oi-purple: #CC79A7;
 
 // Long DOI links in reference lists must wrap on narrow screens.
 .csl-entry, .csl-entry a { overflow-wrap: anywhere; }
+
+// Tables must fit narrow phone screens.
+@media (max-width: 480px) {
+  main table th, main table td { padding: .3rem .25rem; overflow-wrap: anywhere; hyphens: auto; }
+}
 // Callouts: Explore (tip), Common misconception (warning), In depth (note).
 // Authors set the title, e.g. ::: {.callout-tip title="Explore"}.
 // Meaning is carried by the title text and icon, not colour alone.
