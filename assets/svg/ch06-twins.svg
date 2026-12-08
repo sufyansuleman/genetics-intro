@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Identical and non-identical twins grow up together</title>
+<desc id="d">Two panels. Left: identical twins, drawn as two matching figures, share nearly all their DNA, shown as two nearly full bars. Right: non-identical twins, drawn as two different figures, share about half their DNA, like any siblings, shown as two half-filled bars. Both pairs grow up together in the same home. Bottom note: if identical twins are more alike than non-identical twins, genes matter for that trait.</desc>
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D55E00" stroke-width="3"/></pattern>
+<g id="person"><circle cx="0" cy="-70" r="20"/><path d="M-30 0 V-34 Q-30 -48 -16 -48 H16 Q30 -48 30 -34 V0 Z"/></g>
+</defs>
+<g id="identical">
+<rect x="10" y="10" width="360" height="290" fill="#f8f9fa" stroke="#000" stroke-width="2"/>
+<text x="190" y="40" font-size="20" font-weight="700" text-anchor="middle">Identical twins</text>
+<g fill="#0072B2" stroke="#000" stroke-width="3"><use href="#person" x="120" y="170"/><use href="#person" x="260" y="170"/></g>
+<path d="M60 182 H320" stroke="#000" stroke-width="3"/>
+<text x="190" y="212" font-size="16" text-anchor="middle">grow up together</text>
+<rect x="60" y="232" width="124" height="18" fill="#fff" stroke="#000" stroke-width="2"/><rect x="60" y="232" width="122" height="18" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<rect x="196" y="232" width="124" height="18" fill="#fff" stroke="#000" stroke-width="2"/><rect x="196" y="232" width="122" height="18" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<text x="190" y="280" font-size="16" text-anchor="middle">share nearly all their DNA</text>
+</g>
+<g id="non-identical">
+<rect x="390" y="10" width="360" height="290" fill="#f8f9fa" stroke="#000" stroke-width="2"/>
+<text x="570" y="40" font-size="20" font-weight="700" text-anchor="middle">Non-identical twins</text>
+<g stroke="#000" stroke-width="3"><use href="#person" x="500" y="170" fill="#0072B2"/><use href="#person" x="640" y="170" fill="url(#hatch)"/></g>
+<path d="M440 182 H700" stroke="#000" stroke-width="3"/>
+<text x="570" y="212" font-size="16" text-anchor="middle">grow up together</text>
+<rect x="440" y="232" width="124" height="18" fill="#fff" stroke="#000" stroke-width="2"/><rect x="440" y="232" width="62" height="18" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<rect x="576" y="232" width="124" height="18" fill="#fff" stroke="#000" stroke-width="2"/><rect x="576" y="232" width="62" height="18" fill="#0072B2" stroke="#000" stroke-width="2"/>
+<text x="570" y="270" font-size="16" text-anchor="middle">share about half,</text>
+<text x="570" y="290" font-size="16" text-anchor="middle">like any siblings</text>
+</g>
+<rect x="10" y="324" width="740" height="76" fill="#e6f1f8" stroke="#0072B2" stroke-width="4"/>
+<text x="380" y="356" font-size="18" text-anchor="middle">If identical twins are more alike than non-identical twins,</text>
+<text x="380" y="382" font-size="18" font-weight="700" text-anchor="middle">genes matter for that trait.</text>
+</svg>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Why more genes give a bell curve: 1, 2 and 10 genes</title>
+<desc id="d">Three bar charts of how many people have each number of tall allele copies, assuming each copy is tall with chance one half. One gene gives 3 groups with 25, 50 and 25 percent of people. Two genes give 5 groups, with 6, 25, 37.5, 25 and 6 percent. Ten genes give 21 groups that form a smooth bell-shaped curve with the most people in the middle, at most about 18 percent in any one group. All three charts share the same vertical scale, 0 to 50 percent. Schematic, exact binomial proportions.</desc>
+<g id="panel-1">
+<text x="16" y="26" font-size="18" font-weight="700">1 gene</text>
+<line x1="50" y1="200" x2="240" y2="200" stroke="#ced4da" stroke-width="1"/>
+<text x="44" y="205" font-size="16" text-anchor="end">0%</text>
+<line x1="50" y1="125" x2="240" y2="125" stroke="#ced4da" stroke-width="1"/>
+<text x="44" y="130" font-size="16" text-anchor="end">25%</text>
+<line x1="50" y1="50" x2="240" y2="50" stroke="#ced4da" stroke-width="1"/>
+<text x="44" y="55" font-size="16" text-anchor="end">50%</text>
+<rect x="51" y="125" width="61.3" height="75" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="114.3" y="50" width="61.3" height="150" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="177.7" y="125" width="61.3" height="75" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<line x1="50" y1="200" x2="240" y2="200" stroke="#000" stroke-width="2"/>
+<text x="81.7" y="222" font-size="16" text-anchor="middle">0</text>
+<text x="145" y="222" font-size="16" text-anchor="middle">1</text>
+<text x="208.3" y="222" font-size="16" text-anchor="middle">2</text>
+<text x="145" y="246" font-size="16" text-anchor="middle">tall copies</text>
+<text x="145" y="278" font-size="18" font-weight="700" text-anchor="middle">3 groups</text>
+</g>
+<g id="panel-2">
+<text x="268" y="26" font-size="18" font-weight="700">2 genes</text>
+<line x1="302" y1="200" x2="492" y2="200" stroke="#ced4da" stroke-width="1"/>
+<text x="296" y="205" font-size="16" text-anchor="end">0%</text>
+<line x1="302" y1="125" x2="492" y2="125" stroke="#ced4da" stroke-width="1"/>
+<text x="296" y="130" font-size="16" text-anchor="end">25%</text>
+<line x1="302" y1="50" x2="492" y2="50" stroke="#ced4da" stroke-width="1"/>
+<text x="296" y="55" font-size="16" text-anchor="end">50%</text>
+<rect x="303" y="181.3" width="36" height="18.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="341" y="125" width="36" height="75" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="379" y="87.5" width="36" height="112.5" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="417" y="125" width="36" height="75" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="455" y="181.3" width="36" height="18.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<line x1="302" y1="200" x2="492" y2="200" stroke="#000" stroke-width="2"/>
+<text x="321" y="222" font-size="16" text-anchor="middle">0</text>
+<text x="397" y="222" font-size="16" text-anchor="middle">2</text>
+<text x="473" y="222" font-size="16" text-anchor="middle">4</text>
+<text x="397" y="246" font-size="16" text-anchor="middle">tall copies</text>
+<text x="397" y="278" font-size="18" font-weight="700" text-anchor="middle">5 groups</text>
+</g>
+<g id="panel-10">
+<text x="520" y="26" font-size="18" font-weight="700">10 genes</text>
+<line x1="554" y1="200" x2="744" y2="200" stroke="#ced4da" stroke-width="1"/>
+<text x="548" y="205" font-size="16" text-anchor="end">0%</text>
+<line x1="554" y1="125" x2="744" y2="125" stroke="#ced4da" stroke-width="1"/>
+<text x="548" y="130" font-size="16" text-anchor="end">25%</text>
+<line x1="554" y1="50" x2="744" y2="50" stroke="#ced4da" stroke-width="1"/>
+<text x="548" y="55" font-size="16" text-anchor="end">50%</text>
+<rect x="555" y="200" width="7" height="0" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="564" y="200" width="7" height="0" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="573.1" y="199.9" width="7" height="0.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="582.1" y="199.7" width="7" height="0.3" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="591.2" y="198.6" width="7" height="1.4" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="600.2" y="195.6" width="7" height="4.4" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="609.3" y="188.9" width="7" height="11.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="618.3" y="177.8" width="7" height="22.2" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="627.4" y="164" width="7" height="36" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="636.4" y="151.9" width="7" height="48.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="645.5" y="147.1" width="7" height="52.9" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="654.5" y="151.9" width="7" height="48.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="663.6" y="164" width="7" height="36" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="672.6" y="177.8" width="7" height="22.2" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="681.7" y="188.9" width="7" height="11.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="690.7" y="195.6" width="7" height="4.4" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="699.8" y="198.6" width="7" height="1.4" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="708.8" y="199.7" width="7" height="0.3" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="717.9" y="199.9" width="7" height="0.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="726.9" y="200" width="7" height="0" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="736" y="200" width="7" height="0" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<line x1="554" y1="200" x2="744" y2="200" stroke="#000" stroke-width="2"/>
+<text x="558.5" y="222" font-size="16" text-anchor="middle">0</text>
+<text x="649" y="222" font-size="16" text-anchor="middle">10</text>
+<text x="739.5" y="222" font-size="16" text-anchor="middle">20</text>
+<text x="649" y="246" font-size="16" text-anchor="middle">tall copies</text>
+<text x="649" y="278" font-size="18" font-weight="700" text-anchor="middle">smooth curve</text>
+</g>
+</svg>

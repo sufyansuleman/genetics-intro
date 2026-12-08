@@ -63,7 +63,7 @@ The SVG pedigree for Ch 10 is drawn from this list and the cast table.
 | Thread | Gene / locus | Draws on chapters | Proposed choice |
 |---|---|---|---|
 | Thalassemia | *HBB* | 3–5, 8, 10, A1 | One specific β⁰ variant, homozygous in Lily. Candidate: codon 39 nonsense, `c.118C>T p.(Gln40Ter)`. A nonsense variant ties Ch 5 (nonsense; Go-deeper NMD) to A1 classification. TODO(verify) |
-| Eye color | *HERC2/OCA2* (rs12913832) | 6 | Margaret homozygous for the blue-associated allele; Thomas and Anne carry it, so Sarah does too; Jack homozygous. TODO(verify) the allele naming |
+| Eye color | *HERC2/OCA2* (rs12913832) | 6 | Margaret homozygous for the blue-associated allele; Thomas and Anne carry it, so Sarah does too; Jack homozygous. Thomas and Sarah brown-eyed. Ch 6 uses "brown-/blue-associated allele" (Eiberg 2008, Sturm 2008) |
 | Lactase persistence | *MCM6* enhancer upstream of *LCT* | 7 | Peter carries a persistence allele. Several different alleles arose independently (European −13910T; Arabian −13915G; East African variants), so the choice depends on the family's unstated background. Use this to teach convergent selection. TODO(verify) |
 | Height | polygenic | 6 | No genotypes; Oliver and Grace illustrate segregation of many alleles + environment |
 | Early-onset diabetes | *HNF1A* or *GCK* (MODY) | 4 (hint), A2 | Decision needed (see open questions) |

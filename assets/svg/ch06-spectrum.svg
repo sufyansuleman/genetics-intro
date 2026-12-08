@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">From one gene to mostly environment: a spectrum of traits</title>
+<desc id="d">A horizontal bar in three sections. Left: mostly one gene, with examples beta-thalassemia and Huntington disease. Middle: many genes plus environment, with examples height and type 2 diabetes. Right: mostly environment, with the example of the language you speak. The sections blend into each other, because traits fall along a spectrum rather than in boxes.</desc>
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D55E00" stroke-width="3"/></pattern>
+<pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#fff"/><circle cx="4.5" cy="4.5" r="2" fill="#009E73"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker>
+</defs>
+<g id="bar" stroke="#000" stroke-width="3">
+<rect x="10" y="14" width="246" height="74" fill="#0072B2"/>
+<rect x="256" y="14" width="248" height="74" fill="url(#hatch)"/>
+<rect x="504" y="14" width="246" height="74" fill="url(#dots)"/>
+</g>
+<g font-size="18" font-weight="700" text-anchor="middle">
+<rect x="26" y="34" width="214" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="133" y="57" fill="#000">Mostly one gene</text>
+<rect x="266" y="34" width="228" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="380" y="57" font-size="16">Many genes + environment</text>
+<rect x="520" y="34" width="214" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="627" y="57">Mostly environment</text>
+</g>
+<g stroke="#000" stroke-width="2"><path d="M133 90 V122"/><path d="M380 90 V122"/><path d="M627 90 V122"/></g>
+<g id="examples" font-size="16" text-anchor="middle">
+<text x="133" y="146" font-weight="700">Examples</text>
+<text x="133" y="172">β-thalassemia</text>
+<text x="133" y="196">Huntington disease</text>
+<text x="380" y="146" font-weight="700">Examples</text>
+<text x="380" y="172">height</text>
+<text x="380" y="196">type 2 diabetes</text>
+<text x="627" y="146" font-weight="700">Example</text>
+<text x="627" y="172">the language you speak</text>
+</g>
+<path d="M40 232 H720" stroke="#000" stroke-width="2" marker-end="url(#ar)"/>
+<text x="40" y="258" font-size="16">Genes matter more</text>
+<text x="720" y="258" font-size="16" text-anchor="end">Environment matters more</text>
+</svg>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">HERC2 acts as a switch for OCA2 and sets how much pigment the iris makes</title>
+<desc id="d">A stretch of DNA with the HERC2 gene on the left and the OCA2 gene to its right. Inside HERC2 is a switch region, marked rs12913832, with an arrow to OCA2. Two rows follow. Row one: the brown-associated allele leaves the switch on, so there is much OCA2 protein, much pigment and brown eyes. Row two: the blue-associated allele leaves the switch weaker, so there is little OCA2 protein, little pigment and blue eyes. Note: other genes add greens, hazels and shades.</desc>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D55E00" stroke-width="3"/></pattern>
+</defs>
+<text x="10" y="22" font-size="18" font-weight="700">One stretch of DNA (not to scale)</text>
+<path d="M10 100 H750" stroke="#000" stroke-width="3"/>
+<rect x="30" y="70" width="320" height="60" fill="#e0f4ee" stroke="#009E73" stroke-width="4"/>
+<text x="40" y="106" font-size="18" font-weight="700" font-style="italic">HERC2</text>
+<rect x="270" y="76" width="60" height="48" fill="#E69F00" stroke="#000" stroke-width="3"/>
+<rect x="400" y="70" width="320" height="60" fill="#e6f1f8" stroke="#0072B2" stroke-width="4"/>
+<text x="560" y="106" font-size="18" font-weight="700" font-style="italic" text-anchor="middle">OCA2</text>
+<path d="M300 72 V48 H420 V66" fill="none" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<text x="300" y="164" font-size="16" text-anchor="middle">switch (rs12913832)</text>
+<path d="M300 148 V128" stroke="#000" stroke-width="2"/>
+<text x="428" y="40" font-size="16">controls how much <tspan font-style="italic">OCA2</tspan> is made</text>
+<g id="row-brown">
+<rect x="10" y="196" width="140" height="76" fill="#fff" stroke="#000" stroke-width="4"/>
+<text x="80" y="228" font-size="16" text-anchor="middle">Brown-</text><text x="80" y="248" font-size="16" text-anchor="middle">associated allele</text>
+<path d="M152 234 H176" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="182" y="196" width="120" height="76" fill="#E69F00" stroke="#000" stroke-width="4"/>
+<text x="242" y="228" font-size="16" font-weight="700" text-anchor="middle">Switch on</text>
+<path d="M304 234 H326" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="332" y="196" width="130" height="76" fill="#fff" stroke="#000" stroke-width="4"/>
+<text x="397" y="228" font-size="16" text-anchor="middle">Much OCA2</text><text x="397" y="248" font-size="16" text-anchor="middle">protein</text>
+<path d="M464 234 H486" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="492" y="196" width="120" height="76" fill="url(#hatch)" stroke="#000" stroke-width="4"/>
+<rect x="502" y="216" width="100" height="36" fill="#fff"/><text x="552" y="240" font-size="16" text-anchor="middle">Much pigment</text>
+<path d="M614 234 H636" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="642" y="196" width="108" height="76" fill="#fbe9dd" stroke="#D55E00" stroke-width="4"/>
+<text x="696" y="240" font-size="18" font-weight="700" text-anchor="middle">Brown</text>
+</g>
+<g id="row-blue">
+<rect x="10" y="296" width="140" height="76" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="80" y="328" font-size="16" text-anchor="middle">Blue-</text><text x="80" y="348" font-size="16" text-anchor="middle">associated allele</text>
+<path d="M152 334 H176" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="182" y="296" width="120" height="76" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="242" y="328" font-size="16" font-weight="700" text-anchor="middle">Switch</text><text x="242" y="348" font-size="16" font-weight="700" text-anchor="middle">weaker</text>
+<path d="M304 334 H326" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="332" y="296" width="130" height="76" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="397" y="328" font-size="16" text-anchor="middle">Little OCA2</text><text x="397" y="348" font-size="16" text-anchor="middle">protein</text>
+<path d="M464 334 H486" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="492" y="296" width="120" height="76" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="552" y="328" font-size="16" text-anchor="middle">Little</text><text x="552" y="348" font-size="16" text-anchor="middle">pigment</text>
+<path d="M614 334 H636" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="642" y="296" width="108" height="76" fill="#e6f1f8" stroke="#0072B2" stroke-width="4"/>
+<text x="696" y="340" font-size="18" font-weight="700" text-anchor="middle">Blue</text>
+</g>
+<text x="10" y="416" font-size="16">Other genes add greens, hazels and shades.</text>
+<text x="10" y="444" font-size="16">Solid outlines: more of each step. Dashed outlines: less.</text>
+</svg>

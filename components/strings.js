@@ -308,6 +308,24 @@ export const strings =
     "genotypes": { "AA": "AA", "Aa": "Aa", "aa": "aa" },
     "counts": { "10": "10", "100": "100", "1000": "1,000" }
   },
+  "heightSim": {
+    "title": "Build a height",
+    "intro": "Each gene has two copies. Each copy is either a \u201ctall\u201d version or not, with equal chance. Pick how many genes affect height, then look at 1,000 simulated people.",
+    "genesLegend": "Genes",
+    "genesLabel": "Number of genes affecting height",
+    "envLegend": "Nutrition and health",
+    "env": { "poor": "Poor", "average": "Average", "good": "Good" },
+    "newSample": "New sample",
+    "chartTitle": "Heights of 1,000 simulated people",
+    "chartDesc": "Histogram. The horizontal axis is height in centimeters from 140 to 200, in bins of 2 centimeters. The vertical axis is the number of people. A dashed orange line marks the mean.",
+    "xAxis": "Height (cm)",
+    "yAxis": "Number of people",
+    "key": "Blue bars: number of people in each 2 cm bin. Dashed orange line: mean height.",
+    "geneOne": "gene",
+    "geneMany": "genes",
+    "readout": "{n} {genes}, {env} nutrition and health. Out of {people} people: mean {mean} cm, shortest {min} cm, tallest {max} cm.",
+    "note": "The total genetic spread is kept about the same whatever the number of genes. The size of the environment effect is illustrative, not real data. Everyone also gets a small random personal difference that is not genetic."
+  },
   "siblingChance": {
     "title": "The healthy sibling's chances",
     "back": "Back",

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Build a height: example results for 1, 10 and 100 genes</title>
+<desc id="d">Three histograms of simulated heights of 1,000 people, each with the same average of about 170 centimeters and the same overall spread. With 1 gene the heights fall into 3 separate bars. With 10 genes there are many small steps and the shape is a rough bell. With 100 genes the shape is a smooth bell curve. Each panel is scaled to its own tallest bar. Heights run from 140 to 200 centimeters.</desc>
+<g id="panel-1">
+<text x="14" y="24" font-size="18" font-weight="700">1 gene</text>
+<rect x="90.7" y="111.6" width="7.1" height="78.4" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="129" y="40" width="7.1" height="150" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="159.7" y="108.5" width="7.1" height="81.5" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<line x1="14" y1="190" x2="244" y2="190" stroke="#000" stroke-width="2"/>
+<line x1="14" y1="190" x2="14" y2="195" stroke="#000" stroke-width="2"/>
+<text x="14" y="214" font-size="16" text-anchor="start">140</text>
+<line x1="129" y1="190" x2="129" y2="195" stroke="#000" stroke-width="2"/>
+<text x="129" y="214" font-size="16" text-anchor="middle">170</text>
+<line x1="244" y1="190" x2="244" y2="195" stroke="#000" stroke-width="2"/>
+<text x="244" y="214" font-size="16" text-anchor="end">200</text>
+<text x="129" y="238" font-size="16" text-anchor="middle">Height (cm)</text>
+</g>
+<g id="panel-10">
+<text x="264" y="24" font-size="18" font-weight="700">10 genes</text>
+<rect x="294.7" y="189.2" width="7.1" height="0.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="302.3" y="189.2" width="7.1" height="0.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="310" y="187.5" width="7.1" height="2.5" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="325.3" y="177.5" width="7.1" height="12.5" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="333" y="157.5" width="7.1" height="32.5" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="340.7" y="130" width="7.1" height="60" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="356" y="97.5" width="7.1" height="92.5" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="363.7" y="59.2" width="7.1" height="130.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="379" y="40" width="7.1" height="150" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="386.7" y="68.3" width="7.1" height="121.7" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="394.3" y="78.3" width="7.1" height="111.7" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="409.7" y="120.8" width="7.1" height="69.2" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="417.3" y="158.3" width="7.1" height="31.7" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="425" y="177.5" width="7.1" height="12.5" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="440.3" y="186.7" width="7.1" height="3.3" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="448" y="189.2" width="7.1" height="0.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<line x1="264" y1="190" x2="494" y2="190" stroke="#000" stroke-width="2"/>
+<line x1="264" y1="190" x2="264" y2="195" stroke="#000" stroke-width="2"/>
+<text x="264" y="214" font-size="16" text-anchor="start">140</text>
+<line x1="379" y1="190" x2="379" y2="195" stroke="#000" stroke-width="2"/>
+<text x="379" y="214" font-size="16" text-anchor="middle">170</text>
+<line x1="494" y1="190" x2="494" y2="195" stroke="#000" stroke-width="2"/>
+<text x="494" y="214" font-size="16" text-anchor="end">200</text>
+<text x="379" y="238" font-size="16" text-anchor="middle">Height (cm)</text>
+</g>
+<g id="panel-100">
+<text x="514" y="24" font-size="18" font-weight="700">100 genes</text>
+<rect x="552.3" y="189.2" width="7.1" height="0.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="560" y="189.2" width="7.1" height="0.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="567.7" y="186.8" width="7.1" height="3.2" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="575.3" y="180.3" width="7.1" height="9.7" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="583" y="164.2" width="7.1" height="25.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="590.7" y="157.7" width="7.1" height="32.3" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="598.3" y="152.9" width="7.1" height="37.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="606" y="102.9" width="7.1" height="87.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="613.7" y="105.3" width="7.1" height="84.7" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="621.3" y="107.7" width="7.1" height="82.3" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="629" y="40" width="7.1" height="150" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="636.7" y="107.7" width="7.1" height="82.3" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="644.3" y="94.8" width="7.1" height="95.2" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="652" y="142.4" width="7.1" height="47.6" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="659.7" y="160.2" width="7.1" height="29.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="667.3" y="168.2" width="7.1" height="21.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="675" y="180.3" width="7.1" height="9.7" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="682.7" y="185.2" width="7.1" height="4.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<rect x="690.3" y="188.4" width="7.1" height="1.6" fill="#0072B2" stroke="#000" stroke-width="1"/>
+<line x1="514" y1="190" x2="744" y2="190" stroke="#000" stroke-width="2"/>
+<line x1="514" y1="190" x2="514" y2="195" stroke="#000" stroke-width="2"/>
+<text x="514" y="214" font-size="16" text-anchor="start">140</text>
+<line x1="629" y1="190" x2="629" y2="195" stroke="#000" stroke-width="2"/>
+<text x="629" y="214" font-size="16" text-anchor="middle">170</text>
+<line x1="744" y1="190" x2="744" y2="195" stroke="#000" stroke-width="2"/>
+<text x="744" y="214" font-size="16" text-anchor="end">200</text>
+<text x="629" y="238" font-size="16" text-anchor="middle">Height (cm)</text>
+</g>
+<text x="14" y="282" font-size="16">1,000 simulated people per panel, same average and spread. Each panel is scaled to its tallest bar.</text>
+</svg>

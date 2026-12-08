@@ -185,6 +185,43 @@ In the online version, each quiz question gives instant feedback on every option
 - B. The variant is de novo — Correct. It arose in an egg, a sperm or the very early embryo.
 - C. The variant is somatic in the baby's skin — A somatic variant in one tissue would not usually cause a condition affecting the whole body from birth.
 
+## Many genes plus environment {.unnumbered}
+
+**Question 6.1.** Correct answer: C.
+
+- A. 1 in 4 — 1 in 4 is the chance that a child *will* have the condition.
+- B. 1 in 2 — 1 in 2 is the chance that a child will be a carrier. Carriers do not have the condition, but they are not the only children without it.
+- C. 3 in 4 — Correct. Three of the four boxes in the Punnett square hold at least one working allele.
+
+**Question 6.2.** Correct answer: B.
+
+- A. True — Most variants lie outside genes or do not change what a gene does.
+- B. False — Correct. Of the millions of variants in each genome, only a small number matter for health.
+
+**Question 6.3.** Correct answer: C.
+
+- A. Huntington disease — Huntington disease is caused by a variant in one gene, *HTT* (Chapter 4).
+- B. Sickle cell anemia — Sickle cell anemia is caused by one variant in one gene, *HBB* (Chapter 5).
+- C. Adult height — Correct. Height is shaped by thousands of variants, each with a small effect, plus the environment.
+
+**Question 6.4.** Correct answer: B.
+
+- A. 90% of each man's height comes from his genes — Heritability is not about one person. It describes differences between people in a group.
+- B. Most of the differences in height between men in those countries come from genetic differences — Correct. Heritability describes the differences within a group, in one place and time.
+- C. Height cannot be changed by the environment — The Dutch grew much taller in 150 years, although height is highly heritable.
+
+**Question 6.5.** Correct answer: C.
+
+- A. Genetic only — PKU is caused by variants in one gene, but the diet changes the outcome.
+- B. Environmental only — The diet matters, but only because of the variants in *PAH*.
+- C. Both — Correct. The variants cause the condition, and the diet decides how much harm it does.
+
+**Question 6.6.** Correct answer: B.
+
+- A. The letters of the DNA sequence — That would be a variant (Chapter 5). Epigenetic marks leave the letters unchanged.
+- B. Which genes a cell uses — Correct. The marks help decide which genes are switched on in each cell.
+- C. The number of chromosomes in a cell — Epigenetic marks do not add or remove chromosomes.
+
 ## Practice case answers {.unnumbered}
 
 ### DNA: the instruction book in every cell {.unnumbered}
@@ -284,3 +321,25 @@ In the online version, each quiz question gives instant feedback on every option
 1. De novo. It arose in the egg or sperm that formed the child, so it is in every cell of the child's body, but not in the parents.
 2. Sperm-producing cells keep dividing throughout a man's life. The older the father, the more divisions, and the more chances for a new variant to arise.
 3. 1 in 2. A de novo variant is in every cell of the child, including the cells that will make eggs or sperm. As with any dominant condition, each child of an affected parent has a 1 in 2 chance of inheriting it.
+
+### Many genes plus environment {.unnumbered}
+
+**Practice case 1** (A study pooled 30,111 pairs of twins from eight wealthy countries [...)
+
+1. Within each of these countries, most of the differences in height between men come from differences in their genes. It does not mean that 90% of one man's height is genetic.
+2. Any reasonable answer, for example how well children are fed, how often they are ill, or family income.
+3. No. Heritability describes differences *within* a group. It says nothing about the cause of differences *between* groups, which could come from genes, the environment or both. The Dutch rise over 150 years shows how much the environment can change average height.
+
+**Practice case 2** (Phenylketonuria (PKU) is caused by variants in both copies of the *...)
+
+1. Recessive: a person needs variants in both copies of *PAH* to have the condition.
+2. The brain damage builds up after birth as phenylalanine from food accumulates. Finding the condition in the first days of life means the diet can start before damage is done.
+3. A genetic cause does not mean a fixed outcome. In PKU, a change in the environment (the diet) prevents most of the harm.
+
+**Practice case 3** (Thomas and Sarah both have brown eyes. Their son Jack has blue eyes...)
+
+1. Both are Bb. Jack has blue eyes, so he is bb, and he got one b from each parent. Both parents have brown eyes, so each also has a B.
+2. 1 in 4, as in any cross between two carriers (Chapter 3).
+3. The *HERC2* variant explains only part of the variation in eye color (about two-thirds in one study). Other genes also affect how much pigment the iris makes, giving greens, hazels and shades, and occasionally an eye color the simple model does not predict.
+
+:::

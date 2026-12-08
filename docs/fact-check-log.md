@@ -72,3 +72,16 @@ Every number and factual claim in learner-facing text. Sources are in `reference
 | 5 | Achondroplasia: FGFR3 recurrent Gly→Arg; >90% sporadic; paternal age | Rousseau et al. 1994 abstract `[@rousseau1994]` | 2026-12-07 |
 | 5 | UV fuses neighboring bases; tobacco-smoke chemicals bind DNA; repair enzymes | Standard textbook (qualitative, uncited) | 2026-12-07 |
 | 5 | CFTR F508del in-frame, protein misfolds and is degraded | ClinVar 7105 (hooks-and-cases); degradation standard | 2026-12-07 |
+| 6 | Dutch mean height rising since 1858; 2009 survey: 183.8 cm (young men), 170.7 cm (young women); stopped after ~150 y | Schönbeck et al. 2013 abstract `[@schonbeck2013]` | 2026-12-07 |
+| 6 | Dutch among tallest; height gains linked to nutrition and disease risk | NCD-RisC 2016 `[@ncdrisc2016]` (no 19th-century starting height used: unverified) | 2026-12-07 |
+| 6 | PKU: *PAH*; untreated → severe ID; early low-Phe diet prevents most complications; IQ normal range if early and continued | Blau 2010 `[@blau2010]`; van Spronsen 2021 `[@vanspronsen2021]` abstracts | 2026-12-07 |
+| 6 | Height heritability 0.87–0.93 men (AE), 0.68–0.84 women (ACE); 30,111 pairs, 8 countries; NL 184/171, Italy 177/163 cm | Silventoinen 2003 abstract `[@silventoinen2003]` | 2026-12-07 |
+| 6 | rs12913832 in *HERC2* regulates *OCA2* (enhancer, chromatin loop); blue allele reduces expression | Eiberg 2008 `[@eiberg2008]`; Visser 2012 `[@visser2012]` abstracts | 2026-12-07 |
+| 6 | rs12913832 explains ~2/3 of eye-color variation (R² = 0.68) | Sturm 2008 abstract `[@sturm2008]` | 2026-12-07 |
+| 6 | Earlobe attachment: 49 loci, 74,660 people | Shaffer 2017 abstract `[@shaffer2017]` | 2026-12-07 |
+| 6 | No evidence for genetic basis of tongue rolling | Martin 1975, title only (no abstract; twin details not cited) `[@martin1975]` | 2026-12-07 |
+| 6 | Height GWAS: 5.4 M people; 12,111 SNPs; ~40% variance (European), ~10–20% other ancestries | Yengo 2022 abstract `[@yengo2022]` | 2026-12-07 |
+| 6 | Per-variant height effects typically <1 mm | Wood 2014 full text (PMC4250049) `[@wood2014]` | 2026-12-07 |
+| 6 | PGS accuracy 2.5× lower East Asian, 4.9× lower African (17 traits, UKB) | Martin 2019 full text (PMC6563838) `[@martin2019]` | 2026-12-07 |
+| 6 | Extensive epigenetic reprogramming in germ cells and early embryo; human transgenerational inheritance controversial, confounded | Horsthemke 2018 full text (PMC6065375) `[@horsthemke2018]` | 2026-12-07 |
+| 6 | Genetic essentialism; overweighting of weak genetic explanations | Dar-Nimrod & Heine 2011 abstract `[@darnimrod2011]` | 2026-12-07 |
