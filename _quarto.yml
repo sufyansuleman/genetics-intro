@@ -35,6 +35,9 @@ book:
 
 bibliography: references.bib
 
+execute:
+  echo: false
+
 format:
   html:
     theme: [cosmo, assets/css/course.scss]

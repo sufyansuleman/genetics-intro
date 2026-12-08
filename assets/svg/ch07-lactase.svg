@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="356" viewBox="0 0 760 356" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Same ability, different variants</title>
+<desc id="d">Three panels, one each for Europe, Arabia and East Africa. In each, a different variant (negative 13910 T in Europe, negative 13915 G in Arabia, negative 14010 C and others in East Africa) leads to a switch that keeps the LCT gene on in adults, and then to adults who digest milk. The same ability arose separately in each region.</desc>
+<defs>
+<pattern id="phatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D55E00" stroke-width="3"/></pattern>
+<pattern id="pdots" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#fff"/><circle cx="4.5" cy="4.5" r="2" fill="#009E73"/></pattern>
+<pattern id="psolid" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#56B4E9"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker>
+</defs>
+<text x="380" y="34" font-size="22" font-weight="700" text-anchor="middle">Same ability, different variants</text>
+<g id="panel-europe">
+<rect x="10" y="62" width="236" height="276" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="10" y="62" width="236" height="40" rx="6" fill="url(#pdots)" stroke="#000" stroke-width="2"/>
+<rect x="58" y="68" width="140" height="28" rx="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="128" y="89" font-size="18" font-weight="700" text-anchor="middle">Europe</text>
+<rect x="26" y="118" width="204" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="128" y="143" font-size="18" font-weight="700" text-anchor="middle">−13910T</text>
+<path d="M128 166 V210" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="26" y="216" width="204" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="128" y="239" font-size="16" text-anchor="middle">switch keeps <tspan font-style="italic">LCT</tspan></text>
+<text x="128" y="260" font-size="16" text-anchor="middle">on in adults</text>
+<path d="M128 274 V296" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="26" y="300" width="204" height="30" fill="#e6f1f8" stroke="#000" stroke-width="2"/>
+<text x="128" y="321" font-size="16" font-weight="700" text-anchor="middle">adults digest milk</text>
+</g>
+<g id="panel-arabia">
+<rect x="262" y="62" width="236" height="276" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="262" y="62" width="236" height="40" rx="6" fill="url(#phatch)" stroke="#000" stroke-width="2"/>
+<rect x="310" y="68" width="140" height="28" rx="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="380" y="89" font-size="18" font-weight="700" text-anchor="middle">Arabia</text>
+<rect x="278" y="118" width="204" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="380" y="143" font-size="18" font-weight="700" text-anchor="middle">−13915G</text>
+<path d="M380 166 V210" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="278" y="216" width="204" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="380" y="239" font-size="16" text-anchor="middle">switch keeps <tspan font-style="italic">LCT</tspan></text>
+<text x="380" y="260" font-size="16" text-anchor="middle">on in adults</text>
+<path d="M380 274 V296" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="278" y="300" width="204" height="30" fill="#e6f1f8" stroke="#000" stroke-width="2"/>
+<text x="380" y="321" font-size="16" font-weight="700" text-anchor="middle">adults digest milk</text>
+</g>
+<g id="panel-east-africa">
+<rect x="514" y="62" width="236" height="276" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="514" y="62" width="236" height="40" rx="6" fill="url(#psolid)" stroke="#000" stroke-width="2"/>
+<rect x="562" y="68" width="140" height="28" rx="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="632" y="89" font-size="18" font-weight="700" text-anchor="middle">East Africa</text>
+<rect x="530" y="118" width="204" height="54" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="632" y="143" font-size="18" font-weight="700" text-anchor="middle">−14010C</text>
+<text x="632" y="164" font-size="16" text-anchor="middle">and others</text>
+<path d="M632 180 V210" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="530" y="216" width="204" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="632" y="239" font-size="16" text-anchor="middle">switch keeps <tspan font-style="italic">LCT</tspan></text>
+<text x="632" y="260" font-size="16" text-anchor="middle">on in adults</text>
+<path d="M632 274 V296" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="530" y="300" width="204" height="30" fill="#e6f1f8" stroke="#000" stroke-width="2"/>
+<text x="632" y="321" font-size="16" font-weight="700" text-anchor="middle">adults digest milk</text>
+</g>
+</svg>

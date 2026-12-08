@@ -2,49 +2,296 @@
 
 ## Opening
 
-<!-- TODO -->
+Almost every baby can digest lactose, the sugar in milk, using an enzyme called lactase. In most people, the body makes much less lactase after early childhood: an estimated 65% of adults worldwide lose most of the ability [@itan2010]. But in people of European ancestry, and in some groups in Africa, the Middle East and South Asia, adults who can digest milk are common [@itan2010]. In Europe, Arabia and East Africa, different variants have the same effect, and each arose separately [@tishkoff2007; @enattah2008]. Why did the same ability become common in some places and stay rare in others?
 
 ## Review
 
-<!-- TODO -->
+::: {.quiz #q7-1}
+People who carry one copy of the sickle cell variant are protected against what?
+
+- [ ] Sickle cell anemia
+  : Carriers do not have sickle cell anemia, but that is not protection: the condition needs two copies.
+- [x] Severe malaria
+  : Correct. Carriers have a much lower chance of severe malaria (Chapter 5).
+- [ ] β-thalassemia
+  : The sickle cell variant does not protect against β-thalassemia.
+:::
+
+::: {.quiz #q7-2}
+The average height of adults differs between two countries. Does this show that the two populations differ genetically in height?
+
+- [ ] Yes, because height is highly heritable
+  : Heritability describes differences *within* a group. It says nothing about differences between groups.
+- [x] No, not on its own
+  : Correct. The difference could come from genes, the environment or both. The Dutch grew much taller in 150 years without their genes changing much (Chapter 6).
+:::
 
 ## Learning objectives
 
-<!-- TODO -->
+After this chapter, you should be able to:
 
-<!-- Core concept sections: one ## heading per concept (topic name, e.g. "Base pairing"), ≤250 words each, one diagram each -->
+1. Define allele frequency and calculate it from a simple count.
+2. Name four forces that change allele frequencies: mutation, natural selection, genetic drift and migration.
+3. Explain lactase persistence and protection against malaria as examples of natural selection.
+4. Explain why chance changes allele frequencies faster in small populations, and what a founder effect is.
+5. Explain why most human genetic variation lies within populations, and what ancestry tests can and cannot tell you.
 
-<!-- TODO -->
+## Allele frequency
+
+So far this course has followed one family. Geneticists also study **populations**: groups of people who live in the same area and mostly have children with each other. All the alleles of all the people in a population together are called its **gene pool**.
+
+A simple way to describe a gene pool is the **allele frequency**: the share of all copies of a gene in the population that are one particular allele. Each person has two copies of each gene on the autosomes. So a population of 100 people holds 200 copies of each gene. If 10 of those copies are the β-thalassemia allele, its frequency is 10 out of 200, or 0.05 (5%).
+
+![Allele frequency is the share of all copies of a gene that are one allele.](../assets/svg/ch07-bead-jar.svg){#fig-ch7-jar fig-alt="A jar holding 20 beads. 15 beads are labeled A and 5 are labeled a. The label reads: 5 of 20 copies are a, so the frequency of a is 5 divided by 20, which is 0.25."}
+
+Allele frequencies differ from place to place. That is why some genetic conditions are much more common in some parts of the world than in others. Lily's *HBB* variant, for example, is especially common on the island of Sardinia (Chapter 5).
+
+Allele frequencies also change over time. When the allele frequencies of a population change from one generation to the next, the population is evolving. **Evolution**, in genetics, means exactly this: change in allele frequencies over generations.
+
+## Four forces of change
+
+What changes allele frequencies? Geneticists describe four main forces.
+
+- **Mutation** creates new alleles. Every child carries about 60 new variants (Chapter 5). Mutation is the source of all genetic variation, but on its own it changes allele frequencies very slowly.
+- **Natural selection** happens when an allele helps or harms people's chances of surviving and having children. Helpful alleles are passed on more often and become more common. Harmful ones become rarer.
+- **Genetic drift** is change by chance. Which alleles happen to be passed on in each generation is partly luck.
+- **Migration**, also called **gene flow**, moves alleles between populations when people move and have children with people from other populations.
+
+```{mermaid}
+%%{init: {"themeVariables": {"fontSize": "18px"}}}%%
+flowchart TB
+    M["Mutation<br>makes new alleles"] --> F["Allele frequencies<br>in a population"]
+    S["Natural selection<br>favors helpful alleles"] --> F
+    D["Genetic drift<br>change by chance"] --> F
+    G["Migration<br>moves alleles between groups"] --> F
+```
+
+The next three sections look at selection, drift and migration in human populations, starting with one of the clearest examples of natural selection in humans: drinking milk.
+
+## Natural selection: milk
+
+The lactase enzyme is made from the gene *LCT*. Being able to digest milk as an adult is called **lactase persistence**. In Europe, it is mostly caused by one variant, known as −13910T, which lies in a switch region far from *LCT* itself (Chapter 6 met a similar switch for eye color). The variant helps keep *LCT* switched on in adults [@lewinsky2005]. Lactase persistence is dominant: one copy is enough [@itan2010].
+
+Why did this variant become common? Thousands of years ago, some groups began herding cattle, goats or camels. In those groups, adults who could digest fresh milk probably had an extra source of food and drink. They were more likely to survive and have children, so they passed on the variant more often. Over many generations it became common. The DNA around the variant shows the signs of strong, recent selection [@bersaglieri2004].
+
+The most striking part of the story is that it happened more than once. Herding peoples in East Africa carry different lactase persistence variants that arose separately from the European one. The spread of one of them happened within roughly the last 7,000 years [@tishkoff2007]. In Arabia, yet another variant became common, perhaps linked to drinking camel milk [@enattah2008]. Five such variants are now known [@segurel2017]. When the same advantage appears independently in different populations, it is called **convergent evolution**.
+
+![Different variants in different regions produce the same ability.](../assets/svg/ch07-lactase.svg){#fig-ch7-lactase fig-alt="Three panels titled Same ability, different variants. Europe: variant minus 13910T. Arabia: minus 13915G. East Africa: minus 14010C and others. In each panel an arrow leads to: switch keeps LCT on in adults, then: adults digest milk."}
+
+Jack's grandfather Peter is 80 and drinks milk every day without trouble. He carries the European −13910T variant.
+
+## Malaria and hemoglobin
+
+**Malaria** is a disease caused by a tiny parasite that mosquitoes carry from person to person. It has been a major cause of death in many parts of the world for thousands of years, especially among young children.
+
+Chapter 5 showed that people who carry one copy of the sickle cell variant are strongly protected against severe malaria [@taylor2012]. People with two copies have sickle cell anemia. So in a region with malaria, the variant both helps and harms. Carriers do better than people with no copies, because they are protected from malaria. They also do better than people with two copies, who have the disease. When carriers have the advantage, it is called **heterozygote advantage**. Selection then keeps both alleles in the population: neither disappears.
+
+β-thalassemia follows the same pattern. In 1948, the geneticist J. B. S. Haldane suggested that thalassemia carriers might be protected against malaria. Since then, surveys around the world have confirmed that thalassemia and sickle cell variants are common where malaria was common [@desanctis2017]. Hemoglobin conditions are frequent in the Mediterranean, the Middle East and large parts of Africa, all former malaria regions [@kountouris2016].
+
+This explains why Lily's variant is common in Sardinia, which lies in the Mediterranean, a former malaria region. Carriers of thalassemia variants were more likely to survive it, so the variants became common. Today malaria is gone from Sardinia, but the variants remain.
+
+The malaria widget in the Explore section shows how the balance works.
+
+## Chance: drift and founders
+
+In every generation, each parent passes on one of their two alleles at random (Chapter 3). Over a whole population, these coin tosses mostly balance out. But not exactly. By luck alone, one allele may be passed on a little more often than the other. Over many generations, these small chance changes add up. This is **genetic drift**.
+
+Drift is strongest in small populations. Toss a coin 10 times and you may easily get 7 heads. Toss it 10,000 times and you will get very close to half heads. In the same way, in a small population an allele can become much more common, or disappear completely, in just a few generations. In a large population, allele frequencies change by chance only very slowly.
+
+A special case of drift happens when a small group of people leaves a large population and starts a new one, for example by settling a new land. The few founders carry only a sample of the original gene pool. By chance, an allele that was rare in the original population may be carried by one of the founders. As the new population grows, that allele can end up much more common than it was in the original population. This is called the **founder effect**. Founder effects explain why some rare conditions are unusually common in particular communities.
+
+The drift simulator in the Explore section lets you watch this happen. The second practice case is a real example.
+
+## Migration, ancestry and "race"
+
+Our species arose in Africa. Over a very long time, groups of people spread from Africa across the world [@nielsen2017]. As they moved, they carried their alleles with them, and when groups met, they had children together and mixed their gene pools. Migration has never stopped. It is one reason why human populations share most of their variants.
+
+Because people have always moved and mixed, allele frequencies usually change gradually from one region to the next. There are no sharp genetic borders between human groups. A large study of people from 52 populations found that 93 to 95% of human genetic variation lies within populations: between any two people from the same population. Only 3 to 5% lies between major groups [@rosenberg2002].
+
+![Allele frequencies change gradually across geography. Humans do not fall into separate genetic groups.](../assets/svg/ch07-clines.svg){#fig-ch7-clines fig-alt="Top, labeled Like this: a bar shading smoothly from dark to light from west to east, captioned allele frequency changes gradually across geography. Bottom, labeled Not like this and crossed out: three separate boxes, group 1, 2 and 3, captioned separate groups with sharp borders. This is the misconception."}
+
+Geneticists therefore talk about **ancestry**: where a person's ancestors lived and which populations they came from. Ancestry is a useful idea, for example when a variant is more common in people whose ancestors came from one region, like thalassemia variants around the Mediterranean.
+
+Ancestry tests sold to the public compare your DNA with DNA from reference groups of people living today. They then estimate which groups your DNA most resembles. The results are estimates, not exact facts about your ancestors. They depend on which reference groups the company uses, and scientists have raised concerns about how well some of these estimates hold up [@royal2010].
 
 ## Explore
 
-<!-- TODO -->
+::: {.callout-tip title="Explore"}
+**Drift.** Each line follows one allele in a separate population over 100 generations. Start with 10 people, then try 500. In which populations does the allele disappear or take over?
+:::
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {driftSim} from "../components/drift-sim.js"
+driftSim()
+```
+:::
+
+::: {.content-visible unless-format="html"}
+![Static version of the widget: allele frequency over 100 generations in five populations of 10 people and five of 500 people.](../assets/fallback/drift-sim.svg)
+
+*Try the interactive version online: TODO(URL)*
+:::
+
+::: {.callout-tip title="Explore"}
+**Malaria and hemoglobin.** This model follows the sickle cell allele over 100 generations. Switch malaria on and off. Where does the frequency settle?
+:::
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {malariaSim} from "../components/malaria-sim.js"
+malariaSim()
+```
+:::
+
+::: {.content-visible unless-format="html"}
+![Static version of the widget: frequency of the sickle cell allele over 100 generations, with and without malaria.](../assets/fallback/malaria-sim.svg)
+
+*Try the interactive version online: TODO(URL)*
+:::
 
 ## Activity
 
-<!-- TODO -->
+::: {.activity safety="Beads are a choking hazard for young children. Use paper slips instead if needed."}
+**Bag of alleles**
+
+**Materials**
+
+- A paper bag per group
+- 10 beads or paper slips of one color and 10 of another color, plus spares
+
+1. Put 5 beads of each color in the bag. This is a population of 5 people with 10 copies of a gene. The frequency of each allele is 0.5.
+2. Without looking, draw one bead, note its color and put it back. Do this 10 times. These 10 draws are the next generation.
+3. Empty the bag and refill it to match the 10 draws you recorded.
+4. Repeat steps 2 and 3 for 10 generations. Record the number of each color every generation.
+5. Compare with other groups. Did any color disappear? If there is time, repeat with 50 beads (25 of each) and 50 draws per generation. What changes?
+:::
 
 ## Self-assessment
 
-<!-- TODO -->
+::: {.quiz #q7-3}
+In a group of 50 people, 10 of the 100 copies of a gene are one particular allele. What is that allele's frequency?
+
+- [x] 0.1
+  : Correct. 10 out of 100 copies is 0.1, or 10%.
+- [ ] 0.2
+  : Count copies, not people. 50 people have 100 copies of the gene.
+- [ ] 10
+  : 10 is the number of copies. The frequency is the share of all copies: 10 out of 100.
+:::
+
+::: {.quiz #q7-4}
+Two copies of the sickle cell variant cause disease. Why has the variant stayed common in regions with malaria?
+
+- [ ] Mutation keeps creating it again
+  : New mutations are far too rare to explain such high frequencies.
+- [x] Carriers are protected against severe malaria
+  : Correct. This heterozygote advantage keeps both alleles in the population.
+- [ ] People with two copies are protected against malaria
+  : The advantage belongs to carriers, who have one copy.
+:::
+
+::: {.quiz #q7-5}
+In which population will genetic drift change allele frequencies fastest?
+
+- [x] 20 people
+  : Correct. Chance has the biggest effect in small populations.
+- [ ] 2,000 people
+  : Drift happens here too, but more slowly than in a smaller population.
+- [ ] 2 million people
+  : In a very large population, chance changes in allele frequency are tiny.
+:::
+
+::: {.quiz #q7-6}
+True or false: most of the genetic differences between people are differences between continents.
+
+- [ ] True
+  : Studies find the opposite.
+- [x] False
+  : Correct. Most human genetic variation, about 93 to 95%, lies within populations.
+:::
 
 ## Common misconception
 
-<!-- TODO -->
+::: {.callout-warning title="Common misconception"}
+**"Races are separate genetic groups."** Many people believe that humans fall into a few races with clear genetic differences between them. Genetics does not support this. Allele frequencies change gradually across the world, with no sharp borders, and most variation lies within populations, not between them [@rosenberg2002].
+
+The race categories people use every day are social and historical. They are real in their effects on people's lives, but they are a poor guide to anyone's genes. In 2018, the American Society of Human Genetics publicly rejected attempts to use genetics to support ideas of racial superiority [@ashg2018]. Researchers have argued that teaching about how human genetic variation really works could reduce racial bias [@donovan2019].
+:::
 
 ## In depth
 
-<!-- TODO -->
+::: {.callout-note title="In depth" collapse="true"}
+**From carriers to affected births**
+
+In Cyprus, about 12% of people carry a β-thalassemia variant [@kountouris2016]. If two people have children without knowing their carrier status, the chance that both are carriers is 0.12 × 0.12 = 0.0144. The chance that a child of two carriers is affected is 1 in 4 (Chapter 3). So the chance of an affected birth would be about 0.0144 × 0.25 = 0.0036: about 1 in 280.
+
+Geneticists usually do this kind of calculation with the **Hardy–Weinberg principle**. If an allele has frequency *q* and the other allele frequency *p* (so *p* + *q* = 1), and people choose partners without regard to the gene, the expected share of people with two copies of the first allele is *q*², the share of carriers is 2*pq*, and the share with no copies is *p*². The principle lets you estimate carrier frequency from the frequency of a recessive condition, or the reverse.
+
+Cyprus was the first country to introduce a population-wide thalassemia prevention program, based on testing before marriage [@kountouris2016]. Chapter 8 looks at carrier testing.
+
+**How different are populations?**
+
+Geneticists measure how much of the total variation lies between populations rather than within them. For humans, the share between major groups is small: 3 to 5% in one large study [@rosenberg2002]. Within-population differences make up the rest.
+
+**Runs of homozygosity**
+
+In some people, both copies of long stretches of DNA are identical, because both came from one shared ancestor. These stretches are called **runs of homozygosity**. They are more common in children of related parents (Chapter 4) and in small or isolated populations. Lily's two copies of the *HBB* variant came from one ancestor, the great-grandparents she shares through both parents. So the DNA around her *HBB* gene is probably such a run.
+:::
 
 ## Practice cases
 
-<!-- TODO -->
+::: {.practice-case #pc7-1 tag="Real"}
+About 12% of people in Cyprus carry a β-thalassemia variant, one of the highest rates in the world. Earlier estimates were 15 to 18% [@kountouris2016].
+
+1. Suggest why β-thalassemia variants became so common in Cyprus.
+2. Malaria has gone from Cyprus. Why are the variants still common?
+3. The carrier rate has fallen from 15–18% to about 12%. Cyprus tests couples for carrier status before marriage. Could testing have changed the carrier rate, or does it mostly change the number of affected births? Explain.
+
+::: answer
+1. Cyprus lies in the Mediterranean, a former malaria region. Carriers were protected against malaria, so the variants were favored by selection (heterozygote advantage).
+2. Without malaria, carriers no longer have an advantage, but they also have no disadvantage. The variants will become rarer only very slowly, over many generations.
+3. Testing mostly reduces the number of affected births, because couples who are both carriers can make informed choices (Chapter 8). It changes the carrier rate much less, because carriers still have children. The fall in the estimate may also reflect better measurement and migration.
+:::
+:::
+
+::: {.practice-case #pc7-2 tag="Real"}
+Variegate porphyria is a rare inherited condition. It is much more common in South Africa than elsewhere. In one study, 43 of 45 South African patients, from 26 of 27 families, carried the same variant in the *PPOX* gene, called R59W [@meissner1996]. The patients descend from a Dutch immigrant who settled in South Africa in the 17th century [@meissner1996].
+
+1. Is variegate porphyria common in South Africa because of natural selection, drift or migration? What is this pattern called?
+2. Why is the same variant rare in the Netherlands, where the founder came from?
+3. Nearly all South African patients share one variant. What does that suggest about the families' history?
+
+::: answer
+1. Drift, in the form of a **founder effect**. One founder happened to carry the variant, and the population of his descendants grew large.
+2. In the large Dutch population, the variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
+3. They are distant relatives who all inherited the variant from the same ancestor, rather than each family having a different new variant.
+:::
+:::
+
+::: {.practice-case #pc7-3 tag="Hypothetical"}
+Peter carries the lactase persistence variant −13910T and can digest milk. His wife Margaret cannot. Their son Thomas can digest milk as an adult. Lactase persistence is dominant.
+
+1. What is Margaret's genotype? Use T for the persistence allele and C for the other.
+2. What is Thomas's genotype? How do you know?
+3. Thomas's partner Sarah cannot digest milk as an adult. What is the chance that each of their children inherits a T allele from Thomas?
+
+::: answer
+1. CC. Persistence is dominant, so anyone with a T could digest milk.
+2. CT. He can digest milk, so he has at least one T. Margaret could only pass on C, so his T came from Peter.
+3. 1 in 2. Thomas passes on either his T or his C. Sarah is CC, so each child who gets the T from Thomas will be able to digest milk as an adult.
+:::
+:::
 
 ## Summary
 
-<!-- TODO -->
+- **Allele frequency** is the share of all copies of a gene in a population that are one allele. **Evolution** is change in allele frequencies over generations.
+- Four forces change allele frequencies: **mutation**, **natural selection**, **genetic drift** and **migration**.
+- Lactase persistence spread by natural selection in herding populations, and different variants arose separately in different regions (**convergent evolution**).
+- **Heterozygote advantage** against malaria explains why sickle cell and thalassemia variants are common in former malaria regions.
+- Drift is strongest in small populations. A **founder effect** can make a rare variant common in a new population.
+- Human variation changes gradually across geography. Most variation lies within populations. Ancestry tests give estimates, not exact facts.
 
 ## Looking ahead
 
-<!-- TODO -->
-
+Chloe and Ben, who are first cousins, are engaged. Both are grandchildren of John, who carries the family's *HBB* variant. What tests could they take, what would the results mean, and what choices would they have? Chapter 8 looks at genetics in everyday life: genetic tests, risk and counseling.

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Genetic variation changes gradually across geography</title>
+<desc id="d">Top: a smooth bar that fades from dark blue in the west to white in the east, above an east-west line with an arrow. The label reads: allele frequency changes gradually across geography. Bottom, crossed out with a large X and marked Not like this: three separate boxes with sharp borders, labeled separate groups with sharp borders. This is the misconception.</desc>
+<defs>
+<linearGradient id="grad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#0072B2"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D55E00" stroke-width="3"/></pattern>
+<pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#fff"/><circle cx="4.5" cy="4.5" r="2" fill="#009E73"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker>
+</defs>
+<g id="gradual">
+<text x="10" y="28" font-size="20" font-weight="700">Like this</text>
+<rect x="30" y="44" width="700" height="56" fill="url(#grad)" stroke="#000" stroke-width="3"/>
+<path d="M30 124 H724" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
+<text x="30" y="152" font-size="16" font-weight="700">West</text>
+<text x="730" y="152" font-size="16" font-weight="700" text-anchor="end">East</text>
+<text x="380" y="152" font-size="16" text-anchor="middle">geography</text>
+<text x="380" y="182" font-size="18" font-weight="700" text-anchor="middle">allele frequency changes gradually across geography</text>
+</g>
+<g id="boxes">
+<circle cx="28" cy="226" r="18" fill="#fff" stroke="#D55E00" stroke-width="4"/>
+<path d="M19 217 L37 235 M37 217 L19 235" stroke="#D55E00" stroke-width="5" stroke-linecap="round"/>
+<text x="56" y="233" font-size="20" font-weight="700">Not like this</text>
+<rect x="30" y="256" width="200" height="90" fill="#0072B2" stroke="#000" stroke-width="4"/>
+<rect x="280" y="256" width="200" height="90" fill="url(#hatch)" stroke="#000" stroke-width="4"/>
+<rect x="530" y="256" width="200" height="90" fill="url(#dots)" stroke="#000" stroke-width="4"/>
+<path d="M30 256 L730 346 M730 256 L30 346" stroke="#D55E00" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+<g font-size="16" font-weight="700" text-anchor="middle">
+<text x="130" y="372">Group 1</text><text x="380" y="372">Group 2</text><text x="630" y="372">Group 3</text>
+</g>
+<text x="380" y="414" font-size="18" font-weight="700" text-anchor="middle">separate groups with sharp borders</text>
+<text x="380" y="440" font-size="16" text-anchor="middle">This is the misconception</text>
+</g>
+</svg>

@@ -222,6 +222,42 @@ In the online version, each quiz question gives instant feedback on every option
 - B. Which genes a cell uses — Correct. The marks help decide which genes are switched on in each cell.
 - C. The number of chromosomes in a cell — Epigenetic marks do not add or remove chromosomes.
 
+## Populations, history and ancestry {.unnumbered}
+
+**Question 7.1.** Correct answer: B.
+
+- A. Sickle cell anemia — Carriers do not have sickle cell anemia, but that is not protection: the condition needs two copies.
+- B. Severe malaria — Correct. Carriers have a much lower chance of severe malaria (Chapter 5).
+- C. β-thalassemia — The sickle cell variant does not protect against β-thalassemia.
+
+**Question 7.2.** Correct answer: B.
+
+- A. Yes, because height is highly heritable — Heritability describes differences *within* a group. It says nothing about differences between groups.
+- B. No, not on its own — Correct. The difference could come from genes, the environment or both. The Dutch grew much taller in 150 years without their genes changing much (Chapter 6).
+
+**Question 7.3.** Correct answer: A.
+
+- A. 0.1 — Correct. 10 out of 100 copies is 0.1, or 10%.
+- B. 0.2 — Count copies, not people. 50 people have 100 copies of the gene.
+- C. 10 — 10 is the number of copies. The frequency is the share of all copies: 10 out of 100.
+
+**Question 7.4.** Correct answer: B.
+
+- A. Mutation keeps creating it again — New mutations are far too rare to explain such high frequencies.
+- B. Carriers are protected against severe malaria — Correct. This heterozygote advantage keeps both alleles in the population.
+- C. People with two copies are protected against malaria — The advantage belongs to carriers, who have one copy.
+
+**Question 7.5.** Correct answer: A.
+
+- A. 20 people — Correct. Chance has the biggest effect in small populations.
+- B. 2,000 people — Drift happens here too, but more slowly than in a smaller population.
+- C. 2 million people — In a very large population, chance changes in allele frequency are tiny.
+
+**Question 7.6.** Correct answer: B.
+
+- A. True — Studies find the opposite.
+- B. False — Correct. Most human genetic variation, about 93 to 95%, lies within populations.
+
 ## Practice case answers {.unnumbered}
 
 ### DNA: the instruction book in every cell {.unnumbered}
@@ -341,5 +377,25 @@ In the online version, each quiz question gives instant feedback on every option
 1. Both are Bb. Jack has blue eyes, so he is bb, and he got one b from each parent. Both parents have brown eyes, so each also has a B.
 2. 1 in 4, as in any cross between two carriers (Chapter 3).
 3. The *HERC2* variant explains only part of the variation in eye color (about two-thirds in one study). Other genes also affect how much pigment the iris makes, giving greens, hazels and shades, and occasionally an eye color the simple model does not predict.
+
+### Populations, history and ancestry {.unnumbered}
+
+**Practice case 1** (About 12% of people in Cyprus carry a β-thalassemia variant, one of...)
+
+1. Cyprus lies in the Mediterranean, a former malaria region. Carriers were protected against malaria, so the variants were favored by selection (heterozygote advantage).
+2. Without malaria, carriers no longer have an advantage, but they also have no disadvantage. The variants will become rarer only very slowly, over many generations.
+3. Testing mostly reduces the number of affected births, because couples who are both carriers can make informed choices (Chapter 8). It changes the carrier rate much less, because carriers still have children. The fall in the estimate may also reflect better measurement and migration.
+
+**Practice case 2** (Variegate porphyria is a rare inherited condition. It is much more ...)
+
+1. Drift, in the form of a **founder effect**. One founder happened to carry the variant, and the population of his descendants grew large.
+2. In the large Dutch population, the variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
+3. They are distant relatives who all inherited the variant from the same ancestor, rather than each family having a different new variant.
+
+**Practice case 3** (Peter carries the lactase persistence variant −13910T and can diges...)
+
+1. CC. Persistence is dominant, so anyone with a T could digest milk.
+2. CT. He can digest milk, so he has at least one T. Margaret could only pass on C, so his T came from Peter.
+3. 1 in 2. Thomas passes on either his T or his C. Sarah is CC, so each child who gets the T from Thomas will be able to digest milk as an adult.
 
 :::

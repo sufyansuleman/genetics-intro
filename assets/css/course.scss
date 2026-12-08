@@ -11,6 +11,9 @@ $oi-vermillion: #D55E00;
 $oi-purple: #CC79A7;
 
 /*-- scss:rules --*/
+
+// Long DOI links in reference lists must wrap on narrow screens.
+.csl-entry, .csl-entry a { overflow-wrap: anywhere; }
 // Callouts: Explore (tip), Common misconception (warning), In depth (note).
 // Authors set the title, e.g. ::: {.callout-tip title="Explore"}.
 // Meaning is carried by the title text and icon, not colour alone.

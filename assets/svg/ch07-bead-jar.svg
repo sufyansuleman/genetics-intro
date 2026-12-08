@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="384" viewBox="0 0 760 384" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">A jar of 20 beads shows allele frequency</title>
+<desc id="d">A jar holds 20 beads in 4 rows of 5. Fifteen beads are solid blue and marked A. Five beads are orange-hatched and marked a. Each bead stands for one copy of a gene. The share of copies that are a is 5 of 20, a frequency of 0.25.</desc>
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D55E00" stroke-width="4"/></pattern>
+</defs>
+<rect x="54" y="26" width="284" height="22" rx="4" fill="#fff" stroke="#000" stroke-width="3"/>
+<path d="M64 48 V292 Q64 312 84 312 H308 Q328 312 328 292 V48" fill="#f1f3f5" stroke="#000" stroke-width="3"/>
+<g id="beads">
+<circle cx="96" cy="124" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="96" y="130" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="148" cy="124" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="148" y="130" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="200" cy="124" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="200" y="130" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="252" cy="124" r="22" fill="url(#hatch)" stroke="#000" stroke-width="2"/><circle cx="252" cy="124" r="11" fill="#fff"/><text x="252" y="130" font-size="18" font-weight="700" text-anchor="middle">a</text>
+<circle cx="304" cy="124" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="304" y="130" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="96" cy="176" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="96" y="182" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="148" cy="176" r="22" fill="url(#hatch)" stroke="#000" stroke-width="2"/><circle cx="148" cy="176" r="11" fill="#fff"/><text x="148" y="182" font-size="18" font-weight="700" text-anchor="middle">a</text>
+<circle cx="200" cy="176" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="200" y="182" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="252" cy="176" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="252" y="182" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="304" cy="176" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="304" y="182" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="96" cy="228" r="22" fill="url(#hatch)" stroke="#000" stroke-width="2"/><circle cx="96" cy="228" r="11" fill="#fff"/><text x="96" y="234" font-size="18" font-weight="700" text-anchor="middle">a</text>
+<circle cx="148" cy="228" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="148" y="234" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="200" cy="228" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="200" y="234" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="252" cy="228" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="252" y="234" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="304" cy="228" r="22" fill="url(#hatch)" stroke="#000" stroke-width="2"/><circle cx="304" cy="228" r="11" fill="#fff"/><text x="304" y="234" font-size="18" font-weight="700" text-anchor="middle">a</text>
+<circle cx="96" cy="280" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="96" y="286" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="148" cy="280" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="148" y="286" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="200" cy="280" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="200" y="286" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+<circle cx="252" cy="280" r="22" fill="url(#hatch)" stroke="#000" stroke-width="2"/><circle cx="252" cy="280" r="11" fill="#fff"/><text x="252" y="286" font-size="18" font-weight="700" text-anchor="middle">a</text>
+<circle cx="304" cy="280" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="304" y="286" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" style="fill:#fff">A</text>
+</g>
+<g id="legend" font-size="18">
+<circle cx="418" cy="110" r="22" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="418" y="116" font-size="18" font-weight="700" text-anchor="middle" style="fill:#fff">A</text>
+<text x="454" y="116">15 copies are A</text>
+<circle cx="418" cy="170" r="22" fill="url(#hatch)" stroke="#000" stroke-width="2"/><circle cx="418" cy="170" r="11" fill="#fff"/><text x="418" y="176" font-weight="700" text-anchor="middle">a</text>
+<text x="454" y="176">5 copies are a</text>
+<text x="400" y="236" font-weight="700">Frequency of a</text>
+<text x="400" y="264">= 5 / 20 = 0.25</text>
+</g>
+<text x="380" y="356" font-size="20" font-weight="700" text-anchor="middle">5 of 20 copies are a: frequency 5/20 = 0.25</text>
+</svg>

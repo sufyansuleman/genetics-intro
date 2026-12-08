@@ -85,3 +85,17 @@ Every number and factual claim in learner-facing text. Sources are in `reference
 | 6 | PGS accuracy 2.5× lower East Asian, 4.9× lower African (17 traits, UKB) | Martin 2019 full text (PMC6563838) `[@martin2019]` | 2026-12-07 |
 | 6 | Extensive epigenetic reprogramming in germ cells and early embryo; human transgenerational inheritance controversial, confounded | Horsthemke 2018 full text (PMC6065375) `[@horsthemke2018]` | 2026-12-07 |
 | 6 | Genetic essentialism; overweighting of weak genetic explanations | Dar-Nimrod & Heine 2011 abstract `[@darnimrod2011]` | 2026-12-07 |
+| 7 | ~65% of adults worldwide downregulate lactase; persistence common in European ancestry and some African, Middle Eastern, South Asian groups; dominant | Itan 2010 full text + abstract `[@itan2010]` | 2026-12-08 |
+| 7 | East African variants (−14010C, −13915G, −13907G) on different haplotypes from European −13910T; sweep ~7,000 y; convergent evolution | Tishkoff 2007 abstract `[@tishkoff2007]` | 2026-12-08 |
+| 7 | Saudi −13915G allele arose independently; perhaps camel milk | Enattah 2008 abstract `[@enattah2008]` | 2026-12-08 |
+| 7 | −13910 region is an enhancer; T allele increases lactase promoter activity | Lewinsky 2005 abstract `[@lewinsky2005]`. *MCM6* intron location not stated in chapter (unverified) | 2026-12-08 |
+| 7 | Signatures of strong recent positive selection at *LCT* | Bersaglieri 2004 abstract `[@bersaglieri2004]` | 2026-12-08 |
+| 7 | Five lactase persistence variants known; convergent | Ségurel & Bon 2017 abstract `[@segurel2017]` | 2026-12-08 |
+| 7 | Cyprus β-thal carriers ~12% (earlier 15–18%); first population-wide premarital prevention program; haemoglobinopathies prevalent in former malaria regions (Mediterranean, Middle East, Africa) | Kountouris 2016 full text (PMC4873807) `[@kountouris2016]` | 2026-12-08 |
+| 7 | Haldane 1948 thalassemia–malaria hypothesis; worldwide malaria–hemoglobinopathy association | De Sanctis 2017 full text (PMC5333734) `[@desanctis2017]`. Taylor 2012 does not cover β-thal | 2026-12-08 |
+| 7 | VP: R59W in 43/45 patients, 26/27 families; founder 17th-century Dutch immigrant; prevalence much higher in South Africa | Meissner 1996 abstract `[@meissner1996]` | 2026-12-08 |
+| 7 | 93–95% of variation within populations; 3–5% among major groups (52 populations) | Rosenberg 2002 abstract `[@rosenberg2002]` | 2026-12-08 |
+| 7 | Dispersal of modern humans out of Africa (no date given in chapter) | Nielsen 2017 abstract `[@nielsen2017]` | 2026-12-08 |
+| 7 | Concerns about scientific validity of ancestry inference | Royal 2010 abstract `[@royal2010]`; "depends on reference groups" is a logical consequence of the method, full text not read | 2026-12-08 |
+| 7 | ASHG 2018 rejects linking genetics to racial supremacy | Title only `[@ashg2018]` (full text blocked) | 2026-12-08 |
+| 7 | Teaching human genetic variation could reduce racial bias | Donovan 2019, title only `[@donovan2019]` | 2026-12-08 |
