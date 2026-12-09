@@ -333,6 +333,98 @@ In the online version, each quiz question gives instant feedback on every option
 - B. No, GINA does not cover life insurance — Correct. GINA covers health insurance and employment, but not life or long-term care insurance.
 - C. Only if the test was done by a doctor — Who ordered the test does not change what GINA covers.
 
+## Integrative case study {.unnumbered}
+
+**Question 10.1.** Correct answer: C.
+
+- A. Genes only — Height has risen in many countries over a century, much faster than genes can change. The environment matters too.
+- B. The environment only — Height is highly heritable. Genes matter a lot.
+- C. Both genes and the environment — Correct. Most traits are shaped by both (Chapters 0 and 6).
+
+**Question 10.2.** Correct answer: A.
+
+- A. 3′-TACG-5′ — Correct. A pairs with T and G pairs with C, and the strands run in opposite directions (Chapter 1).
+- B. 3′-ATGC-5′ — This copies the sequence instead of pairing each base with its partner.
+- C. 3′-UACG-5′ — U is found in RNA, not DNA.
+
+**Question 10.3.** Correct answer: B.
+
+- A. Protein → RNA → DNA — The flow runs the other way.
+- B. DNA → RNA → protein — Correct. Transcription makes RNA from DNA; translation makes protein from RNA (Chapter 2).
+- C. RNA → DNA → protein — DNA is copied into RNA, not the other way round, in this process.
+
+**Question 10.4.** Correct answer: A.
+
+- A. All round — Correct. Every offspring is Rr, and one R is enough for round seeds (Chapter 3).
+- B. Half round, half wrinkled — That would need one parent to be Rr. Here every offspring gets one R and one r.
+- C. All wrinkled — Wrinkled needs two r alleles, but every offspring gets an R from the round parent.
+
+**Question 10.5.** Correct answer: A.
+
+- A. Meiosis shuffles chromosomes and crossing over mixes them — Correct. Each egg and sperm gets a different mix (Chapter 3).
+- B. Mutations change most genes in every generation — New variants are few: about 60 in each child (Chapter 5).
+- C. The older sibling takes the better genes — Each pregnancy gets a new random mix; birth order does not matter.
+
+**Question 10.6.** Correct answer: B.
+
+- A. Autosomal recessive — Recessive conditions often skip generations.
+- B. Autosomal dominant — Correct. One copy is enough, so the condition appears in each generation, and father-to-son passing rules out X-linked inheritance (Chapter 4).
+- C. X-linked recessive — A father passes his Y, not his X, to his sons.
+
+**Question 10.7.** Correct answer: B.
+
+- A. Nonsense — A nonsense variant creates a stop codon. That is Lily's variant.
+- B. Missense — Correct. One amino acid is swapped for another (Chapter 5).
+- C. Frameshift — A frameshift adds or removes letters and changes every codon after it.
+
+**Question 10.8.** Correct answer: A.
+
+- A. Harmless — Correct. Most variants have no effect on health; only a few cause disease (Chapter 5).
+- B. Harmful — Each person carries millions of variants and most cause no problems.
+- C. New in that person — Most variants are inherited; only about 60 are new in each child.
+
+**Question 10.9.** Correct answer: B.
+
+- A. Your height is mostly fixed by your genes — Heritability describes a population, not a person.
+- B. In a particular population, much of the variation in height is linked to genetic differences — Correct. It is a population statistic, and it can change if the environment changes (Chapter 6).
+- C. Tall parents always have tall children — Children of tall parents are often tall, but not always (Chapter 6).
+
+**Question 10.10.** Correct answer: B.
+
+- A. Natural selection — Selection depends on an allele's effect on survival or reproduction.
+- B. Genetic drift — Correct. Chance changes in allele frequency are strongest in small populations (Chapter 7).
+- C. Migration — Migration brings alleles in from other populations.
+
+**Question 10.11.** Correct answer: B.
+
+- A. Each "race" has its own set of genes — All humans share the same genes. Variants differ gradually across the world.
+- B. Most genetic variation is found within populations, not between them — Correct (Chapter 7).
+- C. People from different continents share no variants — People everywhere share most of their genetic variation.
+
+**Question 10.12.** Correct answer: B.
+
+- A. Treat it as disease-causing — There is not enough evidence to say that.
+- B. Do not act on it as if it causes disease; it may be reclassified later — Correct. Most reclassified VUS turn out to be benign (Chapter 8).
+- C. Repeat the same test until the answer changes — The test result is not the problem; the evidence about the variant is.
+
+**Question 10.13.** Correct answer: B.
+
+- A. True positives — When a condition is rare, even a few false positives can outnumber the true cases.
+- B. False alarms that need a diagnostic test — Correct. This is why screening results are always followed by a diagnostic test (Chapter 8).
+- C. Impossible to interpret — They can be interpreted, using natural frequencies.
+
+**Question 10.14.** Correct answer: A.
+
+- A. It is somatic editing and is not passed to the patient's children — Correct. Only egg, sperm or embryo editing is passed on (Chapter 9).
+- B. It is germline editing because DNA is changed — All editing changes DNA. What matters is which cells are changed.
+- C. It changes every cell in the body — Only the cells that the editor reaches are changed.
+
+**Question 10.15.** Correct answer: B.
+
+- A. All kinds of insurance — GINA does not cover life or long-term care insurance.
+- B. Health insurance and employment — Correct (Chapter 9).
+- C. Nothing; it is only advice — GINA is a federal law.
+
 ## Practice case answers {.unnumbered}
 
 ### DNA: the instruction book in every cell {.unnumbered}
@@ -512,5 +604,44 @@ In the online version, each quiz question gives instant feedback on every option
 1. 1 in 4 (Chapter 3).
 2. For example: embryo testing with IVF (costly, may not work, and some people object to unused embryos); testing during pregnancy (a small risk of miscarriage, and a hard decision if the baby is affected); accepting the chance (a 1 in 4 risk of another child with thalassemia, though treatments keep improving). Other options are donor eggs or sperm, adoption, and not having more children.
 3. Very little: on average, 3 in 4 embryos are unaffected, so testing can usually find one. Editing embryos to start a pregnancy is not accepted at present [@summit2023] and is ruled out in countries that have ratified the Oviedo Convention [@oviedo1997]. Its safety is unknown.
+
+### Integrative case study {.unnumbered}
+
+**Practice case 1** (**Step 1: How did Lily inherit thalassemia?** *(Chapter 3)*)
+
+1. Lily is bb. Thomas and Sarah are both Bb.
+2. For each pregnancy: 1 in 4 affected (bb), 1 in 2 a carrier (Bb) and 1 in 4 not a carrier (BB). Each pregnancy has the same chances, whatever happened before.
+
+**Practice case 2** (**Step 2: Is Jack a carrier?** *(Chapter 4)*)
+
+1. 2 in 3.
+2. Jack is healthy, so he cannot be bb. That leaves three equally likely boxes: BB, Bb and bB. Two of the three are carriers. Knowing he is unaffected changes the chance, which is why it is called a conditional chance.
+
+**Practice case 3** (**Step 3: What does Lily's variant do?** *(Chapters 2 and 5)*)
+
+1. *HBB* is the gene. `c.118C>T` means that position 118 of the coding DNA has a T where the reference sequence has a C. `p.(Gln40Ter)` means that, in the protein, amino acid 40 (glutamine) is replaced by a stop signal.
+2. The codon CAG becomes TAG, a stop codon. Translation stops early, and the faulty mRNA is mostly destroyed by nonsense-mediated decay, so no working β-globin is made. This makes it a β⁰ variant.
+
+**Practice case 4** (**Step 4: Eyes and height** *(Chapter 6)*)
+
+1. In the simple model, Thomas and Sarah each carry one blue-associated allele (Bb) and have brown eyes. Jack inherited the blue-associated allele from both of them (bb).
+2. Height is affected by thousands of variants. Each child inherits a different random mix of their parents' variants, so one child can get more "taller" variants and another more "shorter" ones. Food, health and sleep during childhood also matter.
+3. No. Eye color is mostly explained by one region (*HERC2*/*OCA2*), although other genes have small effects. Height depends on very many genes plus the environment.
+
+**Practice case 5** (**Step 5: Milk and malaria** *(Chapter 7)*)
+
+1. In populations that kept dairy animals, adults who could digest milk had an extra source of food and drink, so the variant was favored by natural selection and became common.
+2. Carriers of β-thalassemia are partly protected against severe malaria. This heterozygote advantage kept the variant common, even though people with two copies were severely ill.
+
+**Practice case 6** (**Step 6: Chloe and Ben** *(Chapter 8)*)
+
+1. 1/4 × 1/4 × 1/4 = 1/64, or about 16 in 1,000 pregnancies.
+2. Ben does not carry the family variant, so their children will not have β-thalassemia from it. Each child has a 1 in 2 chance of being a carrier like Chloe.
+3. Like every couple, they have a background chance of about 3 to 4 in 100 that a baby has a serious birth defect or genetic condition. As first cousins, they also have a small extra chance from other recessive variants they might share. And no test can find every possible variant.
+
+**Practice case 7** (**Step 7: Choices** *(Chapters 8 and 9)*)
+
+1. Accepting the 1 in 4 chance; testing during pregnancy; IVF with embryo testing; donor eggs or sperm; adoption; or not having more children. Each raises different medical, practical, ethical and religious considerations, and the choice is theirs.
+2. No. Exa-cel edits blood stem cells, which is somatic editing. Lily's eggs would not be changed. Each of her children would inherit one of her two *HBB* copies, both of which carry the family variant, so every child would be at least a carrier. (When exa-cel was first approved, it was for people aged 12 and over.)
 
 :::

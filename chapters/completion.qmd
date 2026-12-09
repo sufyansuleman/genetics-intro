@@ -1,0 +1,20 @@
+# Completion page {.unnumbered}
+
+You have worked through the core course. Type your name to add it to the page, then print it or save it as a PDF.
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {completion} from "../components/completion.js"
+completion()
+```
+:::
+
+::: {.content-visible unless-format="html"}
+Name: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+has completed **An introduction to human genetics**.
+
+Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+*This is a personal record of your learning. It is not a certificate or qualification.*
+:::

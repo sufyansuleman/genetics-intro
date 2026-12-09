@@ -123,3 +123,6 @@ Every number and factual claim in learner-facing text. Sources are in `reference
 | 9 | UK Code: predictive results not used except Huntington, life cover > £500,000 | Code PDF `[@ukcode2018]` | 2026-12-08 |
 | 9 | Base editing infant, CPS1 deficiency (~50% early mortality), developed within 6 months of birth, LNP, doses ~7 and 8 months, 7-week outcomes, no serious adverse events | Musunuru 2025 abstract + PMC full text `[@musunuru2025]` | 2026-12-08 |
 | 9 | Perspectives quotes: Nuffield principles; Dignitas Personae §26; Ghaly and Loike & Flaum paraphrased, not quoted (Sufyan, 2026-12-08) | Pages opened `[@nuffield2018; @dignitas2008; @ghaly2019; @loike2022]` | 2026-12-08 |
+| 10 | TDT presents between 6 and 24 months; feeding problems; infants fail to thrive and become progressively pale; microcytic anemia; in β⁰ homozygotes HbA absent and HbF 92–95% | Galanello & Origa 2010 PMC full text `[@galanello2010]` | 2026-12-09 |
+| 10 | De novo count (about 60 per child) reused in final quiz | Kong 2012 (logged Ch 5) | 2026-12-09 |
+| 10 | Where-next resources: MedlinePlus Genetics, Learn.Genetics (University of Utah), DNA Learning Center (CSHL), yourgenome (Wellcome Genome Campus), GeneReviews (NCBI Bookshelf) | Pages opened (HTTP 200, owner names on page). genome.gov blocks curl; glossary URL taken from the Ch 9 check | 2026-12-09 |

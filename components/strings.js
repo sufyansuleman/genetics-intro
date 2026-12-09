@@ -450,7 +450,8 @@ export const strings =
         }
       }
     ]
-  },
+  }
+,
   "readReport": {
     "title": "Read the report",
     "intro": "This is a made-up carrier-test report. Select each section to see what it means in plain language.",
@@ -738,6 +739,178 @@ export const strings =
         "good": "In the US, the Genetic Information Nondiscrimination Act (GINA, 2008) protects people from genetic discrimination in health insurance and employment. It does not cover life or long-term care insurance."
       }
     ]
+  },
+  "courseName": "An introduction to human genetics",
+  "casePedigree": {
+    "title": "Build the family tree",
+    "intro": "Build Lily's family tree one step at a time. Read the family history, then answer the question. The drawing grows when you choose the right answer.",
+    "stepOf": "Step {n} of {total}",
+    "historyHeading": "Family history",
+    "startOver": "Start over",
+    "next": "Next step",
+    "questionLabel": "Question",
+    "wrong": "Not quite.",
+    "tryAgain": "Try again.",
+    "addedPrefix": "Added to the drawing:",
+    "started": "Started over. {step}.",
+    "newStep": "{step}. Read the family history, then answer the question.",
+    "done": "The family tree is complete. Use it to answer the guided questions below.",
+    "chartTitle": "Lily's family tree",
+    "chartEmpty": "The drawing is empty. Answer step 1 to add Lily.",
+    "noteDiabetes": "early diabetes",
+    "noteTested": "tested: no variant",
+    "engaged": "engaged",
+    "steps": [
+      {
+        "text": "Lily is 8 months old. She is pale and tired and has thalassemia. She is the person who brought the family to the clinic.",
+        "question": "How do we draw Lily?",
+        "added": "Lily",
+        "options": [
+          {
+            "label": "Filled circle with an arrow",
+            "correct": true,
+            "feedback": "Yes. A circle for a female, filled because she is affected; the arrow marks the proband, the person who brought the family to the clinic."
+          },
+          {
+            "label": "Empty circle",
+            "correct": false,
+            "feedback": "An empty symbol means unaffected. Lily has the condition."
+          },
+          {
+            "label": "Filled square",
+            "correct": false,
+            "feedback": "Squares are for males."
+          }
+        ],
+        "alt": "A pedigree with one person: Lily, a filled circle with an arrow marking her as the proband."
+      },
+      {
+        "text": "Lily's parents, Thomas and Sarah, are healthy. They are first cousins. Lily has a brother, Jack, who is 6 and healthy.",
+        "question": "How do we join Thomas and Sarah?",
+        "added": "Thomas, Sarah and Jack",
+        "options": [
+          {
+            "label": "A double line",
+            "correct": true,
+            "feedback": "Yes. A double line shows that partners are blood relatives."
+          },
+          {
+            "label": "A single line",
+            "correct": false,
+            "feedback": "A single line is used for partners who are not related."
+          },
+          {
+            "label": "A dashed line",
+            "correct": false,
+            "feedback": "In this family tree, a dashed line shows an engagement."
+          }
+        ],
+        "alt": "Generation IV now has Jack, a healthy boy, and Lily. Their parents Thomas and Sarah are in generation III, joined by a double line because they are first cousins."
+      },
+      {
+        "text": "Thomas's parents are Peter and Margaret. Sarah's parents are John and Anne. Peter and John are brothers. Their parents died many years ago.",
+        "question": "How do we show that Peter and John's parents have died?",
+        "added": "generations I and II: Peter, Margaret, John, Anne and Peter and John's deceased parents",
+        "options": [
+          {
+            "label": "A diagonal line through each symbol",
+            "correct": true,
+            "feedback": "Yes. A diagonal line through a symbol shows that the person has died."
+          },
+          {
+            "label": "Filled symbols",
+            "correct": false,
+            "feedback": "Filling means affected, not deceased."
+          },
+          {
+            "label": "Leave them out",
+            "correct": false,
+            "feedback": "They are needed: they are the link between Thomas and Sarah."
+          }
+        ],
+        "alt": "Generations I and II are added. Generation I: a deceased couple, each symbol crossed by a diagonal line. Generation II: their sons Peter and John with their wives Margaret and Anne. Peter and Margaret are the parents of Thomas; John and Anne are the parents of Sarah."
+      },
+      {
+        "text": "Thomas's sister Emma is married to Paul; their children are Oliver and Grace. Sarah's brother Mark is married to Laura; their daughter is Chloe. Sarah's sister Helen is married to David; their son is Ben. Chloe and Ben are engaged. Paul and his mother both developed diabetes at a young age, and Oliver was recently found to have high blood sugar.",
+        "question": "Is Paul a blood relative of Lily?",
+        "added": "Emma, Paul, Mark, Laura, Helen, David, Oliver, Grace, Chloe and Ben, with a note \"early diabetes\" under Paul and Oliver",
+        "options": [
+          {
+            "label": "No, he married into the family",
+            "correct": true,
+            "feedback": "Right. Paul is related to Lily only by marriage, so his diabetes did not come down Lily's side of the family."
+          },
+          {
+            "label": "Yes, he is her uncle by blood",
+            "correct": false,
+            "feedback": "Paul is Emma's husband. He is Lily's uncle by marriage."
+          },
+          {
+            "label": "Yes, through Peter",
+            "correct": false,
+            "feedback": "Peter is Emma's father, not Paul's."
+          }
+        ],
+        "alt": "The tree now has four generations. Generation III also has Emma and Paul, Mark and Laura, and Helen and David. Generation IV also has Oliver and Grace, Chloe and Ben. Chloe and Ben are joined by a dashed line labeled engaged. The notes \"early diabetes\" are under Paul and Oliver."
+      },
+      {
+        "text": "Lily has two copies of the thalassemia variant.",
+        "question": "From this family tree alone, who MUST be a carrier?",
+        "added": "carrier dots on Thomas and Sarah",
+        "options": [
+          {
+            "label": "Thomas and Sarah",
+            "correct": true,
+            "feedback": "Yes. Lily got one variant copy from each parent, so both parents must carry it. They are obligate carriers."
+          },
+          {
+            "label": "Peter and John",
+            "correct": false,
+            "feedback": "One of each pair of grandparents probably passed it on, but we cannot tell which one."
+          },
+          {
+            "label": "Everyone in generation III",
+            "correct": false,
+            "feedback": "Emma, Mark and Helen each have a 1 in 2 chance, but none must be a carrier."
+          }
+        ],
+        "alt": "Thomas and Sarah now have a dot in the middle of their symbols to show that they are carriers."
+      },
+      {
+        "text": "Chloe and Ben had carrier tests (Chapter 8). Chloe is a carrier. Ben's test found no variant.",
+        "question": "How do we show Chloe's result?",
+        "added": "a carrier dot on Chloe and the note \"tested: no variant\" under Ben",
+        "options": [
+          {
+            "label": "A dot in the middle of her symbol",
+            "correct": true,
+            "feedback": "Yes. A dot in the middle of a symbol marks a carrier: a healthy person with one copy of the variant."
+          },
+          {
+            "label": "Fill her symbol",
+            "correct": false,
+            "feedback": "Filling means affected. Chloe is healthy."
+          },
+          {
+            "label": "No change",
+            "correct": false,
+            "feedback": "Her test result is useful information for the family tree."
+          }
+        ],
+        "alt": "The finished tree. Chloe has a carrier dot and the note \"tested: no variant\" is under Ben."
+      }
+    ]
+  },
+  "completion": {
+    "title": "Course completion card",
+    "nameLabel": "Your name",
+    "privacy": "Your name stays in this browser. It is not sent or saved anywhere.",
+    "placeholderName": "Your name",
+    "has": "has completed",
+    "note": "This is a personal record of your learning. It is not a certificate or qualification.",
+    "print": "Print this page",
+    "nameAdded": "Name added to the card",
+    "cardLabel": "Completion card"
   }
 }
 ;

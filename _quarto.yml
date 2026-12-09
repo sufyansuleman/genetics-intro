@@ -23,6 +23,8 @@ book:
     - chapters/08-genetics-in-your-life.qmd
     - chapters/09-editing-life.qmd
     - chapters/10-case-study.qmd
+    - chapters/completion.qmd
+    - chapters/where-next.qmd
     - part: "Advanced track (optional)"
       chapters:
         - advanced/a1-rare-monogenic.qmd

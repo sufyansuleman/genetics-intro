@@ -1,0 +1,25 @@
+# Where next? {.unnumbered}
+
+If you want to keep learning, these resources are free to use.
+
+## Go deeper in this book
+
+The **optional advanced chapters** return to Lily's family:
+
+- [When one variant is enough: rare and monogenic disorders](../advanced/a1-rare-monogenic.qmd) looks at how geneticists decide whether a variant causes disease.
+- [From rare to common: the genetics of complex disorders](../advanced/a2-rare-to-common.qmd) follows the diabetes on Paul's side of the family.
+
+## Free resources
+
+| Resource | Who makes it | What you will find |
+|---|---|---|
+| [MedlinePlus Genetics](https://medlineplus.gov/genetics/) | US National Library of Medicine | Plain-language pages on genetic conditions, genes and testing |
+| [Talking Glossary of Genomic and Genetic Terms](https://www.genome.gov/genetics-glossary) | US National Human Genome Research Institute | Short definitions of genetics terms, with pictures |
+| [Learn.Genetics](https://learn.genetics.utah.edu/) | University of Utah | Interactive lessons on DNA, inheritance and evolution |
+| [DNA Learning Center](https://dnalc.cshl.edu/) | Cold Spring Harbor Laboratory | Animations and activities about DNA and genetics |
+| [yourgenome](https://www.yourgenome.org/) | Wellcome Genome Campus | Articles, stories and activities about genes and genomes |
+| [GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1116/) | Hosted by the US National Center for Biotechnology Information | Detailed clinical summaries of genetic conditions, written for health professionals (advanced) |
+
+## Careers
+
+Genetics is used in many jobs, including genetic counseling, laboratory science, medicine, research and data science. The resources above are a good starting point for finding out more.
