@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="780" viewBox="0 0 760 780" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+<title id="t">You decide: four scenarios</title>
+<desc id="d">Summary of four ungraded decision scenarios from Chapter 9: choosing embryos, editing blood cells, sharing your DNA, and an employer asking for a genetic test. Each shows one choice with one argument for it and one concern about it. There are no right or wrong answers.</desc>
+<rect id="background" width="760" height="780" fill="#fff"/>
+<text id="title" x="20" y="34" font-size="22" font-weight="700">You decide: four scenarios</text>
+<text id="subtitle" x="20" y="58" font-size="16">Not graded. One example choice per scenario is shown.</text>
+<g id="s1">
+<rect x="20" y="76" width="720" height="165" rx="6" fill="#f1f3f5" stroke="#000" stroke-width="1.5"/>
+<text x="34" y="102" font-size="18" font-weight="700">1. Choosing embryos</text>
+<text x="34" y="124" font-size="16">Two thalassemia carriers want another child. Their daughter Lily is affected.</text>
+<text x="34" y="148" font-size="16" font-weight="700">Choice: IVF with embryo testing</text>
+<line x1="38" y1="158" x2="38" y2="178" stroke="#009E73" stroke-width="4"/>
+<text x="48" y="172" font-size="16"><tspan font-weight="700">For: </tspan>They can choose an embryo that will not have thalassemia.</text>
+<line x1="38" y1="186" x2="38" y2="226" stroke="#D55E00" stroke-width="4" stroke-dasharray="5 3"/>
+<text x="48" y="200" font-size="16"><tspan font-weight="700">Concern: </tspan>IVF is expensive, involves medical procedures and does not always</text>
+<text x="48" y="220" font-size="16">work.</text>
+</g>
+<g id="s2">
+<rect x="20" y="251" width="720" height="165" rx="6" fill="#f1f3f5" stroke="#000" stroke-width="1.5"/>
+<text x="34" y="277" font-size="18" font-weight="700">2. Editing blood cells</text>
+<text x="34" y="299" font-size="16">A 13-year-old with severe sickle cell disease is offered exa-cel, a blood stem cell edit.</text>
+<text x="34" y="323" font-size="16" font-weight="700">Choice: Have exa-cel</text>
+<line x1="38" y1="333" x2="38" y2="353" stroke="#009E73" stroke-width="4"/>
+<text x="48" y="347" font-size="16"><tspan font-weight="700">For: </tspan>The edit is in body cells only, so it is not passed to children.</text>
+<line x1="38" y1="361" x2="38" y2="381" stroke="#D55E00" stroke-width="4" stroke-dasharray="5 3"/>
+<text x="48" y="375" font-size="16"><tspan font-weight="700">Concern: </tspan>It needs strong chemotherapy, which has serious side effects.</text>
+</g>
+<g id="s3">
+<rect x="20" y="426" width="720" height="165" rx="6" fill="#f1f3f5" stroke="#000" stroke-width="1.5"/>
+<text x="34" y="452" font-size="18" font-weight="700">3. Sharing your DNA</text>
+<text x="34" y="474" font-size="16">A genealogy site offers to find your relatives. Police may search the site.</text>
+<text x="34" y="498" font-size="16" font-weight="700">Choice: Upload and allow police searches</text>
+<line x1="38" y1="508" x2="38" y2="528" stroke="#009E73" stroke-width="4"/>
+<text x="48" y="522" font-size="16"><tspan font-weight="700">For: </tspan>You may find relatives you never knew.</text>
+<line x1="38" y1="536" x2="38" y2="576" stroke="#D55E00" stroke-width="4" stroke-dasharray="5 3"/>
+<text x="48" y="550" font-size="16"><tspan font-weight="700">Concern: </tspan>Your DNA also says things about your relatives, who did not agree</text>
+<text x="48" y="570" font-size="16">to share it.</text>
+</g>
+<g id="s4">
+<rect x="20" y="601" width="720" height="165" rx="6" fill="#f1f3f5" stroke="#000" stroke-width="1.5"/>
+<text x="34" y="627" font-size="18" font-weight="700">4. An employer asks</text>
+<text x="34" y="649" font-size="16">A US company offers you a job, then asks for a genetic test "to plan health benefits".</text>
+<text x="34" y="673" font-size="16" font-weight="700">Choice: Take the test</text>
+<line x1="38" y1="683" x2="38" y2="703" stroke="#009E73" stroke-width="4"/>
+<text x="48" y="697" font-size="16"><tspan font-weight="700">For: </tspan>You want the job and think the result is harmless.</text>
+<line x1="38" y1="711" x2="38" y2="731" stroke="#D55E00" stroke-width="4" stroke-dasharray="5 3"/>
+<text x="48" y="725" font-size="16"><tspan font-weight="700">Concern: </tspan>The result could be used against you or your relatives.</text>
+</g>
+</svg>

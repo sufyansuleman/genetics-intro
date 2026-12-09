@@ -36,7 +36,7 @@ The SVG pedigree for Ch 10 is drawn from this list and the cast table.
 | II-2 | Margaret | Grandmother | 77 | Blue eyes, nobody else in II–III has them (Ch 6) |
 | II-3 | John | Peter's brother | 76 | *HBB* carrier (unknown to him) |
 | II-4 | Anne | John's wife, unrelated | 74 | Carries a blue-eye allele, which is how Sarah gets one |
-| III-1 | Thomas | Peter & Margaret's son | 34 | Carrier; Lily's father |
+| III-1 | Thomas | Peter & Margaret's son | 34 | Carrier; Lily's father. Ch 9 (pc9-3, You decide): he and Sarah consider another child |
 | III-2 | Emma | Thomas's sister | 38 | Oliver & Grace's mother; average height |
 | III-3 | Paul | Emma's husband, unrelated | 40 | Average height; **source of the diabetes thread** (§4) |
 | III-4 | Sarah | John's daughter; Thomas's first cousin and wife | 31 | Carrier; Lily's mother |
@@ -44,7 +44,7 @@ The SVG pedigree for Ch 10 is drawn from this list and the cast table.
 | III-6 | Laura | Mark's wife, unrelated | 44 | — |
 | III-7 | Helen | Sarah's sister | 47 | Ben's mother; carrier status unknown (prior 1/2) |
 | III-8 | David | Helen's husband, unrelated | 50 | — |
-| IV-1 | Lily | Thomas & Sarah's daughter | 8 months | Transfusion-dependent β-thalassemia (Ch 3–5, 8, A1); family first introduced in Ch 3 |
+| IV-1 | Lily | Thomas & Sarah's daughter | 8 months | Transfusion-dependent β-thalassemia (Ch 3–5, 8, 9, A1); family first introduced in Ch 3. Ch 9: too young for exa-cel as first approved (12+) |
 | IV-2 | Jack | Thomas & Sarah's son | 6 | Unaffected; carrier probability 2/3 (Ch 4); **blue eyes** (Ch 6) |
 | IV-3 | Oliver | Emma & Paul's son | 17 | Tall (Ch 6); MODY question (A2) |
 | IV-4 | Grace | Emma & Paul's daughter | 14 | Short (Ch 6) |

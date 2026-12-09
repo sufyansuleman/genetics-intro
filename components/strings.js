@@ -565,6 +565,179 @@ export const strings =
         "keyBase": "Shaded: child with β-thalassemia (none here)"
       }
     ]
+  },
+  "youDecide": {
+    "title": "You decide",
+    "intro": "Four real-world situations. For each one, pick the choice you lean toward. Then read what people say for and against it. You can change your choice at any time. There are no right or wrong answers and no scores.",
+    "scenarioLabel": "Scenarios",
+    "choiceLegend": "What would you do?",
+    "choiceNote": "Choice {n}",
+    "prev": "Previous",
+    "next": "Next",
+    "seen": "seen",
+    "current": "current",
+    "stepLabel": "Scenario {n} of {total}: {title}",
+    "forHead": "Arguments people make for this choice",
+    "concernHead": "Concerns people raise",
+    "goodHead": "Good to know",
+    "pickPrompt": "Pick a choice to see the arguments and concerns.",
+    "liveScenario": "Scenario {n} of {total}: {title}. Pick one of three choices.",
+    "liveChoice": "Scenario {n}: {title}. Choice {c} shown: {label}. Arguments and concerns are listed below.",
+    "allSeen": "You have now seen all four scenarios.",
+    "reflectHead": "Reflect",
+    "reflect": "Which scenario was hardest for you to decide? What information or values made it hard?",
+    "note": "This activity is not graded. People weigh these questions differently, and that is normal.",
+    "scenarios": [
+      {
+        "id": "s1",
+        "title": "Choosing embryos",
+        "situation": "Thomas and Sarah are both carriers of β-thalassemia. Their daughter Lily has the condition. They are thinking about having another child.",
+        "choices": [
+          {
+            "label": "IVF with embryo testing",
+            "for": [
+              "They can choose an embryo that will not have thalassemia.",
+              "They avoid having to make a decision later in pregnancy."
+            ],
+            "concerns": [
+              "IVF is expensive, involves medical procedures and does not always work.",
+              "Some people believe an embryo deserves protection from the start, so they object to embryos being left unused."
+            ]
+          },
+          {
+            "label": "Get pregnant and test during pregnancy",
+            "for": [
+              "They learn early whether the baby is affected and can prepare or decide.",
+              "No IVF is needed."
+            ],
+            "concerns": [
+              "The tests carry a small risk of miscarriage.",
+              "If the baby is affected, they face a very hard decision."
+            ]
+          },
+          {
+            "label": "Get pregnant without testing",
+            "for": [
+              "Some families accept whatever child they have, often for personal or religious reasons.",
+              "Treatments for thalassemia keep improving."
+            ],
+            "concerns": [
+              "There is a 1 in 4 chance the child will have thalassemia."
+            ]
+          }
+        ],
+        "good": "Every option here is legal in many countries and chosen by real families. Genetic counselors support the couple's own choice."
+      },
+      {
+        "id": "s2",
+        "title": "Editing blood cells",
+        "situation": "A 13-year-old has severe sickle cell disease with painful crises. Doctors offer exa-cel, a therapy that edits the person's own blood stem cells.",
+        "choices": [
+          {
+            "label": "Have exa-cel",
+            "for": [
+              "In a trial, 29 of 30 patients followed long enough had no painful crises for at least a year.",
+              "The edit is in body cells only, so it is not passed to children."
+            ],
+            "concerns": [
+              "It needs strong chemotherapy, which has serious side effects.",
+              "It is very expensive."
+            ]
+          },
+          {
+            "label": "Wait for more long-term results",
+            "for": [
+              "Long-term effects are not yet known."
+            ],
+            "concerns": [
+              "Crises and organ damage can continue while waiting."
+            ]
+          },
+          {
+            "label": "Keep current treatment",
+            "for": [
+              "Current treatments are familiar, and their effects are known."
+            ],
+            "concerns": [
+              "They manage the disease but do not stop it."
+            ]
+          }
+        ],
+        "good": "This is somatic editing: it changes one person's blood cells, not their eggs or sperm."
+      },
+      {
+        "id": "s3",
+        "title": "Sharing your DNA",
+        "situation": "You took a DNA test for fun. A genealogy website offers to find your relatives if you upload your results, and police may search the site.",
+        "choices": [
+          {
+            "label": "Upload and allow police searches",
+            "for": [
+              "Police have used genealogy sites to identify suspects in old crimes.",
+              "You may find relatives you never knew."
+            ],
+            "concerns": [
+              "Your DNA also says things about your relatives, who did not agree to share it."
+            ]
+          },
+          {
+            "label": "Upload but opt out of police searches",
+            "for": [
+              "You can find relatives while limiting police use."
+            ],
+            "concerns": [
+              "Your relatives' DNA is still partly visible through yours.",
+              "Site rules can change."
+            ]
+          },
+          {
+            "label": "Do not upload",
+            "for": [
+              "You keep the most control over your data."
+            ],
+            "concerns": [
+              "Your relatives may upload theirs anyway."
+            ]
+          }
+        ],
+        "good": "Researchers estimated that about 60% of searches for people of European descent in the US would find a third cousin or closer in a database of 1.28 million people."
+      },
+      {
+        "id": "s4",
+        "title": "An employer asks",
+        "situation": "A company in the US offers you a job, then asks you to take a genetic test \"to plan health benefits\".",
+        "choices": [
+          {
+            "label": "Take the test",
+            "for": [
+              "You want the job and think the result is harmless."
+            ],
+            "concerns": [
+              "The result could be used against you or your relatives."
+            ]
+          },
+          {
+            "label": "Refuse",
+            "for": [
+              "Your genetic information is private."
+            ],
+            "concerns": [
+              "You may worry about how the employer will react."
+            ]
+          },
+          {
+            "label": "Ask for advice first",
+            "for": [
+              "Get to know your rights before deciding."
+            ],
+            "concerns": [
+              "It takes time."
+            ]
+          }
+        ],
+        "good": "In the US, the Genetic Information Nondiscrimination Act (GINA, 2008) protects people from genetic discrimination in health insurance and employment. It does not cover life or long-term care insurance."
+      }
+    ]
   }
 }
 ;

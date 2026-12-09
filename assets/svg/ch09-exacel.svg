@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="640" viewBox="0 0 760 640" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+  <title id="t">How exa-cel works: a loop of five steps</title>
+  <desc id="d">Five numbered steps in a loop. Step 1: collect blood stem cells from the patient. Step 2: edit the cells in a lab, where CRISPR switches off the BCL11A enhancer. Step 3: chemotherapy clears the old bone marrow. Step 4: edited cells are put back. Step 5: new red blood cells make fetal hemoglobin. An arrow from step 5 returns to step 1 to show the cycle from patient to patient. A side note says the cells are edited outside the body, which is ex vivo, and that the edit is somatic and not passed to children.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker>
+  </defs>
+  <rect id="background" width="760" height="640" fill="#fff"/>
+  <text id="title" x="20" y="32" font-size="22" font-weight="700">How exa-cel works</text>
+  <g id="arrows" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#arrow)">
+    <path id="arrow-1-2" d="M 195 138 L 195 160"/>
+    <path id="arrow-2-3" d="M 195 258 L 195 280"/>
+    <path id="arrow-3-4" d="M 195 378 L 195 400"/>
+    <path id="arrow-4-5" d="M 195 498 L 195 520"/>
+    <path id="arrow-5-1" d="M 370 574 L 700 574 L 700 90 L 372 90" stroke-dasharray="8 5"/>
+  </g>
+  <g id="step-1">
+    <rect x="20" y="50" width="350" height="88" rx="8" fill="#fff" stroke="#000" stroke-width="2.5"/>
+    <circle cx="52" cy="94" r="18" fill="#000"/><text x="52" y="101" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+    <text x="80" y="88" font-size="16">Collect blood stem cells</text><text x="80" y="110" font-size="16">from the patient</text>
+  </g>
+  <g id="step-2">
+    <rect x="20" y="160" width="350" height="98" rx="8" fill="#E69F00" fill-opacity=".35" stroke="#000" stroke-width="2.5"/>
+    <circle cx="52" cy="209" r="18" fill="#000"/><text x="52" y="216" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+    <text x="80" y="188" font-size="16">Edit the cells in a lab: CRISPR</text><text x="80" y="210" font-size="16">switches off the <tspan font-style="italic">BCL11A</tspan></text><text x="80" y="232" font-size="16">enhancer</text>
+  </g>
+  <g id="step-3">
+    <rect x="20" y="280" width="350" height="98" rx="8" fill="#fff" stroke="#000" stroke-width="2.5"/>
+    <circle cx="52" cy="329" r="18" fill="#000"/><text x="52" y="336" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+    <text x="80" y="324" font-size="16">Chemotherapy clears the old</text><text x="80" y="346" font-size="16">bone marrow</text>
+  </g>
+  <g id="step-4">
+    <rect x="20" y="400" width="350" height="98" rx="8" fill="#fff" stroke="#000" stroke-width="2.5"/>
+    <circle cx="52" cy="449" r="18" fill="#000"/><text x="52" y="456" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+    <text x="80" y="444" font-size="16">Edited cells are put back</text><text x="80" y="466" font-size="16">into the patient</text>
+  </g>
+  <g id="step-5">
+    <rect x="20" y="520" width="350" height="108" rx="8" fill="#0072B2" fill-opacity=".18" stroke="#000" stroke-width="2.5"/>
+    <circle cx="52" cy="574" r="18" fill="#000"/><text x="52" y="581" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+    <text x="80" y="558" font-size="16">New red blood cells make</text><text x="80" y="580" font-size="16">fetal hemoglobin</text>
+  </g>
+  <g id="side-note">
+    <rect x="400" y="130" width="280" height="190" rx="8" fill="#fff" stroke="#000" stroke-width="2.5" stroke-dasharray="8 4"/>
+    <text x="414" y="160" font-size="18" font-weight="700">Side note</text>
+    <text x="414" y="188" font-size="16">Edited outside the body</text>
+    <text x="414" y="210" font-size="16">(ex vivo).</text>
+    <text x="414" y="244" font-size="16" font-weight="700">Somatic: not passed to</text>
+    <text x="414" y="266" font-size="16" font-weight="700">children.</text>
+  </g>
+</svg>

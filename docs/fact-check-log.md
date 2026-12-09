@@ -108,3 +108,18 @@ Every number and factual claim in learner-facing text. Sources are in `reference
 | 8 | Transfusion + chelation transformed thalassemia major into a chronic disease with prolonged life expectancy; HSCT curative for suitable patients | Kattamis 2022 abstract `[@kattamis2022]` | 2026-12-08 |
 | 8 | Beti-cel 20/22 (91%) transfusion independent; exa-cel 32/35 (91%) | Locatelli 2022, 2024 abstracts `[@locatelli2022; @locatelli2024]`. Approval dates left to Ch 9 | 2026-12-08 |
 | 8 | Background 3–4% + 2–3 points for first cousins | Bennett 2002 (logged Ch 4) `[@bennett2002]` | 2026-12-08 |
+| 9 | He Jiankui revealed 25 Nov 2018; twins; CCR5/HIV; edits not Δ32; mosaics; critique: risk/benefit (no need, sperm washing), flawed consent, unclear approval, secrecy | Greely 2019 PMC full text `[@greely2019]` | 2026-12-08 |
+| 9 | Three-year sentence (30 Dec 2019); court acknowledged a third child | MIT Technology Review page opened `[@mittr2019]`. Fine (3 M yuan) not used: snippet only | 2026-12-08 |
+| 9 | CRISPR-Cas9 programmable cutting, bacterial immunity; Nobel 2020 wording | Jinek 2012 abstract `[@jinek2012]`; Nobel press release `[@nobel2020]` | 2026-12-08 |
+| 9 | Exa-cel: ex vivo, autologous HSPCs, erythroid-specific BCL11A enhancer, busulfan; 29/30 VOC-free ≥12 mo (44 dosed) | Frangoul 2024 abstract `[@frangoul2024]` | 2026-12-08 |
+| 9 | Exa-cel TDT 32/35 transfusion independent | Locatelli 2024 abstract `[@locatelli2024]` | 2026-12-08 |
+| 9 | MHRA 15 Nov 2023 (announced 16 Nov), 12+; FDA SCD 8 Dec 2023, 12+; FDA TDT 16 Jan 2024, 12+ | MHRA release; FDA release; FDA SBRA PDF `[@mhra2023; @fda2023casgevy; @fda2024casgevy]`. Later age expansions (2026) not used | 2026-12-08 |
+| 9 | "Heritable human genome editing remains unacceptable at this time" | Royal Society summit statement, 8 Mar 2023 `[@summit2023]` | 2026-12-08 |
+| 9 | Oviedo Art 11 and 13 wording; EU Charter Art 21 "genetic features" | Treaty texts `[@oviedo1997; @eucharter2000]` | 2026-12-08 |
+| 9 | Golden State Killer arrest 24 Apr 2018 via free online genealogy database | Guerrini 2018 abstract `[@guerrini2018]`. GEDmatch not named (MyHeritage role disputed) | 2026-12-08 |
+| 9 | ~60% of searches for European-descent US individuals find ≥3rd cousin; 1.28 M database | Erlich 2018 abstract `[@erlich2018]` | 2026-12-08 |
+| 9 | Sites changed to opt-in for police searches (2019) | PBS/AP 2019 page `[@pbs2019]` | 2026-12-08 |
+| 9 | GINA: health insurance and employment; not life or long-term care | NHGRI glossary `[@nhgri_gina]`. Disability insurance not mentioned, so not claimed | 2026-12-08 |
+| 9 | UK Code: predictive results not used except Huntington, life cover > £500,000 | Code PDF `[@ukcode2018]` | 2026-12-08 |
+| 9 | Base editing infant, CPS1 deficiency (~50% early mortality), developed within 6 months of birth, LNP, doses ~7 and 8 months, 7-week outcomes, no serious adverse events | Musunuru 2025 abstract + PMC full text `[@musunuru2025]` | 2026-12-08 |
+| 9 | Perspectives quotes: Nuffield principles; Dignitas Personae §26; Ghaly and Loike & Flaum paraphrased, not quoted (Sufyan, 2026-12-08) | Pages opened `[@nuffield2018; @dignitas2008; @ghaly2019; @loike2022]` | 2026-12-08 |

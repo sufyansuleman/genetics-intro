@@ -295,6 +295,44 @@ In the online version, each quiz question gives instant feedback on every option
 - B. Taking a family history and drawing a pedigree — Counselors do this to work out the chance of a condition.
 - C. Telling a couple which option to choose — Correct. Counselors help people make informed choices of their own.
 
+## Editing life: the future and its questions {.unnumbered}
+
+**Question 9.1.** Correct answer: B.
+
+- A. It is made normally, just more slowly — A nonsense variant does more than slow things down. Look back at Chapter 5.
+- B. Little or no working β-globin is made — Correct. A nonsense variant puts a "stop" signal too early, so no full-length protein is made (Chapter 5).
+- C. It is made with one different amino acid — That describes a missense variant, such as the sickle cell variant.
+
+**Question 9.2.** Correct answer: C.
+
+- A. Every cell in the body — Most body cells never take part in making a child.
+- B. Blood cells — Blood cells stay in the person's own body.
+- C. Egg and sperm cells — Correct. Only egg and sperm cells carry DNA to the next generation (Chapter 3).
+
+**Question 9.3.** Correct answer: A.
+
+- A. It finds the matching DNA sequence — Correct. Its bases pair with the target sequence and lead Cas9 there.
+- B. It cuts the DNA — Cutting is Cas9's job. The guide shows Cas9 where to cut.
+- C. It repairs the cut — The cell's own repair systems fix the cut.
+
+**Question 9.4.** Correct answer: B.
+
+- A. Yes, because the edit is in the patient's DNA — The edit is only in blood cells, not in all of the patient's DNA.
+- B. No, because it is somatic editing — Correct. Eggs and sperm are not changed, so the edit is not passed on.
+- C. Only if both parents had exa-cel — Even then, neither parent's eggs or sperm would carry the edit.
+
+**Question 9.5.** Correct answer: C.
+
+- A. There were already safe ways to stop the father passing on HIV — This was a reason: there was no medical need.
+- B. The edits were unexpected, and the babies were mosaics — This was a reason: the risks were unknown.
+- C. CRISPR cannot cut human DNA — Correct, this was not a reason. CRISPR can cut human DNA, which is why the work was possible.
+
+**Question 9.6.** Correct answer: B.
+
+- A. Yes, GINA covers all insurance — GINA covers health insurance, not every kind.
+- B. No, GINA does not cover life insurance — Correct. GINA covers health insurance and employment, but not life or long-term care insurance.
+- C. Only if the test was done by a doctor — Who ordered the test does not change what GINA covers.
+
 ## Practice case answers {.unnumbered}
 
 ### DNA: the instruction book in every cell {.unnumbered}
@@ -454,5 +492,25 @@ In the online version, each quiz question gives instant feedback on every option
 1. No. It tests for an allele that changes how the immune system reacts to one medicine. This is pharmacogenetics.
 2. Confirmed reactions happen almost only in people who carry the allele. Not giving abacavir to carriers removed nearly all of the people at risk.
 3. They should be given a different HIV medicine.
+
+### Editing life: the future and its questions {.unnumbered}
+
+**Practice case 1** (**Exa-cel: somatic or germline?**)
+
+1. Somatic. Only blood stem cells are edited, not eggs, sperm or embryos.
+2. The edit cannot be inherited. Each child of a patient with thalassemia still inherits one of the patient's two *HBB* copies, with the original variant.
+3. A stem cell (bone marrow) transplant from a matched donor (Chapter 8).
+
+**Practice case 2** (**The Golden State Killer**)
+
+1. Relatives share DNA. Matches to distant cousins, combined with family trees, narrowed the search to him.
+2. The relatives who uploaded their DNA, and other relatives whose DNA they partly share, none of whom agreed to a criminal search.
+3. For: it can solve serious crimes and free wrongly suspected people. Against: people did not agree to this use of their data, and it affects relatives who never took a test.
+
+**Practice case 3** (**Thomas and Sarah's next child**)
+
+1. 1 in 4 (Chapter 3).
+2. For example: embryo testing with IVF (costly, may not work, and some people object to unused embryos); testing during pregnancy (a small risk of miscarriage, and a hard decision if the baby is affected); accepting the chance (a 1 in 4 risk of another child with thalassemia, though treatments keep improving). Other options are donor eggs or sperm, adoption, and not having more children.
+3. Very little: on average, 3 in 4 embryos are unaffected, so testing can usually find one. Editing embryos to start a pregnancy is not accepted at present [@summit2023] and is ruled out in countries that have ratified the Oviedo Convention [@oviedo1997]. Its safety is unknown.
 
 :::
