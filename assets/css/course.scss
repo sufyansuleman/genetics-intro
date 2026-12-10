@@ -71,3 +71,6 @@ $oi-purple: #CC79A7;
     summary:focus-visible { outline: 3px solid $oi-blue; outline-offset: 2px; }
   }
 }
+
+// Glossary links on first bold use: keep text colour, dotted underline.
+a.gloss-link { color: inherit; text-decoration: underline dotted; text-underline-offset: 2px; }

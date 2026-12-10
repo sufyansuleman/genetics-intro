@@ -1,6 +1,8 @@
 project:
   type: book
-  pre-render: scripts/build-answers.ts
+  pre-render:
+    - scripts/build-answers.ts
+    - scripts/build-glossary.ts
   output-dir: _book
 
 lang: en-US
@@ -51,3 +53,4 @@ format:
 filters:
   - quiz
   - boxes
+  - filters/glossary-links.lua

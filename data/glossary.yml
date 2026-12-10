@@ -1,0 +1,950 @@
+- term: 3′ end
+  slug: three-prime-end
+  aliases: [3' end, three prime end]
+  def: "The other end of a DNA strand, named after numbered carbon atoms in the sugar."
+  chapter: chapters/01-dna.qmd
+- term: 5′ end
+  slug: five-prime-end
+  aliases: [5' end, five prime end]
+  def: "One end of a DNA strand, named after numbered carbon atoms in the sugar. The two ends are the 5′ end and the 3′ end."
+  chapter: chapters/01-dna.qmd
+- term: allele
+  slug: allele
+  aliases: [alleles]
+  def: "One version of a gene."
+  chapter: chapters/03-inheritance.qmd
+- term: allele frequency
+  slug: allele-frequency
+  aliases: [allele frequencies]
+  def: "The share of all copies of a gene in a population that are one particular allele."
+  chapter: chapters/07-populations.qmd
+- term: amino acid
+  slug: amino-acid
+  aliases: [amino acids]
+  def: "One of the smaller units that make up a protein chain."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: ancestry
+  slug: ancestry
+  aliases: []
+  def: "Where a person's ancestors lived and which populations they came from."
+  chapter: chapters/07-populations.qmd
+- term: aneuploidy
+  slug: aneuploidy
+  aliases: []
+  def: "A whole chromosome that is extra or missing."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: anticipation
+  slug: anticipation
+  aliases: []
+  def: "A pattern in which a disease starts earlier in the next generation because the repeat can grow."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: antiparallel
+  slug: antiparallel
+  aliases: []
+  def: "Running in opposite directions, as the two strands of a double helix do."
+  chapter: chapters/01-dna.qmd
+- term: autosomal dominant
+  slug: autosomal-dominant
+  aliases: []
+  def: "The pattern of a condition caused by a dominant allele on an autosome. It appears in every generation, and each child of an affected parent has a 1 in 2 chance of inheriting it."
+  chapter: chapters/04-family-trees.qmd
+- term: autosomal recessive
+  slug: autosomal-recessive
+  aliases: []
+  def: "The pattern of a condition caused by a recessive allele on one of the 22 autosomes. Unaffected parents can have an affected child, and males and females are affected equally often."
+  chapter: chapters/04-family-trees.qmd
+- term: autosome
+  slug: autosome
+  aliases: [autosomes]
+  def: "Any of the chromosomes in pairs 1 to 22, numbered roughly from largest to smallest."
+  chapter: chapters/01-dna.qmd
+- term: backbone
+  slug: backbone
+  aliases: []
+  def: "The chain formed when sugars and phosphates link up. The bases project from it like the teeth of a comb."
+  chapter: chapters/01-dna.qmd
+- term: base
+  slug: base
+  aliases: [bases]
+  def: "One of the chemical units, A, T, G and C, that pair up to form the rungs of the DNA ladder."
+  chapter: chapters/01-dna.qmd
+- term: base editor
+  slug: base-editor
+  aliases: [base editors]
+  def: "A newer tool that changes a single DNA letter, for example C to T, without cutting both strands."
+  chapter: chapters/09-editing-life.qmd
+- term: Bayes' theorem
+  slug: bayes-theorem
+  aliases: [bayes theorem]
+  def: "A method for working out conditional probability, named after the 18th-century mathematician Thomas Bayes."
+  chapter: chapters/04-family-trees.qmd
+- term: bell curve
+  slug: bell-curve
+  aliases: [normal distribution]
+  def: "A pattern with many people near the average and fewer and fewer toward each end."
+  chapter: chapters/06-many-genes.qmd
+- term: benign
+  slug: benign
+  aliases: []
+  def: "A classification meaning the variant does not cause disease."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: blood transfusion
+  slug: blood-transfusion
+  aliases: [blood transfusions]
+  def: "A treatment that brings in blood from a donor. People with transfusion-dependent β-thalassemia need regular transfusions all their lives."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: carrier
+  slug: carrier
+  aliases: [carriers]
+  def: "A person with one working and one non-working copy of a gene. For example, a carrier of β-thalassemia has one working and one non-working copy of *HBB*."
+  chapter: chapters/03-inheritance.qmd
+- term: carrier test
+  slug: carrier-test
+  aliases: []
+  def: "A test for a healthy person, often planning a family, that asks whether they carry one copy of a recessive variant."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: Cas9
+  slug: cas9
+  aliases: []
+  def: "A protein that acts like molecular scissors. The guide RNA leads it to the matching sequence, where it cuts both strands of the DNA."
+  chapter: chapters/09-editing-life.qmd
+- term: cascade testing
+  slug: cascade-testing
+  aliases: []
+  def: "Offering testing to the relatives of someone with a known variant."
+  chapter: chapters/10-case-study.qmd
+- term: cell
+  slug: cell
+  aliases: [cells]
+  def: "The smallest unit that can live on its own. Each organ is made of cells."
+  chapter: chapters/01-dna.qmd
+- term: "Chargaff's rules"
+  slug: chargaffs-rules
+  aliases: []
+  def: "Erwin Chargaff's finding that DNA contains roughly equal amounts of A and T, and roughly equal amounts of G and C."
+  chapter: chapters/01-dna.qmd
+- term: chi-square test
+  slug: chi-square-test
+  aliases: []
+  def: "A statistical test that checks whether observed counts fit the counts you expect, such as a 3:1 ratio."
+  chapter: chapters/03-inheritance.qmd
+- term: chromatin
+  slug: chromatin
+  aliases: []
+  def: "The packed combination of DNA and protein."
+  chapter: chapters/01-dna.qmd
+- term: chromosome
+  slug: chromosome
+  aliases: [chromosomes]
+  def: "A structure in which the cell's DNA is packed inside the nucleus. Most human cells contain 46 chromosomes, arranged in 23 pairs."
+  chapter: chapters/01-dna.qmd
+- term: classification
+  slug: classification
+  aliases: []
+  def: "The part of a genetic test report that says how sure the laboratory is that a variant causes disease."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: ClinVar
+  slug: clinvar
+  aliases: []
+  def: "A public archive where laboratories share their classifications of variants and the evidence for them."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: codon
+  slug: codon
+  aliases: [codons]
+  def: "A group of three bases. Each codon specifies one amino acid or a signal to stop."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: common variant
+  slug: common-variant
+  aliases: [common variants, common variants with small effects]
+  def: "A variant that is frequent in the population and usually has a tiny effect, because natural selection keeps harmful large-effect variants rare. Together, common variants shape traits like height and conditions like type 2 diabetes."
+  chapter: advanced/a2-rare-to-common.qmd
+- term: complementary base pairing
+  slug: complementary-base-pairing
+  aliases: []
+  def: "The fixed rule by which the two DNA strands are held together: A pairs with T, and G pairs with C."
+  chapter: chapters/01-dna.qmd
+- term: conditional probability
+  slug: conditional-probability
+  aliases: []
+  def: "The chance of something, given what we already know. It explains why an unaffected sibling of a child with a recessive condition has a 2 in 3 chance of being a carrier, not 1 in 2."
+  chapter: chapters/04-family-trees.qmd
+- term: continuous variation
+  slug: continuous-variation
+  aliases: []
+  def: "Variation in which the values run smoothly from low to high, with no clear gaps."
+  chapter: chapters/06-many-genes.qmd
+- term: convergent evolution
+  slug: convergent-evolution
+  aliases: []
+  def: "When the same advantage appears independently in different populations."
+  chapter: chapters/07-populations.qmd
+- term: copy-number variant
+  slug: copy-number-variant
+  aliases: [copy-number variants]
+  def: "A stretch of thousands to millions of letters that is deleted or duplicated."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: CRISPR
+  slug: crispr
+  aliases: []
+  def: "A gene-editing tool that began as a defense system in bacteria, which use it to cut up the DNA of viruses that attack them."
+  chapter: chapters/09-editing-life.qmd
+- term: crossing over
+  slug: crossing-over
+  aliases: [recombination]
+  def: "The swapping of matching pieces between the two chromosomes of a pair before they separate, so each chromosome in a gamete is a new mixture. Also called recombination."
+  chapter: chapters/03-inheritance.qmd
+- term: de novo
+  slug: de-novo
+  aliases: [de novo variant]
+  def: "A variant that is new in a person, not present in either parent. The term is Latin for \"anew\"."
+  chapter: chapters/05-variants.qmd
+- term: deletion
+  slug: deletion
+  aliases: [deletions]
+  def: "A variant that removes letters from a DNA sequence."
+  chapter: chapters/05-variants.qmd
+- term: diagnostic test
+  slug: diagnostic-test
+  aliases: [diagnostic]
+  def: "A test that gives a firm answer for one person, often for someone with symptoms. It asks whether a genetic condition is the cause."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: direct-to-consumer test
+  slug: direct-to-consumer-test
+  aliases: [direct-to-consumer]
+  def: "A genetic test that anyone can buy. What it tests varies: ancestry, traits or some health risks."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: DNA
+  slug: dna
+  aliases: []
+  def: "A long molecule found in almost every cell of your body. It stores the instructions behind your traits."
+  chapter: index.qmd
+- term: DNA replication
+  slug: dna-replication
+  aliases: [replication]
+  def: "The process of copying DNA. Each strand serves as a template for a new partner, so each new molecule keeps one original strand."
+  chapter: chapters/01-dna.qmd
+- term: DNA sequence
+  slug: dna-sequence
+  aliases: [sequence]
+  def: "The order of the bases along a strand."
+  chapter: chapters/01-dna.qmd
+- term: dominant
+  slug: dominant
+  aliases: []
+  def: "Describes an allele that shows its effect with only one copy."
+  chapter: chapters/03-inheritance.qmd
+- term: dominant negative
+  slug: dominant-negative
+  aliases: []
+  def: "An effect in which the faulty protein joins with normal proteins and spoils them."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: double helix
+  slug: double-helix
+  aliases: []
+  def: "The shape of DNA: two strands twisted around each other, like a twisted ladder."
+  chapter: chapters/01-dna.qmd
+- term: enzyme
+  slug: enzyme
+  aliases: [enzymes]
+  def: "A protein that speeds up chemical reactions, such as the digestion of food."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: epigenetic
+  slug: epigenetic
+  aliases: [epigenetic marks, epigenetic mark]
+  def: "Describes chemical marks on DNA and its proteins that change which genes a cell uses without changing the DNA letters (\"epi\" means \"on top of\")."
+  chapter: chapters/06-many-genes.qmd
+- term: evolution
+  slug: evolution
+  aliases: []
+  def: "In genetics, change in allele frequencies over generations."
+  chapter: chapters/07-populations.qmd
+- term: exon
+  slug: exon
+  aliases: [exons]
+  def: "A section of a gene that remains and is joined together with the other exons."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: expressivity
+  slug: expressivity
+  aliases: []
+  def: "How strongly a condition shows in people who do have it, such as how severe it is or how early it starts."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: fertilization
+  slug: fertilization
+  aliases: []
+  def: "The joining of an egg and a sperm."
+  chapter: chapters/03-inheritance.qmd
+- term: fetal hemoglobin
+  slug: fetal-hemoglobin
+  aliases: []
+  def: "The hemoglobin that developing red blood cells mainly produce before birth, using the γ-globin genes."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: five-tier scale
+  slug: five-tier-scale
+  aliases: []
+  def: "The scale laboratories use to classify variants, combining frequency, predicted effect, family data, de novo status and lab tests."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: forensic genealogy
+  slug: forensic-genealogy
+  aliases: []
+  def: "Finding a suspect by uploading crime-scene DNA to a genealogy database, finding distant relatives, and building family trees until reaching the suspect."
+  chapter: chapters/09-editing-life.qmd
+- term: founder effect
+  slug: founder-effect
+  aliases: [founder effects]
+  def: "A special case of drift. A small group starts a new population, and an allele that was rare in the original population ends up much more common."
+  chapter: chapters/07-populations.qmd
+- term: frameshift
+  slug: frameshift
+  aliases: [frameshift variant]
+  def: "An insertion or deletion that shifts the way the codons are read."
+  chapter: chapters/05-variants.qmd
+- term: gain of function
+  slug: gain-of-function
+  aliases: []
+  def: "An effect in which the altered protein does too much, or does something new."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: gamete
+  slug: gamete
+  aliases: [gametes]
+  def: "An egg or a sperm. Gametes carry 23 chromosomes, one from each pair."
+  chapter: chapters/03-inheritance.qmd
+- term: gene
+  slug: gene
+  aliases: [genes]
+  def: "A stretch of DNA that carries the instructions for making a particular product, usually a protein."
+  chapter: index.qmd
+- term: gene pool
+  slug: gene-pool
+  aliases: []
+  def: "All the alleles of all the people in a population, taken together."
+  chapter: chapters/07-populations.qmd
+- term: gene regulation
+  slug: gene-regulation
+  aliases: []
+  def: "Control over which genes are transcribed, when, and how much."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: gene therapy
+  slug: gene-therapy
+  aliases: []
+  def: "A treatment that adds a working copy of a gene, or edits the person's own blood stem cells, and then returns the cells to the body."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: genetic code
+  slug: genetic-code
+  aliases: []
+  def: "The set of rules that links each codon to an amino acid."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: genetic counselor
+  slug: genetic-counselor
+  aliases: [genetic counselors]
+  def: "A health professional trained in both genetics and counseling."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: genetic discrimination
+  slug: genetic-discrimination
+  aliases: []
+  def: "Treating someone unfairly because of their genetic information, such as refusing them a job or insurance."
+  chapter: chapters/09-editing-life.qmd
+- term: genetic drift
+  slug: genetic-drift
+  aliases: [drift]
+  def: "Change in allele frequencies by chance, because which alleles get passed on in each generation is partly luck. Drift is strongest in small populations."
+  chapter: chapters/07-populations.qmd
+- term: genetic essentialism
+  slug: genetic-essentialism
+  aliases: []
+  def: "The habit of overrating genetic explanations even when the evidence is weak."
+  chapter: chapters/06-many-genes.qmd
+- term: genetics
+  slug: genetics
+  aliases: []
+  def: "The study of heredity and variation."
+  chapter: index.qmd
+- term: genome
+  slug: genome
+  aliases: []
+  def: "The complete set of DNA instructions."
+  chapter: index.qmd
+- term: genome-wide association study
+  slug: gwas
+  aliases: [gwas, genome-wide association study (gwas), genome-wide association studies]
+  def: "A method that scientists use to find variants that each change a trait slightly. At each SNP, it asks whether one allele is more common in people with a higher value of the trait."
+  chapter: chapters/06-many-genes.qmd
+- term: genotype
+  slug: genotype
+  aliases: []
+  def: "The pair of alleles a person carries for a gene."
+  chapter: chapters/03-inheritance.qmd
+- term: germline
+  slug: germline-variant
+  aliases: [inherited, inherited variant, germline variant]
+  def: "A variant that was already present in a parent's egg or sperm, so it can be passed on to a child."
+  chapter: chapters/05-variants.qmd
+- term: germline editing
+  slug: germline-editing
+  aliases: []
+  def: "Gene editing that changes an egg, a sperm or an early embryo."
+  chapter: chapters/09-editing-life.qmd
+- term: germline mosaicism
+  slug: germline-mosaicism
+  aliases: []
+  def: "A situation in which some of a parent's egg or sperm cells carry a variant that the parent's other cells do not, so a child can be affected even though the parent is not."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: gnomAD
+  slug: gnomad
+  aliases: []
+  def: "A collection of sequence data that shows how common each variant is."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: guide RNA
+  slug: guide-rna
+  aliases: []
+  def: "A short piece of RNA whose bases match the target DNA sequence. It leads Cas9 to the place to cut."
+  chapter: chapters/09-editing-life.qmd
+- term: haploinsufficiency
+  slug: haploinsufficiency
+  aliases: []
+  def: "A situation in which a protein is needed in large amounts and one working copy of the gene cannot make enough."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: Hardy-Weinberg principle
+  slug: hardy-weinberg-principle
+  aliases: [hardy–weinberg principle]
+  def: "A rule for estimating how common genotypes are from allele frequencies when people choose partners without regard to the gene. It lets you estimate carrier frequency from the frequency of a recessive condition, or the reverse."
+  chapter: chapters/07-populations.qmd
+- term: heredity
+  slug: heredity
+  aliases: []
+  def: "The passing of traits from parents to children."
+  chapter: index.qmd
+- term: heritability
+  slug: heritability
+  aliases: []
+  def: "The share of the differences between people in a group that comes from genetic differences between them, from 0 to 1. It describes a group, not one person."
+  chapter: chapters/06-many-genes.qmd
+- term: heteroplasmy
+  slug: heteroplasmy
+  aliases: []
+  def: "A mixture in one cell of normal mitochondrial DNA and copies with a variant."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: heterozygote advantage
+  slug: heterozygote-advantage
+  aliases: []
+  def: "When carriers of an allele have an advantage, as with sickle cell and thalassemia variants against malaria."
+  chapter: chapters/07-populations.qmd
+- term: heterozygous
+  slug: heterozygous
+  aliases: []
+  def: "Having two different alleles for a gene (*Aa*)."
+  chapter: chapters/03-inheritance.qmd
+- term: HGVS
+  slug: hgvs
+  aliases: []
+  def: "Today's standard notation for naming variants, which counts from the start codon."
+  chapter: chapters/05-variants.qmd
+- term: histone
+  slug: histone
+  aliases: [histones]
+  def: "A protein that DNA is wrapped around, like thread on spools, so that it fits into the nucleus."
+  chapter: chapters/01-dna.qmd
+- term: homozygous
+  slug: homozygous
+  aliases: []
+  def: "Having two identical alleles for a gene (*AA* or *aa*)."
+  chapter: chapters/03-inheritance.qmd
+- term: identical twins
+  slug: identical-twins
+  aliases: [identical twin]
+  def: "Twins who come from one fertilized egg and share nearly all their DNA."
+  chapter: chapters/06-many-genes.qmd
+- term: imprinting
+  slug: imprinting
+  aliases: []
+  def: "A situation in which it matters which parent a gene came from."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: in-frame
+  slug: in-frame
+  aliases: [in-frame insertion, in-frame deletion]
+  def: "An insertion or deletion that does not shift how the codons are read."
+  chapter: chapters/05-variants.qmd
+- term: independent assortment
+  slug: independent-assortment
+  aliases: []
+  def: "The way each chromosome pair separates on its own when gametes form, so which copy of one chromosome a gamete gets says nothing about the others."
+  chapter: chapters/03-inheritance.qmd
+- term: insertion
+  slug: insertion
+  aliases: [insertions]
+  def: "A variant that adds letters to a DNA sequence."
+  chapter: chapters/05-variants.qmd
+- term: intron
+  slug: intron
+  aliases: [introns]
+  def: "A section of a gene that is cut out of the RNA."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: iron chelation
+  slug: iron-chelation
+  aliases: []
+  def: "Treatment with medicines that bind extra iron so the body can remove it."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: karyotype
+  slug: karyotype
+  aliases: []
+  def: "An image of all the chromosomes of a cell, sorted into pairs."
+  chapter: chapters/01-dna.qmd
+- term: lactase persistence
+  slug: lactase-persistence
+  aliases: []
+  def: "Being able to digest milk as an adult."
+  chapter: chapters/07-populations.qmd
+- term: law of segregation
+  slug: law-of-segregation
+  aliases: []
+  def: "Mendel's rule that the two alleles separate when gametes form."
+  chapter: chapters/03-inheritance.qmd
+- term: likely benign
+  slug: likely-benign
+  aliases: []
+  def: "A classification meaning the variant probably does not cause disease."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: likely pathogenic
+  slug: likely-pathogenic
+  aliases: []
+  def: "A classification meaning the variant probably causes disease."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: loss of function
+  slug: loss-of-function
+  aliases: []
+  def: "An effect in which the altered copy of a gene makes no working protein."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: low-frequency variant
+  slug: low-frequency-variant
+  aliases: [low-frequency variants, low-frequency variants with intermediate effects]
+  def: "A variant that falls between rare and common and has an intermediate effect."
+  chapter: advanced/a2-rare-to-common.qmd
+- term: malaria
+  slug: malaria
+  aliases: []
+  def: "A disease caused by a tiny parasite that mosquitoes carry from person to person."
+  chapter: chapters/07-populations.qmd
+- term: Manhattan plot
+  slug: manhattan-plot
+  aliases: [manhattan plots]
+  def: "A plot of GWAS results with one dot per SNP."
+  chapter: chapters/06-many-genes.qmd
+- term: meiosis
+  slug: meiosis
+  aliases: []
+  def: "The special kind of cell division that makes gametes."
+  chapter: chapters/03-inheritance.qmd
+- term: messenger RNA
+  slug: messenger-rna
+  aliases: [mrna, messenger rna (mrna)]
+  def: "The RNA that carries the instructions for a protein."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: migration
+  slug: migration
+  aliases: [gene flow]
+  def: "The movement of alleles between populations when people move and have children with people from other populations. It is also called gene flow."
+  chapter: chapters/07-populations.qmd
+- term: missense
+  slug: missense-variant
+  aliases: [missense variant]
+  def: "A single-letter change in which the new codon codes for a different amino acid."
+  chapter: chapters/05-variants.qmd
+- term: mitochondria
+  slug: mitochondria
+  aliases: [mitochondrion]
+  def: "The small energy-producing compartments of the cell."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: mitochondrial inheritance
+  slug: mitochondrial-inheritance
+  aliases: [mitochondrial]
+  def: "Inheritance of a variant in the small genome of the mitochondria. A child gets mitochondria from the egg, so the variant passes from a mother to all her children, but never from a father."
+  chapter: chapters/04-family-trees.qmd
+- term: MODY
+  slug: mody
+  aliases: [maturity-onset diabetes of the young]
+  def: "Maturity-onset diabetes of the young: diabetes caused by a single variant in a single gene. It is inherited in a dominant pattern."
+  chapter: advanced/a2-rare-to-common.qmd
+- term: monogenic
+  slug: monogenic
+  aliases: [single-gene, single gene]
+  def: "Describes a trait that is controlled by one gene."
+  chapter: chapters/06-many-genes.qmd
+- term: mosaic
+  slug: mosaic
+  aliases: [mosaics]
+  def: "A person in whom some cells were edited and others were not."
+  chapter: chapters/09-editing-life.qmd
+- term: multifactorial
+  slug: multifactorial
+  aliases: []
+  def: "Describes a trait shaped by many genes together with the environment."
+  chapter: chapters/06-many-genes.qmd
+- term: mutation
+  slug: mutation
+  aliases: [mutations]
+  def: "A word geneticists use for a change in DNA. In everyday speech it suggests something harmful, so this course uses *variant* as the neutral term."
+  chapter: index.qmd
+- term: natural frequencies
+  slug: natural-frequencies
+  aliases: []
+  def: "A way to express risk as counts of people, such as about 16 of 1,000 couples, instead of percentages."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: natural selection
+  slug: natural-selection
+  aliases: []
+  def: "Change in allele frequencies that happens when an allele helps or harms people's chances of surviving and having children."
+  chapter: chapters/07-populations.qmd
+- term: negative result
+  slug: negative-result
+  aliases: [negative]
+  def: "A test result showing that no such variant was found. It does not always mean no risk."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: newborn screening
+  slug: newborn-screening
+  aliases: []
+  def: "Testing every newborn baby to find those who could have a treatable condition."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: non-identical twins
+  slug: non-identical-twins
+  aliases: [non-identical twin]
+  def: "Twins who come from two eggs and share about half their DNA, like any brothers and sisters."
+  chapter: chapters/06-many-genes.qmd
+- term: nonsense
+  slug: nonsense-variant
+  aliases: [nonsense variant]
+  def: "A single-letter change in which the new codon is a stop codon, so the protein ends early."
+  chapter: chapters/05-variants.qmd
+- term: nonsense-mediated decay
+  slug: nonsense-mediated-decay
+  aliases: []
+  def: "A quality-control system in cells that recognizes many mRNAs with an early stop codon and destroys them before much protein is made."
+  chapter: chapters/05-variants.qmd
+- term: nucleotide
+  slug: nucleotide
+  aliases: [nucleotides]
+  def: "A building block of a DNA strand. Each strand is a chain of nucleotides."
+  chapter: chapters/01-dna.qmd
+- term: nucleus
+  slug: nucleus
+  aliases: []
+  def: "A compartment enclosed by a membrane, found in most human cells. It holds the cell's DNA."
+  chapter: chapters/01-dna.qmd
+- term: pathogenic
+  slug: pathogenic
+  aliases: []
+  def: "A classification meaning the variant causes disease."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: pedigree
+  slug: pedigree
+  aliases: [family tree, pedigrees]
+  def: "A family tree that geneticists use to follow a condition through a family."
+  chapter: chapters/04-family-trees.qmd
+- term: penetrance
+  slug: penetrance
+  aliases: [reduced penetrance]
+  def: "Whether a person who carries a variant actually shows the condition. When some carriers stay unaffected, geneticists call it reduced penetrance."
+  chapter: chapters/04-family-trees.qmd
+- term: pharmacogenetic test
+  slug: pharmacogenetic-test
+  aliases: [pharmacogenetic]
+  def: "A test for a person about to take a medicine that asks whether the medicine will work for them or harm them."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: phenotype
+  slug: phenotype
+  aliases: []
+  def: "The trait that we can see or measure."
+  chapter: chapters/03-inheritance.qmd
+- term: phenylketonuria
+  slug: phenylketonuria
+  aliases: [pku, phenylketonuria (pku)]
+  def: "A condition caused by variants in both copies of the *PAH* gene, which makes an enzyme that breaks down phenylalanine, an amino acid found in protein-rich food."
+  chapter: chapters/06-many-genes.qmd
+- term: polygenic
+  slug: polygenic
+  aliases: []
+  def: "Describes a trait shaped by many genes. The word means \"many genes\"."
+  chapter: chapters/06-many-genes.qmd
+- term: polygenic score
+  slug: polygenic-score
+  aliases: [polygenic scores]
+  def: "The number you get by adding up a person's many small-effect alleles. It estimates risk; it does not give certainty."
+  chapter: chapters/06-many-genes.qmd
+- term: population
+  slug: population
+  aliases: [populations]
+  def: "A group of people who live in the same area and mostly have children with each other."
+  chapter: chapters/07-populations.qmd
+- term: positive predictive value
+  slug: positive-predictive-value
+  aliases: [ppv]
+  def: "The share of positive results that are true."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: positive result
+  slug: positive-result
+  aliases: [positive]
+  def: "A test result showing that a variant that causes disease (pathogenic or likely pathogenic) was found."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: predictive test
+  slug: predictive-test
+  aliases: [predictive]
+  def: "A test for a healthy person with a family history that asks whether they will develop a condition later in life."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: premutation
+  slug: premutation
+  aliases: []
+  def: "A repeat length, 55 to 200 repeats in the *FMR1* example, that can expand in a person's children."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: prenatal test
+  slug: prenatal-test
+  aliases: [prenatal]
+  def: "A test during a pregnancy that asks whether the baby has a particular condition."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: proband
+  slug: proband
+  aliases: [probands]
+  def: "The person whose diagnosis brought the family to the clinic. An arrow points to this person on a pedigree."
+  chapter: chapters/04-family-trees.qmd
+- term: protein
+  slug: protein
+  aliases: [proteins]
+  def: "The product of most genes. A protein is a chain of smaller units called amino acids."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: Punnett square
+  slug: punnett-square
+  aliases: []
+  def: "A grid for working out the possible children of a couple."
+  chapter: chapters/03-inheritance.qmd
+- term: rare variant
+  slug: rare-variant
+  aliases: [rare variants, rare variants with large effects]
+  def: "A variant that is uncommon in the population and can have a large effect. Rare large-effect variants cause single-gene (Mendelian) conditions."
+  chapter: advanced/a2-rare-to-common.qmd
+- term: reading frame
+  slug: reading-frame
+  aliases: []
+  def: "The way the bases are grouped into codons. A variant can shift it."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: recessive
+  slug: recessive
+  aliases: []
+  def: "Describes an allele that shows its effect only with two copies."
+  chapter: chapters/03-inheritance.qmd
+- term: redundancy
+  slug: redundancy
+  aliases: [redundancy of the code]
+  def: "A feature of the genetic code in which most amino acids are encoded by two, four, or six codons."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: reference sequence
+  slug: reference-sequence
+  aliases: []
+  def: "A standard DNA sequence that scientists use for comparison. A variant is a place where a person's DNA differs from it."
+  chapter: chapters/05-variants.qmd
+- term: repair enzymes
+  slug: repair-enzymes
+  aliases: [repair enzyme]
+  def: "Proteins that find and fix most errors and damage in DNA."
+  chapter: chapters/05-variants.qmd
+- term: repeat expansion
+  slug: repeat-expansion
+  aliases: [repeat expansions]
+  def: "A short sequence repeated many times that can grow longer from one generation to the next."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: ribosome
+  slug: ribosome
+  aliases: [ribosomes]
+  def: "A molecular machine made of RNA and protein, where translation takes place."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: RNA
+  slug: rna
+  aliases: [ribonucleic acid]
+  def: "Ribonucleic acid, a molecule related to DNA in which the cell makes a working copy of a gene. It uses the base uracil (U) in place of thymine (T)."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: RNA polymerase
+  slug: rna-polymerase
+  aliases: []
+  def: "An enzyme that opens a short stretch of the double helix and builds an RNA strand by base pairing, using one DNA strand as a template."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: screening test
+  slug: screening-test
+  aliases: []
+  def: "A test that checks many people who have no symptoms, to find the few who need a closer look."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: segregation
+  slug: segregation
+  aliases: []
+  def: "How a variant travels with a condition in a family. If every affected relative has the variant and unaffected relatives mostly do not, the case for the variant gets stronger."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: semiconservative replication
+  slug: semiconservative-replication
+  aliases: []
+  def: "The way DNA is copied, so called because half of each original molecule is kept."
+  chapter: chapters/01-dna.qmd
+- term: sensitivity
+  slug: sensitivity
+  aliases: []
+  def: "The share of people with the condition whom a test correctly flags."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: sex chromosomes
+  slug: sex-chromosomes
+  aliases: [sex chromosome]
+  def: "The 23rd chromosome pair. Most females have two X chromosomes (XX), and most males have one X and one Y (XY)."
+  chapter: chapters/01-dna.qmd
+- term: sickle cell anemia
+  slug: sickle-cell-anemia
+  aliases: []
+  def: "An inherited blood condition in which a missense variant in *HBB* swaps one amino acid in β-globin."
+  chapter: chapters/05-variants.qmd
+- term: sickle cell trait
+  slug: sickle-cell-trait
+  aliases: []
+  def: "The carrier state of having one copy of the sickle cell variant. It protects strongly against severe malaria."
+  chapter: chapters/05-variants.qmd
+- term: silent
+  slug: silent-variant
+  aliases: [silent variant]
+  def: "A single-letter change in which the new codon codes for the same amino acid."
+  chapter: chapters/05-variants.qmd
+- term: single-nucleotide variant
+  slug: single-nucleotide-variant
+  aliases: [single-nucleotide variants, snv, snvs]
+  def: "A position in the DNA where one letter is replaced by another."
+  chapter: index.qmd
+- term: SNP
+  slug: snp
+  aliases: [snps, single-nucleotide polymorphism]
+  def: "A single-letter variant that is common in the population. The name is short for single-nucleotide polymorphism and is pronounced \"snip\"."
+  chapter: chapters/05-variants.qmd
+- term: SNP-heritability
+  slug: snp-heritability
+  aliases: []
+  def: "The part of the variation in a trait that common variants in a GWAS can explain."
+  chapter: advanced/a2-rare-to-common.qmd
+- term: somatic
+  slug: somatic-variant
+  aliases: [somatic variant]
+  def: "A variant that arises in a body cell later in life, for example in a skin cell exposed to sunlight."
+  chapter: chapters/05-variants.qmd
+- term: somatic cell
+  slug: somatic-cell
+  aliases: [somatic cells]
+  def: "A body cell of one person, such as a blood or liver cell."
+  chapter: chapters/09-editing-life.qmd
+- term: somatic editing
+  slug: somatic-editing
+  aliases: []
+  def: "Gene editing that changes somatic cells, the body cells of one person."
+  chapter: chapters/09-editing-life.qmd
+- term: somatic mosaicism
+  slug: somatic-mosaicism
+  aliases: []
+  def: "A situation in which a variant that arose after conception is present in only some of a person's body cells."
+  chapter: advanced/a1-rare-monogenic.qmd
+- term: specificity
+  slug: specificity
+  aliases: []
+  def: "The share of people without the condition whom a test correctly clears."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: start codon
+  slug: start-codon
+  aliases: []
+  def: "The codon where translation begins, AUG, which also specifies the amino acid methionine."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: stem cell transplant
+  slug: stem-cell-transplant
+  aliases: [bone marrow transplant]
+  def: "A treatment in which a matched donor's cells replace the cells that make blood. It can cure thalassemia, but it needs a suitable donor and carries serious risks."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: stop codon
+  slug: stop-codon
+  aliases: [stop codons]
+  def: "One of three codons, UAA, UAG, or UGA, where translation ends. They do not code for any amino acid."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: structural variant
+  slug: structural-variant
+  aliases: [structural variants]
+  def: "An insertion, deletion, duplication, or inversion of a longer stretch of DNA."
+  chapter: index.qmd
+- term: template
+  slug: template
+  aliases: []
+  def: "A separated DNA strand that is used as the pattern for building a new partner strand."
+  chapter: chapters/01-dna.qmd
+- term: trait
+  slug: trait
+  aliases: [traits]
+  def: "Any feature that can be observed or measured, such as eye color, height, blood group, or the risk of developing a disease."
+  chapter: index.qmd
+- term: transcription
+  slug: transcription
+  aliases: []
+  def: "Copying a gene into RNA."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: transcription factor
+  slug: transcription-factor
+  aliases: [transcription factors]
+  def: "A protein that binds to certain stretches of DNA and either helps or blocks RNA polymerase."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: transfer RNA
+  slug: transfer-rna
+  aliases: [trna, trnas, transfer rnas, transfer rnas (trnas)]
+  def: "An adapter molecule that brings amino acids to the ribosome."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: translation
+  slug: translation
+  aliases: []
+  def: "The step in which ribosomes read mRNA three bases at a time, from a start codon to a stop codon."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: transposon
+  slug: transposon
+  aliases: []
+  def: "A piece of mobile DNA that can insert itself into a gene."
+  chapter: chapters/03-inheritance.qmd
+- term: true-breeding
+  slug: true-breeding
+  aliases: []
+  def: "Producing offspring like the parents generation after generation, as Mendel's round-seeded plants made only round seeds."
+  chapter: chapters/03-inheritance.qmd
+- term: type 2 diabetes
+  slug: type-2-diabetes
+  aliases: []
+  def: "A condition that raises blood sugar and is shaped by many common variants of small effect."
+  chapter: advanced/a2-rare-to-common.qmd
+- term: uracil
+  slug: uracil
+  aliases: [uracil (u)]
+  def: "The base (U) that RNA uses in place of thymine (T)."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: variant
+  slug: variant
+  aliases: [variants]
+  def: "A place in the genome where people differ."
+  chapter: index.qmd
+- term: variant of uncertain significance
+  slug: variant-of-uncertain-significance
+  aliases: [vus, uncertain significance]
+  def: "A variant that was found, but there is not yet enough evidence to say whether it causes disease. It should not be treated as harmful."
+  chapter: chapters/08-genetics-in-your-life.qmd
+- term: variation
+  slug: variation
+  aliases: []
+  def: "The differences between individuals."
+  chapter: index.qmd
+- term: X-linked dominant
+  slug: x-linked-dominant
+  aliases: []
+  def: "The pattern of a condition in which one copy of an allele on the X chromosome is enough to cause it."
+  chapter: chapters/04-family-trees.qmd
+- term: X-linked recessive
+  slug: x-linked-recessive
+  aliases: []
+  def: "The pattern of a condition caused by a recessive allele on the X chromosome. Mostly males are affected, it passes through unaffected carrier women, and it is never passed from father to son."
+  chapter: chapters/04-family-trees.qmd
+- term: β-thalassemia
+  slug: beta-thalassemia
+  aliases: [beta-thalassemia]
+  def: "An inherited blood disorder that develops when both copies of the *HBB* gene carry variants that reduce or stop the production of β-globin, one of the protein chains of hemoglobin."
+  chapter: index.qmd
+- term: β⁰
+  slug: beta-zero
+  aliases: [beta zero, beta-zero]
+  def: "The name geneticists give to a variant that leaves no working β-globin made from the gene."
+  chapter: chapters/05-variants.qmd

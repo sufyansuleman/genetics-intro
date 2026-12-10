@@ -1,3 +1,21 @@
-# About
+# About {.unnumbered}
 
-<!-- TODO -->
+## Author
+
+Written by Sufyan Suleman.
+
+## Not medical advice
+
+This book is for education only. It is not medical advice. If you have a question about your own health or your family's genes, talk to a doctor or a genetic counselor.
+
+Lily's family, the case study in Chapter 10 and every practice case marked *Hypothetical* were made up for teaching. Any likeness to real people is by chance. Practice cases marked *Real* describe published cases, and each one is cited.
+
+## How the facts were checked
+
+Every number and factual claim in the book comes from a published source. You can find each source in the References. When we wrote a chapter, we checked each claim against its source and logged the claim, the source and the date of the check. Where the original paper could not be read, we used its abstract or a trusted summary, such as MedlinePlus, and left out details we could not confirm.
+
+Science changes, and mistakes happen. If you find an error, use the **Report an issue** link in the sidebar to tell us on GitHub.
+
+## License
+
+The text, diagrams and other content are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them if you give credit. The code, including the interactive widgets, is under the MIT License. Both license files are in the book's GitHub repository.

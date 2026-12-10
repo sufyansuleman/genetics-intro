@@ -1,3 +1,686 @@
-# Teacher guide
+# Teacher guide {.unnumbered}
 
-<!-- TODO -->
+This guide is for teachers who use the book with a class. Each chapter section gives objectives, a suggested timing, notes on the activity, discussion questions and a printable worksheet with answers.
+
+## How to use this book in class {.unnumbered}
+
+The book has one core path, Chapters 0 to 10, which moves from DNA to disease and ends with an integrative case study. The two chapters of the advanced track (A1 and A2) are optional. They follow the case study and assume learners have finished Chapters 3 to 6. Every chapter has an interactive widget with a static PDF fallback, a hands-on activity, a short quiz and practice cases. Chapter 0 has no activity, so use its widget in that slot.
+
+A family thread runs through the course. Lily's family appears in the pedigrees of Chapter 4 and the variants of Chapter 5, and returns in the case study in Chapter 10. Learners who finish a chapter can see the same family in a new light. Keep the answer pages and this guide's answer key for yourself: in the PDF, answers to the quizzes and practice cases are collected in an appendix.
+
+## Pacing {.unnumbered}
+
+Lesson counts assume 45-minute lessons and are suggestions. Shorten them by setting the practice cases as homework.
+
+| Chapter | Title | Suggested lessons | Activity |
+|:--|:----------------------|:--:|:------------------|
+| 0 | Why are you you? | 1 | None (use the widget) |
+| 1 | DNA: the instruction book in every cell | 2 | Extract DNA from strawberries |
+| 2 | From gene to protein | 2 | Translate on paper |
+| 3 | Inheritance: the rules of the game | 2 | Coin babies |
+| 4 | Family trees: reading the evidence | 2 | Draw Lily's family tree |
+| 5 | Variants: typos in the instructions | 2 | Mutate a message |
+| 6 | Many genes plus environment | 2 | Dice heights |
+| 7 | Populations, history and ancestry | 2 | Bag of alleles |
+| 8 | Genetics in your life | 2 | Draw the risk |
+| 9 | Editing life: the future and its questions | 2 | Where do you stand? |
+| 10 | Integrative case study | 2 | Counseling role-play |
+| A1 | When one variant is enough: rare and monogenic disorders | 2 | Count the repeats |
+| A2 | From rare to common: the genetics of complex disorders | 2 | Sort the cards |
+
+## Chapter 0: Why are you you? {.unnumbered}
+
+### Objectives
+
+1. Define genetics, heredity, variation and the genome.
+2. Explain why a difference of less than half a percent still adds up to millions of DNA letters.
+3. Distinguish traits shaped mostly by one gene, by many genes together with the environment, and mostly by the environment.
+4. Describe how this course is organized and how to use it.
+
+### Timing
+
+- Reading: 15 minutes
+- Widget ("How similar are we?"): 10 minutes
+- Activity: none
+- Quiz and practice cases: 15 to 20 minutes
+
+### Activity
+
+This chapter has no activity. Use the widget "How similar are we?" instead: ask learners to guess how much of their DNA they share with a stranger, then reveal the answer and see what the difference means in letters. Materials: a screen, or the PDF fallback figure. Safety: none needed.
+
+### Discussion questions
+
+1. Two people are about 99.6 to 99.9% identical in their DNA, yet they look different. How can both be true?
+2. Why does the course prefer the word *variant* to *mutation*?
+3. A trait is common in one family across three generations. What evidence would you want before deciding whether it is genetic, environmental or both?
+
+### Worksheet
+
+1. Genetics is the study of ______ (the passing of traits from parents to children) and ______ (the differences between individuals). \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. Two people differ at about 0.4% of the letters in a genome of about 3 billion letters. About how many letters is that? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. Why can family resemblance alone not show that a trait is genetic? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. Draw a line with three boxes: "mostly one gene", "many genes plus environment" and "mostly environment". Write each of these traits in the right box: height, β-thalassemia, the first language you speak. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. Give one genetic reason and one environmental reason why siblings differ. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. Heredity; variation.
+2. About 12 million letters.
+3. Family members share environments (diet, habits, language) as well as genes, so resemblance alone cannot tell the two apart.
+4. Left: β-thalassemia. Middle: height. Right: the first language you speak.
+5. Genetic: each child inherits a different combination of each parent's variants. Environmental: siblings differ in diet, illnesses and chance events during development.
+:::
+
+## Chapter 1: DNA: the instruction book in every cell {.unnumbered}
+
+### Objectives
+
+1. Trace the levels of organization from the body to cells, the nucleus, chromosomes, DNA and base pairs.
+2. Describe the structure of DNA: four bases, two strands, and the base-pairing rules.
+3. State that most human cells carry 46 chromosomes in 23 pairs, one set inherited from each parent.
+4. Explain how base pairing allows DNA to be copied.
+5. Explain why nearly every cell carries the same genome, and name the exceptions.
+
+### Timing
+
+- Reading: 20 minutes
+- Widgets ("Zoom into you", "Complete the strand"): 10 minutes
+- Activity: 20 minutes
+- Quiz and practice cases: 15 minutes
+
+### Activity
+
+**Extract DNA from strawberries.**
+
+Materials: 2–3 strawberries; a sealable plastic bag; 2 teaspoons of dish detergent; 1 teaspoon of salt; ½ cup of water; a coffee filter; a clear glass or cup; rubbing alcohol, chilled in the freezer beforehand; a wooden skewer or toothpick.
+
+Safety: Rubbing alcohol is flammable and poisonous if swallowed. Keep it away from flames, do not drink it, and have an adult handle it when children take part.
+
+Learners should see white, cloudy strands form where the alcohol and the strawberry liquid meet. The chapter explains that the detergent breaks open the cell and nuclear membranes, the salt helps the DNA molecules clump together, and DNA does not dissolve in alcohol. Each strand is a tangle of millions of DNA molecules mixed with other cell material, not a single molecule.
+
+### Discussion questions
+
+1. The DNA in one cell would be about 2 meters long, yet the nucleus is far too small to see. What does this tell you about how DNA is stored?
+2. Skin cells, muscle cells and nerve cells look very different. Why can they still carry the same genome?
+3. Why does knowing one strand of DNA let you work out the other?
+
+### Worksheet
+
+1. Most human cells have ______ chromosomes, arranged in ______ pairs. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. Write the partner strand for the template strand ATGCCGTA. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. Put these in order from largest to smallest: nucleus, body, base pair, cell, chromosome, organ, DNA double helix. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. Explain how base pairing makes it possible to copy DNA. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. Name one exception to the rule that every cell carries the same genome. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. 46; 23.
+2. TACGGCAT (A pairs with T, and G pairs with C).
+3. Body, organ, cell, nucleus, chromosome, DNA double helix, base pair.
+4. The two strands separate and each serves as a template. Enzymes place the matching base opposite each letter (A opposite T, G opposite C), so each new molecule has the same sequence as the original.
+5. Any one of: mature red blood cells lose their nucleus and carry no nuclear DNA; eggs and sperm carry 23 chromosomes instead of 46; small changes arise in individual cells during life.
+:::
+
+## Chapter 2: From gene to protein {.unnumbered}
+
+### Objectives
+
+1. Define a gene and a protein, and explain how they are related.
+2. Describe transcription (DNA to RNA) and translation (RNA to protein).
+3. Use a codon table to translate a short sequence.
+4. Explain why the genetic code is described as nearly universal.
+5. Explain how cells with the same genome become different by switching genes on and off.
+
+### Timing
+
+- Reading: 20 minutes
+- Widgets ("Secret message decoder", "Switch genes on"): 10 minutes
+- Activity: 15 minutes
+- Quiz and practice cases: 15 minutes
+
+### Activity
+
+**Translate on paper.** Work alone, or race in pairs.
+
+Materials: a printed copy of the codon table; paper and a pencil.
+
+Safety: No special hazards. If you use scissors to cut the strips, take normal care.
+
+Learners write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of three, replace every T with U, translate each codon with the table, and stop at the stop codon. The codons CAU (H), GAA (E), CUG (L) and CCU (P) spell HELP, after the start codon AUG (M). Learners then make a new sequence for a partner that spells a word of their choice.
+
+### Discussion questions
+
+1. Why does the cell make an RNA copy of a gene instead of using the DNA directly?
+2. Most amino acids are encoded by more than one codon. What does that mean for the effect of changing one letter in a gene?
+3. Every cell carries the same genes, yet only some are used in each cell type. What might switch a gene on or off?
+
+### Worksheet
+
+1. The flow of information is DNA, then ______ (copying a gene into RNA), then protein, made by ______ (reading the RNA codon by codon). \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. Name one way RNA differs from DNA. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. The coding strand reads ATG GGT GAA. Write the mRNA, then the amino acids as one-letter codes, using the codon table. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. Why can a bacterium read a human insulin gene? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. How do developing red blood cells come to make hemoglobin while pancreatic beta cells make insulin? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. Transcription; translation.
+2. Any one of: it is usually single-stranded; its sugar is ribose rather than deoxyribose; it uses uracil (U) in place of thymine (T).
+3. mRNA: AUG GGU GAA. Amino acids: M, G, E.
+4. The genetic code is nearly universal: bacteria, plants, fungi and animals all use the same code, with only minor exceptions.
+5. Gene regulation. Each cell type has its own combination of transcription factors, which bind regulatory DNA next to genes and switch on its own set of genes.
+:::
+
+## Chapter 3: Inheritance: the rules of the game {.unnumbered}
+
+### Objectives
+
+1. Use the terms allele, genotype, phenotype, homozygous and heterozygous correctly.
+2. Explain dominant and recessive alleles using Mendel's pea crosses.
+3. Describe how meiosis gives each egg or sperm one copy of each chromosome.
+4. Explain why siblings differ, using independent assortment and crossing over.
+5. Use a Punnett square and simple probability to predict the children of a couple, and explain why each pregnancy is independent.
+
+### Timing
+
+- Reading: 20 minutes
+- Widgets ("Punnett square builder", "Make 100 babies"): 10 minutes
+- Activity: 20 minutes
+- Quiz and practice cases: 15 minutes
+
+### Activity
+
+**Coin babies**
+
+Materials: two coins, one for each parent; paper and a pen for a tally chart.
+
+Safety: Flip coins over a table or tray so they do not roll away, and keep small coins away from young children.
+
+Both parents are carriers (*Aa*); heads means the gamete carries *A* and tails means *a*. Learners make 20 children and tally the genotypes, then compare with the expected 5 *AA*, 10 *Aa* and 5 *aa*. In a group, they add the tallies together and ask whether the combined result comes closer to 1:2:1. The chapter notes that a Punnett square gives expected proportions, and that small families often differ from 1:2:1.
+
+### Discussion questions
+
+1. Why is a recessive allele often hidden in a carrier?
+2. A couple's first child has a recessive condition. What is the chance that the second child does too, and why?
+3. Why are practically all eggs and sperm from one person different from one another?
+
+### Worksheet
+
+1. The pair of alleles a person carries for a gene is their ______. A person with the alleles *Aa* is ______. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. Mendel crossed a round-seeded plant with a wrinkled-seeded plant. What did the first generation look like, and what happened in the second generation? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. Draw a Punnett square for two carriers (*Aa* × *Aa*): write one parent's gametes across the top and the other's down the side, fill in the four boxes, and give the chance of *aa*. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. Name the two steps of meiosis that make siblings genetically different. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. Two carriers have a child with genotype *aa*. What is the chance that their next child is *aa*? What is the chance that two children are both *aa*? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. Genotype; heterozygous.
+2. All first-generation plants had round seeds. In the second generation, wrinkled seeds came back, in about one seed out of four (about 3 round to 1 wrinkled).
+3. The boxes are *AA*, *Aa*, *Aa* and *aa*. The chance of *aa* is 1 in 4.
+4. Independent assortment and crossing over.
+5. 1 in 4, because the chance applies to each pregnancy separately. Both children: 1/4 × 1/4 = 1/16.
+:::
+
+## Chapter 4: Family trees: reading the evidence {.unnumbered}
+
+### Objectives
+
+1. Read and draw a pedigree using the standard symbols.
+2. Recognize autosomal recessive, autosomal dominant and X-linked recessive patterns of inheritance.
+3. Explain why X-linked recessive conditions mostly affect males and are never passed from father to son.
+4. Calculate the chance that an unaffected brother or sister of an affected child is a carrier.
+5. Explain why children of related parents have a higher chance of a recessive condition.
+
+### Timing
+
+- Reading: 20 minutes
+- Widgets ("Pedigree detective", "The healthy sibling's chances"): 10 minutes
+- Activity: 25 minutes
+- Quiz and practice cases: 15 minutes
+
+### Activity
+
+**Draw Lily's family tree**
+
+Materials: paper, a pencil and a ruler.
+
+Safety: No hazards. Use the fictional family below rather than your own: family trees can reveal private information, such as adoption or unknown relatives.
+
+Learners use the standard symbols to draw the family described in the chapter, starting with the oldest generation at the top. They mark Lily as the proband, add a dot to the people who must be carriers, write "2/3" next to Jack, and say which other people might be carriers. They then compare their drawing with the full family tree in the "Related parents" section. The chapter marks Thomas and Sarah as carriers, joined by a double line because they are first cousins.
+
+### Discussion questions
+
+1. Why can a recessive condition seem to come from nowhere in a family?
+2. Why does knowing that Jack is unaffected change his chance of being a carrier from 1/2 to 2/3?
+3. Queen Victoria's family is sometimes given as an example of the harm of cousin marriage. What does the chapter say about that, and why?
+
+### Worksheet
+
+1. In a pedigree, what do a square, a circle and a filled symbol mean? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. Two unaffected parents have an affected child, and males and females are affected equally often. Which pattern of inheritance is likely, and what must be true of both parents? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. Sketch a three-generation pedigree for an autosomal dominant condition in which every affected person has an affected parent. Describe in words how the condition appears across the generations. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. A man has an X-linked recessive condition. Which of his children could inherit his X chromosome, and what happens to his sons? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. Two carriers of an autosomal recessive condition have an unaffected child. Explain why this child's chance of being a carrier is 2/3. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. Square: a male. Circle: a female. Filled: the person is affected.
+2. Autosomal recessive. Both parents must be carriers.
+3. The condition appears in every generation and does not skip. Each affected person has an affected parent, and unaffected people do not pass it on.
+4. All his daughters get his X and are carriers. His sons get his Y, so the condition is never passed from father to son.
+5. The child of two carriers is 1/4 *BB*, 1/2 *Bb* and 1/4 *bb*. Being unaffected rules out *bb*, leaving three equally likely boxes, two of which are carriers: 2/3.
+:::
+
+## Chapter 5: Variants: typos in the instructions {.unnumbered}
+
+### Objectives
+
+1. Use the terms variant, mutation and SNP correctly, and explain why most variants are harmless.
+2. Classify a single-letter change as silent, missense or nonsense, and predict its effect on the protein.
+3. Explain why insertions and deletions can cause a frameshift, and why some do not.
+4. Describe how new variants arise and how cells repair damaged DNA.
+5. Distinguish inherited, de novo and somatic variants, and say which can be passed on to children.
+
+### Timing
+
+- Reading: 20 minutes
+- Widget ("Edit the gene"): 10 minutes
+- Activity: 15 minutes
+- Quiz and practice cases: 15 minutes
+
+### Activity
+
+**Mutate a message**
+
+Materials: paper and a pen; six small cards. Write "change one letter" on two, "add one letter" on two and "delete one letter" on two.
+
+Safety: No hazards.
+
+Learners write a sentence of five three-letter words, such as THE DOG SAW THE CAT. A partner draws a card and applies it to one letter. The learner copies the new letters out in blocks of three from the first letter and reads the result. Together they decide which kind of variant they made: missense, nonsense, frameshift or in-frame. They then swap roles and ask which kind of change did the most damage to the sentence. The chapter gives no fixed answer; its sentence analogy shows that a frameshift garbles every word after the change.
+
+### Discussion questions
+
+1. Why is "variant" now preferred to "mutation" in clinics?
+2. The chapter says the size of a change is a poor guide to its effect. What example supports this?
+3. A child has a genetic condition but both parents test negative for the variant. What is the most likely explanation?
+
+### Worksheet
+
+1. A change that swaps one amino acid for another is called ______; a change that creates a stop codon is called ______. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. In sickle cell anemia the codon GAG becomes GTG. In Lily's family the codon CAG becomes TAG. Name the kind of change in each case. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. Delete the C from THE CAT ATE THE RAT, then regroup the letters in threes. Write the result and name this kind of variant. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. Which kind of variant (inherited, de novo or somatic) cannot be passed on to children, and why? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. Why can deleting three letters be less damaging than deleting one? Give the example from the chapter. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. Missense; nonsense.
+2. Sickle cell: missense (glutamate becomes valine). Lily's family: nonsense (glutamine becomes a stop codon).
+3. THE ATA TET HER AT. This is a frameshift.
+4. A somatic variant. It arises in a body cell later in life and is not in the eggs or sperm.
+5. Deleting three letters keeps the rest of the sequence in frame, so only one amino acid is lost. For example, F508del in the *CFTR* gene removes one phenylalanine, whereas deleting one letter shifts the reading frame.
+:::
+
+## Chapter 6: Many genes plus environment {.unnumbered}
+
+### Objectives
+
+1. Tell apart traits shaped mostly by one gene from traits shaped by many genes.
+2. Explain why many genes of small effect produce a smooth, bell-shaped spread of values.
+3. Give examples of the environment changing a trait, including a trait controlled by one gene.
+4. Say what heritability measures, and what it does not.
+5. Explain why eye color and earlobe shape are not simple one-gene traits.
+6. Describe what epigenetic marks are, without overstating what they do.
+
+### Timing
+
+- Reading: 15 minutes
+- Widget (Build a height): 5 minutes
+- Activity (Dice heights): 15 minutes
+- Quiz and practice cases: 10 minutes (the three practice cases may need a further lesson)
+
+### Activity
+
+**Dice heights.** Materials: five ordinary dice per group, paper and a pen; the class also needs a place to combine tallies and draw bar charts.
+
+Safety: No hazards.
+
+Learners roll one die 20 times and tally the results, then roll five dice together 20 times and tally the totals (between 5 and 30). After combining tallies and drawing a bar chart for each, they compare the shapes. One die gives the flat shape. The sum of five dice gives most results in the middle and few at the ends. Treating each die as one gene that adds to height, the five-dice chart looks more like the heights of real people. The chapter does not state exact tallies, so none are given here.
+
+### Discussion questions
+
+1. The Dutch grew much taller in about 150 years, although their genes changed little. What might have changed, and what does this show about genes and environment?
+2. A headline says scientists have found "the gene for" a trait. What would you want to know before believing it?
+3. PKU is caused by variants in a gene, yet a diet prevents most of the harm. Is it right to call PKU "genetic" or "environmental"? Explain your view.
+
+### Worksheet
+
+1. What is the name for a trait shaped by many genes together with the environment? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. Why do many genes of small effect produce a smooth bell curve rather than a few groups? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. What does a baby with PKU eat to prevent most of the brain damage? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. Heritability of adult height in men is about 0.9. Does this mean 90% of one man's height comes from his genes? Explain. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. What do epigenetic marks change: the DNA letters or which genes a cell uses? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. Multifactorial.
+2. With more genes there are more groups, so the values blur into a smooth range (continuous variation). Extreme values are rare because they need "tall" alleles at almost every gene, so most people land near the middle.
+3. A special low-phenylalanine diet, started soon after birth.
+4. No. Heritability describes the share of differences between people in a group, in one place and time. It is not about one person.
+5. Which genes a cell uses. The marks do not change the DNA letters.
+:::
+
+## Chapter 7: Populations, history and ancestry {.unnumbered}
+
+### Objectives
+
+1. Define allele frequency and calculate it from a simple count.
+2. Name four forces that change allele frequencies: mutation, natural selection, genetic drift and migration.
+3. Explain lactase persistence and protection against malaria as examples of natural selection.
+4. Explain why chance changes allele frequencies faster in small populations, and what a founder effect is.
+5. Explain why most human genetic variation lies within populations, and what ancestry tests can and cannot tell you.
+
+### Timing
+
+- Reading: 20 minutes
+- Widgets (Drift; Malaria and hemoglobin): 10 minutes
+- Activity (Bag of alleles): 20 minutes
+- Quiz and practice cases: 15 minutes (plan a second lesson if all three practice cases are used)
+
+### Activity
+
+**Bag of alleles.** Materials: a paper bag per group; 10 beads or paper slips of one color and 10 of another color, plus spares.
+
+Safety: Beads are a choking hazard for young children. Use paper slips instead if needed.
+
+Each group starts with 5 beads of each color (frequency 0.5 for each allele), draws 10 times with replacement, refills the bag to match the 10 draws, and repeats for 10 generations, recording the counts each time. Groups then compare results and, if time allows, repeat with 50 beads and 50 draws per generation. The chapter's point is drift: by chance alone, allele frequencies change and an allele can disappear, and chance matters more in small populations. Individual results will differ between groups.
+
+### Discussion questions
+
+1. Lactase persistence arose separately, with different variants, in Europe, Arabia and East Africa. What does this tell us about natural selection?
+2. Malaria is gone from Sardinia and Cyprus, yet thalassemia variants remain common. Why?
+3. The chapter says the race categories people use every day are social and historical, and a poor guide to anyone's genes. How can something be real in its effects on people's lives and still a poor guide to genes?
+
+**Running this discussion.** Learners may have personal or family stakes in these topics, including their own ancestry, a family health condition or experiences of racism. Agree ground rules first: listen without interrupting, speak about ideas rather than about people, and respect every view. No one has to share personal or family information. Keep the focus on populations and evidence, and do not rank or compare groups of people.
+
+### Worksheet
+
+1. In a group of 50 people, 10 of the 100 copies of a gene are one particular allele. What is its frequency? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. Name the four forces that change allele frequencies. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. Why has the sickle cell variant stayed common in regions with malaria? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. In which is genetic drift faster, a population of 20 people or of 2 million? Why? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. About what share of human genetic variation lies within populations? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. 0.1 (10 out of 100 copies, or 10%).
+2. Mutation, natural selection, genetic drift and migration.
+3. Carriers (one copy) are protected against severe malaria. This heterozygote advantage keeps both alleles in the population.
+4. 20 people. Chance has the biggest effect in small populations.
+5. About 93 to 95%.
+:::
+
+## Chapter 8: Genetics in your life {.unnumbered}
+
+### Objectives
+
+1. Name the main kinds of genetic test and say what each is for.
+2. Interpret a result as positive, negative or a variant of uncertain significance.
+3. Describe what genetic counselors do.
+4. Calculate a related couple's chance of an affected child before and after carrier testing, and explain it using natural frequencies.
+5. Describe the main treatments for transfusion-dependent β-thalassemia.
+
+### Timing
+
+- Reading: 20 minutes
+- Widgets (Read the report; Risk in 100): 10 minutes
+- Activity (Draw the risk): 15 minutes
+- Quiz and practice cases: 15 minutes
+
+### Activity
+
+**Draw the risk.** Materials: three 10 × 10 grids on paper, colored pencils, and three scenario cards ("3 in 100", "5 in 100" and "25 in 100").
+
+Safety: No hazards. Use the cards provided, not your own family's health information.
+
+Learners shade one grid per card, write each number as a percentage and a fraction, and in pairs decide which form (grid, percentage or fraction) makes each chance easiest to understand. They then write two honest sentences that answer a friend who asks "Is 5 in 100 a big risk?" without frightening or falsely reassuring. The chapter states no single correct answer to this last step. The Explore widget's matching figures are about 3 in 100 for any couple, about 5 in 100 for first cousins and 25 in 100 for two carriers of the same recessive condition.
+
+### Discussion questions
+
+1. A report says a variant is of uncertain significance. Why should it not be treated as if it were harmful, and what might change over time?
+2. Genetic counselors do not tell people what to decide. Why might this matter for couples who are both carriers?
+3. The Cyprus program changed how many babies were born with β-thalassemia. What choices did it give families, and what questions might it raise?
+
+**Running this discussion.** Learners may have personal or family stakes in this topic, such as a relative with a genetic condition, a family member who has been tested, or a disability. Set ground rules before you begin: listen respectfully, and speak about the case family rather than about anyone in the room. No one has to share personal or family health information. The chapter says there is no "right" choice for carrier couples, because values, religious beliefs and cultures differ. Avoid ranking choices or groups of people as better or worse.
+
+### Worksheet
+
+1. Which kind of genetic test checks a healthy person for one copy of a recessive variant? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. What are the three ways a test result is often summed up? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. Name two things a genetic counselor does. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. Before testing, what was the chance that a pregnancy of Chloe and Ben would have β-thalassemia? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. Why do people with transfusion-dependent β-thalassemia take iron chelation medicines? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. A carrier test.
+2. Positive, negative, or variant of uncertain significance (VUS).
+3. Any two of: take a family and medical history (often drawing a pedigree); explain how the condition is inherited, which tests exist and what can be done; help people make informed choices and adjust to what they have learned.
+4. 1 in 64 (1/4 × 1/4 for both being carriers, then × 1/4). In natural frequencies, about 16 in 1,000 couples like them.
+5. Transfusions bring in iron, which the body cannot get rid of. Chelation medicines bind the extra iron so the body can remove it.
+:::
+
+## Chapter 9: Editing life: the future and its questions {.unnumbered}
+
+### Objectives
+
+1. Describe how CRISPR finds and cuts a DNA sequence, and how the cell repairs the cut.
+2. Explain the difference between somatic and germline editing, and why it matters.
+3. Describe how an approved CRISPR therapy, exa-cel, works.
+4. Explain why the 2018 embryo editing was condemned, and what rules now apply.
+5. Describe risks to genetic privacy and the laws that limit genetic discrimination.
+6. Compare arguments from different ethical and religious viewpoints without judging them.
+
+### Timing
+
+- Reading: 20 minutes
+- Widget (You decide): 10 minutes
+- Activity (Where do you stand?): 20 minutes
+- Quiz and practice cases: 15 minutes
+
+### Activity
+
+**Where do you stand?** Materials: a long open space or a line of tape on the floor, and two signs, "Agree" and "Disagree", one at each end.
+
+Safety: No hazards. Nobody has to share personal or family information. Respect every view.
+
+The teacher reads a statement (the chapter's examples are "Parents should be allowed to edit embryos to prevent a serious disease" and "Police should be allowed to search genealogy databases"). Learners stand at the point on the line that matches their view, a few people at different points explain their reasons, and anyone whose mind is changed may move and say what moved them. Each learner finishes by writing one sentence on the strongest argument they heard that they disagree with. There is no right answer. The chapter notes that the viewpoints it presents agree more than expected: most accept somatic treatment of disease and are cautious about heritable changes, at least for now.
+
+### Discussion questions
+
+1. Why does it matter whether an edit is somatic or germline, and who cannot agree to a germline edit?
+2. When you share your DNA with a genealogy site, you also share information about relatives. Who should decide how that information is used?
+3. The perspectives in the chapter reach different views for different reasons. Which reasons do you find strongest, including any from a view you do not hold?
+
+**Running this discussion.** Learners may hold strong personal, family or religious views, and some may have a disability or a relative with a genetic condition. Set ground rules first: respond to arguments, not to people, and respect every view. No one has to share personal or family information. The chapter's quotations show how some thinkers and traditions reason, and they do not speak for everyone who shares a background, so do not ask a learner to speak for a religion or group. Avoid ranking groups, traditions or ways of living as better or worse.
+
+### Worksheet
+
+1. What are the two parts of the CRISPR system, and what does each do? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. What is the difference between somatic and germline editing? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. Can the children of a patient treated with exa-cel inherit the edit? Why or why not? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. Give two reasons scientists condemned the 2018 embryo editing. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. In the US, which kinds of insurance does GINA not cover? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. Guide RNA: its bases match the target DNA sequence and lead Cas9 to it. Cas9: a protein that cuts both strands of the DNA.
+2. Somatic editing changes the body cells of one person and is not passed on. Germline editing changes an egg, a sperm or an early embryo, so the change can be passed to children and later generations.
+3. No. Exa-cel is somatic editing of blood stem cells, so eggs and sperm are not changed.
+4. Any two of: no medical need (there were already safe ways to stop the father passing on HIV); unknown risks (including unexpected edits, and the babies were mosaics); flawed consent and secrecy.
+5. Life insurance and long-term care insurance. GINA covers health insurance and employment.
+:::
+
+## Chapter 10: Integrative case study {.unnumbered}
+
+### Objectives
+
+1. Draw and read a four-generation family tree that includes a marriage between cousins.
+2. Apply inheritance rules and conditional probability to a family's real questions.
+3. Explain traits in a family using single-gene, many-gene and population ideas.
+4. Explain risks and options clearly and neutrally, as a genetic counselor would.
+
+### Timing
+
+- Reading (presentation, family history, investigations, letter): 15 minutes
+- Widget (Build the family tree): 10 minutes
+- Activity (Counseling role-play): 20 minutes
+- Guided questions (seven steps) and final quiz (15 questions): about 45 minutes, best split across a second lesson
+
+### Activity
+
+**Counseling role-play.** Materials: none are listed in the chapter. Learners work in groups of three: a genetic counselor, Sarah and an observer. Paper for the observer's notes is a suggestion, not a requirement of the chapter.
+
+Safety: No hazards. Use the case family only; nobody shares personal or family information.
+
+The counselor explains Lily's result and the chance for another pregnancy, using a natural frequency such as "1 in 4". Sarah asks two questions, such as "Did we do something wrong?" or "Should we test Jack?" The observer checks whether the counselor used plain words, explained the chance clearly, listed options without pushing one, and checked that Sarah understood. The observer gives feedback, and roles are swapped until everyone has played the counselor. The chapter's model: good counseling explains risks clearly, often as natural frequencies, lists options without pushing one, and respects each family's values.
+
+### Discussion questions
+
+1. The clinic letter says "Nothing you did caused this." Why might parents need to hear this, and how else could a counselor reassure them without false reassurance?
+2. Many families wait until a child is old enough to decide about testing for themselves, as the letter says of Jack. What are the arguments for waiting, and what are the arguments for testing earlier?
+3. The family's story involves one-gene, many-gene and population ideas. Which family detail was easiest to explain, and which was hardest? Why?
+
+### Worksheet
+
+1. What are the genotypes of Lily, Thomas and Sarah? Use B for the typical *HBB* allele and b for the family variant. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. What is Jack's chance of being a carrier, and why is it not 1 in 2? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. What does `p.(Gln40Ter)` mean? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. Before testing, what was the chance that a pregnancy of Chloe and Ben would be affected, as a natural frequency? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. Could Lily pass on an exa-cel edit to her children? Why or why not? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. Lily is bb. Thomas and Sarah are both Bb.
+2. 2 in 3. Jack is healthy, so he cannot be bb. That leaves three equally likely boxes (BB, Bb, bB), and two of the three are carriers.
+3. In the protein, amino acid 40 (glutamine) is replaced by a stop signal.
+4. 1/64, or about 16 in 1,000 couples like them.
+5. No. Exa-cel edits blood stem cells (somatic editing), so Lily's eggs would not be changed.
+:::
+
+## Advanced chapter A1: When one variant is enough: rare and monogenic disorders {.unnumbered}
+
+### Objectives
+
+1. Classify a variant on the five-tier scale and name the kinds of evidence used.
+2. Explain loss of function, haploinsufficiency, gain of function and dominant negative effects, and link each to dominant or recessive inheritance.
+3. Explain penetrance and expressivity.
+4. Explain how a dominant condition can appear in a child of unaffected parents, and why it can occasionally happen again in a brother or sister.
+5. Describe variants larger than a single letter: repeat expansions, copy-number variants and changes in chromosome number.
+
+### Timing
+
+- Reading: 25 minutes
+- Widgets (Variant detective; Penetrance simulator): 15 minutes
+- Activity (Count the repeats): 15 minutes
+- Quiz and practice cases: 20 minutes (the three practice cases may need a further lesson)
+
+### Activity
+
+**Count the repeats.** Materials: the printed or on-screen fictional *HTT* sequences from the chapter and a pencil (the chapter suggests marking every third letter to help count).
+
+Safety: No hazards. All sequences are fictional.
+
+Answer key (counts confirmed against the sequences in the chapter, using the chapter's thresholds: fewer than 36 repeats, 36 to 39 reduced penetrance, 40 or more full penetrance):
+
+| Person | CAG repeats | Group |
+|---|---|---|
+| Person 1 | 21 | Fewer than 36 repeats (unaffected) |
+| Person 2 | 38 | 36 to 39: reduced penetrance |
+| Person 3 | 43 | 40 or more: full penetrance |
+
+Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38 to 43 in one generation. This is a repeat expansion. The chapter says expansion happens far more often when the gene is passed on by the father, and that because the repeat can grow, the disease can start earlier in the next generation, a pattern called anticipation. Question 3 is open. The chapter gives no single answer, so accept any reasoned view.
+
+### Discussion questions
+
+1. People with 36 to 39 CAG repeats in *HTT* carry a disease-causing allele, yet some never develop symptoms. How should a doctor explain a result like this to a patient?
+2. A healthy couple have a child with a new dominant condition. What would you want them to understand about the chance of it happening again?
+3. Two people with the same variant can have the condition differently. What else besides the variant might explain this?
+
+### Worksheet
+
+1. Name the five tiers used to classify a variant. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. A variant is carried by 1 in 10 healthy people in a large database. Could it cause a rare, serious dominant condition? Why? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. What is the difference between penetrance and expressivity? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. What is a dominant negative effect? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. Healthy parents have a child with a de novo dominant condition. Why might it happen again in a second child? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. Pathogenic, likely pathogenic, uncertain significance, likely benign, benign.
+2. No. It is far too common. If 1 in 10 people carried a cause of a rare, serious dominant condition, the condition could not be rare.
+3. Penetrance is the share of people with a variant who develop the condition. Expressivity is how strongly the condition shows in people who have it, such as how severe it is or how early it starts.
+4. The faulty protein joins with normal proteins and spoils them, as with a variant that disrupts the whole collagen triple helix.
+5. One parent may have germline mosaicism: the variant is in some of their eggs or sperm. The chance is low, but higher than for other families.
+:::
+
+## Advanced chapter A2: From rare to common: the genetics of complex disorders {.unnumbered}
+
+### Objectives
+
+1. Explain why common variants usually have small effects and rare variants can have large ones.
+2. Place conditions on the frequency–effect spectrum, from single-gene to many-gene.
+3. Read a simplified Manhattan plot and explain why a GWAS hit is often not the causal gene.
+4. Explain what polygenic scores can and cannot predict.
+5. Compare a single-gene and a many-gene form of the same trait, and explain why the diagnosis matters.
+
+### Timing
+
+- Reading: 25 minutes
+- Widgets (Place it on the map; Monogenic or polygenic?; Polygenic score explorer): 15 minutes
+- Activity (Sort the cards): 15 minutes
+- Quiz and practice cases: 20 minutes (the three practice cases may need a further lesson)
+
+### Activity
+
+**Sort the cards.** Materials: a large sheet of paper with the frequency–effect chart drawn on it (rare to common across, small to large effect upward), and cards for: *HBB* thalassemia variant, Huntington disease, *HNF1A*-MODY, *MC4R* variant, a type 2 diabetes GWAS variant, a BMI GWAS variant, lactase persistence, the sickle cell variant, achondroplasia (*FGFR3*) and a height GWAS variant.
+
+Safety: No hazards.
+
+In groups, learners place each card on the chart and write one sentence explaining its position, then say which cards were hardest to place and compare their chart with the interactive version. From the chapter: rare variants with large effects cause single-gene conditions (such as thalassemia); common variants with small effects shape traits such as height and type 2 diabetes; common variants with large effects are rare exceptions that became common because selection favored them (lactase persistence, and thalassemia and sickle cell variants where malaria was common). The chapter does not place every card on the chart in its text, so check the interactive version for the remaining placements.
+
+### Discussion questions
+
+1. Why does natural selection keep variants with large harmful effects rare, and why can variants with tiny effects become common?
+2. A polygenic score puts someone in the top 2.5% for coronary artery disease. What would you want them to understand, and what would you not want them to conclude?
+3. Why does a genetic diagnosis of MODY matter for treatment, when most diabetes is not caused by one gene?
+
+### Worksheet
+
+1. Which kind of variants cause single-gene (Mendelian) conditions, and which kind together shape traits such as height? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. What does a peak in a Manhattan plot mark? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. Give two reasons a polygenic score is not a diagnosis. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. Name one feature that points toward MODY rather than type 2 diabetes. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. What is the most common single-gene cause of obesity, and does it explain most obesity? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Worksheet answers
+
+::: {.callout-note collapse="true" title="Worksheet answers"}
+1. Rare variants with large effects cause single-gene conditions. Common variants with small effects, together, shape traits such as height.
+2. A region linked to the trait, not necessarily the gene that causes the effect, because neighboring variants are inherited together.
+3. Any two of: many people with a high score do not develop the condition, and many who develop it do not have a high score; lifestyle still matters; scores work less well across ancestries.
+4. Any one of: diagnosis at a young age, with a parent and grandparent diagnosed young (a dominant pattern); not being overweight.
+5. Variants in *MC4R*. No: most obesity is polygenic, and among people with severe childhood obesity in the study, only 5.8% carried *MC4R* variants.
+:::
