@@ -66,7 +66,7 @@ The SVG pedigree for Ch 10 is drawn from this list and the cast table.
 | Eye color | *HERC2/OCA2* (rs12913832) | 6 | Margaret homozygous for the blue-associated allele; Thomas and Anne carry it, so Sarah does too; Jack homozygous. Thomas and Sarah brown-eyed. Ch 6 uses "brown-/blue-associated allele" (Eiberg 2008, Sturm 2008) |
 | Lactase persistence | *MCM6* enhancer upstream of *LCT* | 7 | **Decided 2026-12-08:** Peter carries the European −13910T persistence allele (rs4988235). Other independent alleles (Arabian −13915G; East African) used to teach convergent selection |
 | Height | polygenic | 6 | No genotypes; Oliver and Grace illustrate segregation of many alleles + environment |
-| Early-onset diabetes | *HNF1A* or *GCK* (MODY) | 4 (hint), A2 | Decision needed (see open questions) |
+| Early-onset diabetes | *HNF1A* (MODY) | 10, A2 | **Decided 2026-12-09: *HNF1A*.** Paul has been treated with insulin for years; genetic diagnosis may allow sulfonylurea tablets. Paul, his mother and Oliver carry it |
 
 ## 5. Open questions for Sufyan
 

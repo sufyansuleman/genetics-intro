@@ -126,3 +126,35 @@ Every number and factual claim in learner-facing text. Sources are in `reference
 | 10 | TDT presents between 6 and 24 months; feeding problems; infants fail to thrive and become progressively pale; microcytic anemia; in β⁰ homozygotes HbA absent and HbF 92–95% | Galanello & Origa 2010 PMC full text `[@galanello2010]` | 2026-12-09 |
 | 10 | De novo count (about 60 per child) reused in final quiz | Kong 2012 (logged Ch 5) | 2026-12-09 |
 | 10 | Where-next resources: MedlinePlus Genetics, Learn.Genetics (University of Utah), DNA Learning Center (CSHL), yourgenome (Wellcome Genome Campus), GeneReviews (NCBI Bookshelf) | Pages opened (HTTP 200, owner names on page). genome.gov blocks curl; glossary URL taken from the Ch 9 check | 2026-12-09 |
+| A1 | Venezuelan kindreds 18,149 people, 10 generations; repeat length main factor in onset age; remaining variance ~40% other genes, ~60% environment | Wexler 2004 abstract `[@wexler2004]`. Earlier "60% explained by repeat" reading was wrong | 2026-12-09 |
+| A1 | 1983 marker on chromosome 4 linked to HD in families | Gusella 1983 abstract `[@gusella1983]`. Venezuelan samples in the 1983 study NOT claimed (abstract silent) | 2026-12-09 |
+| A1 | CAG repeat expanded on HD chromosomes in all 75 families | HDCRG 1993 abstract `[@hdcrg1993]` | 2026-12-09 |
+| A1 | HTT 36–39 reduced penetrance; ≥40 full penetrance; expansion far more common in paternal transmission | GeneReviews HD abstract (PMID 20301482) `[@gr_hd]`; Bean 2014 abstract agrees. ≤26 / 27–35 ranges NOT used (full text behind CAPTCHA) | 2026-12-09 |
+| A1 | FMR1 full mutation >200, premutation 55–200 | GeneReviews FMR1 abstract `[@gr_fmr1]`. Normal/intermediate ranges not used | 2026-12-09 |
+| A1 | Achondroplasia ~80% de novo; sib recurrence very low but above population (gonadal mosaicism) | GeneReviews achondroplasia abstract `[@gr_achon]` | 2026-12-09 |
+| A1 | FGFR3 achondroplasia variant constitutively activates the receptor | Naski 1996 abstract `[@naski1996]` | 2026-12-09 |
+| A1 | COL1A1 null → haploinsufficiency, mildest (type I) OI; glycine substitutions → dominant-negative, more severe | Wang 2026 World J Pediatr PMC full text `[@wang2026]` | 2026-12-09 |
+| A1 | OI parental mosaicism up to 16% | GeneReviews OI abstract `[@gr_oi]` | 2026-12-09 |
+| A1 | 22q11.2 deletion ~3 Mb; de novo >90% | GeneReviews 22q11.2 abstract `[@gr_22q]`. Birth prevalence not used | 2026-12-09 |
+| A1 | Down syndrome: most cases trisomy 21; error usually in egg; risk rises with maternal age | MedlinePlus `[@medlineplus_down]` | 2026-12-09 |
+| A1 | PWS paternal deletion (~70%); AS maternal UBE3A; heteroplasmy severity | MedlinePlus pages `[@medlineplus_pws; @medlineplus_as; @medlineplus_mito]` | 2026-12-09 |
+| A1 | ACMG codes PVS1, PS2, PS3, PM2, PP1, PP3, BA1, BS2, BS3 wording; 1 very strong + ≥1 strong = pathogenic | Richards 2015 PMC full text `[@richards2015]` | 2026-12-09 |
+| A1 | gnomAD v4.0: 807,162 individuals; ClinVar definition | gnomAD news page `[@gnomad2023]`; Landrum 2014 `[@landrum2014]` | 2026-12-09 |
+| A1 | HCM variants misclassified as pathogenic in patients of African or unspecified ancestry; reclassified benign; more common in Black Americans; simulation | Manrai 2016 abstract `[@manrai2016]` | 2026-12-09 |
+| A1 | Fictional detective variants named by gene and type only: every made-up HGVS tried (SCN1A, MYH7, CFTR, LDLR) already had a ClinVar record | ClinVar esearch 2026-12-09 | 2026-12-09 |
+| A2 | >80% of MODY not diagnosed by molecular testing (assuming minimum prevalence 108/million); confirmed MODY 5.3/million N. Ireland vs 48.9/million SW England; HNF1A 52%, GCK 32% | Shields 2010 abstract `[@shields2010]` | 2026-12-09 |
+| A2 | MODY: autosomal dominant, onset before 25, no β-cell autoimmunity | Urakami 2019 abstract `[@urakami2019]` | 2026-12-09 |
+| A2 | HNF1A-MODY: 5.2-fold greater response to gliclazide than metformin (n=36 crossover) | Pearson 2003 abstract `[@pearson2003]` | 2026-12-09 |
+| A2 | 34 of 43 insulin-treated HNF1A patients stopped insulin after genetic diagnosis | Shepherd 2009 Diabet Med abstract `[@shepherd2009]` (journal corrected from Diabetes Care) | 2026-12-09 |
+| A2 | GCK-MODY mild fasting hyperglycemia from birth; HbA1c unchanged after stopping treatment in 16 | Stride 2014 abstract `[@stride2014]` | 2026-12-09 |
+| A2 | T2D GWAS: 2,535,601 people; 1,289 signals at 611 loci | Suzuki 2024 abstract `[@suzuki2024]` | 2026-12-09 |
+| A2 | 5 × 10⁻⁸ is the standard GWAS threshold | Fadista 2016 abstract `[@fadista2016]` (Pe'er 2008 abstract does not state it) | 2026-12-09 |
+| A2 | FTO rs1421085 doubles IRX3 and IRX5 expression; obesity SNPs associated with IRX3, not FTO, expression in brain | Claussnitzer 2015; Smemo 2014 abstracts `[@claussnitzer2015; @smemo2014]` | 2026-12-09 |
+| A2 | MC4R: 29/500 (5.8%) severe childhood obesity; codominant; homozygotes more severe; hyperphagia; commonest monogenic obesity | Farooqi 2003 abstract `[@farooqi2003]` | 2026-12-09 |
+| A2 | BMI: ~700,000 people, 941 SNPs (P < 1 × 10⁻⁸), ~6.0% of variance (HRS) | Yengo 2018 abstract `[@yengo2018]` | 2026-12-09 |
+| A2 | 97 BMI loci; CNS role | Locke 2015 abstract `[@locke2015]` | 2026-12-09 |
+| A2 | High genetic risk + favorable lifestyle: 46% lower relative risk of coronary events | Khera 2016 abstract `[@khera2016]` | 2026-12-09 |
+| A2 | Top 2.5% of CAD PRS: 10-year odds 1:7; contributed 7% of cases | Hingorani 2023 abstract `[@hingorani2023]` | 2026-12-09 |
+| A2 | Height: 12,111 SNPs, 5.4 M people; ~40% of variance in Europeans, ~10–20% other ancestries; nearly all common SNP-heritability | Yengo 2022 abstract `[@yengo2022]` | 2026-12-09 |
+| A2 | Psychiatric disorders share common-variant risk; neurological more distinct (25 disorders) | Brainstorm 2018 abstract `[@brainstorm2018]` | 2026-12-09 |
+| A2 | MR definition; LDL-lowering variants: 54.5% lower CHD risk per mmol/L, ~3× statin effect per unit | Davies 2018; Ference 2012 abstracts `[@davies2018; @ference2012]` | 2026-12-09 |

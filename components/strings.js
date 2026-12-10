@@ -911,6 +911,485 @@ export const strings =
     "print": "Print this page",
     "nameAdded": "Name added to the card",
     "cardLabel": "Completion card"
+  },
+  "variantDetective": {
+    "title": "Variant detective",
+    "intro": "A DNA variant is a place where a person's DNA differs from the usual sequence. Most variants are harmless. When a lab finds one, it weighs several kinds of evidence and sorts the variant into one of five tiers. Work through five cases. Reveal the evidence one piece at a time, then choose a tier.",
+    "tiersSummary": "What the five tiers mean",
+    "tierDefs": [
+      "Pathogenic: the variant causes the condition.",
+      "Likely pathogenic: the evidence strongly points to the variant causing the condition, but is not complete.",
+      "Uncertain significance: there is not enough evidence to say.",
+      "Likely benign: the evidence strongly points to the variant being harmless.",
+      "Benign: the variant does not cause the condition."
+    ],
+    "prev": "Previous case",
+    "next": "Next case",
+    "casesLabel": "Cases",
+    "caseStep": "Case {n} of {total}: {name}",
+    "caseButton": "Case {n}: {name}",
+    "realBanner": "Real variant",
+    "fictionBanner": "Fictional variant, for learning",
+    "geneLabel": "Gene",
+    "variantLabel": "Variant",
+    "personLabel": "Person",
+    "evidenceLegend": "Evidence",
+    "evidenceLabels": [
+      "Population frequency",
+      "Predicted effect",
+      "Family",
+      "New (de novo)?",
+      "Lab and other evidence"
+    ],
+    "show": "Show",
+    "hide": "Hide",
+    "hidden": "Not shown yet.",
+    "seen": "{k} of {total} pieces of evidence shown.",
+    "tierLegend": "Your classification",
+    "tiers": [
+      {
+        "id": "pathogenic",
+        "label": "Pathogenic"
+      },
+      {
+        "id": "likelyPathogenic",
+        "label": "Likely pathogenic"
+      },
+      {
+        "id": "uncertain",
+        "label": "Uncertain significance"
+      },
+      {
+        "id": "likelyBenign",
+        "label": "Likely benign"
+      },
+      {
+        "id": "benign",
+        "label": "Benign"
+      }
+    ],
+    "pickPrompt": "Choose a tier when you are ready. You can pick again at any time.",
+    "correct": "Correct: {tier}.",
+    "carriedPrefix": "Evidence that carried the decision:",
+    "noneCarried": "No single piece of evidence settled it.",
+    "whyPrefix": "Why:",
+    "wrong": "Not quite. {tier} does not fit the evidence. {seen} Look again and try another tier.",
+    "liveCase": "Case {n} of {total}: {name}. {banner}.",
+    "liveShow": "Shown: {label}. {text}",
+    "liveHide": "Hidden: {label}.",
+    "note": "Not scored. Variant classification follows guidelines from the American College of Medical Genetics and Genomics; this is a simplified version.",
+    "cases": [
+      {
+        "id": "c1",
+        "gene": "HBB",
+        "variant": "c.118C>T p.(Gln40Ter)",
+        "real": true,
+        "name": "Lily",
+        "detail": "8 months, transfusion-dependent β-thalassemia",
+        "evidence": [
+          "Rare in large population databases, though more common in some Mediterranean populations.",
+          "Changes a codon to a stop codon, so no β-globin is made.",
+          "Lily has two copies and is affected. Both parents have one copy and are healthy carriers.",
+          "No. Lily inherited one copy from each parent.",
+          "Lily's red cells make no adult hemoglobin. The variant has been found in many people with β-thalassemia worldwide."
+        ],
+        "answer": "pathogenic",
+        "carried": [
+          1,
+          4
+        ],
+        "key": "A variant that stops the protein being made, in a gene where loss of the protein causes the disease, plus a long record in affected people."
+      },
+      {
+        "id": "c2",
+        "gene": "LDLR",
+        "variant": "Missense variant (fictional)",
+        "real": false,
+        "name": "Ahmed",
+        "detail": "45, high cholesterol in his family",
+        "evidence": [
+          "Found in about 8 in 100 people in a large population database.",
+          "Computer tools predict little effect on the protein.",
+          "Found in both relatives with and without high cholesterol.",
+          "No, inherited.",
+          "No laboratory test."
+        ],
+        "answer": "benign",
+        "carried": [
+          0
+        ],
+        "key": "Far too common: a variant carried by 8 in 100 people cannot cause a rare, serious dominant condition."
+      },
+      {
+        "id": "c3",
+        "gene": "SCN1A",
+        "variant": "Missense variant (fictional)",
+        "real": false,
+        "name": "Maya",
+        "detail": "2, severe epilepsy that began in her first year",
+        "evidence": [
+          "Not found in any large population database.",
+          "Changes an amino acid that is the same in many species; computer tools predict damage.",
+          "Neither parent has the variant; parentage confirmed.",
+          "Yes, new in Maya.",
+          "No laboratory test yet."
+        ],
+        "answer": "likelyPathogenic",
+        "carried": [
+          0,
+          1,
+          3
+        ],
+        "key": "A new (de novo) variant, absent from the population, in a gene that matches her condition. Strong, but without lab evidence it stays \"likely\"."
+      },
+      {
+        "id": "c4",
+        "gene": "MYH7",
+        "variant": "Missense variant (fictional)",
+        "real": false,
+        "name": "Daniel",
+        "detail": "30, thickened heart muscle",
+        "evidence": [
+          "Very rare: found in 2 of more than 100,000 people.",
+          "Computer tools disagree about its effect.",
+          "No relatives available for testing.",
+          "Unknown.",
+          "No laboratory test."
+        ],
+        "answer": "uncertain",
+        "carried": [],
+        "key": "Not enough evidence either way. It should not be used to make medical decisions, and it may be reclassified later."
+      },
+      {
+        "id": "c5",
+        "gene": "CFTR",
+        "variant": "Missense variant (fictional)",
+        "real": false,
+        "name": "Sofia",
+        "detail": "25, healthy, carrier screening",
+        "evidence": [
+          "Found in about 1 in 300 people.",
+          "Computer tools predict a mild change.",
+          "Several healthy adults in the database have two copies.",
+          "No, inherited.",
+          "Cells with the variant move chloride normally in a lab test."
+        ],
+        "answer": "likelyBenign",
+        "carried": [
+          2,
+          4
+        ],
+        "key": "Healthy people with two copies of a variant in a recessive-disease gene, plus a normal lab test, point away from disease."
+      }
+    ],
+    "fallback": {
+      "title": "Variant detective: five cases and their tiers",
+      "desc": "Table of five cases. Case 1, real variant: HBB, Lily. Case 2, fictional: LDLR, Ahmed. Case 3, fictional: SCN1A, Maya. Case 4, fictional: MYH7, Daniel. Case 5, fictional: CFTR, Sofia. Each row gives the key evidence and the tier."
+    }
+  },
+  "penetranceSim": {
+    "title": "Penetrance simulator",
+    "intro": "Some people who carry a disease-causing variant never develop the condition. In this family, one copy of the variant is enough to cause the condition (an autosomal dominant pattern). Move the slider to set the penetrance, then select New family to see how chance plays out.",
+    "sliderLabel": "Penetrance",
+    "sliderValue": "{p}%",
+    "newFamily": "New family",
+    "chartTitle": "Three-generation family with a dominant variant",
+    "chartDesc": "Family tree with 13 people in three generations. The variant is passed down from the founder in generation I. Seven people carry it: {carriers} of them have the condition (filled symbols), the others carry it without the condition (dot in the middle). Six people do not carry it (plain symbols).",
+    "key": "Filled: carrier with the condition. Dot: carrier without the condition. Plain: no variant.",
+    "live": "Penetrance {p}%: {a} of {n} carriers in this family have the condition.",
+    "liveNew": "New family. Penetrance {p}%: {a} of {n} carriers in this family have the condition.",
+    "note": "Penetrance is the share of people with a variant who develop the condition. In a single family the count varies by chance.",
+    "fallback": {
+      "title": "Penetrance at 50 percent: one example family",
+      "desc": "Family tree with 13 people in three generations. Seven carry an autosomal dominant variant. At 50 percent penetrance, {a} of the 7 carriers have the condition (filled symbols) and the others are carriers without it (dot)."
+    }
+  },
+  "freqEffectMap": {
+    "title": "Frequency and effect map",
+    "intro": "Genetic variants differ in two ways: how common they are in the population, and how strongly they affect a trait or disease. The chart below sorts them into regions. Select a variant from the list, then select the region of the chart where you think it belongs. You can select a variant again to move it.",
+    "itemsLegend": "Variants to place",
+    "chartLegend": "Chart regions",
+    "xAxis": "How common the variant is",
+    "xLow": "Rare",
+    "xHigh": "Common",
+    "yAxis": "Size of effect",
+    "yHigh": "Large",
+    "yLow": "Small",
+    "regions": [
+      {
+        "id": "rareLarge",
+        "label": "Rare, large effect (Mendelian)"
+      },
+      {
+        "id": "low",
+        "label": "Low frequency, intermediate effect"
+      },
+      {
+        "id": "commonSmall",
+        "label": "Common, small effect (found by GWAS)"
+      },
+      {
+        "id": "commonLarge",
+        "label": "Common, large effect (rare exceptions)"
+      }
+    ],
+    "emptyNote": "Rare variants with small effects exist, but studies are too small to detect them.",
+    "items": [
+      {
+        "id": "hbb",
+        "name": "HBB thalassemia variant",
+        "italic": "HBB",
+        "ok": [
+          "rareLarge"
+        ],
+        "right": "HBB thalassemia variants are rare, and two copies cause serious anemia.",
+        "wrong": "HBB thalassemia variants are rare, and two copies have a large effect: serious anemia."
+      },
+      {
+        "id": "htt",
+        "name": "Huntington disease (HTT expansion)",
+        "italic": "HTT",
+        "ok": [
+          "rareLarge"
+        ],
+        "right": "An expanded repeat in HTT is rare, and one copy causes Huntington disease.",
+        "wrong": "An expanded repeat in HTT is rare, and one copy has a very large effect: Huntington disease."
+      },
+      {
+        "id": "hnf1a",
+        "name": "HNF1A MODY variant",
+        "italic": "HNF1A",
+        "ok": [
+          "rareLarge"
+        ],
+        "right": "HNF1A variants that cause MODY are rare, and one copy is enough to cause diabetes.",
+        "wrong": "HNF1A variants that cause MODY are rare, and one copy is enough to cause diabetes. That is a large effect."
+      },
+      {
+        "id": "mc4r",
+        "name": "MC4R variant",
+        "italic": "MC4R",
+        "ok": [
+          "rareLarge",
+          "low"
+        ],
+        "right": "MC4R variants are rare and have a strong effect on appetite; one copy has a smaller effect than two, so it sits between the Mendelian and intermediate regions.",
+        "wrong": "MC4R variants are rare and have a strong effect on appetite, so they cannot be common with a small effect. The best fit is rare with a large or intermediate effect."
+      },
+      {
+        "id": "t2d",
+        "name": "A type 2 diabetes GWAS variant",
+        "italic": "",
+        "ok": [
+          "commonSmall"
+        ],
+        "right": "GWAS variants are common, and each one raises the risk of type 2 diabetes only slightly.",
+        "wrong": "A GWAS variant is carried by many people, and each one changes the risk of type 2 diabetes only slightly."
+      },
+      {
+        "id": "bmi",
+        "name": "A BMI GWAS variant",
+        "italic": "",
+        "ok": [
+          "commonSmall"
+        ],
+        "right": "GWAS variants are common, and each one shifts BMI only slightly.",
+        "wrong": "A GWAS variant is carried by many people, and each one shifts BMI only slightly."
+      },
+      {
+        "id": "lct",
+        "name": "Lactase persistence (−13910T)",
+        "italic": "",
+        "ok": [
+          "commonLarge"
+        ],
+        "right": "A strong effect that became common because natural selection favored it in dairying populations (Chapter 7).",
+        "wrong": "This variant is common in some populations and has a strong effect: it lets adults digest milk sugar. It is a rare exception to the usual pattern."
+      }
+    ],
+    "selectPrompt": "Select a variant, then select a region of the chart.",
+    "selected": "{item} selected. Now select a region of the chart.",
+    "needItem": "First select a variant from the list, then select a region.",
+    "correct": "Correct. {item} is in \"{region}\". {text}",
+    "wrong": "Not quite. {item} is not in \"{region}\". {text}",
+    "progress": "{k} of {n} placed correctly.",
+    "allDone": "All {n} placed correctly.",
+    "statusPlaced": "placed in {region}: correct",
+    "statusWrong": "placed in {region}: try again",
+    "statusNone": "not placed",
+    "markOk": "correct",
+    "markWrong": "not correct",
+    "reset": "Start over",
+    "liveReset": "Start over. No variants placed. Select a variant, then select a region of the chart.",
+    "key": "A check mark and a solid outline mean the placement is correct. A cross and a dashed outline mean it is not.",
+    "note": "Each variant is drawn from real studies, but the regions are a simplification. Real variants fall along a smooth range.",
+    "fallback": {
+      "title": "Frequency and effect map with seven variants placed",
+      "desc": "Chart with how common a variant is on the horizontal axis, from rare to common, and the size of its effect on the vertical axis, from small to large. Top left, rare with a large effect: HBB thalassemia, Huntington disease (HTT) and HNF1A MODY. Middle, low frequency with an intermediate effect: MC4R. Bottom right, common with a small effect, found by GWAS: a type 2 diabetes variant and a BMI variant. Top right, common with a large effect, a rare exception: lactase persistence. The bottom left corner is empty because studies are too small to detect rare variants with small effects."
+    }
+  },
+  "monoOrPoly": {
+    "title": "Monogenic or polygenic?",
+    "banner": "Fictional patients, for learning",
+    "intro": "Monogenic means mainly caused by variants in one gene. Polygenic means influenced by many common variants, each with a small effect, together with the environment. Read each profile, choose which is more likely, then choose a next step.",
+    "casesLabel": "Profiles",
+    "caseButton": "Profile {n}: {name}",
+    "caseStep": "Profile {n} of {total}: {name}, age {age}",
+    "prev": "Previous profile",
+    "next": "Next profile",
+    "q1": "More likely: monogenic or polygenic?",
+    "q1Options": [
+      {
+        "id": "mono",
+        "label": "Monogenic"
+      },
+      {
+        "id": "poly",
+        "label": "Polygenic"
+      }
+    ],
+    "q2": "Which next step?",
+    "q2Locked": "Answer the first question to see the next-step choices.",
+    "right": "Correct.",
+    "notQuite": "Not quite.",
+    "answerIs": "The more likely answer is {answer}.",
+    "livePick": "Profile {n}: {name}. Choose monogenic or polygenic.",
+    "liveStart": "Profile 1 of {total}. Choose monogenic or polygenic.",
+    "liveQ2": "Next, choose a next step.",
+    "note": "These are teaching examples. Real care decisions depend on a full medical assessment.",
+    "profiles": [
+      {
+        "name": "Hannah",
+        "age": 24,
+        "text": "Diabetes diagnosed at 21, at a healthy weight. Her mother and grandfather were both diagnosed with diabetes in their twenties. Tests for the antibodies of type 1 diabetes are negative.",
+        "answer": "mono",
+        "why": "Young onset, diabetes in every generation, healthy weight and negative antibodies point to MODY.",
+        "steps": [
+          {
+            "label": "Start insulin and no further tests",
+            "ok": false,
+            "fb": "Treatment might change if MODY is confirmed: some types respond to tablets."
+          },
+          {
+            "label": "Genetic test for MODY genes",
+            "ok": true,
+            "fb": "A result can confirm the cause, guide treatment, and tell relatives their own chances."
+          },
+          {
+            "label": "Lifestyle advice only",
+            "ok": false,
+            "fb": "Lifestyle matters, but this pattern suggests a single-gene cause worth testing."
+          }
+        ]
+      },
+      {
+        "name": "Robert",
+        "age": 56,
+        "text": "Diabetes diagnosed at 53. He has a high body weight and exercises rarely. Two of his brothers were diagnosed in their fifties.",
+        "answer": "poly",
+        "why": "Later onset, higher weight and a common pattern in the family fit type 2 diabetes, influenced by many variants plus lifestyle.",
+        "steps": [
+          {
+            "label": "Genetic test for MODY genes",
+            "ok": false,
+            "fb": "Nothing here suggests a single-gene cause."
+          },
+          {
+            "label": "Standard type 2 diabetes care, including lifestyle support",
+            "ok": true,
+            "fb": "This is the usual care, and lifestyle support helps whatever the genetic background."
+          },
+          {
+            "label": "Polygenic score test",
+            "ok": false,
+            "fb": "A score would not change his treatment now that he has diabetes."
+          }
+        ]
+      },
+      {
+        "name": "Leo",
+        "age": 4,
+        "text": "Severe obesity since infancy, with constant hunger.",
+        "answer": "mono",
+        "why": "Severe obesity from very early childhood with intense hunger can point to a single-gene cause, such as variants in MC4R.",
+        "steps": [
+          {
+            "label": "No action until age 10",
+            "ok": false,
+            "fb": "Early testing can explain the cause and guide care."
+          },
+          {
+            "label": "Advise the parents to give smaller meals only",
+            "ok": false,
+            "fb": "Diet matters, but a genetic cause should be checked first; it changes advice and support."
+          },
+          {
+            "label": "Genetic test for monogenic obesity genes",
+            "ok": true,
+            "fb": "A result can find or rule out a single-gene cause, and it guides care and support."
+          }
+        ]
+      },
+      {
+        "name": "Mia",
+        "age": 15,
+        "text": "Her weight has risen steadily since age 10. Several relatives have a high body weight.",
+        "answer": "poly",
+        "why": "Gradual weight gain in later childhood, with a family pattern, usually reflects many common variants plus the environment.",
+        "steps": [
+          {
+            "label": "Support with food, activity and sleep, from the family doctor",
+            "ok": true,
+            "fb": "Support for the whole family helps, and no special test is needed first."
+          },
+          {
+            "label": "Genetic test for MC4R",
+            "ok": false,
+            "fb": "Testing is usually kept for severe obesity starting in early childhood."
+          },
+          {
+            "label": "Polygenic score test",
+            "ok": false,
+            "fb": "A score would add little to her care."
+          }
+        ]
+      }
+    ],
+    "fallback": {
+      "title": "Monogenic or polygenic: four fictional patients and their answers",
+      "desc": "Four fictional patients. Hannah, 24, young-onset diabetes in every generation: monogenic, next step a genetic test for MODY genes. Robert, 56, later-onset diabetes with a high body weight: polygenic, next step standard type 2 diabetes care. Leo, 4, severe obesity since infancy: monogenic, next step a genetic test for monogenic obesity genes. Mia, 15, gradual weight gain with a family pattern: polygenic, next step support with food, activity and sleep."
+    }
+  },
+  "prsExplorer": {
+    "title": "Polygenic score explorer",
+    "banner": "Simulated population, for learning",
+    "intro": "A polygenic score adds up the small effects of many common variants into one number. Here, 10,000 simulated people each have a score. The score accounts for 30% of the differences in the underlying tendency to develop a condition; chance, environment and other factors account for the rest. The condition develops in the 10% of people with the highest tendency. Choose a high-score group to see how well the score sorts people.",
+    "popSummary": "{n} people. {c} developed the condition ({p}%).",
+    "cutLegend": "High-score group",
+    "cutButton": "Top {k}%",
+    "cutLabel": "High-score group: the top {k}% of scores",
+    "readoutA": "Of people in the top {k}% of scores, {a}% developed the condition.",
+    "readoutB": "Of all people with the condition, {b}% were in the top {k}%.",
+    "pick": "Pick a random person",
+    "liveCut": "High-score group: top {k}%. Of people in it, {a}% developed the condition. Of all people with the condition, {b}% were in it.",
+    "livePerson": "Random person: their score is higher than {p}% of people. {dev} {high}",
+    "devYes": "They developed the condition.",
+    "devNo": "They did not develop the condition.",
+    "inHigh": "They are in the top {k}%.",
+    "outHigh": "They are not in the top {k}%.",
+    "note": "Many people with the condition are not in the high-score group, and many people in it never develop the condition.",
+    "xAxis": "Polygenic score (higher = more risk variants)",
+    "yAxis": "Number of people",
+    "legendNo": "Did not develop the condition",
+    "legendYes": "Developed the condition (striped)",
+    "highLabel": "High-score group",
+    "personLabel": "Random person",
+    "chartTitle": "Histogram of simulated polygenic scores",
+    "chartDesc": "Histogram of 10,000 simulated polygenic scores in 40 bars, bell-shaped. Each bar is split into people who developed the condition (striped, vermillion) and people who did not (light blue). The top {k}% of scores is shaded. Of people in the shaded group, {a}% developed the condition. Of all people with the condition, {b}% are in the shaded group.",
+    "fallback": {
+      "title": "Polygenic score explorer at the top 5 percent",
+      "desc": "Histogram of 10,000 simulated polygenic scores, split into people who developed the condition and people who did not. The top 5 percent of scores is shaded. {a} percent of people in the top 5 percent developed the condition. {b} percent of all people with the condition were in the top 5 percent."
+    }
   }
 }
 ;

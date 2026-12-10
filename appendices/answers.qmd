@@ -425,6 +425,82 @@ In the online version, each quiz question gives instant feedback on every option
 - B. Health insurance and employment — Correct (Chapter 9).
 - C. Nothing; it is only advice — GINA is a federal law.
 
+## When one variant is enough: rare and monogenic disorders {.unnumbered}
+
+**Question qa1-1.** Correct answer: B.
+
+- A. 1 in 4 — 1 in 4 is the chance for a child of two carriers of a recessive condition.
+- B. 1 in 2 — Correct. The parent has one variant copy and one typical copy, and passes on one of the two (Chapter 4).
+- C. Every child — Only a parent with two variant copies would pass the variant to every child.
+
+**Question qa1-2.** Correct answer: B.
+
+- A. A variant inherited from both parents — A de novo variant is not inherited from either parent.
+- B. A new variant that is not present in either parent — Correct. It arose in an egg or sperm, or very early in development (Chapter 5).
+- C. A variant that appears only in cancer cells — That describes a somatic variant in a tumor.
+
+**Question qa1-3.** Correct answer: B.
+
+- A. Yes, if computer tools predict damage — Computer predictions are weak evidence. Frequency is much stronger here.
+- B. No, it is far too common — Correct. If 1 in 10 people carried a cause of a rare, serious dominant condition, the condition could not be rare.
+- C. Only if it is de novo — A variant carried by 1 in 10 people is inherited in almost everyone who has it.
+
+**Question qa1-4.** Correct answer: B.
+
+- A. One working copy makes too little protein — That is haploinsufficiency.
+- B. The faulty protein interferes with the normal protein — Correct. Like a faulty part jamming a machine built from several parts.
+- C. The protein is stuck "on" — That is a gain of function.
+
+**Question qa1-5.** Correct answer: B.
+
+- A. Reduced penetrance — Both developed the disease, so penetrance is not the difference here.
+- B. Variable expressivity — Correct. The variant shows differently, here in age of onset, influenced by other genes and the environment.
+- C. Germline mosaicism — Mosaicism describes a variant present in only some cells.
+
+**Question qa1-6.** Correct answer: A.
+
+- A. One parent may have the variant in some of their eggs or sperm — Correct. This is germline mosaicism. The chance is low, but higher than for other families.
+- B. De novo variants always run in families — A de novo variant is new, but germline mosaicism can make it appear twice.
+- C. The first child passes it to the second — Siblings do not pass DNA to each other.
+
+## From rare to common: the genetics of complex disorders {.unnumbered}
+
+**Question qa2-1.** Correct answer: B.
+
+- A. Because one gene has many alleles — One gene with a few alleles gives a few separate groups, not a smooth curve.
+- B. Because each person inherits a different mix of many small effects, and most mixes land near the middle — Correct. Extreme mixes are rare, so most people are near the average (Chapter 6).
+- C. Because the environment is the same for everyone — The environment differs between people and adds to the spread.
+
+**Question qa2-2.** Correct answer: B.
+
+- A. The number of genes a person has — Everyone has the same genes. The score is about variants.
+- B. The small effects of many variants that a person carries — Correct. Each variant adds or subtracts a little (Chapter 6).
+- C. The number of relatives with a condition — That is family history, which is different from a polygenic score.
+
+**Question qa2-3.** Correct answer: A.
+
+- A. Natural selection keeps them from becoming common — Correct. Carriers of a variant that causes serious early disease have fewer children on average, so the variant stays rare.
+- B. They arise less often than other variants — New variants arise at similar rates whatever their effect. Selection is what differs.
+- C. They are found only in small populations — Rare large-effect variants occur in every population.
+
+**Question qa2-4.** Correct answer: B.
+
+- A. That gene causes the trait — The peak marks a region. The causal gene may be nearby, as with *FTO* and *IRX3*/*IRX5*.
+- B. Variants in that region are linked to the trait; the causal gene still has to be found — Correct. Follow-up studies are needed to find which variant and gene matter.
+- C. Everyone with the variant will have the trait — GWAS variants usually have tiny effects.
+
+**Question qa2-5.** Correct answer: B.
+
+- A. Sam will develop heart disease — Many people with a high score do not develop the condition. In one analysis, about 7 in 8 people in the top 2.5% for coronary artery disease did not develop it within 10 years.
+- B. Sam's chance is higher than average, but not certain, and lifestyle can still lower it — Correct. A score describes risk, not destiny.
+- C. Sam's genes are faulty — A high score reflects many common variants, each with a tiny effect, that everyone carries in some mix.
+
+**Question qa2-6.** Correct answer: B.
+
+- A. Diagnosis at age 60 with high body weight — This fits type 2 diabetes.
+- B. Diagnosis at age 20, with a parent and grandparent diagnosed young — Correct. Young onset and diabetes in every generation suggest a dominant single-gene cause.
+- C. Diabetes that improves with weight loss — This fits type 2 diabetes.
+
 ## Practice case answers {.unnumbered}
 
 ### DNA: the instruction book in every cell {.unnumbered}
@@ -643,5 +719,43 @@ In the online version, each quiz question gives instant feedback on every option
 
 1. Accepting the 1 in 4 chance; testing during pregnancy; IVF with embryo testing; donor eggs or sperm; adoption; or not having more children. Each raises different medical, practical, ethical and religious considerations, and the choice is theirs.
 2. No. Exa-cel edits blood stem cells, which is somatic editing. Lily's eggs would not be changed. Each of her children would inherit one of her two *HBB* copies, both of which carry the family variant, so every child would be at least a carrier. (When exa-cel was first approved, it was for people aged 12 and over.)
+
+### When one variant is enough: rare and monogenic disorders {.unnumbered}
+
+**Practice case 1** (**Lily's sequencing panel**)
+
+1. *HBB*: pathogenic. Variant A: benign (far too common). Variant B: uncertain significance (not enough evidence). Variant C: likely benign (healthy people with two copies, and normal function).
+2. The *HBB* variant explains her condition. Variant B is uncertain and should not be used for medical decisions; it may be reclassified later. Variants A and C need no action.
+
+**Practice case 2** (**Reading a ClinVar record**)
+
+1. Pathogenic.
+2. Laboratories submit the variant for different related conditions, and one variant can be linked to more than one condition or trait.
+3. Agreement between independent laboratories makes a classification more reliable, and disagreements are visible.
+
+**Practice case 3** (**When the database is not diverse**)
+
+1. Population frequency. The reference groups included few people of African ancestry, so variants that are common and harmless in that population looked rare and suspicious.
+2. Patients may have been told they had a serious inherited heart condition, had unnecessary tests or treatment, and relatives may have been tested and given wrong answers.
+3. Databases need people from many ancestries. Otherwise, people from under-studied groups receive more uncertain and more wrong results.
+
+### From rare to common: the genetics of complex disorders {.unnumbered}
+
+**Practice case 1** (**Oliver's high blood sugar**)
+
+1. Young onset, diabetes in three generations (a dominant pattern) and a healthy weight.
+2. People with *HNF1A*-MODY are very sensitive to sulfonylurea tablets, and many can stop insulin after a genetic diagnosis [@shepherd2009]. Paul's doctor may try a switch.
+3. 1 in 2, because Paul has one copy. Testing could tell her for certain, and she can choose when to be tested.
+
+**Practice case 2** (**MC4R and severe childhood obesity**)
+
+1. Intense hunger, and more severe obesity in those with two altered copies.
+2. The study chose people with severe obesity from childhood. Among them, only about 1 in 17 had an *MC4R* variant, and most obesity in the population is polygenic.
+3. The variant increases hunger, but how much a person gains also depends on the food available to them.
+
+**Practice case 3** (**MODY across the UK**)
+
+1. Unlikely. The difference probably reflects how often doctors think of MODY and send samples for testing, rather than how often the variants occur.
+2. Raising awareness among doctors, and using clues such as young onset, family history and negative type 1 antibody tests to decide whom to test.
 
 :::

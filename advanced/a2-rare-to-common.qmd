@@ -1,50 +1,293 @@
 # From rare to common: the genetics of complex disorders
 
+::: {.callout-important title="Optional advanced chapter"}
+You'll need Chapters 3–6 first. Chapter A1 helps but is not required. The reading is a little harder than in the core course, and every new term is still explained.
+:::
+
 ## Opening
 
-<!-- TODO -->
+Some people develop diabetes because of a single variant in a single gene. This form is called **MODY** (maturity-onset diabetes of the young). It is inherited in a dominant pattern and usually starts before age 25 [@urakami2019]. In the UK, researchers estimated that more than 80% of people with MODY had never been diagnosed by a genetic test [@shields2010]. Many are treated for years as if they had type 1 or type 2 diabetes. Yet most diabetes is not caused by one gene at all, but by thousands of variants plus lifestyle. How can the same disease have such different genetic causes, and why does it matter which one a person has?
 
 ## Review
 
-<!-- TODO -->
+::: {.quiz #qa2-1}
+Why does a trait affected by many genes, such as height, form a bell curve in a population?
+
+- [ ] Because one gene has many alleles
+  : One gene with a few alleles gives a few separate groups, not a smooth curve.
+- [x] Because each person inherits a different mix of many small effects, and most mixes land near the middle
+  : Correct. Extreme mixes are rare, so most people are near the average (Chapter 6).
+- [ ] Because the environment is the same for everyone
+  : The environment differs between people and adds to the spread.
+:::
+
+::: {.quiz #qa2-2}
+What does a polygenic score add up?
+
+- [ ] The number of genes a person has
+  : Everyone has the same genes. The score is about variants.
+- [x] The small effects of many variants that a person carries
+  : Correct. Each variant adds or subtracts a little (Chapter 6).
+- [ ] The number of relatives with a condition
+  : That is family history, which is different from a polygenic score.
+:::
 
 ## Learning objectives
 
-<!-- TODO -->
+After this chapter, you should be able to:
 
-<!-- Core concept sections: one ## heading per concept (topic name, e.g. "Base pairing"), ≤250 words each, one diagram each -->
+1. Explain why common variants usually have small effects and rare variants can have large ones.
+2. Place conditions on the frequency–effect spectrum, from single-gene to many-gene.
+3. Read a simplified Manhattan plot and explain why a GWAS hit is often not the causal gene.
+4. Explain what polygenic scores can and cannot predict.
+5. Compare a single-gene and a many-gene form of the same trait, and explain why the diagnosis matters.
 
-<!-- TODO -->
+## Rare and strong, common and weak
+
+Variants differ in two ways: how **common** they are, and how large an **effect** they have. The two are linked.
+
+A variant that causes a serious disease early in life lowers its carriers' chances of having children. Natural selection (Chapter 7) keeps such variants rare. A variant with only a tiny effect is barely touched by selection, so it can drift to any frequency, and many become common.
+
+So the variants we find fall mostly along a diagonal. **Rare variants with large effects** cause single-gene (Mendelian) conditions, like Lily's thalassemia. **Common variants with small effects** together shape traits like height and conditions like type 2 diabetes. In between are **low-frequency variants with intermediate effects**.
+
+Two corners are nearly empty. Common variants with large effects are rare exceptions: they became common because selection *favored* them, like lactase persistence or the thalassemia and sickle cell variants where malaria was common (Chapter 7). Rare variants with small effects surely exist, but studies are not yet large enough to detect them.
+
+![Variants arranged by how common they are and how large their effect is. Most known variants lie along the diagonal.](../assets/svg/a2-freq-effect-chart.svg){#fig-a2-chart fig-alt="A chart with how common a variant is on the horizontal axis, from rare to common, and the size of its effect on the vertical axis, from small to large. Regions: rare with large effect, labeled Mendelian, top left; low frequency with intermediate effect, middle; common with small effect, found by GWAS, bottom right; common with large effect, rare exceptions, top right. A note explains that the bottom-left corner, rare variants with small effects, is hard to study."}
+
+## Finding common variants: GWAS
+
+You met **genome-wide association studies** (GWAS) in Chapter 6. A GWAS compares millions of variants in people with and without a condition, or across a range of a trait such as height, and asks which variants are more common in one group.
+
+Because each common variant has only a tiny effect, a GWAS needs very large samples. And because it tests millions of variants, a few would look important by chance alone. So researchers use a strict threshold: a variant counts only if the chance of seeing such a strong association by luck is below 5 in 100 million (5 × 10⁻⁸) [@fadista2016]. The largest GWAS of type 2 diabetes combined data from more than 2.5 million people and found 1,289 separate signals in 611 regions of the genome [@suzuki2024].
+
+The results are shown in a **Manhattan plot**, named for its skyline of peaks. Each dot is one variant, and higher dots show stronger associations.
+
+A peak marks a *region*, not necessarily the gene that causes the effect. Neighboring variants are inherited together, so a whole block of them rises at once. The strongest GWAS region for obesity lies in a gene called *FTO*, but the key variant switches on an enhancer that doubles the activity of two other genes, *IRX3* and *IRX5* [@claussnitzer2015; @smemo2014].
+
+![A simplified Manhattan plot. Peaks above the dashed line mark regions linked to the trait.](../assets/svg/a2-manhattan.svg){#fig-a2-manhattan fig-alt="A Manhattan plot of simulated data. Dots for variants on chromosomes 1 to 22 in alternating shades along the horizontal axis; the vertical axis shows strength of association. A dashed line marks genome-wide significance at p equals 5 times 10 to the minus 8. Several peaks rise above the line. A note says each dot is one variant and peaks mark regions, not necessarily the causal gene."}
+
+## Polygenic scores: risk, not certainty
+
+A **polygenic score** adds up the small effects of many variants a person carries (Chapter 6). People with high scores have a higher chance of a condition on average. But a score is not a diagnosis.
+
+- **Many people with a high score do not develop the condition, and many people who develop it do not have a high score.** In one analysis, people in the top 2.5% of a polygenic score for coronary artery disease had about a 1 in 8 chance (odds of 1 to 7) of developing coronary artery disease over 10 years, and this group contributed only 7% of all cases [@hingorani2023].
+- **Lifestyle still matters.** Among people at high genetic risk of coronary disease, those with a healthy lifestyle had a 46% lower relative risk of coronary events than those with an unhealthy lifestyle [@khera2016].
+- **Scores work less well across ancestries.** Most GWAS have studied people of European ancestry, so scores built from them predict less well in other groups (Chapter 6) [@martin2019].
+
+## Diabetes at both ends
+
+**MODY** and **type 2 diabetes** both raise blood sugar, but their genetics differ.
+
+MODY is caused by one variant in one of several genes, and the two most common in the UK are *HNF1A* and *GCK* [@shields2010]. The diagnosis changes treatment. People with *HNF1A*-MODY respond very strongly to sulfonylurea tablets: in one trial, their blood sugar fell about five times more with the sulfonylurea gliclazide than with metformin [@pearson2003]. In another study, 34 of 43 people with *HNF1A*-MODY who had been using insulin were able to stop it after their genetic diagnosis [@shepherd2009]. People with *GCK*-MODY have mildly raised blood sugar from birth, and in 16 people who stopped taking medicine for it, long-term blood sugar levels did not change [@stride2014].
+
+Type 2 diabetes, in contrast, is influenced by more than a thousand genetic signals, each with a small effect, together with body weight, activity and age [@suzuki2024].
+
+![MODY and type 2 diabetes compared.](../assets/svg/a2-diabetes-panel.svg){#fig-a2-diabetes fig-alt="Two columns comparing MODY caused by HNF1A and type 2 diabetes. Cause: one variant in one gene, versus many common variants plus lifestyle and age. Inheritance: dominant with a 1 in 2 chance for each child, versus no simple pattern. Typical onset: young adulthood or earlier, versus usually later adulthood. Treatment: often sulfonylurea tablets instead of insulin, versus lifestyle, metformin and other medicines, sometimes insulin."}
+
+## Obesity at both ends
+
+Body weight shows the same two ends. Variants in *MC4R*, a gene for a receptor in the brain's appetite-control system, are the most common single-gene cause of obesity. In a study of 500 people with severe obesity from childhood, 29 (5.8%) carried *MC4R* variants. They had intense hunger, and those with two altered copies were more severely affected than those with one [@farooqi2003].
+
+At the other end, a GWAS of about 700,000 people found 941 variants linked to body mass index (BMI). Together they explained only about 6% of the variation in BMI [@yengo2018]. Many of the genes near BMI variants act in the brain [@locke2015]. At both ends, the environment matters too: genes affect how strongly people respond to the food available around them.
+
+![Rare MC4R variants and common polygenic obesity compared.](../assets/svg/a2-obesity-panel.svg){#fig-a2-obesity fig-alt="Two columns comparing MC4R variants and common polygenic obesity. Cause: rare variants in one gene, versus hundreds of common variants each with a tiny effect. Effect: strong, with intense hunger and severe obesity from early childhood, versus a slight shift in body weight per variant. Where they act: the brain's appetite control, versus many in the brain. Environment: food availability still matters, versus food availability, activity and sleep matter."}
 
 ## Explore
 
-<!-- TODO -->
+::: {.callout-tip title="Explore"}
+**Place it on the map.** Select a variant or condition, then select the region of the chart where you think it belongs.
+:::
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {freqEffectMap} from "../components/freq-effect-map.js"
+freqEffectMap()
+```
+:::
+
+::: {.content-visible unless-format="html"}
+![Static version of the widget: seven examples placed on the frequency–effect chart.](../assets/fallback/a2-freq-effect-map.svg)
+
+*Try the interactive version online: TODO(URL)*
+:::
+
+::: {.callout-tip title="Explore"}
+**Monogenic or polygenic?** Four fictional patients. For each, decide whether a single-gene or a many-gene cause is more likely, and what should happen next.
+:::
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {monoOrPoly} from "../components/mono-or-poly.js"
+monoOrPoly()
+```
+:::
+
+::: {.content-visible unless-format="html"}
+![Static version of the widget: four fictional patient profiles with the likely cause and next step.](../assets/fallback/a2-mono-or-poly.svg)
+
+*Try the interactive version online: TODO(URL)*
+:::
+
+::: {.callout-tip title="Explore"}
+**Polygenic score explorer.** A simulated population of 10,000 people. Choose how large the "high score" group is and see who develops the condition.
+:::
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {prsExplorer} from "../components/prs-explorer.js"
+prsExplorer()
+```
+:::
+
+::: {.content-visible unless-format="html"}
+![Static version of the widget: score distribution in a simulated population, with the top 5% shaded.](../assets/fallback/a2-prs-explorer.svg)
+
+*Try the interactive version online: TODO(URL)*
+:::
 
 ## Activity
 
-<!-- TODO -->
+::: {.activity safety="No hazards."}
+**Sort the cards**
+
+**Materials**
+
+- A large sheet of paper with the frequency–effect chart drawn on it (rare to common across, small to large effect upward)
+- Cards: *HBB* thalassemia variant, Huntington disease, *HNF1A*-MODY, *MC4R* variant, a type 2 diabetes GWAS variant, a BMI GWAS variant, lactase persistence, the sickle cell variant, achondroplasia (*FGFR3*), a height GWAS variant
+
+1. In groups, place each card on the chart.
+2. For each card, write one sentence explaining its position.
+3. Which cards were hardest to place? Why?
+4. Compare your chart with the interactive version.
+:::
 
 ## Self-assessment
 
-<!-- TODO -->
+::: {.quiz #qa2-3}
+Why are variants with large harmful effects usually rare?
 
-## Common misconception
+- [x] Natural selection keeps them from becoming common
+  : Correct. Carriers of a variant that causes serious early disease have fewer children on average, so the variant stays rare.
+- [ ] They arise less often than other variants
+  : New variants arise at similar rates whatever their effect. Selection is what differs.
+- [ ] They are found only in small populations
+  : Rare large-effect variants occur in every population.
+:::
 
-<!-- TODO -->
+::: {.quiz #qa2-4}
+A GWAS finds a strong peak in a gene region. What can you conclude?
+
+- [ ] That gene causes the trait
+  : The peak marks a region. The causal gene may be nearby, as with *FTO* and *IRX3*/*IRX5*.
+- [x] Variants in that region are linked to the trait; the causal gene still has to be found
+  : Correct. Follow-up studies are needed to find which variant and gene matter.
+- [ ] Everyone with the variant will have the trait
+  : GWAS variants usually have tiny effects.
+:::
+
+::: {.quiz #qa2-5}
+Sam has a polygenic score for heart disease in the top 2.5%. What does this mean?
+
+- [ ] Sam will develop heart disease
+  : Many people with a high score do not develop the condition. In one analysis, about 7 in 8 people in the top 2.5% for coronary artery disease did not develop it within 10 years.
+- [x] Sam's chance is higher than average, but not certain, and lifestyle can still lower it
+  : Correct. A score describes risk, not destiny.
+- [ ] Sam's genes are faulty
+  : A high score reflects many common variants, each with a tiny effect, that everyone carries in some mix.
+:::
+
+::: {.quiz #qa2-6}
+Which feature points toward MODY rather than type 2 diabetes?
+
+- [ ] Diagnosis at age 60 with high body weight
+  : This fits type 2 diabetes.
+- [x] Diagnosis at age 20, with a parent and grandparent diagnosed young
+  : Correct. Young onset and diabetes in every generation suggest a dominant single-gene cause.
+- [ ] Diabetes that improves with weight loss
+  : This fits type 2 diabetes.
+:::
+
+## Common misconceptions
+
+::: {.callout-warning title="Common misconception"}
+**"A disease is either genetic or lifestyle."** Most common diseases are both. Type 2 diabetes is influenced by more than a thousand genetic signals and by weight, activity and age [@suzuki2024]. Even single-gene conditions are affected by the environment: food availability shapes weight in people with *MC4R* variants, too.
+:::
+
+::: {.callout-warning title="Common misconception"}
+**"A polygenic score tells you whether you'll get the disease."** It gives a chance, not an answer. Among people in the top 2.5% of a score for coronary artery disease, about 1 in 8 developed the disease over 10 years, and they made up only 7% of all cases [@hingorani2023].
+:::
+
+::: {.callout-warning title="Common misconception"}
+**"A GWAS hit is the cause."** A GWAS hit marks a region. The strongest obesity signal lies in *FTO*, yet the variant acts through *IRX3* and *IRX5* [@claussnitzer2015].
+:::
 
 ## In depth
 
-<!-- TODO -->
+::: {.callout-note title="In depth" collapse="true"}
+**Heritability, genetic correlation and Mendelian randomization**
+
+*Missing heritability.* Twin studies estimate that about 90% of the variation in height among men is heritable (Chapter 6) [@silventoinen2003]. **SNP-heritability** is the part that common variants in a GWAS can explain. One GWAS studied 5.4 million people. In people of European ancestry, its 12,111 variants explained about 40% of the variation in height. That is nearly all that common variants can capture. In other ancestries, they explained only about 10–20% [@yengo2022]. The gap between the twin and SNP figures was once called "missing heritability". Part of it probably comes from rare variants, which these studies miss.
+
+*Genetic correlation.* We can compare GWAS results for two conditions to see if they share genetic influences. One study looked at 25 brain disorders. Psychiatric disorders shared much of their common-variant risk. Neurological disorders were more separate [@brainstorm2018].
+
+*Mendelian randomization.* Alleles are shuffled at random when eggs and sperm are made (Chapter 3). So genetic variants can act like a natural experiment [@davies2018]. Some people inherit variants that lower their LDL cholesterol from birth. In one study, each 1 mmol/L drop in LDL from such variants went with about 55% less coronary heart disease. That is about three times the drop per unit seen with statins started later in life [@ference2012]. It suggests that lower LDL over a lifetime causes less heart disease.
+:::
 
 ## Practice cases
 
-<!-- TODO -->
+::: {.practice-case #pca2-1 tag="Hypothetical"}
+**Oliver's high blood sugar**
+
+Oliver is 17. A routine test showed high blood sugar. His father, Paul, was diagnosed with diabetes in his twenties and has used insulin for years. Paul's mother was also diagnosed young. Oliver is not overweight.
+
+1. Which features suggest MODY rather than type 1 or type 2 diabetes?
+2. A genetic test finds an *HNF1A* variant in Oliver and in Paul. How might this change Paul's treatment?
+3. Oliver's sister, Grace, has no symptoms. What is her chance of carrying the variant?
+
+::: answer
+1. Young onset, diabetes in three generations (a dominant pattern) and a healthy weight.
+2. People with *HNF1A*-MODY are very sensitive to sulfonylurea tablets, and many can stop insulin after a genetic diagnosis [@shepherd2009]. Paul's doctor may try a switch.
+3. 1 in 2, because Paul has one copy. Testing could tell her for certain, and she can choose when to be tested.
+:::
+:::
+
+::: {.practice-case #pca2-2 tag="Real"}
+**MC4R and severe childhood obesity**
+
+In a study of 500 people with severe obesity from childhood, 29 (5.8%) carried *MC4R* variants [@farooqi2003].
+
+1. What features did these people have in common?
+2. The authors call *MC4R* deficiency the most common single-gene form of obesity. Why does that not mean that most obesity is caused by *MC4R*?
+3. Why might the environment still matter for someone with an *MC4R* variant?
+
+::: answer
+1. Intense hunger, and more severe obesity in those with two altered copies.
+2. The study chose people with severe obesity from childhood. Among them, only about 1 in 17 had an *MC4R* variant, and most obesity in the population is polygenic.
+3. The variant increases hunger, but how much a person gains also depends on the food available to them.
+:::
+:::
+
+::: {.practice-case #pca2-3 tag="Real"}
+**MODY across the UK**
+
+The number of people diagnosed with MODY by genetic testing was about 5 per million in Northern Ireland and about 49 per million in South West England [@shields2010].
+
+1. Is MODY likely to be ten times more common in South West England? What else could explain the difference?
+2. What could be done to find people with MODY who have not been diagnosed?
+
+::: answer
+1. Unlikely. The difference probably reflects how often doctors think of MODY and send samples for testing, rather than how often the variants occur.
+2. Raising awareness among doctors, and using clues such as young onset, family history and negative type 1 antibody tests to decide whom to test.
+:::
+:::
 
 ## Summary
 
-<!-- TODO -->
+- **Rare variants** can have large effects; **common variants** usually have tiny ones, because natural selection keeps harmful large-effect variants rare.
+- A **GWAS** finds regions linked to a trait; the causal gene must be found by follow-up work.
+- **Polygenic scores** estimate risk, not certainty. Many affected people are not in the high-score group, lifestyle still matters, and scores work less well across ancestries.
+- The same trait can have single-gene and many-gene forms. In diabetes, a genetic diagnosis of **MODY** can change treatment.
 
 ## Looking ahead
 
-<!-- TODO -->
-
+This is the end of the course. [Where next?](../chapters/where-next.qmd) suggests free resources to keep learning.
