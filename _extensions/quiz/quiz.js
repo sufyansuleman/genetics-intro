@@ -31,6 +31,13 @@
           fb.insertBefore(tag, fb.firstChild);
         }
         tag.textContent = (correct ? "✓ " : "✗ ") + (correct ? okLabel : badLabel) + ". ";
+        // Feedback text often starts with the same word ("Correct."); drop it so it is not shown twice.
+        var label = (correct ? okLabel : badLabel) + ".";
+        var first = tag.nextSibling;
+        while (first && first.nodeType !== 3 && !first.textContent.trim()) first = first.nextSibling;
+        if (first && first.nodeType === 3 && first.textContent.trim().indexOf(label) === 0) {
+          first.textContent = first.textContent.replace(/^\s*/, "").slice(label.length).replace(/^\s*/, "");
+        }
         fb.className = "quiz-feedback " + (correct ? "is-correct" : "is-incorrect");
         fb.hidden = false;
         if (status) status.textContent = (correct ? okLabel : badLabel) + ". " + fb.textContent.replace(tag.textContent, "");
