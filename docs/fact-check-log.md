@@ -201,3 +201,15 @@ Every number and factual claim in learner-facing text. Sources are in `reference
 | A1 | Audit: BS2 + BS3 = Benign under ACMG combining rules; detective case 5 and pca1-1 Variant C evidence changed to BS2 + BP4 (likely benign) | Richards 2015 `[@richards2015]` | 2026-12-14 |
 | A2 | Audit: Hingorani 2023 CAD figures are at age 50 and modeled 10-year odds (1:7; 7% of cases); text now says "50-year-olds" and "would be expected to" | Hingorani 2023 abstract (Europe PMC) `[@hingorani2023]` | 2026-12-14 |
 | A2 | Audit: re-fetched Shields 2010, Claussnitzer 2015, Pearson 2003, Farooqi 2003 abstracts; figures unchanged | PubMed | 2026-12-14 |
+| 0 | Second audit: NHGRI SV letters (>20 M) exceed the 0.4% implied by 99.6%; In depth now says estimates depend on how inserted/deleted stretches are counted | NHGRI fact sheet `[@nhgri_variation]` | 2026-12-14 |
+| 1 | Second audit: removed "large liver cells 50–100 µm" (hepatocytes are typically 20–30 µm; clause not needed); insulin now "made by bacteria or yeast" (much current insulin is yeast-made) | Histology standard; Ch 2 opening unchanged | 2026-12-14 |
+| 2 | Second audit: "Twenty kinds … make up nearly all human proteins" (selenocysteine is a rare 21st) | Standard biochemistry | 2026-12-14 |
+| 3 | Second audit: pc3-3 Q3 "might" not "could"; answer notes carriers usually show small red cells on a blood count and a DNA test confirms | Galanello 2010 `[@galanello2010]` | 2026-12-14 |
+| 5 | Second audit: Lily "cannot make the main adult form of hemoglobin, HbA" (HbA2 still made); pc5-3 adds FGFR3 selfish spermatogonial selection | Galanello 2010; Goriely & Wilkie 2012 `[@goriely2012]` (DOI checked via Crossref) | 2026-12-14 |
+| 6 | Second audit: typo "A a study" fixed; Martin 2019 2.5×/4.9× kept (published full text; 2×/4.5× are press-release/preprint figures) | `[@martin2019]` | 2026-12-14 |
+| 7 | Second audit: hemoglobin disorders are common in regions "where malaria is or was common" (malaria remains endemic in much of Africa); ROH wording | WHO malaria burden (general) | 2026-12-14 |
+| 9, 10 | Second audit: GINA gaps now "life, disability or long-term care insurance" (also teacher guide, you-decide widget) | NHGRI GINA page `[@nhgri_gina]` | 2026-12-14 |
+| A1 | Second audit: FMR1 premutation expands to a full mutation on maternal transmission | GeneReviews FMR1 `[@gr_fmr1]` | 2026-12-14 |
+| A1 | Second audit: CAG activity counts re-verified by script (21 / 38 / 43) | Chapter text | 2026-12-14 |
+| A2 | Second audit: Shields 2010 regional figures confirmed (Northern Ireland 5.3, South West 48.9 per million) | Shields 2010 abstract `[@shields2010]` | 2026-12-14 |
+| Gloss. | Second audit: corrected mosaic, gene therapy, penetrance, premutation, non-identical twins, sickle cell anemia, pathogenic, imprinting, type 2 diabetes, germline, somatic to match chapter text and field usage | Chapters; Richards 2015 | 2026-12-14 |

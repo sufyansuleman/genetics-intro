@@ -107,7 +107,7 @@ How far can it reach? Researchers studied a database of 1.28 million people. The
 
 | Where | Law or agreement | What it covers | Gaps |
 |---|---|---|---|
-| United States | Genetic Information Nondiscrimination Act (GINA), 2008 | Health insurance and employment | Not life or long-term care insurance [@nhgri_gina] |
+| United States | Genetic Information Nondiscrimination Act (GINA), 2008 | Health insurance and employment | Not life, disability or long-term care insurance [@nhgri_gina] |
 | United Kingdom | Code on Genetic Testing and Insurance, 2018 (voluntary, government and insurers) | Insurers do not ask for or use predictive test results | Except Huntington disease, for life insurance over £500,000 [@ukcode2018] |
 | Council of Europe | Oviedo Convention, 1997 | Bans discrimination "on grounds of ... genetic heritage" | Only in countries that have ratified it [@oviedo1997] |
 | European Union | Charter of Fundamental Rights, Article 21 | Bans discrimination based on "genetic features" | Applies to EU bodies, and to EU countries when they apply EU law [@eucharter2000] |
@@ -205,7 +205,7 @@ In the US, does GINA stop a life insurance company from using your genetic test 
 - [ ] Yes, GINA covers all insurance
   : GINA covers health insurance, not every kind.
 - [x] No, GINA does not cover life insurance
-  : Correct. GINA covers health insurance and employment, but not life or long-term care insurance.
+  : Correct. GINA covers health insurance and employment, but not life, disability or long-term care insurance.
 - [ ] Only if the test was done by a doctor
   : Who ordered the test does not change what GINA covers.
 :::

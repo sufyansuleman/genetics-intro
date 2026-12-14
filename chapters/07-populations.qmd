@@ -86,7 +86,7 @@ Jack's grandfather Peter is 80 and drinks milk every day without trouble. He car
 
 Chapter 5 showed that people who carry one copy of the sickle cell variant are strongly protected against severe malaria [@taylor2012]. People with two copies have sickle cell anemia. So in a region with malaria, the variant both helps and harms. Carriers do better than people with no copies, because they are protected from malaria. They also do better than people with two copies, who have the disease. When carriers have the advantage, it is called **heterozygote advantage**. Selection then keeps both alleles in the population: neither disappears.
 
-β-thalassemia follows the same pattern. In 1948, the geneticist J. B. S. Haldane suggested that thalassemia carriers might be protected against malaria. Since then, surveys around the world have confirmed that thalassemia and sickle cell variants are common where malaria was common [@desanctis2017]. Hemoglobin conditions are frequent in the Mediterranean, the Middle East and large parts of Africa, all former malaria regions [@kountouris2016].
+β-thalassemia follows the same pattern. In 1948, the geneticist J. B. S. Haldane suggested that thalassemia carriers might be protected against malaria. Since then, surveys around the world have confirmed that thalassemia and sickle cell variants are common where malaria was common [@desanctis2017]. Hemoglobin conditions are frequent in the Mediterranean, the Middle East and large parts of Africa, all regions where malaria is or was common [@kountouris2016].
 
 This explains why Lily's variant is common in Sardinia, which lies in the Mediterranean, a former malaria region. Carriers of thalassemia variants were more likely to survive it, so the variants became common. Today malaria is gone from Sardinia, but the variants remain.
 
@@ -236,7 +236,7 @@ Geneticists measure how much of the total variation lies between populations rat
 
 **Runs of homozygosity**
 
-In some people, both copies of long stretches of DNA are identical, because both came from one shared ancestor. These stretches are called **runs of homozygosity**. They are more common in children of related parents (Chapter 4) and in small or isolated populations. Lily's two copies of the *HBB* variant came from one ancestor, the great-grandparents she shares through both parents. So the DNA around her *HBB* gene is probably such a run.
+In some people, both copies of long stretches of DNA are identical, because both came from one shared ancestor. These stretches are called **runs of homozygosity**. They are more common in children of related parents (Chapter 4) and in small or isolated populations. Lily's two copies of the *HBB* variant probably both came from one of the great-grandparents she shares through both parents. So the DNA around her *HBB* gene is probably such a run.
 :::
 
 ## Practice cases

@@ -393,7 +393,7 @@ CRISPR therapy edits a patient's liver cells. Which statement is true?
 In the US, GINA protects against genetic discrimination in:
 
 - [ ] All kinds of insurance
-  : GINA does not cover life or long-term care insurance.
+  : GINA does not cover life, disability or long-term care insurance.
 - [x] Health insurance and employment
   : Correct (Chapter 9).
 - [ ] Nothing; it is only advice

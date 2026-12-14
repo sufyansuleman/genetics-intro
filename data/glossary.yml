@@ -326,7 +326,7 @@
 - term: gene therapy
   slug: gene-therapy
   aliases: []
-  def: "A treatment that adds a working copy of a gene, or edits the person's own blood stem cells, and then returns the cells to the body."
+  def: "A treatment that changes a person's genes to treat a disease, for example by adding a working copy of a gene or editing a faulty one. For thalassemia, the person's own blood stem cells are changed in a laboratory and then returned to the body."
   chapter: chapters/08-genetics-in-your-life.qmd
 - term: genetic code
   slug: genetic-code
@@ -376,7 +376,7 @@
 - term: germline
   slug: germline-variant
   aliases: [inherited, inherited variant, germline variant]
-  def: "A variant that was already present in a parent's egg or sperm, so it can be passed on to a child."
+  def: "Describes a variant that was already present in a parent's egg or sperm, so the child carries it in every cell and can pass it on."
   chapter: chapters/05-variants.qmd
 - term: germline editing
   slug: germline-editing
@@ -456,7 +456,7 @@
 - term: imprinting
   slug: imprinting
   aliases: []
-  def: "A situation in which it matters which parent a gene came from."
+  def: "A situation in which only the copy of a gene inherited from one particular parent is switched on, so it matters which parent a gene came from."
   chapter: advanced/a1-rare-monogenic.qmd
 - term: in-frame
   slug: in-frame
@@ -571,7 +571,7 @@
 - term: mosaic
   slug: mosaic
   aliases: [mosaics]
-  def: "A person in whom some cells were edited and others were not."
+  def: "A person whose cells do not all carry the same DNA: some cells have a variant or an edit and others do not."
   chapter: chapters/09-editing-life.qmd
 - term: multifactorial
   slug: multifactorial
@@ -606,7 +606,7 @@
 - term: non-identical twins
   slug: non-identical-twins
   aliases: [non-identical twin]
-  def: "Twins who come from two eggs and share about half their DNA, like any brothers and sisters."
+  def: "Twins who come from two eggs. Like any brothers and sisters, they share about half of the DNA that varies between people."
   chapter: chapters/06-many-genes.qmd
 - term: nonsense
   slug: nonsense-variant
@@ -631,7 +631,7 @@
 - term: pathogenic
   slug: pathogenic
   aliases: []
-  def: "A classification meaning the variant causes disease."
+  def: "A classification meaning the variant can cause disease."
   chapter: chapters/08-genetics-in-your-life.qmd
 - term: pedigree
   slug: pedigree
@@ -641,7 +641,7 @@
 - term: penetrance
   slug: penetrance
   aliases: [reduced penetrance]
-  def: "Whether a person who carries a variant actually shows the condition. When some carriers stay unaffected, geneticists call it reduced penetrance."
+  def: "The share of people with a variant who develop the condition. When some people with the variant stay unaffected, geneticists call it reduced penetrance."
   chapter: chapters/04-family-trees.qmd
 - term: pharmacogenetic test
   slug: pharmacogenetic-test
@@ -691,7 +691,7 @@
 - term: premutation
   slug: premutation
   aliases: []
-  def: "A repeat length, 55 to 200 repeats in the *FMR1* example, that can expand in a person's children."
+  def: "A repeat length, 55 to 200 repeats in the *FMR1* example, that can expand into a full mutation when a woman passes it on to her children."
   chapter: advanced/a1-rare-monogenic.qmd
 - term: prenatal test
   slug: prenatal-test
@@ -791,7 +791,7 @@
 - term: sickle cell anemia
   slug: sickle-cell-anemia
   aliases: []
-  def: "An inherited blood condition in which a missense variant in *HBB* swaps one amino acid in β-globin."
+  def: "An inherited blood condition caused by two copies of a missense variant in *HBB* that swaps one amino acid in β-globin."
   chapter: chapters/05-variants.qmd
 - term: sickle cell trait
   slug: sickle-cell-trait
@@ -821,7 +821,7 @@
 - term: somatic
   slug: somatic-variant
   aliases: [somatic variant]
-  def: "A variant that arises in a body cell later in life, for example in a skin cell exposed to sunlight."
+  def: "Describes a variant that arises in a body cell during a person's life, for example in a skin cell exposed to sunlight. It is not passed on to children."
   chapter: chapters/05-variants.qmd
 - term: somatic cell
   slug: somatic-cell
@@ -906,7 +906,7 @@
 - term: type 2 diabetes
   slug: type-2-diabetes
   aliases: []
-  def: "A condition that raises blood sugar and is shaped by many common variants of small effect."
+  def: "The most common form of diabetes, in which blood sugar rises because the body makes too little insulin or responds to it poorly. It is shaped by many common variants of small effect together with body weight, activity and age."
   chapter: advanced/a2-rare-to-common.qmd
 - term: uracil
   slug: uracil

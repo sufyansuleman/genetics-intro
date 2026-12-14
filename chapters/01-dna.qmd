@@ -16,7 +16,7 @@ After this chapter, you should be able to:
 
 ## From body to base pair
 
-Your body is built from organs such as the heart, lungs and skin. Each organ is made of **cells**, the smallest units that can live on their own. Human cells are tiny. A small white blood cell called a lymphocyte is about 7 micrometers (µm) across, and large liver cells can reach 50–100 µm [@bionumbers_lymphocyte]. A micrometer is a thousandth of a millimeter.
+Your body is built from organs such as the heart, lungs and skin. Each organ is made of **cells**, the smallest units that can live on their own. Human cells are tiny. A small white blood cell called a lymphocyte is about 7 micrometers (µm) across [@bionumbers_lymphocyte]. A micrometer is a thousandth of a millimeter.
 
 Most human cells contain a **nucleus**, a compartment enclosed by a membrane. A typical nucleus is 5–10 µm across [@bionumbers_nucleus], so in a small cell such as a lymphocyte it fills most of the cell. The nucleus holds the cell's DNA, packed into structures called **chromosomes**. Each chromosome is a single, very long DNA molecule wrapped around proteins.
 
@@ -59,7 +59,7 @@ James Watson and Francis Crick published the double-helix model in 1953 [@watson
 
 The order of the bases along a strand is called the **DNA sequence**. The sequence, not the shape of the molecule, carries the genetic information.
 
-![DNA as a ladder (left) and as a double helix (right). The backbones form the sides; base pairs (A–T and G–C) form the rungs.](../assets/svg/ch01-base-pairing.svg){#fig-ch1-pairing fig-alt="Left: a straight ladder of six base pairs, A–T, G–C, T–A, C–G, A–T and G–C, between two labelled sugar-phosphate backbones. Right: the same ladder twisted into a double helix."}
+![DNA as a ladder (left) and as a double helix (right). The backbones form the sides; base pairs (A–T and G–C) form the rungs.](../assets/svg/ch01-base-pairing.svg){#fig-ch1-pairing fig-alt="Left: a straight ladder of six base pairs, A–T, G–C, T–A, C–G, A–T and G–C, between two labeled sugar-phosphate backbones. Right: the same ladder twisted into a double helix."}
 
 ## How DNA copies itself
 
@@ -247,5 +247,5 @@ Mature red blood cells lose their nucleus as they develop, yet genetic tests are
 
 ## Looking ahead
 
-Every cell carries the same instructions, but how does a cell read them? The human insulin used by many people with diabetes is made by bacteria reading a human gene. Chapter 2 shows how that is possible.
+Every cell carries the same instructions, but how does a cell read them? The human insulin used by many people with diabetes is made by bacteria or yeast reading a human gene. Chapter 2 shows how that is possible.
 

@@ -218,7 +218,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : Control over which genes are transcribed, when, and how much. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [gene therapy]{#gl-gene-therapy}
-: A treatment that adds a working copy of a gene, or edits the person's own blood stem cells, and then returns the cells to the body. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+: A treatment that changes a person's genes to treat a disease, for example by adding a working copy of a gene or editing a faulty one. For thalassemia, the person's own blood stem cells are changed in a laboratory and then returned to the body. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [genetic code]{#gl-genetic-code}
 : The set of rules that links each codon to an amino acid. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
@@ -248,7 +248,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : The pair of alleles a person carries for a gene. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
 [germline]{#gl-germline-variant}
-: A variant that was already present in a parent's egg or sperm, so it can be passed on to a child. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+: Describes a variant that was already present in a parent's egg or sperm, so the child carries it in every cell and can pass it on. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [germline editing]{#gl-germline-editing}
 : Gene editing that changes an egg, a sperm or an early embryo. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
@@ -300,7 +300,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : Twins who come from one fertilized egg and share nearly all their DNA. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
 [imprinting]{#gl-imprinting}
-: A situation in which it matters which parent a gene came from. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
+: A situation in which only the copy of a gene inherited from one particular parent is switched on, so it matters which parent a gene came from. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
 [in-frame]{#gl-in-frame}
 : An insertion or deletion that does not shift how the codons are read. Introduced in [Chapter 5](../chapters/05-variants.qmd).
@@ -375,7 +375,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : Describes a trait that is controlled by one gene. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
 [mosaic]{#gl-mosaic}
-: A person in whom some cells were edited and others were not. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
+: A person whose cells do not all carry the same DNA: some cells have a variant or an edit and others do not. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
 
 [multifactorial]{#gl-multifactorial}
 : Describes a trait shaped by many genes together with the environment. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
@@ -398,7 +398,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : Testing every newborn baby to find those who could have a treatable condition. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [non-identical twins]{#gl-non-identical-twins}
-: Twins who come from two eggs and share about half their DNA, like any brothers and sisters. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
+: Twins who come from two eggs. Like any brothers and sisters, they share about half of the DNA that varies between people. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
 [nonsense]{#gl-nonsense-variant}
 : A single-letter change in which the new codon is a stop codon, so the protein ends early. Introduced in [Chapter 5](../chapters/05-variants.qmd).
@@ -415,13 +415,13 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 ## P {.unnumbered}
 
 [pathogenic]{#gl-pathogenic}
-: A classification meaning the variant causes disease. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+: A classification meaning the variant can cause disease. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [pedigree]{#gl-pedigree}
 : A family tree that geneticists use to follow a condition through a family. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
 [penetrance]{#gl-penetrance}
-: Whether a person who carries a variant actually shows the condition. When some carriers stay unaffected, geneticists call it reduced penetrance. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
+: The share of people with a variant who develop the condition. When some people with the variant stay unaffected, geneticists call it reduced penetrance. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
 [pharmacogenetic test]{#gl-pharmacogenetic-test}
 : A test for a person about to take a medicine that asks whether the medicine will work for them or harm them. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
@@ -451,7 +451,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : A test for a healthy person with a family history that asks whether they will develop a condition later in life. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [premutation]{#gl-premutation}
-: A repeat length, 55 to 200 repeats in the *FMR1* example, that can expand in a person's children. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
+: A repeat length, 55 to 200 repeats in the *FMR1* example, that can expand into a full mutation when a woman passes it on to her children. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
 [prenatal test]{#gl-prenatal-test}
 : A test during a pregnancy that asks whether the baby has a particular condition. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
@@ -515,7 +515,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : The 23rd chromosome pair. Most females have two X chromosomes (XX), and most males have one X and one Y (XY). Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
 [sickle cell anemia]{#gl-sickle-cell-anemia}
-: An inherited blood condition in which a missense variant in *HBB* swaps one amino acid in β-globin. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+: An inherited blood condition caused by two copies of a missense variant in *HBB* that swaps one amino acid in β-globin. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [sickle cell trait]{#gl-sickle-cell-trait}
 : The carrier state of having one copy of the sickle cell variant. It protects strongly against severe malaria. Introduced in [Chapter 5](../chapters/05-variants.qmd).
@@ -533,7 +533,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : The part of the variation in a trait that common variants in a GWAS can explain. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
 
 [somatic]{#gl-somatic-variant}
-: A variant that arises in a body cell later in life, for example in a skin cell exposed to sunlight. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+: Describes a variant that arises in a body cell during a person's life, for example in a skin cell exposed to sunlight. It is not passed on to children. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [somatic cell]{#gl-somatic-cell}
 : A body cell of one person, such as a blood or liver cell. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
@@ -586,7 +586,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : Producing offspring like the parents generation after generation, as Mendel's round-seeded plants made only round seeds. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
 [type 2 diabetes]{#gl-type-2-diabetes}
-: A condition that raises blood sugar and is shaped by many common variants of small effect. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
+: The most common form of diabetes, in which blood sugar rises because the body makes too little insulin or responds to it poorly. It is shaped by many common variants of small effect together with body weight, activity and age. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
 
 ## U {.unnumbered}
 

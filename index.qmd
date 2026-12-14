@@ -44,7 +44,7 @@ Why do siblings differ? Each parent carries two copies of the genome. When a par
 
 Genes are only part of the explanation. Siblings also differ in what they eat, which illnesses they catch, and many chance events during development. The next section asks how these influences combine.
 
-![Two people share most of their genome. The small fraction that differs is still millions of letters long.](assets/svg/ch00-alike-different.svg){#fig-ch0-alike fig-alt="A long horizontal bar labelled 'shared, about 99.6 to 99.9 percent' with a thin slice at the end labelled 'different'. A magnified view of the slice reads 'about 3 to 12 million letters'."}
+![Two people share most of their genome. The small fraction that differs is still millions of letters long.](assets/svg/ch00-alike-different.svg){#fig-ch0-alike fig-alt="A long horizontal bar labeled 'shared, about 99.6 to 99.9 percent' with a thin slice at the end labeled 'different'. A magnified view of the slice reads 'about 3 to 12 million letters'."}
 
 ## Genes and environment
 
@@ -154,7 +154,7 @@ Headlines often announce “a gene for” intelligence, obesity or happiness. Th
 ::: {.callout-note title="In depth: what the 99.6% figure counts" collapse="true"}
 The 99.9% estimate counts only **single-nucleotide variants** (SNVs): positions where one letter is replaced by another. The 99.6% estimate also counts small insertions and deletions, and **structural variants**: stretches of 50 letters or more that are inserted, deleted, duplicated, inverted or moved [@nhgri_variation]. Compared with the reference sequence, a typical person has about 5 million SNVs but only about 25,000 structural variants. Each structural variant spans many letters, though, so together they cover more than 20 million letters [@nhgri_variation]. That is why including them lowers the estimate from about 99.9% to about 99.6%.
 
-These figures are averages. Each person also carries two copies of the genome, one from each parent, and the two copies differ from each other at many positions, a theme of Chapter 3. Estimates also depend on the reference sequence and the sequencing method used. The first complete, gap-free sequence of a human genome was published only in 2022 [@nurk2022].
+These figures are averages. Each person also carries two copies of the genome, one from each parent, and the two copies differ from each other at many positions, a theme of Chapter 3. Estimates also depend on the reference sequence, the sequencing method and how inserted or deleted stretches are counted. That is why simply adding up the letters above does not give exactly 99.6%. The first complete, gap-free sequence of a human genome was published only in 2022 [@nurk2022].
 :::
 
 ## Practice cases

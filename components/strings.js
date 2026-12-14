@@ -736,7 +736,7 @@ export const strings =
             ]
           }
         ],
-        "good": "In the US, the Genetic Information Nondiscrimination Act (GINA, 2008) protects people from genetic discrimination in health insurance and employment. It does not cover life or long-term care insurance."
+        "good": "In the US, the Genetic Information Nondiscrimination Act (GINA, 2008) protects people from genetic discrimination in health insurance and employment. It does not cover life, disability or long-term care insurance."
       }
     ]
   },

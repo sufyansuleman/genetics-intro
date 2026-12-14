@@ -330,7 +330,7 @@ In the online version, each quiz question gives instant feedback on every option
 **Question 9.6.** Correct answer: B.
 
 - A. Yes, GINA covers all insurance — GINA covers health insurance, not every kind.
-- B. No, GINA does not cover life insurance — Correct. GINA covers health insurance and employment, but not life or long-term care insurance.
+- B. No, GINA does not cover life insurance — Correct. GINA covers health insurance and employment, but not life, disability or long-term care insurance.
 - C. Only if the test was done by a doctor — Who ordered the test does not change what GINA covers.
 
 ## Integrative case study {.unnumbered}
@@ -421,7 +421,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 10.15.** Correct answer: B.
 
-- A. All kinds of insurance — GINA does not cover life or long-term care insurance.
+- A. All kinds of insurance — GINA does not cover life, disability or long-term care insurance.
 - B. Health insurance and employment — Correct (Chapter 9).
 - C. Nothing; it is only advice — GINA is a federal law.
 
@@ -559,7 +559,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 1. Both must be *Bb*. Lily is *bb*, so she received one *b* from each parent. Since neither parent has the condition, each must also carry a *B*.
 2. 1 in 4, as for every pregnancy of two carriers. Lily's diagnosis does not change it.
-3. A recessive allele is hidden when a working copy is present. Carriers usually have no symptoms or only mild anemia, so the allele can pass silently through several generations.
+3. A recessive allele is hidden when a working copy is present. Carriers usually have no symptoms or only mild anemia, so the allele can pass silently through several generations. Only a test would reveal it: carriers of β-thalassemia usually have unusually small red blood cells on a routine blood count, and a DNA test can confirm the variant [@galanello2010].
 
 ### Family trees: reading the evidence {.unnumbered}
 
@@ -598,7 +598,7 @@ In the online version, each quiz question gives instant feedback on every option
 **Practice case 3** (Achondroplasia is a condition that causes short stature, with short...)
 
 1. De novo. It arose in the egg or sperm that formed the child, so it is in every cell of the child's body, but not in the parents.
-2. Sperm-producing cells keep dividing throughout a man's life. The older the father, the more divisions, and the more chances for a new variant to arise.
+2. Sperm-producing cells keep dividing throughout a man's life. The older the father, the more divisions, and the more chances for a new variant to arise. For *FGFR3* there is a second reason: sperm-producing cells that carry the variant multiply slightly faster than their neighbors, so their share grows as a man ages [@goriely2012].
 3. 1 in 2. A de novo variant is in every cell of the child, including the cells that will make eggs or sperm. As with any dominant condition, each child of an affected parent has a 1 in 2 chance of inheriting it.
 
 ### Many genes plus environment {.unnumbered}

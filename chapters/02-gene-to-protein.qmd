@@ -44,13 +44,13 @@ Chapter 1 described a gene as a stretch of DNA that carries instructions. More p
 
 Proteins do most of the work in a cell. Some, called **enzymes**, speed up chemical reactions such as the digestion of food. Others give cells their shape, carry molecules from place to place, or pass signals between cells. Hemoglobin, which carries oxygen in red blood cells, and insulin, which helps control blood sugar, are both proteins.
 
-A protein is a chain of smaller units called **amino acids**. Twenty kinds of amino acid are used to build human proteins. The order of the amino acids determines how the chain folds, and the folded shape determines what the protein does.
+A protein is a chain of smaller units called **amino acids**. Twenty kinds of amino acid make up nearly all human proteins. The order of the amino acids determines how the chain folds, and the folded shape determines what the protein does.
 
 The human genome contains about 19,400 protein-coding genes [@gencode_stats]. Yet the protein-coding parts of these genes make up only about 1% of the genome [@medlineplus_exome]. The rest includes DNA that controls when genes are used and genes for RNA molecules that are never translated into protein. It also includes long stretches whose function, if any, is still debated.
 
 This chapter follows the path from a gene's DNA sequence to a finished protein. Biologists summarize it as **DNA → RNA → protein**.
 
-![A stretch of DNA from one chromosome. Genes are separated by longer stretches of non-coding DNA.](../assets/svg/ch02-gene-map.svg){#fig-ch2-gene-map fig-alt="A horizontal DNA strand with three short boxes labelled gene, separated by longer stretches labelled non-coding DNA."}
+![A stretch of DNA from one chromosome. Genes are separated by longer stretches of non-coding DNA.](../assets/svg/ch02-gene-map.svg){#fig-ch2-gene-map fig-alt="A horizontal DNA strand with three short boxes labeled gene, separated by longer stretches labeled non-coding DNA."}
 
 ## From DNA to RNA: transcription
 
@@ -64,7 +64,7 @@ In human cells, the first RNA copy is processed before it leaves the nucleus. So
 
 ```{mermaid}
 %%| fig-cap: "The flow of genetic information: DNA is transcribed into mRNA, and mRNA is translated into protein."
-%%| fig-alt: "Three boxes left to right: DNA in the nucleus, an arrow labelled transcription, mRNA, an arrow labelled translation, protein."
+%%| fig-alt: "Three boxes left to right: DNA in the nucleus, an arrow labeled transcription, mRNA, an arrow labeled translation, protein."
 %%{init: {"themeVariables": {"fontSize": "18px"}}}%%
 flowchart LR
   A["DNA<br/>(in the nucleus)"] -- transcription --> B["mRNA<br/>(working copy)"]
@@ -81,7 +81,7 @@ Translation begins at a **start codon**, AUG, which also specifies the amino aci
 
 Because codons are read in groups of three from a fixed starting point, that starting point matters. Reading the same mRNA from one letter later would produce an entirely different set of codons. Chapter 5 shows what happens when a variant shifts this **reading frame**.
 
-![Translation. A ribosome reads the mRNA one codon at a time and links the matching amino acids into a chain.](../assets/svg/ch02-translation.svg){#fig-ch2-translation fig-alt="An mRNA strand reading AUG GGU GAA AAC with codons bracketed in threes. A ribosome sits over the strand, and a chain of amino-acid beads labelled Met, Gly, Glu and Asn grows from it."}
+![Translation. A ribosome reads the mRNA one codon at a time and links the matching amino acids into a chain.](../assets/svg/ch02-translation.svg){#fig-ch2-translation fig-alt="An mRNA strand reading AUG GGU GAA AAC with codons bracketed in threes. A ribosome sits over the strand, and a chain of amino-acid beads labeled Met, Gly, Glu and Asn grows from it."}
 
 ## The genetic code
 

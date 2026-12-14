@@ -528,7 +528,7 @@ The teacher reads a statement (the chapter's examples are "Parents should be all
 2. Somatic editing changes the body cells of one person and is not passed on. Germline editing changes an egg, a sperm or an early embryo, so the change can be passed to children and later generations.
 3. No. Exa-cel is somatic editing of blood stem cells, so eggs and sperm are not changed.
 4. Any two of: no medical need (there were already safe ways to stop the father passing on HIV); unknown risks (including unexpected edits, and the babies were mosaics); flawed consent and secrecy.
-5. Life insurance and long-term care insurance. GINA covers health insurance and employment.
+5. Life, disability and long-term care insurance. GINA covers health insurance and employment.
 :::
 
 ## Chapter 10: Integrative case study {.unnumbered}

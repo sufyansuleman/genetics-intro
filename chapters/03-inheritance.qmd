@@ -48,7 +48,7 @@ The pair of alleles a person carries for a gene is their **genotype**. If both a
 
 The trait that we can see or measure is the **phenotype**. A phenotype can be the shape of a seed, a blood group, or whether a person has a particular condition. The genotype is the instruction; the phenotype is the result.
 
-![A pair of chromosomes, one from each parent. The same gene sits at the same position on both, but the two copies can be different alleles.](../assets/svg/ch03-alleles.svg){#fig-ch3-alleles fig-alt="Two matching chromosomes labelled from mother and from father, with a gene marked at the same position. One copy is allele A and the other allele a, giving genotype Aa, heterozygous. Below, three examples: AA homozygous, Aa heterozygous, aa homozygous."}
+![A pair of chromosomes, one from each parent. The same gene sits at the same position on both, but the two copies can be different alleles.](../assets/svg/ch03-alleles.svg){#fig-ch3-alleles fig-alt="Two matching chromosomes labeled from mother and from father, with a gene marked at the same position. One copy is allele A and the other allele a, giving genotype Aa, heterozygous. Below, three examples: AA homozygous, Aa heterozygous, aa homozygous."}
 
 ## Mendel's peas: dominant and recessive
 
@@ -274,12 +274,12 @@ Thomas and Sarah are both healthy. Their baby daughter, Lily, has just been diag
 
 1. What are Thomas's and Sarah's genotypes for *HBB*? Use *B* for the working allele and *b* for the non-working allele.
 2. What is the chance that their next child will have β-thalassemia?
-3. Lily's diagnosis came as a surprise. Why could neither parent have known they were carriers?
+3. Lily's diagnosis came as a surprise. Why might neither parent have known they were carriers?
 
 ::: answer
 1. Both must be *Bb*. Lily is *bb*, so she received one *b* from each parent. Since neither parent has the condition, each must also carry a *B*.
 2. 1 in 4, as for every pregnancy of two carriers. Lily's diagnosis does not change it.
-3. A recessive allele is hidden when a working copy is present. Carriers usually have no symptoms or only mild anemia, so the allele can pass silently through several generations.
+3. A recessive allele is hidden when a working copy is present. Carriers usually have no symptoms or only mild anemia, so the allele can pass silently through several generations. Only a test would reveal it: carriers of β-thalassemia usually have unusually small red blood cells on a routine blood count, and a DNA test can confirm the variant [@galanello2010].
 :::
 :::
 
