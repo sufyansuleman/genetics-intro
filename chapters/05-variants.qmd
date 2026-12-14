@@ -58,7 +58,7 @@ Chapter 2 showed that a gene is read three letters at a time, in codons. A chang
 - **Missense:** the new codon codes for a different amino acid. The protein has one amino acid swapped for another. The effect can be anything from none to severe, depending on where the change is and how different the new amino acid is.
 - **Nonsense:** the new codon is a stop codon. Translation ends early, and the protein is cut short. A shortened protein usually does not work.
 
-A sentence made of three-letter words shows the idea. In "THE CAT ATE THE RAT", changing one letter can turn RAT into HAT (a missense change: one word different, sentence still readable) or turn a word into a full stop (a nonsense change: sentence cut short).
+A sentence made of three-letter words shows the idea. Take "THE CAT ATE THE RAT". Changing one letter can turn RAT into HAT. That is like a missense change: one word is different, but the sentence is still readable. Or it can turn a word into a full stop. That is like a nonsense change: the sentence is cut short.
 
 Both of the hemoglobin conditions in this course start with a single-letter change in *HBB*, the β-globin gene. In sickle cell anemia, the codon GAG becomes GTG. GAG codes for glutamate and GTG for valine: a missense change. In Lily's family, the codon CAG becomes TAG. CAG codes for glutamine, but TAG is a stop codon: a nonsense change.
 
@@ -72,7 +72,7 @@ If the number is not a multiple of three, every codon after the change is read i
 
 If the number is a multiple of three, the rest of the sequence is still read correctly. The protein gains or loses one or a few amino acids, but everything else is intact. This is an **in-frame** insertion or deletion. Removing the whole word ATE gives "THE CAT THE RAT": one word missing, the rest still readable.
 
-The most common variant behind cystic fibrosis is an in-frame deletion. It removes three letters from the *CFTR* gene, so the protein lacks a single amino acid, a phenylalanine, at position 508. Geneticists call it F508del. The protein is almost complete, yet that one missing amino acid stops it folding properly, and the cell destroys most of it.
+The most common variant behind cystic fibrosis is an in-frame deletion. It removes three letters from the *CFTR* gene, so the protein lacks a single amino acid, a phenylalanine, at position 508. Geneticists call it F508del. The protein is almost complete, yet that one missing amino acid stops it folding properly, and the cell destroys most of it [@medlineplus_cftr].
 
 So the size of a change is a poor guide to its effect. Losing three letters can be less damaging than losing one, and a single letter can change everything.
 
@@ -123,7 +123,7 @@ This explains a puzzle that genetic counselors meet often: a child with a geneti
 ## Explore
 
 ::: {.callout-tip title="Explore"}
-**Edit the gene.** This is the start of the real *HBB* gene. Change, add or delete letters and watch the protein change. Try the presets, including the sickle cell variant.
+**Edit the gene.** These are the first 11 codons of the real *HBB* gene, with a stop codon added to end the excerpt. Change, add or delete letters and watch the protein change. Try the presets, including the sickle cell variant.
 :::
 
 ::: {.content-visible when-format="html"}
@@ -136,7 +136,7 @@ editGene()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: the start of *HBB*, before and after the sickle cell change.](../assets/fallback/edit-gene.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/05-variants.html>*
 :::
 
 ## Activity

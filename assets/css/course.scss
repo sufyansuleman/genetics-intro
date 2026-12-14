@@ -10,10 +10,18 @@ $oi-blue: #0072B2;
 $oi-vermillion: #D55E00;
 $oi-purple: #CC79A7;
 
+// Accessible link/primary colour (Okabe-Ito blue, 5:1 on white; theme default #2780e3 is 3.4:1).
+$primary: $oi-blue;
+$link-color: $oi-blue;
+
 /*-- scss:rules --*/
 
 // Long DOI links in reference lists must wrap on narrow screens.
 .csl-entry, .csl-entry a { overflow-wrap: anywhere; }
+
+// WCAG AA: captions need 4.5:1 (default #6d7a86 is 4.39:1); in-text citation links need a non-colour cue.
+figcaption, .figure-caption { color: #555f69; }
+.citation a[role="doc-biblioref"] { text-decoration: underline; text-underline-offset: 2px; }
 
 // Tables must fit narrow phone screens.
 @media (max-width: 480px) {
@@ -62,7 +70,8 @@ $oi-purple: #CC79A7;
     text-transform: uppercase;
   }
   .case-real { color: $oi-blue; }
-  .case-hypothetical { color: $oi-vermillion; border-style: dashed; }
+  .case-hypothetical { color: #a34700; // darkened vermillion, 4.5:1 on tinted box
+    border-style: dashed; }
   details.answer {
     margin-top: .75rem;
     border-top: 1px solid #adb5bd;
@@ -74,3 +83,6 @@ $oi-purple: #CC79A7;
 
 // Glossary links on first bold use: keep text colour, dotted underline.
 a.gloss-link { color: inherit; text-decoration: underline dotted; text-underline-offset: 2px; }
+
+// Mermaid edge labels sit on a tinted background; darker blue keeps 4.5:1.
+.edgeLabel, .edgeLabel p { color: #005a8c !important; }

@@ -63,7 +63,7 @@ The shuffle of Chapter 3 also explains why brothers and sisters can differ so mu
 
 Genes set a range of possible heights. Where a person ends up in that range depends partly on how they grow up. Children who are well fed and rarely seriously ill tend to grow taller than they would otherwise. Researchers link the large rises in height seen in many countries over the past century to better nutrition and fewer childhood illnesses [@ncdrisc2016]. That is how the Dutch could grow so much taller without their genes changing much.
 
-The environment matters even for some single-gene conditions. **Phenylketonuria (PKU)** is caused by variants in both copies of the *PAH* gene, which makes an enzyme that breaks down phenylalanine, an amino acid found in protein-rich food. Without the enzyme, phenylalanine builds up and damages the developing brain. Untreated, PKU causes severe intellectual disability [@vanspronsen2021].
+The environment matters even for some single-gene conditions. **Phenylketonuria (PKU)** is caused by variants in both copies of the *PAH* gene. This gene makes an enzyme that breaks down phenylalanine, an amino acid found in protein-rich food. Without the enzyme, phenylalanine builds up and damages the developing brain. Untreated, PKU causes severe intellectual disability [@vanspronsen2021].
 
 Many countries now test newborn babies for PKU with a drop of blood from the heel. A baby with PKU starts a special low-phenylalanine diet soon after birth, and this prevents most of the brain damage [@blau2010]. Children who are treated early and stay on the diet usually have intelligence in the normal range [@vanspronsen2021]. The gene variants have not changed. The diet has changed what they do.
 
@@ -73,7 +73,7 @@ So "Is it genes or environment?" is usually the wrong question. For most traits,
 
 How much do genes matter for a trait like height? Scientists answer with a number called **heritability**. It is the share of the *differences* between people in a group that comes from genetic differences between them. It runs from 0 (none of the differences are genetic) to 1 (all of them are).
 
-One way to estimate heritability is to study twins. **Identical twins** come from one fertilized egg and share nearly all their DNA. **Non-identical twins** come from two eggs and share about half, like any brothers and sisters. Both kinds of twins usually grow up together. If identical twins are more alike in a trait than non-identical twins, genes must matter for that trait.
+One way to estimate heritability is to study twins. **Identical twins** come from one fertilized egg and share nearly all their DNA. **Non-identical twins** come from two eggs. Like any brothers and sisters, they share about half of the DNA that varies between people. Both kinds of twins usually grow up together. If identical twins are more alike in a trait than non-identical twins, this suggests that genes matter for that trait.
 
 ![Twin studies compare how alike identical and non-identical twins are.](../assets/svg/ch06-twins.svg){#fig-ch6-twins fig-alt="Two pairs of simple figures. The identical twins share nearly all their DNA, shown as a nearly full bar. The non-identical twins share about half, shown as a half-full bar. Both pairs grow up together. A note says that if identical twins are more alike than non-identical twins, genes matter for that trait."}
 
@@ -89,9 +89,9 @@ Much of the difference between blue and brown eyes comes from one variant, but i
 
 ![A switch inside *HERC2* controls how much OCA2 protein is made, which sets how much pigment the iris makes.](../assets/svg/ch06-herc2-oca2.svg){#fig-ch6-herc2 fig-alt="A stretch of DNA with HERC2 on the left and OCA2 on the right. A switch region inside HERC2, labeled rs12913832, has an arrow to OCA2. Below, two rows. Brown-associated allele: switch on, much OCA2 protein, much pigment, brown. Blue-associated allele: switch weaker, little OCA2 protein, little pigment, blue. A note says other genes add greens, hazels and shades."}
 
-Jack has blue eyes. He inherited a blue-associated allele from his father Thomas, who got it from his mother Margaret, and another from his mother Sarah, who got it from her mother Anne. Thomas and Sarah each have one copy, and both have brown eyes.
+Jack has blue eyes. He inherited one blue-associated allele from his father Thomas, who got it from his mother Margaret. He inherited another from his mother Sarah, who got it from her mother Anne. Thomas and Sarah each have one copy, and both have brown eyes.
 
-This one variant predicts eye color well, but not perfectly: in one large study it explained about two-thirds of the variation in eye color [@sturm2008]. Other genes add greens, hazels and shades, so eye color is really a polygenic trait with one gene of large effect.
+This one variant predicts eye color well, but not perfectly. In one large study of people of European ancestry, it explained about two-thirds of the variation in eye color [@sturm2008]. Other genes add greens, hazels and shades, so eye color is really a polygenic trait with one gene of large effect.
 
 Other "classic" single-gene traits fare worse. A study of nearly 75,000 people found 49 regions of the genome linked to whether earlobes are attached [@shaffer2017]. And a 1975 study found no evidence for a genetic basis of tongue rolling at all [@martin1975].
 
@@ -119,7 +119,7 @@ heightSim({genes: 1})
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: heights of 1,000 simulated people when height depends on 1, 10 or 100 genes.](../assets/fallback/height-sim.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/06-many-genes.html>*
 :::
 
 ## Activity
@@ -188,7 +188,7 @@ What do epigenetic marks change?
 ## Common misconception
 
 ::: {.callout-warning title="Common misconception"}
-**"There is a gene for X."** Headlines often announce "the gene for" height, intelligence or a common disease. For most traits, no such gene exists. Height is shaped by thousands of variants. Each one typically changes height by about a millimeter or less [@wood2014], and a study of 5.4 million people found more than 12,000 of them [@yengo2022].
+**"There is a gene for X."** Headlines often announce "the gene for" height, intelligence or a common disease. For most traits, no such gene exists. Height is shaped by thousands of variants. Each one has only a tiny effect, and many change height by less than a millimeter [@wood2014]. A a study of 5.4 million people found more than 12,000 of them [@yengo2022].
 
 "Gene for" thinking also makes traits seem fixed and set at birth. Psychologists call this **genetic essentialism**, and it leads people to overrate genetic explanations even when the evidence is weak [@darnimrod2011].
 
@@ -200,7 +200,7 @@ When you read "scientists find the gene for X", it usually means "scientists fin
 ::: {.callout-note title="In depth" collapse="true"}
 **Finding many small effects: GWAS**
 
-How do scientists find thousands of variants that each change height by a millimeter? They use a **genome-wide association study (GWAS)**. They read the DNA of many people at hundreds of thousands to millions of SNPs (Chapter 5). At each SNP, they ask: is one allele more common in taller people? Results are shown in a **Manhattan plot**, with one dot per SNP. Tall peaks mark regions linked to the trait.
+How do scientists find thousands of variants that each change height by only a tiny amount? They use a **genome-wide association study (GWAS)**. They read the DNA of many people at hundreds of thousands to millions of SNPs (Chapter 5). At each SNP, they ask: is one allele more common in taller people? Results are shown in a **Manhattan plot**, with one dot per SNP. Tall peaks mark regions linked to the trait.
 
 ![A schematic Manhattan plot. Each dot is one SNP. Peaks above the dashed line mark regions linked to the trait.](../assets/svg/ch06-gwas.svg){#fig-ch6-gwas fig-alt="A schematic plot with chromosomes 1 to 22 along the bottom and strength of evidence up the side. Dots form low bands, with several tall peaks above a dashed significance line, labeled regions linked to height. Not real data."}
 
@@ -212,7 +212,7 @@ Adding up a person's many small-effect alleles gives a **polygenic score**. In p
 
 **Heritability belongs to a population**
 
-In the same twin study, heritability of height in women was lower and varied more between countries (0.68 to 0.84) than in men, because the shared family environment mattered more [@silventoinen2003]. Heritability is not a fixed property of a trait. It can differ between countries, between groups and over time.
+In the same twin study, heritability of height in women was lower than in men and varied more between countries (0.68 to 0.84). The main reason was that the shared family environment mattered more for women [@silventoinen2003]. Heritability is not a fixed property of a trait. It can differ between countries, between groups and over time.
 
 **Can the same disease come from one gene in one family and many genes in another?** Advanced chapter A2 explains how.
 :::

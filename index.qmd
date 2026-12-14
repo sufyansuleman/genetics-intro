@@ -23,7 +23,7 @@ The complete set of DNA instructions is called the **genome**. One copy of the h
 
 Within the genome are **genes**, stretches of DNA that carry the instructions for making a particular product, usually a protein. Genes are not separate objects. They are sections of the same long DNA molecules, separated by stretches of DNA that do other jobs or whose function is still unknown. Chapter 2 explains how a cell reads a gene.
 
-The genome is often compared to an instruction book. The comparison is useful, but it has limits: a book is read from beginning to end, whereas a cell reads only the parts it needs, when it needs them.
+The genome is often compared to an instruction book. The comparison is useful, but it has limits. A book is read from beginning to end, whereas a cell reads only the parts it needs, when it needs them.
 
 ```{mermaid}
 %%| fig-cap: "Genetics connects the traits we observe in a person to instructions written in DNA."
@@ -40,7 +40,7 @@ If two people are 99.6% identical, the remaining 0.4% sounds trivial. It is not.
 
 A place in the genome where people differ is called a **variant**. You will also meet the word **mutation**. Geneticists use it for a change in DNA, but in everyday speech it suggests something harmful, so this course uses *variant* as the neutral term. Most variants have no noticeable effect. Some shape harmless traits such as eye color. A small number change how the body works and can contribute to disease.
 
-Why do siblings differ? Each parent carries two copies of the genome. When a parent makes an egg or a sperm cell, that cell receives a single copy, assembled as a new mixture of the parent's two copies. Each child therefore inherits a different combination of variants. Apart from identical twins, no two siblings receive the same combination. Chapter 3 shows how this mixing works.
+Why do siblings differ? Each parent carries two copies of the genome. When a parent makes an egg or a sperm cell, that cell receives a single copy. This copy is a new mixture of the parent's two copies. Each child therefore inherits a different combination of variants. Apart from identical twins, no two siblings receive the same combination. Chapter 3 shows how this mixing works.
 
 Genes are only part of the explanation. Siblings also differ in what they eat, which illnesses they catch, and many chance events during development. The next section asks how these influences combine.
 
@@ -48,7 +48,7 @@ Genes are only part of the explanation. Siblings also differ in what they eat, w
 
 ## Genes and environment
 
-Some traits depend mainly on a single gene. **β-thalassemia** is an inherited blood disorder that develops when both copies of the *HBB* gene carry variants that reduce or stop the production of β-globin, one of the protein chains of hemoglobin. Whether a person has the condition is decided by their genes. How well they live with it, however, depends strongly on their environment, including access to treatment.
+Some traits depend mainly on a single gene. **β-thalassemia** is an inherited blood disorder. It affects hemoglobin, the protein that carries oxygen in red blood cells. The condition develops when both copies of the *HBB* gene carry variants that reduce or stop the production of β-globin, one of the protein chains of hemoglobin. People with only one such copy are carriers and usually have no symptoms [@galanello2010]. Whether a person has the condition is decided by their genes. How well they live with it, however, depends strongly on their environment, including access to treatment.
 
 Most traits are different. Height is influenced by a very large number of genes, each with a small effect, and also by nutrition and health during childhood. The risk of type 2 diabetes is similar: many genes contribute, and so do diet, physical activity and age.
 
@@ -65,7 +65,7 @@ flowchart LR
 
 ## How this course works
 
-The course follows one core path, from DNA to disease. Chapters 1 to 9 each open with a real story or discovery, explain the key ideas with a diagram for each, and let you explore them with an interactive model. Each chapter ends with a short self-assessment, practice cases and a summary. Chapter 10 is an integrative case study: a hypothetical family in which you apply everything you have learned.
+The course follows one core path, from DNA to disease. Chapters 1 to 9 each open with a real story or discovery. Each one explains the key ideas with diagrams and lets you explore them with an interactive model. Each chapter ends with a short self-assessment, practice cases and a summary. Chapter 10 is an integrative case study: a hypothetical family in which you apply everything you have learned.
 
 Several features are optional:
 
@@ -105,7 +105,7 @@ howSimilar()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: on a scale from 0 to 100 percent, about 99.9% of DNA is shared counting single-letter differences only and about 99.6% counting larger variants; that is about 3 million to 12 million differing letters.](assets/fallback/how-similar.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/>*
 :::
 
 ## Self-assessment
@@ -152,15 +152,15 @@ Headlines often announce “a gene for” intelligence, obesity or happiness. Th
 ## In depth
 
 ::: {.callout-note title="In depth: what the 99.6% figure counts" collapse="true"}
-The 99.9% estimate counts only **single-nucleotide variants** (SNVs): positions where one letter is replaced by another. The 99.6% estimate also includes **structural variants**: insertions, deletions, duplications and inversions of longer stretches of DNA [@nhgri_variation]. Structural variants are far less numerous than SNVs, but each spans many letters, which is why including them lowers the estimate from about 99.9% to about 99.6%.
+The 99.9% estimate counts only **single-nucleotide variants** (SNVs): positions where one letter is replaced by another. The 99.6% estimate also counts small insertions and deletions, and **structural variants**: stretches of 50 letters or more that are inserted, deleted, duplicated, inverted or moved [@nhgri_variation]. Compared with the reference sequence, a typical person has about 5 million SNVs but only about 25,000 structural variants. Each structural variant spans many letters, though, so together they cover more than 20 million letters [@nhgri_variation]. That is why including them lowers the estimate from about 99.9% to about 99.6%.
 
-Both figures compare one copy of the genome with another. Because each person carries two copies, one from each parent, a person also differs *from themselves* at many positions, a theme of Chapter 3. Estimates also depend on the reference sequence and the sequencing method used. The first complete, gap-free sequence of a human genome was published only in 2022 [@nurk2022].
+These figures are averages. Each person also carries two copies of the genome, one from each parent, and the two copies differ from each other at many positions, a theme of Chapter 3. Estimates also depend on the reference sequence and the sequencing method used. The first complete, gap-free sequence of a human genome was published only in 2022 [@nurk2022].
 :::
 
 ## Practice cases
 
 ::: {.practice-case #pc0-1 tag="Real"}
-The National Human Genome Research Institute estimates that two people are about 99.9% identical when only single-letter differences are counted, and about 99.6% identical when larger variants are included [@nhgri_variation]. One copy of the genome is about 3 billion letters long.
+According to the National Human Genome Research Institute, two people are about 99.9% identical when only single-letter differences are counted, and about 99.6% identical when larger variants are included [@nhgri_variation]. One copy of the genome is about 3 billion letters long.
 
 1. How many letters differ between two people under each estimate?
 2. Express each estimate as “1 letter in every … letters”.

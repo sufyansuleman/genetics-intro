@@ -73,9 +73,9 @@ Where an edit happens matters as much as what it changes.
 
 Remember from Chapter 2 that a baby before birth makes **fetal hemoglobin**, which uses γ-globin instead of β-globin. After birth, a gene called *BCL11A* helps switch fetal hemoglobin off. People with sickle cell disease or β-thalassemia have problems only with β-globin. So if their red blood cells kept making fetal hemoglobin, the disease would be much milder.
 
-**Exa-cel** (exagamglogene autotemcel, brand name Casgevy) does exactly this. Blood stem cells are collected from the patient. In a lab, CRISPR cuts a small "switch" region next to *BCL11A* that works only in developing red blood cells, so *BCL11A* is turned down there [@frangoul2024]. The patient then has strong chemotherapy to clear out the old bone marrow, and the edited cells are put back.
+**Exa-cel** (exagamglogene autotemcel, brand name Casgevy) does exactly this. Blood stem cells are collected from the patient. In a lab, CRISPR cuts a small "switch" region inside *BCL11A* that works only in developing red blood cells, so *BCL11A* is turned down there [@frangoul2024]. The patient then has strong chemotherapy to clear out the old bone marrow, and the edited cells are put back.
 
-In the main trial for sickle cell disease, 29 of the 30 patients followed long enough had no severe pain crises for at least 12 months in a row [@frangoul2024]. In the trial for transfusion-dependent β-thalassemia, 32 of 35 no longer needed regular transfusions [@locatelli2024]. The UK approved exa-cel in November 2023, and the US for sickle cell disease in December 2023 and for β-thalassemia in January 2024, at first for people aged 12 and over [@mhra2023; @fda2023casgevy; @fda2024casgevy]. It is also very expensive.
+In the main trial for sickle cell disease, 29 of the 30 patients followed long enough had no severe pain crises for at least 12 months in a row [@frangoul2024]. In the trial for transfusion-dependent β-thalassemia, 32 of 35 no longer needed regular transfusions [@locatelli2024]. The UK approved exa-cel in November 2023. The US approved it for sickle cell disease in December 2023 and for β-thalassemia in January 2024. Both first approved it for people aged 12 and over [@mhra2023; @fda2023casgevy; @fda2024casgevy]. It is also very expensive.
 
 This is somatic editing. It treats one person, and their children cannot inherit the edit.
 
@@ -83,7 +83,7 @@ This is somatic editing. It treats one person, and their children cannot inherit
 
 ## The 2018 edited babies
 
-He Jiankui edited embryos so that they would lack working *CCR5*, a gene that HIV uses to enter cells. Some people naturally carry a 32-letter deletion in *CCR5* that protects them. But the edits in the twins were different from this natural deletion, and the babies were **mosaics**: some of their cells were edited and others were not [@greely2019]. A court later confirmed that a third edited child had been born [@mittr2019].
+He Jiankui edited embryos so that they would lack working *CCR5*, a gene that HIV uses to enter cells. Some people naturally carry a 32-letter deletion in *CCR5* that protects them. But the edits in the twins were different from this natural deletion. The babies were also **mosaics**: some of their cells were edited and others were not [@greely2019]. A court later confirmed that a third edited child had been born [@mittr2019].
 
 Scientists condemned the work for several reasons [@greely2019]:
 
@@ -91,7 +91,7 @@ Scientists condemned the work for several reasons [@greely2019]:
 - **Unknown risks.** Nobody knew what the unexpected edits would do, to the children or to their descendants.
 - **Consent and secrecy.** The consent process was flawed, it was unclear who had approved the work, and it was kept secret.
 
-In 2023, the international summit of scientists on genome editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. The World Health Organization has published recommendations on how genome editing should be governed [@who2021]. In the European countries that have ratified (formally accepted) the Oviedo Convention, any change to the human genome must not aim "to introduce any modification in the genome of any descendants" [@oviedo1997].
+In 2023, the international summit of scientists on genome editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. The World Health Organization has published recommendations on how genome editing should be governed [@who2021]. Many European countries have ratified (formally accepted) the Oviedo Convention. There, any change to the human genome must not aim "to introduce any modification in the genome of any descendants" [@oviedo1997].
 
 ## Your DNA, your privacy
 
@@ -121,7 +121,7 @@ People reach different answers about gene editing because they start from differ
 
 **Catholic teaching.** A 2008 Vatican document states that procedures on somatic cells "for strictly therapeutic purposes are in principle morally licit", but that "in its current state, germ line cell therapy in all its forms is morally illicit" [@dignitas2008].
 
-**Islamic scholarship.** Many Muslim scholars see no objection in principle to treating disease with gene editing, including germline editing. But most prefer to wait, much like a pause, until the technology is better understood [@ghaly2019].
+**Islamic scholarship.** Many Muslim scholars see no objection in principle to treating disease with gene editing, including germline editing. But most prefer to wait until the technology is better understood [@ghaly2019].
 
 **Jewish law.** Healing is highly valued in Jewish law. Many new uses of CRISPR have no clear answer yet, and rabbinic scholars are still working them out [@loike2022].
 :::
@@ -144,7 +144,7 @@ youDecide()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: four situations (choosing embryos, editing blood cells, sharing your DNA and an employer asking for a test), each with arguments for one choice and concerns about it.](../assets/fallback/ch09-you-decide.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/09-editing-life.html>*
 :::
 
 ## Activity
@@ -181,7 +181,7 @@ What does the guide RNA do in CRISPR editing?
 Exa-cel edits a patient's blood stem cells. Can the patient's future children inherit the edit?
 
 - [ ] Yes, because the edit is in the patient's DNA
-  : The edit is only in blood cells, not in all of the patient's DNA.
+  : The edit is only in blood stem cells and the cells they make, not in eggs or sperm.
 - [x] No, because it is somatic editing
   : Correct. Eggs and sperm are not changed, so the edit is not passed on.
 - [ ] Only if both parents had exa-cel
@@ -225,7 +225,7 @@ Cutting both DNA strands can cause unwanted changes at the cut. **Base editors**
 
 A baby boy was born with severe carbamoyl-phosphate synthetase 1 (CPS1) deficiency. In this rare condition, the body cannot clear ammonia, a toxic waste made when protein is broken down. About half of babies with the severe form die in early infancy. Doctors and scientists designed a base editor to correct his specific variant. The whole therapy was developed within six months of his birth [@musunuru2025].
 
-The editor was packed into tiny fat bubbles called lipid nanoparticles and given by infusion, so the editing happened inside his body, mainly in the liver. He received two doses, at about 7 and 8 months of age. In the 7 weeks after the first dose, he could eat more protein and needed only half his starting dose of medicine, and no serious side effects occurred [@musunuru2025]. Whether the benefit lasts is not yet known.
+The editor was packed into tiny fat bubbles called lipid nanoparticles and given by infusion, so the editing happened inside his body, mainly in the liver. He received two doses, at about 7 and 8 months of age. In the 7 weeks after the first dose, he could eat more protein and needed only half his starting dose of medicine. No serious side effects occurred [@musunuru2025]. Whether the benefit lasts is not yet known.
 
 This was still somatic editing. It points to a future in which a treatment could be designed for one person's own variant.
 :::

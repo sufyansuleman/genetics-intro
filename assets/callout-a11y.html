@@ -1,0 +1,15 @@
+<script>
+// Quarto's collapsible callout headers are plain divs: make them real keyboard buttons.
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll('.callout-header[data-bs-toggle="collapse"]').forEach(function (h) {
+    h.setAttribute("role", "button");
+    h.setAttribute("tabindex", "0");
+    h.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); h.click(); }
+    });
+  });
+});
+</script>
+<style>
+.callout-header[role="button"]:focus-visible { outline: 3px solid #0072B2; outline-offset: 2px; }
+</style>

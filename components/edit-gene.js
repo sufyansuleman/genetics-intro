@@ -9,12 +9,12 @@ let uid = 0;
 
 // Start of human HBB (coding strand): Met-Val-His-Leu-Thr-Pro-Glu-Glu-Lys-Ser-Ala-stop.
 // Codon 7 (GAG, Glu) is the sickle position (HGVS numbering counts the start Met as 1).
-export const REFERENCE = "ATGGTGCACCTGACTCCTGAGGAGAAGTCTGCCTAA";
+export const REFERENCE = "ATGGTGCATCTGACTCCTGAGGAGAAGTCTGCCTAA";
 const MAX_LEN = 48;
 const fmt = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
 const unit = (n) => (n === 1 ? T.aminoAcidOne : T.aminoAcidMany);
 
-// Presets. The frameshift deletes the C of codon 4 (CTG): ATG GTG CAC TGA ... reads Met-Val-His-STOP.
+// Presets. The frameshift deletes the C of codon 4 (CTG): ATG GTG CAT TGA ... reads Met-Val-His-STOP.
 export const PRESETS = [
   { key: "silent", sel: 20, edit: (s) => s.slice(0, 20) + "A" + s.slice(21) },
   { key: "sickle", sel: 19, edit: (s) => s.slice(0, 19) + "T" + s.slice(20) },

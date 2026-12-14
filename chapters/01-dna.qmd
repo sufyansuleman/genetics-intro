@@ -16,21 +16,21 @@ After this chapter, you should be able to:
 
 ## From body to base pair
 
-Your body is built from organs such as the heart, lungs and skin. Each organ is made of **cells**, the smallest units that can live on their own. Human cells are tiny. A white blood cell, for example, is about 7 micrometers (µm) across [@bionumbers_lymphocyte], and a micrometer is a thousandth of a millimeter.
+Your body is built from organs such as the heart, lungs and skin. Each organ is made of **cells**, the smallest units that can live on their own. Human cells are tiny. A small white blood cell called a lymphocyte is about 7 micrometers (µm) across, and large liver cells can reach 50–100 µm [@bionumbers_lymphocyte]. A micrometer is a thousandth of a millimeter.
 
-Most human cells contain a **nucleus**, a compartment enclosed by a membrane. The nucleus holds the cell's DNA, packed into structures called **chromosomes**. Each chromosome is a single, very long DNA molecule wrapped around proteins.
+Most human cells contain a **nucleus**, a compartment enclosed by a membrane. A typical nucleus is 5–10 µm across [@bionumbers_nucleus], so in a small cell such as a lymphocyte it fills most of the cell. The nucleus holds the cell's DNA, packed into structures called **chromosomes**. Each chromosome is a single, very long DNA molecule wrapped around proteins.
 
-DNA itself is a **double helix**: two strands twisted around each other, like a twisted ladder. The helix is about 2 nanometers (nm) wide, and a nanometer is a thousandth of a micrometer. The rungs of the ladder are pairs of chemical units called **bases**. Neighboring base pairs sit about 0.34 nm apart [@watson1953].
+DNA itself is a **double helix**: two strands twisted around each other, like a twisted ladder. The helix is about 2 nanometers (nm) wide [@watson1953], and a nanometer is a thousandth of a micrometer. The rungs of the ladder are pairs of chemical units called **bases**. Neighboring base pairs sit about 0.34 nm apart [@watson1953].
 
-Each step from the body down to a base pair is many times smaller than the one before. The diagram summarizes the levels, and the Explore section below lets you move through them.
+Most steps from the body down to a base pair are many times smaller than the one before. The diagram summarizes the levels, and the Explore section below lets you move through them.
 
 ```{mermaid}
 %%| fig-cap: "Levels of organization, from the whole body to a single base pair."
-%%| fig-alt: "A top-to-bottom chain of seven boxes: body, about the height of a person; organ, centimeters; cell, about 7 micrometers; nucleus, 5 to 10 micrometers; chromosome, visible only when tightly packed; DNA double helix, about 2 nanometers wide; base pairs, about 0.34 nanometers apart."
+%%| fig-alt: "A top-to-bottom chain of seven boxes: body, about the height of a person; organ, centimeters; cell, about 7 micrometers for a small white blood cell; nucleus, 5 to 10 micrometers; chromosome, visible only when tightly packed; DNA double helix, about 2 nanometers wide; base pairs, about 0.34 nanometers apart."
 %%{init: {"themeVariables": {"fontSize": "18px"}}}%%
 flowchart TB
   A["Body · about the height of a person"] --> B["Organ · centimeters"]
-  B --> C["Cell · about 7 µm (white blood cell)"]
+  B --> C["Cell · about 7 µm (small white blood cell)"]
   C --> D["Nucleus · about 5–10 µm"]
   D --> E["Chromosome · visible only when tightly packed"]
   E --> F["DNA double helix · about 2 nm wide"]
@@ -45,7 +45,7 @@ Twenty-two of the pairs are numbered 1 to 22 and are called **autosomes**. They 
 
 An image of all the chromosomes of a cell, sorted into pairs, is called a **karyotype**. Clinical laboratories use karyotypes to check whether a person has the usual number and structure of chromosomes.
 
-To fit into the nucleus, the DNA of each chromosome is wrapped around proteins called **histones**, like thread on spools, and the spools are folded further. This packed combination of DNA and protein is called **chromatin**. Before a cell divides, its chromatin is packed even more tightly. Only then are chromosomes visible under a light microscope.
+To fit into the nucleus, the DNA of each chromosome is wrapped around proteins called **histones**, like thread on spools. The spools are then folded further. This packed combination of DNA and protein is called **chromatin**. Before a cell divides, its chromatin is packed even more tightly. Only then are chromosomes visible under a light microscope.
 
 ![A schematic human karyotype: 22 pairs of autosomes, numbered roughly from largest to smallest, and one pair of sex chromosomes, XX or XY.](../assets/svg/ch01-karyotype.svg){#fig-ch1-karyotype fig-alt="Schematic drawing of 22 numbered pairs of chromosomes, decreasing roughly in size, followed by a sex-chromosome pair shown as XX or XY."}
 
@@ -99,7 +99,7 @@ zoom()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: seven levels of organization, from the body to base pairs, with approximate sizes.](../assets/fallback/zoom.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/01-dna.html>*
 :::
 
 ::: {.callout-tip title="Explore: Complete the strand"}
@@ -116,7 +116,7 @@ completeStrand()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: the template strand ATGCCGTA paired with its partner strand TACGGCAT.](../assets/fallback/complete-strand.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/01-dna.html>*
 :::
 
 ## Activity

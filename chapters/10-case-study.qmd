@@ -6,7 +6,7 @@ This is a hypothetical case constructed for teaching. Any resemblance to real pe
 
 You now have every tool you need. Apply them to one family.
 
-You have met Lily's family throughout this course. In this chapter, they come to a genetics clinic together, and you will work through their case the way a clinical team does: what brought them in, their family history, the test results, the questions they ask and a final summary. Each step uses tools from earlier chapters. Hints are there if you need them, and each step links back to the chapter it draws on.
+You have met Lily's family throughout this course. In this chapter, they come to a genetics clinic together. You will work through their case the way a clinical team does: what brought them in, their family history, the test results, the questions they ask and a final summary. Each step uses tools from earlier chapters. Hints are there if you need them, and each step links back to the chapter it draws on.
 
 ## Learning objectives
 
@@ -41,7 +41,7 @@ casePedigree()
 ::: {.content-visible unless-format="html"}
 ![The finished family tree: four generations, with Lily as the affected proband, her parents Thomas and Sarah as first cousins and carriers, and Chloe marked as a carrier after testing.](../assets/fallback/ch10-case-pedigree.svg){fig-alt="A four-generation pedigree. Generation I: a deceased couple. Generation II: their sons Peter and John with their wives Margaret and Anne. Generation III: Emma and Thomas, children of Peter and Margaret; Sarah, Mark and Helen, children of John and Anne; with partners Paul, Laura and David. Thomas and Sarah are joined by a double line and have carrier dots. Generation IV: Oliver and Grace; Jack and Lily, with Lily filled in as affected and marked with an arrow as the proband; Chloe, with a carrier dot, and Ben, labeled as tested with no variant, joined by a dashed line labeled engaged. Paul and Oliver are labeled early diabetes."}
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/10-case-study.html>*
 :::
 
 The counselor also notes some details that are not about thalassemia:
@@ -135,7 +135,7 @@ For question 3, think about how many genes affect each trait, and whether the en
 
 ::: answer
 1. In the simple model, Thomas and Sarah each carry one blue-associated allele (Bb) and have brown eyes. Jack inherited the blue-associated allele from both of them (bb).
-2. Height is affected by thousands of variants. Each child inherits a different random mix of their parents' variants, so one child can get more "taller" variants and another more "shorter" ones. Food, health and sleep during childhood also matter.
+2. Height is affected by thousands of variants. Each child inherits a different random mix of their parents' variants, so one child can get more "taller" variants and another more "shorter" ones. Food and health during childhood also matter.
 3. No. Eye color is mostly explained by one region (*HERC2*/*OCA2*), although other genes have small effects. Height depends on very many genes plus the environment.
 :::
 :::
@@ -152,7 +152,7 @@ Both answers involve natural selection, but in different ways.
 
 ::: answer
 1. In populations that kept dairy animals, adults who could digest milk had an extra source of food and drink, so the variant was favored by natural selection and became common.
-2. Carriers of β-thalassemia are partly protected against severe malaria. This heterozygote advantage kept the variant common, even though people with two copies were severely ill.
+2. Carriers of β-thalassemia are thought to be partly protected against malaria. This heterozygote advantage kept the variant common, even though people with two copies were severely ill.
 :::
 :::
 
@@ -171,7 +171,7 @@ Before testing: (chance both are carriers) × (chance a child of two carriers is
 
 ::: answer
 1. 1/4 × 1/4 × 1/4 = 1/64, or about 16 in 1,000 pregnancies.
-2. Ben does not carry the family variant, so their children will not have β-thalassemia from it. Each child has a 1 in 2 chance of being a carrier like Chloe.
+2. Ben is almost certainly not a carrier, so their children will not have β-thalassemia from it. Each child has a 1 in 2 chance of being a carrier like Chloe.
 3. Like every couple, they have a background chance of about 3 to 4 in 100 that a baby has a serious birth defect or genetic condition. As first cousins, they also have a small extra chance from other recessive variants they might share. And no test can find every possible variant.
 :::
 :::
@@ -203,7 +203,7 @@ Thank you for coming to the genetics clinic with Lily. This letter summarizes wh
 
 **Lily's diagnosis.** Lily has transfusion-dependent β-thalassemia. Her DNA test found the same variant in both copies of her *HBB* gene, `c.118C>T p.(Gln40Ter)`. Because of it, her body cannot make β-globin, which is needed for adult hemoglobin. She will have regular blood transfusions, and later medicine to remove the extra iron that transfusions bring. A stem cell transplant from a matched donor can cure the condition, and gene therapies are now approved for older children and adults. Her care team will talk with you about these options as she grows.
 
-**How it was inherited.** You are both carriers of this variant. Carriers are healthy. You are related as first cousins, and you probably both inherited the variant from the grandparents you share. Lily inherited one copy from each of you. Nothing you did caused this.
+**How it was inherited.** You are both carriers of this variant. Carriers are usually healthy. You are related as first cousins, and you probably both inherited the variant from the grandparents you share. Lily inherited one copy from each of you. Nothing you did caused this.
 
 **Future pregnancies.** In each pregnancy, there is a 1 in 4 chance that the baby will have β-thalassemia, a 1 in 2 chance that the baby will be a healthy carrier, and a 1 in 4 chance that the baby will not be a carrier. We discussed the options available to you: accepting this chance, testing during pregnancy, IVF with embryo testing, donor eggs or sperm, and adoption. There is no right or wrong choice. We are happy to meet again whenever you would like to talk about any of them.
 
@@ -373,7 +373,7 @@ A screening test is very accurate, but the condition is very rare. Most positive
 - [ ] True positives
   : When a condition is rare, even a few false positives can outnumber the true cases.
 - [x] False alarms that need a diagnostic test
-  : Correct. This is why screening results are always followed by a diagnostic test (Chapter 8).
+  : Correct. This is why a positive screening result should always be followed by a diagnostic test (Chapter 8).
 - [ ] Impossible to interpret
   : They can be interpreted, using natural frequencies.
 :::

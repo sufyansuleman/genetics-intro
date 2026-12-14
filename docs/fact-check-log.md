@@ -158,3 +158,46 @@ Every number and factual claim in learner-facing text. Sources are in `reference
 | A2 | Height: 12,111 SNPs, 5.4 M people; ~40% of variance in Europeans, ~10–20% other ancestries; nearly all common SNP-heritability | Yengo 2022 abstract `[@yengo2022]` | 2026-12-09 |
 | A2 | Psychiatric disorders share common-variant risk; neurological more distinct (25 disorders) | Brainstorm 2018 abstract `[@brainstorm2018]` | 2026-12-09 |
 | A2 | MR definition; LDL-lowering variants: 54.5% lower CHD risk per mmol/L, ~3× statin effect per unit | Davies 2018; Ference 2012 abstracts `[@davies2018; @ference2012]` | 2026-12-09 |
+| 0 | Audit 2026-12-10: 99.6% counts SNVs + indels + SVs (≥50 nt); ~5 M SNVs vs ~25,000 SVs covering >20 M nt per person vs reference | NHGRI Human Genomic Variation fact sheet (last updated 2023-02-01), read in full `[@nhgri_variation]` | 2026-12-10 |
+| 0 | Nurk 2022: gapless for all chromosomes except Y (CHM13) — "complete sequence of a human genome" wording OK | PubMed 35357919 abstract `[@nurk2022]` | 2026-12-10 |
+| 0 | β-thalassemia carriers (thalassemia minor) usually have no symptoms | Galanello & Origa 2010, PubMed 20492708 abstract `[@galanello2010]` | 2026-12-10 |
+| 1 | Audit 2026-12-10: BNID 109953 nucleus 5–10 µm (Li & Xie 2011); BNID 109546 *small lymphocyte* ~7 µm, large liver cells 50–100 µm (Marguerat & Bähler 2012) — text now says lymphocyte, notes nucleus fills a small cell | BioNumbers pages read 2026-12-10 `[@bionumbers_nucleus; @bionumbers_lymphocyte]` | 2026-12-10 |
+| 1 | Helix ~2 nm wide (phosphates 10 Å from axis) | Watson & Crick 1953 `[@watson1953]` | 2026-12-10 |
+| 1 | "Different cells contain different genes" is the most common, persistent incorrect idea (GCA Q1, eye-color gene) | Smith & Knight 2012 full text, PMC3338261 `[@smith2012]` | 2026-12-10 |
+| 2 | Audit 2026-12-10: FDA approval letter for Humulin-R dated 28 Oct 1982; animal insulin "usually porcine or bovine" | FDA History Office (Junod 2007, archived) `[@fda_humulin]` | 2026-12-10 |
+| 2 | Goeddel 1979: A and B chains expressed separately as β-gal fusions, then combined — text corrected | PubMed 85300 abstract `[@goeddel1979]` | 2026-12-10 |
+| 2 | 19,442 protein-coding genes (GENCODE human release 50) | gencodegenes.org stats `[@gencode_stats]` | 2026-12-10 |
+| 2 | Exons ≈ 1% of the genome | MedlinePlus Genetics `[@medlineplus_exome]` | 2026-12-10 |
+| 2 | Adult HbA > 95% | MedlinePlus hemoglobin electrophoresis (review date 2026-02-27) `[@medlineplus_hbelectro]` | 2026-12-10 |
+| 3 | Audit 2026-12-10: Mendel "after eight years' pursuit"; 253 hybrids → 7,324 seeds; 556 seeds from 15 *self-fertilized* RrYy plants (pc3-2 wording corrected) | MendelWeb English translation `[@mendel1866]` | 2026-12-10 |
+| 3 | HD 3–7 per 100,000 European ancestry | MedlinePlus Genetics `[@medlineplus_hd]` | 2026-12-10 |
+| 3 | Yamanoi 2020: n = 1004, ~90% | J-STAGE English abstract `[@yamanoi2020]` | 2026-12-10 |
+| 3 | SBEI, 0.8 kb Ac/Ds-like insertion, John Innes Institute | PubMed 2153053 `[@bhattacharyya1990]` | 2026-12-10 |
+| 4 | Audit 2026-12-10: Bradford first-cousin parents 2,013/11,396 (18%); consanguinity RR 2.19 (95% CI 1.67–2.85) | Sheridan 2013, PubMed 23830354 abstract `[@sheridan2013]` | 2026-12-10 |
+| 4 | Timm 2022: n = 89 German secondary students; imbalance used as an argument for sex linkage; beginners used superficial features more (text reworded from "many … main argument") | PMC9250373 full text `[@timm2022]` | 2026-12-10 |
+| 4 | Venezuelan families "crucial for the original mapping of the HD gene defect" | Chao 2018, PMC5965898 full text `[@chao2018]` | 2026-12-10 |
+| 5 | Audit 2026-12-10: typical genome differs from reference at 4.1–5.0 M sites | 1000 Genomes 2015 full text PMC4750478 `[@kgp2015]` | 2026-12-10 |
+| 5 | +1.51/yr paternal (95% CI 1.45–1.57), +0.37/yr maternal (0.32–0.43) | Jónsson 2017, PubMed 28959963 `[@jonsson2017]` | 2026-12-10 |
+| 5 | HbAS OR 0.09 (0.06–0.12) severe malaria | Taylor 2012, PubMed 22445352 `[@taylor2012]` | 2026-12-10 |
+| 5 | Sardinia 494 carriers, codon 39 = 95.4% | Rosatelli 1987, PubMed 3031299 `[@rosatelli1987]` | 2026-12-10 |
+| 5 | Achondroplasia G380R; >90% sporadic; increased paternal age | Rousseau 1994, PubMed 8078586 `[@rousseau1994]` | 2026-12-10 |
+| 5 | F508del most common CF variant; protein breaks down after synthesis | MedlinePlus Genetics *CFTR* `[@medlineplus_cftr]` | 2026-12-10 |
+| 5 | Edit-gene widget sequence corrected to RefSeq NM_000518.5 (codon 3 CAT); excerpt stop codon disclosed | NCBI RefSeq CDS | 2026-12-10 |
+| 6 | Audit: height gains linked to childhood nutrition and infections | NCD-RisC 2016 full text (PMC4961475) `[@ncdrisc2016]` | 2026-12-11 |
+| 6 | Audit: Wood 2014 gives effects "from minute (<1mm)"; text changed from "typically ~1 mm or less" to "many less than a millimeter" | Wood 2014 full text (PMC4250049) `[@wood2014]` | 2026-12-11 |
+| 6 | Audit: Martin 2019 "2.5-fold lower", "4.9-fold lower", 17 traits re-confirmed via Europe PMC full-text index (PMC page CAPTCHA-gated) | `[@martin2019]` | 2026-12-11 |
+| 6 | Audit: Sturm 2008 R² = 0.68 is in European individuals; ancestry now stated | Sturm 2008 abstract (PMID 18252222) `[@sturm2008]` | 2026-12-11 |
+| 7 | Audit: −13910 lies ~14 kb upstream of *LCT* ("−13,910 upstream the lactase gene") | Lewinsky 2005 abstract (PMID 16301215) `[@lewinsky2005]` | 2026-12-11 |
+| 7 | Audit: VP founder is "probably" a 17th-century Dutch immigrant; R59W 43/45 patients, 26/27 families | Meissner 1996 abstract (PMID 8673113) `[@meissner1996]` | 2026-12-11 |
+| 7 | Audit: 52 populations, 1,056 people; 93–95% within, 3–5% between major groups | Rosenberg 2002 abstract (PMID 12493913) `[@rosenberg2002]` | 2026-12-11 |
+| 7 | Audit: Donovan 2019 title confirms teaching claim | Crossref 10.1002/sce.21506 `[@donovan2019]` | 2026-12-11 |
+| 8 | Audit: Angastiniotis 1978 figure is a single year (23 vs 71); text changed from "By 1978" | Angastiniotis 1981 abstract `[@angastiniotis1981]` | 2026-12-11 |
+| 8 | Audit: only HSCT called curative; gene-therapy caption softened to transfusion independence in trials | Kattamis 2022; Locatelli 2022, 2024 abstracts | 2026-12-11 |
+| 8 | Audit: beti-cel phase 3 enrolled non-β⁰/β⁰ genotypes only (relevant to Lily, β⁰/β⁰) | Locatelli 2022 abstract `[@locatelli2022]` | 2026-12-11 |
+| 9 | Audit: exa-cel target is the erythroid enhancer region of *BCL11A* (inside the gene); SCD endpoint is severe VOCs (29/30, 97%, 95% CI 83–100) | Frangoul 2024 abstract `[@frangoul2024]` | 2026-12-11 |
+| 9 | Audit: Dignitas Personae, 2023 summit and Oviedo quotes re-fetched; verbatim | Source pages `[@dignitas2008; @summit2023; @oviedo1997]` | 2026-12-11 |
+| 10 | Audit: wording aligned with Ch 6–9 audits (no "sleep"; β-thal malaria protection "thought to be"; Ben "almost certainly not a carrier"; carriers "usually healthy") | Ch 6–9 audits | 2026-12-14 |
+| A1 | Audit: ClinVar VCV000015333 = HBB c.20A>T p.Glu7Val, Pathogenic, multiple submitters, no conflicts | ClinVar esummary | 2026-12-14 |
+| A1 | Audit: BS2 + BS3 = Benign under ACMG combining rules; detective case 5 and pca1-1 Variant C evidence changed to BS2 + BP4 (likely benign) | Richards 2015 `[@richards2015]` | 2026-12-14 |
+| A2 | Audit: Hingorani 2023 CAD figures are at age 50 and modeled 10-year odds (1:7; 7% of cases); text now says "50-year-olds" and "would be expected to" | Hingorani 2023 abstract (Europe PMC) `[@hingorani2023]` | 2026-12-14 |
+| A2 | Audit: re-fetched Shields 2010, Claussnitzer 2015, Pearson 2003, Farooqi 2003 abstracts; figures unchanged | PubMed | 2026-12-14 |

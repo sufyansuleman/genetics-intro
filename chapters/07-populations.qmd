@@ -70,7 +70,7 @@ The next three sections look at selection, drift and migration in human populati
 
 ## Natural selection: milk
 
-The lactase enzyme is made from the gene *LCT*. Being able to digest milk as an adult is called **lactase persistence**. In Europe, it is mostly caused by one variant, known as −13910T, which lies in a switch region far from *LCT* itself (Chapter 6 met a similar switch for eye color). The variant helps keep *LCT* switched on in adults [@lewinsky2005]. Lactase persistence is dominant: one copy is enough [@itan2010].
+The lactase enzyme is made from the gene *LCT*. Being able to digest milk as an adult is called **lactase persistence**. In Europe, it is mostly caused by one variant, known as −13910T. This variant lies in a switch region about 14,000 DNA letters before the start of *LCT*. Chapter 6 met a similar switch for eye color. The variant helps keep *LCT* switched on in adults [@lewinsky2005]. Lactase persistence is dominant: one copy is enough [@itan2010].
 
 Why did this variant become common? Thousands of years ago, some groups began herding cattle, goats or camels. In those groups, adults who could digest fresh milk probably had an extra source of food and drink. They were more likely to survive and have children, so they passed on the variant more often. Over many generations it became common. The DNA around the variant shows the signs of strong, recent selection [@bersaglieri2004].
 
@@ -98,7 +98,7 @@ In every generation, each parent passes on one of their two alleles at random (C
 
 Drift is strongest in small populations. Toss a coin 10 times and you may easily get 7 heads. Toss it 10,000 times and you will get very close to half heads. In the same way, in a small population an allele can become much more common, or disappear completely, in just a few generations. In a large population, allele frequencies change by chance only very slowly.
 
-A special case of drift happens when a small group of people leaves a large population and starts a new one, for example by settling a new land. The few founders carry only a sample of the original gene pool. By chance, an allele that was rare in the original population may be carried by one of the founders. As the new population grows, that allele can end up much more common than it was in the original population. This is called the **founder effect**. Founder effects explain why some rare conditions are unusually common in particular communities.
+A special case of drift happens when a small group leaves a large population and starts a new one, for example in a new land. The few founders carry only a sample of the original gene pool. By chance, an allele that was rare in the original population may be carried by one of the founders. As the new population grows, that allele can end up much more common than it was in the original population. This is called the **founder effect**. Founder effects explain why some rare conditions are unusually common in particular communities.
 
 The drift simulator in the Explore section lets you watch this happen. The second practice case is a real example.
 
@@ -106,11 +106,11 @@ The drift simulator in the Explore section lets you watch this happen. The secon
 
 Our species arose in Africa. Over a very long time, groups of people spread from Africa across the world [@nielsen2017]. As they moved, they carried their alleles with them, and when groups met, they had children together and mixed their gene pools. Migration has never stopped. It is one reason why human populations share most of their variants.
 
-Because people have always moved and mixed, allele frequencies usually change gradually from one region to the next. There are no sharp genetic borders between human groups. A large study of people from 52 populations found that 93 to 95% of human genetic variation lies within populations: between any two people from the same population. Only 3 to 5% lies between major groups [@rosenberg2002].
+Because people have always moved and mixed, allele frequencies usually change gradually from one region to the next. There are no sharp genetic borders between human groups. A large study looked at people from 52 populations. It found that 93 to 95% of human genetic variation lies within populations, as differences between people from the same population. Only 3 to 5% lies between major groups [@rosenberg2002].
 
 ![Allele frequencies change gradually across geography. Humans do not fall into separate genetic groups.](../assets/svg/ch07-clines.svg){#fig-ch7-clines fig-alt="Top, labeled Like this: a bar shading smoothly from dark to light from west to east, captioned allele frequency changes gradually across geography. Bottom, labeled Not like this and crossed out: three separate boxes, group 1, 2 and 3, captioned separate groups with sharp borders. This is the misconception."}
 
-Geneticists therefore talk about **ancestry**: where a person's ancestors lived and which populations they came from. Ancestry is a useful idea, for example when a variant is more common in people whose ancestors came from one region, like thalassemia variants around the Mediterranean.
+Geneticists therefore talk about **ancestry**: where a person's ancestors lived and which populations they came from. Ancestry is a useful idea. For example, thalassemia variants are more common in people whose ancestors came from around the Mediterranean.
 
 Ancestry tests sold to the public compare your DNA with DNA from reference groups of people living today. They then estimate which groups your DNA most resembles. The results are estimates, not exact facts about your ancestors. They depend on which reference groups the company uses, and scientists have raised concerns about how well some of these estimates hold up [@royal2010].
 
@@ -130,7 +130,7 @@ driftSim()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: allele frequency over 100 generations in five populations of 10 people and five of 500 people.](../assets/fallback/drift-sim.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/07-populations.html>*
 :::
 
 ::: {.callout-tip title="Explore"}
@@ -147,7 +147,7 @@ malariaSim()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: frequency of the sickle cell allele over 100 generations, with and without malaria.](../assets/fallback/malaria-sim.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/07-populations.html>*
 :::
 
 ## Activity
@@ -226,7 +226,7 @@ The race categories people use every day are social and historical. They are rea
 
 In Cyprus, about 12% of people carry a β-thalassemia variant [@kountouris2016]. If two people have children without knowing their carrier status, the chance that both are carriers is 0.12 × 0.12 = 0.0144. The chance that a child of two carriers is affected is 1 in 4 (Chapter 3). So the chance of an affected birth would be about 0.0144 × 0.25 = 0.0036: about 1 in 280.
 
-Geneticists usually do this kind of calculation with the **Hardy–Weinberg principle**. If an allele has frequency *q* and the other allele frequency *p* (so *p* + *q* = 1), and people choose partners without regard to the gene, the expected share of people with two copies of the first allele is *q*², the share of carriers is 2*pq*, and the share with no copies is *p*². The principle lets you estimate carrier frequency from the frequency of a recessive condition, or the reverse.
+Geneticists usually do this kind of calculation with the **Hardy–Weinberg principle**. Suppose an allele has frequency *q* and the other allele has frequency *p* (so *p* + *q* = 1). Suppose also that people choose partners without regard to the gene. Then the expected share of people with two copies of the first allele is *q*², the share of carriers is 2*pq*, and the share with no copies is *p*². The principle lets you estimate carrier frequency from the frequency of a recessive condition, or the reverse.
 
 Cyprus was the first country to introduce a population-wide thalassemia prevention program, based on testing before marriage [@kountouris2016]. Chapter 8 looks at carrier testing.
 
@@ -256,15 +256,15 @@ About 12% of people in Cyprus carry a β-thalassemia variant, one of the highest
 :::
 
 ::: {.practice-case #pc7-2 tag="Real"}
-Variegate porphyria is a rare inherited condition. It is much more common in South Africa than elsewhere. In one study, 43 of 45 South African patients, from 26 of 27 families, carried the same variant in the *PPOX* gene, called R59W [@meissner1996]. The patients descend from a Dutch immigrant who settled in South Africa in the 17th century [@meissner1996].
+Variegate porphyria is a rare inherited condition. It is much more common in South Africa than elsewhere. In one study, 43 of 45 South African patients, from 26 of 27 families, carried the same variant in the *PPOX* gene, called R59W [@meissner1996]. The researchers suggest the patients descend from a Dutch immigrant who settled in South Africa in the 17th century [@meissner1996].
 
 1. Is variegate porphyria common in South Africa because of natural selection, drift or migration? What is this pattern called?
-2. Why is the same variant rare in the Netherlands, where the founder came from?
+2. Variegate porphyria is much rarer in the Netherlands, where the founder came from. Why?
 3. Nearly all South African patients share one variant. What does that suggest about the families' history?
 
 ::: answer
-1. Drift, in the form of a **founder effect**. One founder happened to carry the variant, and the population of his descendants grew large.
-2. In the large Dutch population, the variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
+1. Drift, in the form of a **founder effect**. One founder happened to carry the variant, and the population of the founder's descendants grew large.
+2. In the large Dutch population, one person's variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
 3. They are distant relatives who all inherited the variant from the same ancestor, rather than each family having a different new variant.
 :::
 :::

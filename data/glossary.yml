@@ -861,7 +861,7 @@
 - term: structural variant
   slug: structural-variant
   aliases: [structural variants]
-  def: "An insertion, deletion, duplication, or inversion of a longer stretch of DNA."
+  def: "A stretch of 50 or more DNA letters that is inserted, deleted, duplicated, inverted or moved."
   chapter: index.qmd
 - term: template
   slug: template

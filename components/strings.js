@@ -5,7 +5,7 @@ export const strings =
 {
   "editGene": {
     "title": "Edit the gene",
-    "intro": "This is the start of the human HBB gene, which holds the instructions for β-globin. Select a letter, then type A, C, G or T to change it. The protein updates as you edit.",
+    "intro": "These are the first 11 codons of the human HBB gene, which holds the instructions for β-globin. A stop codon has been added to end the excerpt. Select a letter, then type A, C, G or T to change it. The protein updates as you edit.",
     "help": "Use the left and right arrow keys to move between letters. Type A, C, G or T to change the selected letter. Press Delete to remove it, or Insert to add a letter after it.",
     "sequenceLabel": "DNA coding sequence, in codons",
     "proteinLabel": "Amino-acid chain",
@@ -164,7 +164,7 @@ export const strings =
         "alt": "A simple heart shape."
       },
       {
-        "name": "Cell (white blood cell)",
+        "name": "Cell (small white blood cell)",
         "size": "About 7 micrometers (µm) across",
         "comparison": "A thousand micrometers make one millimeter.",
         "alt": "A round cell with a lobed nucleus inside."
@@ -405,7 +405,7 @@ export const strings =
         "clue": "Two unaffected parents have an affected child, so both must carry a hidden (recessive) allele.",
         "feedback": {
           "ar": "Correct. Two unaffected parents have an affected child, so both must carry a hidden (recessive) allele.",
-          "ad": "A dominant allele always shows. If it were dominant, at least one parent of the affected daughter would be affected too. Both parents are unaffected, so this cannot be dominant.",
+          "ad": "A dominant allele usually shows. If it were dominant, at least one parent of the affected daughter would usually be affected too. Both parents are unaffected, so dominant inheritance is unlikely.",
           "xlr": "An affected daughter needs an affected father, because he must pass her an X that carries the allele. Her father is unaffected, so this cannot be X-linked recessive."
         }
       },
@@ -426,7 +426,7 @@ export const strings =
         "feedback": {
           "xlr": "Correct. Only males are affected, and the condition passes from an affected grandfather through his unaffected daughter to her sons.",
           "ar": "An autosomal recessive condition affects sons and daughters about equally. Here only males are affected. It would also need the husband who married in to be a carrier.",
-          "ad": "A dominant allele always shows. The grandfather's daughter is unaffected, yet her sons are affected. A dominant allele cannot skip a generation like this."
+          "ad": "A dominant allele usually shows. The grandfather's daughter is unaffected, yet her sons are affected. A dominant allele rarely skips a generation like this, and only males are affected."
         }
       },
       {
@@ -445,7 +445,7 @@ export const strings =
         "clue": "Unaffected, related parents have affected children of both sexes. Related parents are more likely to carry the same rare recessive allele.",
         "feedback": {
           "ar": "Correct. Unaffected, related parents have affected children of both sexes. Related parents are more likely to carry the same rare recessive allele.",
-          "ad": "A dominant allele always shows. Both parents of the affected children are unaffected, so neither can carry a dominant allele. This cannot be dominant.",
+          "ad": "A dominant allele usually shows. Both parents of the affected children are unaffected, so dominant inheritance is unlikely. Related parents point to a recessive allele.",
           "xlr": "The affected daughter has an unaffected father. An X-linked recessive daughter needs an affected father, so this cannot be X-linked recessive."
         }
       }
@@ -637,7 +637,7 @@ export const strings =
           {
             "label": "Have exa-cel",
             "for": [
-              "In a trial, 29 of 30 patients followed long enough had no painful crises for at least a year.",
+              "In a trial, 29 of 30 patients followed long enough had no severe pain crises for at least a year.",
               "The edit is in body cells only, so it is not passed to children."
             ],
             "concerns": [
@@ -740,7 +740,7 @@ export const strings =
       }
     ]
   },
-  "courseName": "An introduction to human genetics",
+  "courseName": "An Interactive Introduction to Human Genetics",
   "casePedigree": {
     "title": "Build the family tree",
     "intro": "Build Lily's family tree one step at a time. Read the family history, then answer the question. The drawing grows when you choose the right answer.",
@@ -1069,17 +1069,17 @@ export const strings =
         "detail": "25, healthy, carrier screening",
         "evidence": [
           "Found in about 1 in 300 people.",
-          "Computer tools predict a mild change.",
+          "Computer tools predict little effect on the protein.",
           "Several healthy adults in the database have two copies.",
           "No, inherited.",
-          "Cells with the variant move chloride normally in a lab test."
+          "No laboratory test."
         ],
         "answer": "likelyBenign",
         "carried": [
           2,
           4
         ],
-        "key": "Healthy people with two copies of a variant in a recessive-disease gene, plus a normal lab test, point away from disease."
+        "key": "Healthy adults with two copies of a variant in a gene for an early-onset recessive disease point strongly away from disease. Without a lab test, it stays \"likely\"."
       }
     ],
     "fallback": {

@@ -557,7 +557,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : One of three codons, UAA, UAG, or UGA, where translation ends. They do not code for any amino acid. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [structural variant]{#gl-structural-variant}
-: An insertion, deletion, duplication, or inversion of a longer stretch of DNA. Introduced in [Chapter 0](../index.qmd).
+: A stretch of 50 or more DNA letters that is inserted, deleted, duplicated, inverted or moved. Introduced in [Chapter 0](../index.qmd).
 
 ## T {.unnumbered}
 

@@ -70,7 +70,7 @@ A peak marks a *region*, not necessarily the gene that causes the effect. Neighb
 
 A **polygenic score** adds up the small effects of many variants a person carries (Chapter 6). People with high scores have a higher chance of a condition on average. But a score is not a diagnosis.
 
-- **Many people with a high score do not develop the condition, and many people who develop it do not have a high score.** In one analysis, people in the top 2.5% of a polygenic score for coronary artery disease had about a 1 in 8 chance (odds of 1 to 7) of developing coronary artery disease over 10 years, and this group contributed only 7% of all cases [@hingorani2023].
+- **Many people with a high score do not develop the condition, and many people who develop it do not have a high score.** In one analysis, 50-year-olds in the top 2.5% of a polygenic score for coronary artery disease had about a 1 in 8 chance (odds of 1 to 7) of developing coronary artery disease over 10 years, and this group contributed only 7% of all cases [@hingorani2023].
 - **Lifestyle still matters.** Among people at high genetic risk of coronary disease, those with a healthy lifestyle had a 46% lower relative risk of coronary events than those with an unhealthy lifestyle [@khera2016].
 - **Scores work less well across ancestries.** Most GWAS have studied people of European ancestry, so scores built from them predict less well in other groups (Chapter 6) [@martin2019].
 
@@ -108,7 +108,7 @@ freqEffectMap()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: seven examples placed on the frequency–effect chart.](../assets/fallback/a2-freq-effect-map.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a2-rare-to-common.html>*
 :::
 
 ::: {.callout-tip title="Explore"}
@@ -125,7 +125,7 @@ monoOrPoly()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: four fictional patient profiles with the likely cause and next step.](../assets/fallback/a2-mono-or-poly.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a2-rare-to-common.html>*
 :::
 
 ::: {.callout-tip title="Explore"}
@@ -142,7 +142,7 @@ prsExplorer()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: score distribution in a simulated population, with the top 5% shaded.](../assets/fallback/a2-prs-explorer.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a2-rare-to-common.html>*
 :::
 
 ## Activity
@@ -189,7 +189,7 @@ A GWAS finds a strong peak in a gene region. What can you conclude?
 Sam has a polygenic score for heart disease in the top 2.5%. What does this mean?
 
 - [ ] Sam will develop heart disease
-  : Many people with a high score do not develop the condition. In one analysis, about 7 in 8 people in the top 2.5% for coronary artery disease did not develop it within 10 years.
+  : Many people with a high score do not develop the condition. In one analysis, about 7 in 8 people aged 50 in the top 2.5% for coronary artery disease would not be expected to develop it within 10 years.
 - [x] Sam's chance is higher than average, but not certain, and lifestyle can still lower it
   : Correct. A score describes risk, not destiny.
 - [ ] Sam's genes are faulty
@@ -214,7 +214,7 @@ Which feature points toward MODY rather than type 2 diabetes?
 :::
 
 ::: {.callout-warning title="Common misconception"}
-**"A polygenic score tells you whether you'll get the disease."** It gives a chance, not an answer. Among people in the top 2.5% of a score for coronary artery disease, about 1 in 8 developed the disease over 10 years, and they made up only 7% of all cases [@hingorani2023].
+**"A polygenic score tells you whether you'll get the disease."** It gives a chance, not an answer. Among 50-year-olds in the top 2.5% of a score for coronary artery disease, about 1 in 8 would be expected to develop the disease within 10 years, and this group accounted for only 7% of all cases [@hingorani2023].
 :::
 
 ::: {.callout-warning title="Common misconception"}

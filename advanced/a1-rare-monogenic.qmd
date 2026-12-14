@@ -46,7 +46,7 @@ After this chapter, you should be able to:
 
 Sequencing one person's genes finds thousands of variants. Almost all are harmless. To decide whether one of them explains a condition, laboratories gather several kinds of evidence [@richards2015]:
 
-- **Population frequency.** Large databases list how often each variant appears in people from around the world. A variant carried by many healthy people cannot cause a rare, serious condition.
+- **Population frequency.** Large databases list how often each variant appears in people from around the world. A variant carried by many healthy people cannot cause a rare, serious condition that needs only one copy.
 - **Predicted effect.** A variant that stops a protein being made, in a gene where losing the protein causes the disease, is strong evidence. For missense variants, computer tools predict whether the change is likely to harm the protein, but their predictions are weak evidence on their own.
 - **Segregation.** In a family, does the variant travel with the condition? If every affected relative has it and unaffected relatives mostly do not, the case gets stronger.
 - **De novo status.** A new variant, absent from both parents, in a child with a severe condition that fits the gene, is strong evidence.
@@ -71,7 +71,7 @@ Think of a protein as a machine, and each copy of a gene as a factory that makes
 - **Loss of function.** The altered copy makes no working protein. If the other copy makes enough, the person is a healthy carrier, and the condition is **recessive**. Lily's *HBB* variant works this way.
 - **Haploinsufficiency.** Some proteins are needed in large amounts, and one working copy cannot make enough. Then losing one copy causes disease, and the condition is **dominant**. In osteogenesis imperfecta ("brittle bone disease"), variants that stop one copy of *COL1A1* from making collagen halve the amount made, and usually cause the mildest form [@wang2026].
 - **Gain of function.** The altered protein does too much, or something new. In achondroplasia, the *FGFR3* variant you met in Chapter 5 makes the FGFR3 receptor active even without its usual signal [@naski1996]. This slows bone growth, and one altered copy is enough.
-- **Dominant negative.** The faulty protein joins with normal proteins and spoils them. Collagen is built from three chains wound into a rope-like triple helix. A variant that replaces a key glycine in a collagen chain disrupts the whole helix, and causes more severe forms of osteogenesis imperfecta than variants that simply halve the amount of collagen [@wang2026].
+- **Dominant negative.** The faulty protein joins with normal proteins and spoils them. Collagen is built from three chains wound into a rope-like triple helix. A variant that replaces a key glycine in a collagen chain disrupts the whole helix. It causes more severe forms of osteogenesis imperfecta than variants that simply halve the amount of collagen [@wang2026].
 
 So the same gene can cause a mild or a severe condition, depending on how its variant acts.
 
@@ -121,7 +121,7 @@ variantDetective()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: five variants with their key evidence and classification.](../assets/fallback/a1-variant-detective.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a1-rare-monogenic.html>*
 :::
 
 ::: {.callout-tip title="Explore"}
@@ -138,7 +138,7 @@ penetranceSim()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: a three-generation family at 50% penetrance, in which 4 of 7 carriers have the condition.](../assets/fallback/a1-penetrance.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a1-rare-monogenic.html>*
 :::
 
 ## Activity
@@ -263,13 +263,13 @@ Lily's gene panel found her *HBB* variant and three other rare variants. The oth
 | *HBB* `c.118C>T p.(Gln40Ter)`, homozygous | Nonsense; no β-globin made; found in many people with β-thalassemia; both parents are carriers |
 | Variant A, heterozygous, in a gene linked to a dominant heart condition | Found in 12 in 100 people in a population database |
 | Variant B, heterozygous, in a gene linked to a recessive condition | Very rare; computer tools disagree; no other information |
-| Variant C, heterozygous, in a gene linked to a recessive kidney condition | Rare; seen in several healthy adults who have two copies; a lab test shows normal function |
+| Variant C, heterozygous, in a gene linked to a recessive kidney condition | Rare; seen in several healthy adults who have two copies; computer tools predict little effect |
 
 1. Classify each variant.
 2. Which one explains Lily's condition? Should any of the others change her care?
 
 ::: answer
-1. *HBB*: pathogenic. Variant A: benign (far too common). Variant B: uncertain significance (not enough evidence). Variant C: likely benign (healthy people with two copies, and normal function).
+1. *HBB*: pathogenic. Variant A: benign (far too common). Variant B: uncertain significance (not enough evidence). Variant C: likely benign (healthy adults with two copies, supported by the computer predictions).
 2. The *HBB* variant explains her condition. Variant B is uncertain and should not be used for medical decisions; it may be reclassified later. Variants A and C need no action.
 :::
 :::

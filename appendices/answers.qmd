@@ -317,7 +317,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 9.4.** Correct answer: B.
 
-- A. Yes, because the edit is in the patient's DNA — The edit is only in blood cells, not in all of the patient's DNA.
+- A. Yes, because the edit is in the patient's DNA — The edit is only in blood stem cells and the cells they make, not in eggs or sperm.
 - B. No, because it is somatic editing — Correct. Eggs and sperm are not changed, so the edit is not passed on.
 - C. Only if both parents had exa-cel — Even then, neither parent's eggs or sperm would carry the edit.
 
@@ -410,7 +410,7 @@ In the online version, each quiz question gives instant feedback on every option
 **Question 10.13.** Correct answer: B.
 
 - A. True positives — When a condition is rare, even a few false positives can outnumber the true cases.
-- B. False alarms that need a diagnostic test — Correct. This is why screening results are always followed by a diagnostic test (Chapter 8).
+- B. False alarms that need a diagnostic test — Correct. This is why a positive screening result should always be followed by a diagnostic test (Chapter 8).
 - C. Impossible to interpret — They can be interpreted, using natural frequencies.
 
 **Question 10.14.** Correct answer: A.
@@ -491,7 +491,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question qa2-5.** Correct answer: B.
 
-- A. Sam will develop heart disease — Many people with a high score do not develop the condition. In one analysis, about 7 in 8 people in the top 2.5% for coronary artery disease did not develop it within 10 years.
+- A. Sam will develop heart disease — Many people with a high score do not develop the condition. In one analysis, about 7 in 8 people aged 50 in the top 2.5% for coronary artery disease would not be expected to develop it within 10 years.
 - B. Sam's chance is higher than average, but not certain, and lifestyle can still lower it — Correct. A score describes risk, not destiny.
 - C. Sam's genes are faulty — A high score reflects many common variants, each with a tiny effect, that everyone carries in some mix.
 
@@ -631,8 +631,8 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Practice case 2** (Variegate porphyria is a rare inherited condition. It is much more ...)
 
-1. Drift, in the form of a **founder effect**. One founder happened to carry the variant, and the population of his descendants grew large.
-2. In the large Dutch population, the variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
+1. Drift, in the form of a **founder effect**. One founder happened to carry the variant, and the population of the founder's descendants grew large.
+2. In the large Dutch population, one person's variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
 3. They are distant relatives who all inherited the variant from the same ancestor, rather than each family having a different new variant.
 
 **Practice case 3** (Peter carries the lactase persistence variant −13910T and can diges...)
@@ -653,7 +653,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 1. 1/4 × 1/4 × 1/4 = 1/64: about 16 in 1,000 couples like them.
 2. Chloe is certainly a carrier, so the chance is 1 (Chloe) × 1/4 (Ben) × 1/4 (child) = 1/16: about 6 in 100.
-3. For example: "Because Ben is not a carrier, your children will not have β-thalassemia from the family variant. Each child has a 1 in 2 chance of being a carrier like Chloe, which does not affect their health. Like every couple, you still have a small background chance of other conditions."
+3. For example: "Ben's test shows he is almost certainly not a carrier, so your children will not have β-thalassemia from the family variant. Each child has a 1 in 2 chance of being a carrier like Chloe, which does not affect their health. Like every couple, you still have a small background chance of other conditions."
 
 **Practice case 3** (Abacavir is a medicine for HIV. In a trial, 1,956 patients in 19 co...)
 
@@ -701,18 +701,18 @@ In the online version, each quiz question gives instant feedback on every option
 **Practice case 4** (**Step 4: Eyes and height** *(Chapter 6)*)
 
 1. In the simple model, Thomas and Sarah each carry one blue-associated allele (Bb) and have brown eyes. Jack inherited the blue-associated allele from both of them (bb).
-2. Height is affected by thousands of variants. Each child inherits a different random mix of their parents' variants, so one child can get more "taller" variants and another more "shorter" ones. Food, health and sleep during childhood also matter.
+2. Height is affected by thousands of variants. Each child inherits a different random mix of their parents' variants, so one child can get more "taller" variants and another more "shorter" ones. Food and health during childhood also matter.
 3. No. Eye color is mostly explained by one region (*HERC2*/*OCA2*), although other genes have small effects. Height depends on very many genes plus the environment.
 
 **Practice case 5** (**Step 5: Milk and malaria** *(Chapter 7)*)
 
 1. In populations that kept dairy animals, adults who could digest milk had an extra source of food and drink, so the variant was favored by natural selection and became common.
-2. Carriers of β-thalassemia are partly protected against severe malaria. This heterozygote advantage kept the variant common, even though people with two copies were severely ill.
+2. Carriers of β-thalassemia are thought to be partly protected against malaria. This heterozygote advantage kept the variant common, even though people with two copies were severely ill.
 
 **Practice case 6** (**Step 6: Chloe and Ben** *(Chapter 8)*)
 
 1. 1/4 × 1/4 × 1/4 = 1/64, or about 16 in 1,000 pregnancies.
-2. Ben does not carry the family variant, so their children will not have β-thalassemia from it. Each child has a 1 in 2 chance of being a carrier like Chloe.
+2. Ben is almost certainly not a carrier, so their children will not have β-thalassemia from it. Each child has a 1 in 2 chance of being a carrier like Chloe.
 3. Like every couple, they have a background chance of about 3 to 4 in 100 that a baby has a serious birth defect or genetic condition. As first cousins, they also have a small extra chance from other recessive variants they might share. And no test can find every possible variant.
 
 **Practice case 7** (**Step 7: Choices** *(Chapters 8 and 9)*)
@@ -724,7 +724,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Practice case 1** (**Lily's sequencing panel**)
 
-1. *HBB*: pathogenic. Variant A: benign (far too common). Variant B: uncertain significance (not enough evidence). Variant C: likely benign (healthy people with two copies, and normal function).
+1. *HBB*: pathogenic. Variant A: benign (far too common). Variant B: uncertain significance (not enough evidence). Variant C: likely benign (healthy adults with two copies, supported by the computer predictions).
 2. The *HBB* variant explains her condition. Variant B is uncertain and should not be used for medical decisions; it may be reclassified later. Variants A and C need no action.
 
 **Practice case 2** (**Reading a ClinVar record**)

@@ -2,7 +2,7 @@
 
 ## Opening
 
-In October 1982, the US Food and Drug Administration approved a new kind of medicine: human insulin made by bacteria [@fda_humulin]. Scientists had given the bacterium *Escherichia coli* synthetic copies of the genetic instructions for the two chains of human insulin, and the bacteria produced the human protein [@goeddel1979]. Until then, people with diabetes had mostly injected insulin extracted from pigs and cattle. Bacteria and humans are about as distantly related as two living things can be. Yet a bacterium can read human instructions and build the correct protein. What does it mean for a cell to “read” a gene, and why can such different organisms read the same instructions?
+In October 1982, the US Food and Drug Administration approved a new kind of medicine: human insulin made by bacteria [@fda_humulin]. Scientists had given the bacterium *Escherichia coli* synthetic copies of the instructions for the two chains of human insulin. The bacteria made each chain, and the two chains were then joined to form human insulin [@goeddel1979]. Until then, people with diabetes had mostly injected insulin extracted from pigs and cattle. Bacteria and humans are about as distantly related as two living things can be. Yet a bacterium can read human instructions and build the correct protein chains. What does it mean for a cell to “read” a gene, and why can such different organisms read the same instructions?
 
 ## Review
 
@@ -46,7 +46,7 @@ Proteins do most of the work in a cell. Some, called **enzymes**, speed up chemi
 
 A protein is a chain of smaller units called **amino acids**. Twenty kinds of amino acid are used to build human proteins. The order of the amino acids determines how the chain folds, and the folded shape determines what the protein does.
 
-The human genome contains about 19,400 protein-coding genes [@gencode_stats]. Together they make up only a small fraction of the genome. The rest includes DNA that controls when genes are used, genes for RNA molecules that are never translated into protein, and long stretches whose function, if any, is still debated.
+The human genome contains about 19,400 protein-coding genes [@gencode_stats]. Yet the protein-coding parts of these genes make up only about 1% of the genome [@medlineplus_exome]. The rest includes DNA that controls when genes are used and genes for RNA molecules that are never translated into protein. It also includes long stretches whose function, if any, is still debated.
 
 This chapter follows the path from a gene's DNA sequence to a finished protein. Biologists summarize it as **DNA → RNA → protein**.
 
@@ -58,9 +58,9 @@ DNA stays inside the nucleus, but proteins are built outside it. The cell theref
 
 RNA differs from DNA in three ways. It is usually single-stranded. Its sugar is ribose rather than deoxyribose. And it uses the base **uracil (U)** in place of thymine (T). Uracil pairs with adenine, just as thymine does.
 
-Copying a gene into RNA is called **transcription**. An enzyme called **RNA polymerase** opens a short stretch of the double helix and uses one DNA strand as a template, building an RNA strand by base pairing. The RNA that carries the instructions for a protein is called **messenger RNA (mRNA)**. Its sequence matches the gene's other DNA strand, the coding strand, except that it has U wherever the DNA has T.
+Copying a gene into RNA is called **transcription**. An enzyme called **RNA polymerase** opens a short stretch of the double helix. It uses one DNA strand as a template and builds an RNA strand by base pairing. The RNA that carries the instructions for a protein is called **messenger RNA (mRNA)**. Its sequence matches the gene's other DNA strand, the coding strand, except that it has U wherever the DNA has T.
 
-In human cells, the first RNA copy is edited before it leaves the nucleus. Some sections, called **introns**, are cut out, and the remaining sections, called **exons**, are joined together. The finished mRNA then moves out of the nucleus to be translated.
+In human cells, the first RNA copy is processed before it leaves the nucleus. Some sections, called **introns**, are cut out, and the remaining sections, called **exons**, are joined together. The finished mRNA then moves out of the nucleus to be translated.
 
 ```{mermaid}
 %%| fig-cap: "The flow of genetic information: DNA is transcribed into mRNA, and mRNA is translated into protein."
@@ -99,7 +99,7 @@ Every cell carries the same genome, yet developing red blood cells make hemoglob
 
 Next to each gene lie stretches of regulatory DNA. Proteins called **transcription factors** bind to these stretches and either help or block RNA polymerase. Each cell type has its own combination of transcription factors, so each cell type switches on its own set of genes. Signals from outside the cell, such as hormones, can change which transcription factors are active. Gene regulation is therefore one of the ways in which the environment influences the body.
 
-Regulation also changes over a lifetime. Before birth, developing red blood cells mainly use the γ-globin genes and produce **fetal hemoglobin**. Around birth, they switch to the β-globin gene, *HBB*, and produce adult hemoglobin. In most adults, more than 95% of hemoglobin is the adult form [@sankaran2013]. This switch matters in medicine: Chapter 9 describes a treatment for sickle cell disease and β-thalassemia that works by switching fetal hemoglobin back on.
+Regulation also changes over a lifetime. Before birth, developing red blood cells mainly use the γ-globin genes and produce **fetal hemoglobin**. Around birth, they switch to the β-globin gene, *HBB*, and produce adult hemoglobin. In adults, more than 95% of hemoglobin is normally the adult form [@sankaran2013; @medlineplus_hbelectro]. This switch matters in medicine: Chapter 9 describes a treatment for sickle cell disease and β-thalassemia that works by switching fetal hemoglobin back on.
 
 ![Gene regulation. Left: three cell types carry the same genes but switch on different ones. Right: around birth, developing red blood cells switch from fetal γ-globin to adult β-globin.](../assets/svg/ch02-regulation.svg){#fig-ch2-regulation fig-alt="Left: a red blood cell precursor, a pancreatic beta cell and a rod cell, each with the same strip of five genes, with a different gene lit in each. Right: a timeline from before birth to after birth in which a falling line for gamma-globin crosses a rising line for beta-globin around birth."}
 
@@ -119,7 +119,7 @@ decoder()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: the DNA sequence ATG GGT GAA AAC GAA ACT ATT TGT TCT TAA is transcribed into mRNA and translated into the amino acids M G E N E T I C S, followed by a stop codon.](../assets/fallback/decoder.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/02-gene-to-protein.html>*
 :::
 
 ::: {.callout-tip title="Explore: Switch genes on"}
@@ -136,7 +136,7 @@ switchGenes()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: a grid of four cell types and five genes. Each cell type uses ACTB plus one specialized gene: HBB in developing red blood cells, INS in beta cells, RHO in rod cells and MYH7 in heart muscle cells.](../assets/fallback/switch-genes.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/02-gene-to-protein.html>*
 :::
 
 ## Activity

@@ -125,7 +125,7 @@ punnett()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: a Punnett square for two Aa parents.](../assets/fallback/punnett.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/03-inheritance.html>*
 :::
 
 ::: {.callout-tip title="Explore"}
@@ -142,7 +142,7 @@ babySim()
 ::: {.content-visible unless-format="html"}
 ![Static version of the widget: 100 simulated children of two Aa parents, compared with the expected 25 AA, 50 Aa and 25 aa.](../assets/fallback/baby-sim.svg)
 
-*Try the interactive version online: TODO(URL)*
+*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/03-inheritance.html>*
 :::
 
 ## Activity
@@ -250,7 +250,7 @@ In his seed-shape experiment, Mendel grew 253 first-generation plants and let th
 :::
 
 ::: {.practice-case #pc3-2 tag="Real"}
-Mendel also followed two traits at once: seed shape (round *R* is dominant to wrinkled *r*) and seed color (yellow *Y* is dominant to green *y*). He crossed plants that were heterozygous for both (*RrYy*) and counted 556 seeds from 15 plants [@mendel1866]:
+Mendel also followed two traits at once: seed shape (round *R* is dominant to wrinkled *r*) and seed color (yellow *Y* is dominant to green *y*). He let plants that were heterozygous for both (*RrYy*) pollinate themselves and counted 556 seeds from 15 plants [@mendel1866]:
 
 | Round, yellow | Round, green | Wrinkled, yellow | Wrinkled, green |
 |---|---|---|---|

@@ -6,10 +6,13 @@ project:
   output-dir: _book
 
 lang: en-US
+from: markdown-implicit_header_references
 
 book:
-  title: "TITLE TBD"
+  title: "An Interactive Introduction to Human Genetics"
+  subtitle: "Genes, Families, Populations and Society"
   author: "Sufyan Suleman"
+  site-url: https://sufyansuleman.github.io/genetics-intro
   repo-url: https://github.com/sufyansuleman/genetics-intro
   repo-actions: [issue]
   downloads: [pdf]
@@ -45,6 +48,7 @@ execute:
 format:
   html:
     theme: [cosmo, assets/css/course.scss]
+    include-after-body: assets/callout-a11y.html
     toc: true
     number-sections: false
   typst:
