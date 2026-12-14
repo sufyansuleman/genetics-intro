@@ -1,6 +1,6 @@
 # Editing life: the future and its questions
 
-## Opening
+## Introduction
 
 On 25 November 2018, the world learned that a researcher in China, He Jiankui, had edited the DNA of human embryos. Two of those embryos had become twin girls. He had tried to change a gene called *CCR5* so that the girls could not be infected with HIV [@greely2019]. Scientists around the world condemned the experiment. In December 2019, a Chinese court sentenced him to three years in prison [@mittr2019]. If we *can* change the DNA of future children, *should* we? And who gets to decide?
 

@@ -1,6 +1,6 @@
 # Genetics in your life
 
-## Opening
+## Introduction
 
 In the 1970s, β-thalassemia was so common in Cyprus that about 1 in every 135 babies was expected to be born with the severe form. In 1973, the island started a prevention program: public education, carrier testing, genetic counseling and testing during pregnancy. In 1978, 23 babies with the condition were born, where 71 had been expected [@angastiniotis1981]. Today, fewer than five are born each year, compared with 30 to 50 expected [@kountouris2016]. How can a test change a whole country's future, and what choices does it bring?
 

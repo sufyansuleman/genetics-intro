@@ -4,7 +4,7 @@
 You'll need Chapters 3–6 first. Chapter A1 helps but is not required. The reading is a little harder than in the core course, and every new term is still explained.
 :::
 
-## Opening
+## Introduction
 
 Some people develop diabetes because of a single variant in a single gene. This form is called **MODY** (maturity-onset diabetes of the young). It is inherited in a dominant pattern and usually starts before age 25 [@urakami2019]. In the UK, researchers estimated that more than 80% of people with MODY had never been diagnosed by a genetic test [@shields2010]. Many are treated for years as if they had type 1 or type 2 diabetes. Yet most diabetes is not caused by one gene at all, but by thousands of variants plus lifestyle. How can the same disease have such different genetic causes, and why does it matter which one a person has?
 

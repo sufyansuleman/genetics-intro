@@ -4,7 +4,7 @@
 You'll need Chapters 3–6 first. This chapter goes further than the core course, and the reading is a little harder. Every new term is still explained.
 :::
 
-## Opening
+## Introduction
 
 Around Lake Maracaibo in Venezuela live some of the largest families ever studied with Huntington disease. Researchers have traced more than 18,000 of their members across 10 generations [@wexler2004]. In 1983, a team studying families with the disease found a DNA marker on chromosome 4 that was inherited together with it [@gusella1983]. Ten years later, the gene itself was found: in every one of 75 families studied, people with the disease had a stretch of repeated CAG letters that was longer than usual [@hdcrg1993]. One variant was enough. How do geneticists prove that a variant causes a disease, and why do the same variant's effects differ from person to person?
 

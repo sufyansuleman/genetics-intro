@@ -1,6 +1,6 @@
 # From gene to protein
 
-## Opening
+## Introduction
 
 In October 1982, the US Food and Drug Administration approved a new kind of medicine: human insulin made by bacteria [@fda_humulin]. Scientists had given the bacterium *Escherichia coli* synthetic copies of the instructions for the two chains of human insulin. The bacteria made each chain, and the two chains were then joined to form human insulin [@goeddel1979]. Until then, people with diabetes had mostly injected insulin extracted from pigs and cattle. Bacteria and humans are about as distantly related as two living things can be. Yet a bacterium can read human instructions and build the correct protein chains. What does it mean for a cell to “read” a gene, and why can such different organisms read the same instructions?
 

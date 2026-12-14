@@ -1,6 +1,6 @@
 # Populations, history and ancestry
 
-## Opening
+## Introduction
 
 Almost every baby can digest lactose, the sugar in milk, using an enzyme called lactase. In most people, the body makes much less lactase after early childhood: an estimated 65% of adults worldwide lose most of the ability [@itan2010]. But in people of European ancestry, and in some groups in Africa, the Middle East and South Asia, adults who can digest milk are common [@itan2010]. In Europe, Arabia and East Africa, different variants have the same effect, and each arose separately [@tishkoff2007; @enattah2008]. Why did the same ability become common in some places and stay rare in others?
 

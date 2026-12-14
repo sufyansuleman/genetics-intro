@@ -1,6 +1,6 @@
 # Many genes plus environment
 
-## Opening
+## Introduction
 
 Records from the Netherlands show that the average height of Dutch people has been rising since 1858. In a national survey in 2009, young Dutch men averaged 183.8 cm and young women 170.7 cm [@schonbeck2013]. The Dutch are now among the tallest people in the world [@ncdrisc2016]. The rise took about 150 years, only five or six generations. That is far too short a time for the genes of a whole country to change much. Height clearly runs in families. So what changed?
 

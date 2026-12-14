@@ -1,6 +1,6 @@
 # DNA: the instruction book in every cell
 
-## Opening
+## Introduction
 
 Stretched out end to end, the DNA inside one of your cells would be about 2 meters long. You can check this figure yourself. A typical cell holds two copies of the genome, about 6 billion letters in total [@nhgri_variation], and neighboring letters sit about 0.34 nanometers apart [@watson1953]. Yet the nucleus that holds all this DNA is only 5–10 micrometers across [@bionumbers_nucleus], far too small to see without a microscope. Every time a cell divides, it must also copy all of it. How does a cell pack so much DNA into so little space, and how does it copy it accurately?
 

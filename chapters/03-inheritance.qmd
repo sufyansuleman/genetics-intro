@@ -1,6 +1,6 @@
 # Inheritance: the rules of the game
 
-## Opening
+## Introduction
 
 In February and March 1865, a monk named Gregor Mendel read a paper to the Natural History Society of Brno, in what is now the Czech Republic [@mendel1866]. He described experiments on pea plants that, in his own words, had taken eight years. He had crossed plants and counted their offspring by the thousand: one experiment alone produced 7,324 seeds. The counts fell into simple ratios that repeated from trait to trait. Nobody in the room knew about DNA, chromosomes or genes. How could counting peas reveal rules that still predict the chances for a human family today?
 

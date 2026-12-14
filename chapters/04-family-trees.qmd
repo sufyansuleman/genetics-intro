@@ -1,6 +1,6 @@
 # Family trees: reading the evidence
 
-## Opening
+## Introduction
 
 Queen Victoria's youngest son, Leopold, had hemophilia, a condition in which blood does not clot properly. Victoria herself was healthy, and so were her daughters. Yet over the next two generations, hemophilia appeared among her grandsons and great-grandsons in the royal families of Germany, Spain and Russia [@retief2013]. The best known was Alexei, heir to the Russian throne. In 2009, DNA from the remains of the Russian royal family revealed the cause: a variant in *F9*, the gene for a clotting protein called factor IX [@rogaev2009]. How could a condition pass silently through healthy women, and how can a family tree reveal who carried it?
 
