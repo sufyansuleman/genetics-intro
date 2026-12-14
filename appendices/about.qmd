@@ -18,4 +18,4 @@ Science changes, and mistakes happen. If you find an error, use the **Report an 
 
 ## License
 
-The text, diagrams and other content are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them if you give credit. The code, including the interactive widgets, is under the MIT License. Both license files are in the book's GitHub repository.
+The text, diagrams and other content are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them if you give credit. The code, including the interactive widgets, is under the [MIT License](https://opensource.org/license/mit).

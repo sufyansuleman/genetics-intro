@@ -1,5 +1,15 @@
 # Why are you you? {#sec-ch0 .unnumbered}
 
+::: {.callout-note title="Who this course is for"}
+This course is a first step into human genetics for anyone who has not studied it before. It assumes no background in biology. It was written with three groups of readers in mind:
+
+- **University students** starting out in genetics, medicine or the life sciences.
+- **Doctors and other health professionals** who meet genetic tests and results in their work and want a clear foundation.
+- **Researchers in other fields**, such as epidemiology, psychology or data science, who need to read and discuss genetic studies.
+
+Each idea is explained in plain words, and each technical term is defined when it first appears. The course uses the terms geneticists really use, so that you can move on to textbooks, clinical guidelines and research papers. Optional *In depth* boxes and an advanced track add detail for readers who want more. The course is for education only and is not medical advice.
+:::
+
 ## Opening
 
 Compare your DNA with that of a stranger sitting next to you on a bus. Letter for letter, the two of you are about 99.9% identical. Count larger differences as well, such as stretches of DNA that are missing or repeated, and the figure is still about 99.6% [@nhgri_variation]. Yet nobody on that bus looks exactly like you. Even two siblings with the same parents can differ in height, eye color and health. Both observations are true. How can people be so alike in their DNA and still so different from one another?
@@ -69,7 +79,7 @@ The course follows one core path, from DNA to disease. Chapters 1 to 9 each open
 
 Several features are optional:
 
-- **In depth** boxes are collapsed by default. They add detail for university students. The core path makes complete sense without them.
+- **In depth** boxes are collapsed by default. They add detail for readers who want to go further. The core path makes complete sense without them.
 - **Activities** use household materials and can be done away from the screen.
 - **Practice cases** are marked *Real*, with a citation, or *Hypothetical*, when a constructed example teaches the point more clearly.
 - The **advanced track** (chapters A1 and A2) follows the case study. It covers rare and common disorders in more depth and assumes you have finished Chapters 3 to 6.

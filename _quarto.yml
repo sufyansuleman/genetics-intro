@@ -13,7 +13,7 @@ book:
   subtitle: "Genes, Families, Populations and Society"
   author: "Sufyan Suleman"
   site-url: https://sufyansuleman.github.io/genetics-intro
-  repo-url: https://github.com/sufyansuleman/genetics-intro
+  repo-url: https://github.com/sufyansuleman/genetics-intro-feedback
   repo-actions: [issue]
   downloads: [pdf]
   chapters:
