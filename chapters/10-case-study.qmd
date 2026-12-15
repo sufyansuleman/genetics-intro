@@ -4,8 +4,6 @@
 This is a hypothetical case constructed for teaching. Any resemblance to real persons is coincidental.
 :::
 
-You now have every tool you need. Apply them to one family.
-
 You have met Lily's family throughout this book. In this chapter, they come to a genetics clinic together. You will work through their case the way a clinical team does: what brought them in, their family history, the test results, the questions they ask and a final summary. Each step uses tools from earlier chapters. Hints are there if you need them, and each step links back to the chapter it draws on.
 
 ## Learning objectives
@@ -21,7 +19,7 @@ After this chapter, you should be able to:
 
 Lily is 8 months old. Her parents, Thomas and Sarah, bring her to their family doctor. Over the last few months she has become paler and more tired, she feeds poorly, and she is not gaining weight as expected.
 
-These signs are typical of severe β-thalassemia, which usually shows between 6 and 24 months of age [@galanello2010]. Remember from Chapter 2 why it starts then: before birth, red blood cells make fetal hemoglobin, which does not need β-globin. In the months after birth, the cells switch to adult hemoglobin, which does. A baby who cannot make β-globin is healthy at birth and becomes ill as the switch happens.
+These signs are typical of severe β-thalassemia, which usually appears between 6 and 24 months of age [@galanello2010]. Remember from Chapter 2 why it starts then: before birth, red blood cells make fetal hemoglobin, which does not need β-globin. In the months after birth, the cells switch to adult hemoglobin, which does. A baby who cannot make β-globin is healthy at birth and becomes ill as the switch happens.
 
 ## Family history
 
@@ -171,7 +169,7 @@ Before testing: (chance both are carriers) × (chance a child of two carriers is
 
 ::: answer
 1. 1/4 × 1/4 × 1/4 = 1/64, or about 16 in 1,000 pregnancies.
-2. Ben is almost certainly not a carrier, so their children will not have β-thalassemia from it. Each child has a 1 in 2 chance of being a carrier like Chloe.
+2. Ben is almost certainly not a carrier, so their children are very unlikely to have β-thalassemia. Each child has a 1 in 2 chance of being a carrier like Chloe.
 3. Like every couple, they have a background chance of about 3 to 4 in 100 that a baby has a serious birth defect or genetic condition. As first cousins, they also have a small extra chance from other recessive variants they might share. And no test can find every possible variant.
 :::
 :::
@@ -408,4 +406,4 @@ In the US, GINA protects against genetic discrimination in:
 
 ## Looking ahead
 
-You have completed the core chapters. Your [completion page](completion.qmd) lets you print a personal record of your learning. [Further reading and next steps](where-next.qmd) suggests free resources, including the optional advanced chapters, which return to this family to look at rare and common diseases in more depth.
+You have completed the core chapters. Your [record of completion](completion.qmd) lets you print a personal record of your learning. [Further reading and next steps](where-next.qmd) suggests free resources, including the optional advanced chapters, which return to this family to look at rare and common diseases in more depth.

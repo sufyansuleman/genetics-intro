@@ -48,7 +48,7 @@ The system has two parts:
 - A **guide RNA**: a short piece of RNA whose bases match the target DNA sequence. It pairs with the DNA by the same base-pairing rules you met in Chapter 1.
 - **Cas9**: a protein that acts like molecular scissors. The guide leads Cas9 to the matching sequence, and Cas9 cuts both strands of the DNA there.
 
-A cut DNA molecule is dangerous for a cell, so the cell repairs it. A quick repair often adds or removes a few letters at the cut. This usually breaks the gene, which switches it off. If scientists also supply a piece of DNA with the sequence they want, the cell can sometimes copy it into the gap. This can write in a new sequence.
+A cut DNA molecule is dangerous for a cell, so the cell repairs it. A quick repair often adds or removes a few letters at the cut. This usually breaks the gene, which switches it off. If scientists also supply a piece of DNA with the sequence they want, the cell can sometimes copy it into the gap. In this way, a new sequence can be written in.
 
 ```{mermaid}
 %%{init: {"themeVariables": {"fontSize": "18px"}}}%%
@@ -88,10 +88,10 @@ He Jiankui edited embryos so that they would lack working *CCR5*, a gene that HI
 Scientists condemned the work for several reasons [@greely2019]:
 
 - **No medical need.** The father had HIV, but there were already safe ways to stop him passing it to his children.
-- **Unknown risks.** Nobody knew what the unexpected edits would do, to the children or to their descendants.
+- **Unknown risks.** Nobody knew what these unusual edits would do, to the children or to their descendants.
 - **Consent and secrecy.** The consent process was flawed, it was unclear who had approved the work, and it was kept secret.
 
-In 2023, the international summit of scientists on genome editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. The World Health Organization has published recommendations on how genome editing should be governed [@who2021]. Many European countries have ratified (formally accepted) the Oviedo Convention. There, any change to the human genome must not aim "to introduce any modification in the genome of any descendants" [@oviedo1997].
+In 2023, the international summit of scientists on genome editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. The World Health Organization has published recommendations on how genome editing should be governed [@who2021]. Many European countries have ratified (formally accepted) the Oviedo Convention. It allows changes to the human genome only if they do not aim "to introduce any modification in the genome of any descendants" [@oviedo1997].
 
 ## Who can see your DNA? Genetic privacy
 
@@ -212,8 +212,8 @@ In the US, does GINA stop a life insurance company from using your genetic test 
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception"}
-**"Gene editing can fix any genetic condition."** CRISPR is a powerful tool, but it has limits. Many traits and diseases depend on thousands of variants plus the environment (Chapter 6), so there is no single gene to fix. The edit must also reach the right cells. Blood stem cells can be taken out and returned, but this is much harder for the brain or heart. And treatment can be demanding: exa-cel needs strong chemotherapy and is very expensive [@frangoul2024].
+::: {.callout-warning title="Common misconception: “Gene editing can fix any genetic condition”"}
+CRISPR is a powerful tool, but it has limits. Many traits and diseases depend on thousands of variants plus the environment (Chapter 6), so there is no single gene to fix. The edit must also reach the right cells. Blood stem cells can be taken out and returned, but this is much harder for the brain or heart. And treatment can be demanding: exa-cel needs strong chemotherapy and is very expensive [@frangoul2024].
 :::
 
 ## In depth
@@ -285,7 +285,7 @@ Thomas and Sarah are both carriers of the family's *HBB* variant. Their daughter
 - **CRISPR** uses a **guide RNA** to find a DNA sequence and **Cas9** to cut it. The cell's repair can switch a gene off or write in a new sequence.
 - **Somatic editing** treats one person. **Germline editing** changes eggs, sperm or embryos and is passed to future generations.
 - **Exa-cel** edits a patient's own blood stem cells so that they make fetal hemoglobin. It is approved for sickle cell disease and transfusion-dependent β-thalassemia.
-- The 2018 embryo editing was condemned. Heritable genome editing is considered unacceptable at present.
+- The 2018 embryo editing was condemned. An international summit of scientists has stated that heritable genome editing is unacceptable at present.
 - Sharing your DNA also shares information about your relatives. **Forensic genealogy** uses this to identify suspects.
 - Laws such as GINA limit **genetic discrimination**, but they have gaps that differ between countries.
 - Secular and religious traditions reason differently about gene editing, and many share caution about heritable changes.

@@ -712,7 +712,7 @@ In the online version, each quiz question gives instant feedback on every option
 **Practice case 6** (**Step 6: Chloe and Ben** *(Chapter 8)*)
 
 1. 1/4 × 1/4 × 1/4 = 1/64, or about 16 in 1,000 pregnancies.
-2. Ben is almost certainly not a carrier, so their children will not have β-thalassemia from it. Each child has a 1 in 2 chance of being a carrier like Chloe.
+2. Ben is almost certainly not a carrier, so their children are very unlikely to have β-thalassemia. Each child has a 1 in 2 chance of being a carrier like Chloe.
 3. Like every couple, they have a background chance of about 3 to 4 in 100 that a baby has a serious birth defect or genetic condition. As first cousins, they also have a small extra chance from other recessive variants they might share. And no test can find every possible variant.
 
 **Practice case 7** (**Step 7: Choices** *(Chapters 8 and 9)*)

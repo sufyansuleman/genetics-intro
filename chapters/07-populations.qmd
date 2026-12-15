@@ -74,7 +74,7 @@ The lactase enzyme is made from the gene *LCT*. Being able to digest milk as an 
 
 Why did this variant become common? Thousands of years ago, some groups began herding cattle, goats or camels. In those groups, adults who could digest fresh milk probably had an extra source of food and drink. They were more likely to survive and have children, so they passed on the variant more often. Over many generations it became common. The DNA around the variant shows the signs of strong, recent selection [@bersaglieri2004].
 
-The most striking part of the story is that it happened more than once. Herding peoples in East Africa carry different lactase persistence variants that arose separately from the European one. The spread of one of them happened within roughly the last 7,000 years [@tishkoff2007]. In Arabia, yet another variant became common, perhaps linked to drinking camel milk [@enattah2008]. Five such variants are now known [@segurel2017]. When the same advantage appears independently in different populations, it is called **convergent evolution**.
+The same thing happened more than once. Herding peoples in East Africa carry different lactase persistence variants that arose separately from the European one. The spread of one of them happened within roughly the last 7,000 years [@tishkoff2007]. In Arabia, yet another variant became common, perhaps linked to drinking camel milk [@enattah2008]. Five such variants are now known [@segurel2017]. When the same advantage appears independently in different populations, it is called **convergent evolution**.
 
 ![Different variants in different regions produce the same ability.](../assets/svg/ch07-lactase.svg){#fig-ch7-lactase fig-alt="Three panels titled Same ability, different variants. Europe: variant minus 13910T. Arabia: minus 13915G. East Africa: minus 14010C and others. In each panel an arrow leads to: switch keeps LCT on in adults, then: adults digest milk."}
 
@@ -88,13 +88,13 @@ Chapter 5 showed that people who carry one copy of the sickle cell variant are s
 
 β-thalassemia follows the same pattern. In 1948, the geneticist J. B. S. Haldane suggested that thalassemia carriers might be protected against malaria. Since then, surveys around the world have confirmed that thalassemia and sickle cell variants are common where malaria was common [@desanctis2017]. Hemoglobin conditions are frequent in the Mediterranean, the Middle East and large parts of Africa, all regions where malaria is or was common [@kountouris2016].
 
-This explains why Lily's variant is common in Sardinia, which lies in the Mediterranean, a former malaria region. Carriers of thalassemia variants were more likely to survive it, so the variants became common. Today malaria is gone from Sardinia, but the variants remain.
+This explains why Lily's variant is common in Sardinia, which lies in the Mediterranean, a former malaria region. Carriers of thalassemia variants were more likely to survive malaria, so the variants became common. Today malaria is gone from Sardinia, but the variants remain.
 
 The malaria widget in the Interactive model section shows how the balance works.
 
 ## Chance: genetic drift and founder effects
 
-In every generation, each parent passes on one of their two alleles at random (Chapter 3). Over a whole population, these coin tosses mostly balance out. But not exactly. By luck alone, one allele may be passed on a little more often than the other. Over many generations, these small chance changes add up. This is **genetic drift**.
+In every generation, each parent passes on one of their two alleles at random (Chapter 3). Over a whole population, these coin tosses mostly balance out, but not exactly. By luck alone, one allele may be passed on a little more often than the other. Over many generations, these small chance changes add up. This is **genetic drift**.
 
 Drift is strongest in small populations. Toss a coin 10 times and you may easily get 7 heads. Toss it 10,000 times and you will get very close to half heads. In the same way, in a small population an allele can become much more common, or disappear completely, in just a few generations. In a large population, allele frequencies change by chance only very slowly.
 
@@ -213,10 +213,10 @@ True or false: most of the genetic differences between people are differences be
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception"}
-**"Races are separate genetic groups."** Many people believe that humans fall into a few races with clear genetic differences between them. Genetics does not support this. Allele frequencies change gradually across the world, with no sharp borders, and most variation lies within populations, not between them [@rosenberg2002].
+::: {.callout-warning title="Common misconception: “Races are separate genetic groups”"}
+Many people believe that humans fall into a few races with clear genetic differences between them. Genetics does not support this. Allele frequencies change gradually across the world, with no sharp borders, and most variation lies within populations, not between them [@rosenberg2002].
 
-The race categories people use every day are social and historical. They are real in their effects on people's lives, but they are a poor guide to anyone's genes. In 2018, the American Society of Human Genetics publicly rejected attempts to use genetics to support ideas of racial superiority [@ashg2018]. Researchers have argued that teaching about how human genetic variation really works could reduce racial bias [@donovan2019].
+The race categories people use every day are social and historical. They are real in their effects on people's lives, but they are a poor guide to anyone's genes. In 2018, the American Society of Human Genetics publicly rejected attempts to use genetics to support ideas of racial superiority [@ashg2018]. Researchers have argued that accurate teaching about human genetic variation could reduce racial bias [@donovan2019].
 :::
 
 ## In depth

@@ -50,19 +50,19 @@ A variant that causes a serious disease early in life lowers its carriers' chanc
 
 So the variants we find fall mostly along a diagonal. **Rare variants with large effects** cause single-gene (Mendelian) conditions, like Lily's thalassemia. **Common variants with small effects** together shape traits like height and conditions like type 2 diabetes. In between are **low-frequency variants with intermediate effects**.
 
-Two corners are nearly empty. Common variants with large effects are rare exceptions: they became common because selection *favored* them, like lactase persistence or the thalassemia and sickle cell variants where malaria was common (Chapter 7). Rare variants with small effects surely exist, but studies are not yet large enough to detect them.
+Two corners are nearly empty. Common variants with large effects are rare exceptions: they became common because selection *favored* them, like lactase persistence or the thalassemia and sickle cell variants where malaria was common (Chapter 7). Rare variants with small effects probably exist in large numbers, but studies are not yet large enough to detect them.
 
 ![Variants arranged by how common they are and how large their effect is. Most known variants lie along the diagonal.](../assets/svg/a2-freq-effect-chart.svg){#fig-a2-chart fig-alt="A chart with how common a variant is on the horizontal axis, from rare to common, and the size of its effect on the vertical axis, from small to large. Regions: rare with large effect, labeled Mendelian, top left; low frequency with intermediate effect, middle; common with small effect, found by GWAS, bottom right; common with large effect, rare exceptions, top right. A note explains that the bottom-left corner, rare variants with small effects, is hard to study."}
 
 ## Finding common variants: genome-wide association studies (GWAS)
 
-You met **genome-wide association studies** (GWAS) in Chapter 6. A GWAS compares millions of variants in people with and without a condition, or across a range of a trait such as height, and asks which variants are more common in one group.
+If you read the In depth box in Chapter 6, you have already met **genome-wide association studies** (GWAS). A GWAS compares millions of variants in people with and without a condition, or across a range of a trait such as height, and asks which variants are more common in one group.
 
 Because each common variant has only a tiny effect, a GWAS needs very large samples. And because it tests millions of variants, a few would look important by chance alone. So researchers use a strict threshold: a variant counts only if the chance of seeing such a strong association by luck is below 5 in 100 million (5 × 10⁻⁸) [@fadista2016]. The largest GWAS of type 2 diabetes combined data from more than 2.5 million people and found 1,289 separate signals in 611 regions of the genome [@suzuki2024].
 
 The results are shown in a **Manhattan plot**, named for its skyline of peaks. Each dot is one variant, and higher dots show stronger associations.
 
-A peak marks a *region*, not necessarily the gene that causes the effect. Neighboring variants are inherited together, so a whole block of them rises at once. The strongest GWAS region for obesity lies in a gene called *FTO*, but the key variant switches on an enhancer that doubles the activity of two other genes, *IRX3* and *IRX5* [@claussnitzer2015; @smemo2014].
+A peak marks a *region*, not necessarily the gene that causes the effect. Neighboring variants are inherited together, so a whole block of them rises at once. The strongest GWAS region for obesity lies in a gene called *FTO*, but the key variant affects a switch region, called an **enhancer**, that doubles the activity of two other genes, *IRX3* and *IRX5* [@claussnitzer2015; @smemo2014].
 
 ![A simplified Manhattan plot. Peaks above the dashed line mark regions linked to the trait.](../assets/svg/a2-manhattan.svg){#fig-a2-manhattan fig-alt="A Manhattan plot of simulated data. Dots for variants on chromosomes 1 to 22 in alternating shades along the horizontal axis; the vertical axis shows strength of association. A dashed line marks genome-wide significance at p equals 5 times 10 to the minus 8. Several peaks rise above the line. A note says each dot is one variant and peaks mark regions, not necessarily the causal gene."}
 
@@ -70,15 +70,15 @@ A peak marks a *region*, not necessarily the gene that causes the effect. Neighb
 
 A **polygenic score** adds up the small effects of many variants a person carries (Chapter 6). People with high scores have a higher chance of a condition on average. But a score is not a diagnosis.
 
-- **Many people with a high score do not develop the condition, and many people who develop it do not have a high score.** In one analysis, 50-year-olds in the top 2.5% of a polygenic score for coronary artery disease had about a 1 in 8 chance (odds of 1 to 7) of developing coronary artery disease over 10 years, and this group contributed only 7% of all cases [@hingorani2023].
-- **Lifestyle still matters.** Among people at high genetic risk of coronary disease, those with a healthy lifestyle had a 46% lower relative risk of coronary events than those with an unhealthy lifestyle [@khera2016].
+- **Many people with a high score do not develop the condition, and many people who develop it do not have a high score.** In one analysis, 50-year-olds in the top 2.5% of a polygenic score for coronary artery disease had about a 1 in 8 chance of developing coronary artery disease over 10 years, and this group contributed only 7% of all cases [@hingorani2023].
+- **Lifestyle still matters.** Among people at high genetic risk of coronary disease, those with a healthy lifestyle had about half the risk (46% lower) of a heart attack or similar coronary event than those with an unhealthy lifestyle [@khera2016].
 - **Scores work less well across ancestries.** Most GWAS have studied people of European ancestry, so scores built from them predict less well in other groups (Chapter 6) [@martin2019].
 
 ## Diabetes: from rare single-gene forms to common type 2
 
 **MODY** and **type 2 diabetes** both raise blood sugar, but their genetics differ.
 
-MODY is caused by one variant in one of several genes, and the two most common in the UK are *HNF1A* and *GCK* [@shields2010]. The diagnosis changes treatment. People with *HNF1A*-MODY respond very strongly to sulfonylurea tablets: in one trial, their blood sugar fell about five times more with the sulfonylurea gliclazide than with metformin [@pearson2003]. In another study, 34 of 43 people with *HNF1A*-MODY who had been using insulin were able to stop it after their genetic diagnosis [@shepherd2009]. People with *GCK*-MODY have mildly raised blood sugar from birth, and in 16 people who stopped taking medicine for it, long-term blood sugar levels did not change [@stride2014].
+MODY is caused by one variant in one of several genes, and the two most common in the UK are *HNF1A* and *GCK* [@shields2010]. The diagnosis changes treatment. People with *HNF1A*-MODY respond very strongly to sulfonylureas, an inexpensive type of diabetes tablet: in one trial, their blood sugar fell about five times more with the sulfonylurea gliclazide than with metformin [@pearson2003]. In another study, 34 of 43 people with *HNF1A*-MODY who had been using insulin were able to stop it after their genetic diagnosis [@shepherd2009]. People with *GCK*-MODY have mildly raised blood sugar from birth, and in 16 people who stopped taking medicine for it, long-term blood sugar levels did not change [@stride2014].
 
 Type 2 diabetes, in contrast, is influenced by more than a thousand genetic signals, each with a small effect, together with body weight, activity and age [@suzuki2024].
 
@@ -209,16 +209,16 @@ Which feature points toward MODY rather than type 2 diabetes?
 
 ## Common misconceptions
 
-::: {.callout-warning title="Common misconception"}
-**"A disease is either genetic or lifestyle."** Most common diseases are both. Type 2 diabetes is influenced by more than a thousand genetic signals and by weight, activity and age [@suzuki2024]. Even single-gene conditions are affected by the environment: food availability shapes weight in people with *MC4R* variants, too.
+::: {.callout-warning title="Common misconception: “A disease is either genetic or lifestyle”"}
+Most common diseases are both. Type 2 diabetes is influenced by more than a thousand genetic signals and by weight, activity and age [@suzuki2024]. Even single-gene conditions are affected by the environment: food availability shapes weight in people with *MC4R* variants, too.
 :::
 
-::: {.callout-warning title="Common misconception"}
-**"A polygenic score tells you whether you'll get the disease."** It gives a chance, not an answer. Among 50-year-olds in the top 2.5% of a score for coronary artery disease, about 1 in 8 would be expected to develop the disease within 10 years, and this group accounted for only 7% of all cases [@hingorani2023].
+::: {.callout-warning title="Common misconception: “A polygenic score tells you whether you'll get the disease”"}
+It gives a chance, not an answer. Among 50-year-olds in the top 2.5% of a score for coronary artery disease, about 1 in 8 would be expected to develop the disease within 10 years, and this group accounted for only 7% of all cases [@hingorani2023].
 :::
 
-::: {.callout-warning title="Common misconception"}
-**"A GWAS hit is the cause."** A GWAS hit marks a region. The strongest obesity signal lies in *FTO*, yet the variant acts through *IRX3* and *IRX5* [@claussnitzer2015].
+::: {.callout-warning title="Common misconception: “A GWAS hit is the cause”"}
+A GWAS hit marks a region. The strongest obesity signal lies in *FTO*, yet the variant acts through *IRX3* and *IRX5* [@claussnitzer2015].
 :::
 
 ## In depth

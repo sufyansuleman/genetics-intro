@@ -74,7 +74,7 @@ If the number is a multiple of three, the rest of the sequence is still read cor
 
 The most common variant behind cystic fibrosis is an in-frame deletion. It removes three letters from the *CFTR* gene, so the protein lacks a single amino acid, a phenylalanine, at position 508. Geneticists call it F508del. The protein is almost complete, yet that one missing amino acid stops it folding properly, and the cell destroys most of it [@medlineplus_cftr].
 
-So the size of a change is a poor guide to its effect. Losing three letters can be less damaging than losing one, and a single letter can change everything.
+So the size of a change is a poor guide to its effect. Losing three letters can be less damaging than losing one, and a change in a single letter can be enough to stop a protein being made.
 
 ## One gene, two diseases
 
@@ -113,7 +113,7 @@ flowchart TB
 Where a variant arises decides who carries it and whether it can be passed on.
 
 - An **inherited** variant (also called a **germline** variant) was already present in a parent's egg or sperm. The child carries it in every cell of the body and can pass it on to their own children. Lily's β-thalassemia variants are inherited: one from each parent.
-- A **de novo** variant (Latin for "anew") is new. It arose in one egg or sperm, or very early in the embryo. The child may carry it in every cell, even though neither parent has it, and can pass it on.
+- A **de novo** variant (Latin for "anew") is new. It arose in one egg or sperm, or very early in the embryo. The child usually carries it in every cell, even though neither parent has it, and can pass it on.
 - A **somatic** variant arises in a body cell later in life, for example in a skin cell exposed to sunlight. Only the descendants of that one cell carry it. It is not in the eggs or sperm, so it cannot be passed on to children. Somatic variants that accumulate in one group of cells can lead to cancer.
 
 This explains a puzzle that genetic counselors meet often: a child with a genetic condition whose parents both test negative for the variant. The variant is most likely de novo.
@@ -204,10 +204,10 @@ A baby is born with a dominant condition. Neither parent has the condition, and 
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception"}
-**"All mutations are bad."** Most variants have no effect at all: each of us carries millions of them and is healthy. Some are harmful, and a few are helpful.
+::: {.callout-warning title="Common misconception: “All mutations are bad”"}
+Most variants have no effect at all: each of us carries millions of them and is healthy. Some are harmful, and a few are helpful.
 
-The sickle cell variant shows that the same variant can be both. Two copies cause sickle cell anemia. One copy, the carrier state called **sickle cell trait**, protects strongly against severe malaria. Across many studies, carriers had about one-tenth the odds of severe malaria compared with non-carriers (odds ratio 0.09, 95% confidence interval 0.06 to 0.12) [@taylor2012]. That is why the variant is common in parts of the world where malaria has long been widespread. Chapter 7 returns to this idea, along with another helpful variant: the one that lets many adults digest milk.
+The sickle cell variant shows that the same variant can be both. Two copies cause sickle cell anemia. One copy, the carrier state called **sickle cell trait**, protects strongly against severe malaria. Across many studies, carriers had about one-tenth the odds of severe malaria compared with non-carriers [@taylor2012]. That is why the variant is common in parts of the world where malaria has long been widespread. Chapter 7 returns to this idea, along with another helpful variant: the one that lets many adults digest milk.
 
 Whether a variant is harmful depends on where it is, what it changes, how many copies a person has, and the environment they live in.
 :::
@@ -281,7 +281,7 @@ Achondroplasia is a condition that causes short stature, with short arms and leg
 - Insertions and deletions that are not a multiple of three cause a **frameshift**. Those that are a multiple of three are **in-frame**.
 - Different variants in one gene can cause different conditions: in *HBB*, sickle cell anemia and β-thalassemia.
 - New variants come from copying errors and DNA damage that escape repair.
-- **Inherited** and **de novo** variants are in every cell and can be passed on. **Somatic** variants are not passed on.
+- **Inherited** and **de novo** variants are usually in every cell and can be passed on. **Somatic** variants are not passed on.
 
 ## Looking ahead
 

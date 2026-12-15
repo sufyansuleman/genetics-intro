@@ -63,7 +63,7 @@ Lily's family shows the typical signs. Her parents, Thomas and Sarah, are both u
 
 - **Unaffected parents have an affected child.** Both parents must be carriers.
 - **The condition often appears in only one set of brothers and sisters.** It may seem to come from nowhere, because carriers in earlier generations had no symptoms.
-- **Males and females are affected equally often,** because the gene is on an autosome, which both sexes have two of.
+- **Males and females are affected equally often,** because the gene is on an autosome, and both sexes have two copies of every autosome.
 
 Each child of two carriers has a 1 in 4 chance of being affected. In a small family, this means that most children of carrier couples are unaffected, and a family can carry an allele for generations without anyone knowing.
 
@@ -80,7 +80,7 @@ The pedigree looks very different from a recessive one:
 - **Males and females are affected equally often,** and either parent can pass it to a son or a daughter, including from father to son.
 - **Unaffected people do not pass it on,** because they do not carry the allele.
 
-Huntington disease, which you met in Chapter 3, follows this pattern. Some dominant conditions are exceptions to the rules above: a new variant can appear for the first time in a child, and in some conditions not everyone who carries the allele shows signs of it. Geneticists call this reduced **penetrance**. The advanced chapter A1 returns to it.
+Huntington disease, which you met in Chapter 3, follows this pattern. Some dominant conditions break these rules. A new variant can appear for the first time in a child, so neither parent is affected. And in some conditions, not everyone who carries the allele shows signs of it, which geneticists call reduced **penetrance**. The advanced chapter A1 returns to it.
 
 ![A family with an autosomal dominant condition. Every affected person has an affected parent.](../assets/svg/ch04-dominant.svg){#fig-ch4-dominant fig-alt="A three-generation pedigree. Generation I: an affected father and unaffected mother. Generation II: an affected daughter married to an unaffected man, and an unaffected son. Generation III: the daughter's children, an affected son, an affected daughter and an unaffected daughter."}
 
@@ -108,7 +108,7 @@ Before anyone knew about Lily, Jack's chances were those of any child of two car
 
 Three boxes remain: one *BB* and two *Bb*. Each was equally likely to begin with, so they are still equally likely. Two of the three are carriers. **Jack's chance of being a carrier is 2/3**, not 1/2.
 
-This kind of reasoning is called **conditional probability**: the chance of something, given what we already know. Each new piece of information can rule out possibilities and change the answer. If Jack later had a carrier test, his chance would become either 0 or 1.
+This kind of reasoning is called **conditional probability**: the chance of something, given what we already know. Each new piece of information can rule out possibilities and change the answer. If Jack later had a carrier test, the uncertainty would disappear: he would know for certain whether he is a carrier.
 
 The same reasoning applies to every unaffected brother or sister of a child with an autosomal recessive condition. It matters in practice: Jack may one day want to know whether his own children could be affected.
 
@@ -122,9 +122,9 @@ Peter and John share the same parents. If one of those grandparents carried a ra
 
 The double line in a pedigree flags this situation. It tells the geneticist to think about recessive conditions.
 
-Queen Victoria's family, in which several cousins married, is sometimes given as an example of the harm of cousin marriage. It is not one. Hemophilia is X-linked recessive, and it would have spread in the same way without any cousin marriages [@bennett2002].
+Queen Victoria's family, in which several cousins married, is sometimes given as an example of the harm of cousin marriage, but it is a poor example. Hemophilia is X-linked recessive, and it would have spread in the same way without any cousin marriages [@bennett2002].
 
-How large is the effect? Every couple has a small chance of having a child with a major birth defect: in the United States, about 3 to 4% of babies have one in their first year of life. For first cousins, the chance is about 2 to 3 percentage points higher [@bennett2002]. A large study of more than 11,000 babies in Bradford, England, found that the risk of a birth defect was about twice as high when the parents were related [@sheridan2013]. Twice a small chance is still a small chance: most children of cousins are healthy. For a couple who know of a recessive condition in their family, as Lily's relatives now do, a carrier test can give a much clearer answer (Chapter 8).
+How large is the effect? Every couple has a small chance of having a child with a major birth defect: in the United States, about 3 to 4% of babies have one in their first year of life. For first cousins, the chance is about 2 to 3 percentage points higher [@bennett2002]. The Bradford study mentioned above, which followed more than 11,000 babies, found that the risk of a birth defect was about twice as high when the parents were related [@sheridan2013]. Twice a small chance is still a small chance: most children of cousins are healthy. For a couple who know of a recessive condition in their family, as Lily's relatives now do, a carrier test can give a much clearer answer (Chapter 8).
 
 The full family tree shows the loop: two lines of descent leave the same pair of great-grandparents and meet again in Lily.
 
@@ -241,10 +241,10 @@ Jack is the unaffected brother of Lily, who has β-thalassemia. Both parents are
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception"}
-**"If mostly boys are affected, it must be X-linked."** In a small family, more affected boys than girls can happen by chance, just as four coin tosses can give three heads. Some autosomal conditions also show up more often, or more strongly, in one sex. A sex imbalance is a hint, not proof.
+::: {.callout-warning title="Common misconception: “If mostly boys are affected, it must be X-linked”"}
+In a small family, more affected boys than girls can happen by chance, just as four coin tosses can give three heads. Some autosomal conditions also show up more often, or more strongly, in one sex. A sex imbalance is a hint, not proof.
 
-The decisive clue is **father-to-son transmission**. A father passes his Y chromosome, not his X, to his son. If an affected father has an affected son, the condition cannot be X-linked (unless the mother is also a carrier).
+The decisive clue is **father-to-son transmission**. A father passes his Y chromosome, not his X, to his son. If an affected father has an affected son, the son cannot have inherited an X-linked condition from his father. He could only have inherited it from a carrier mother.
 
 Students learning genetics often make this mistake. In a study of 89 secondary school students in Germany solving pedigree problems, some argued for sex-linked inheritance because almost only one sex was affected. Beginners relied on surface features of the pedigree more often than advanced students did [@timm2022].
 :::

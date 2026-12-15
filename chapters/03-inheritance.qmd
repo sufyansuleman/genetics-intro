@@ -54,13 +54,13 @@ The trait that we can see or measure is the **phenotype**. A phenotype can be th
 
 Mendel began with pea plants that were **true-breeding**: plants with round seeds produced only round seeds, generation after generation, and plants with wrinkled seeds produced only wrinkled seeds.
 
-He then crossed a round plant with a wrinkled plant. Every plant in the first generation of offspring had round seeds. The wrinkled trait had vanished. Next, he let these plants pollinate themselves. In the second generation, wrinkled seeds came back, in about one seed out of four.
+He then crossed a round plant with a wrinkled plant. Every plant in the first generation of offspring had round seeds. The wrinkled trait seemed to have disappeared. Next, he let these plants pollinate themselves. In the second generation, wrinkled seeds came back, in about one seed out of four.
 
 Mendel explained this with a simple idea. Each plant carries two "factors" for seed shape and passes one of them to each offspring. Today we call these factors alleles. Write the round allele as *R* and the wrinkled allele as *r*. The first-generation plants were all *Rr*. They had round seeds because one *R* allele is enough to make a seed round.
 
 An allele that shows its effect with only one copy is **dominant**. An allele that shows its effect only with two copies is **recessive**. A recessive allele is often a version of a gene that does not work. One working copy usually makes enough protein, so the faulty copy stays hidden.
 
-The same logic applies to people. A person with one working and one non-working copy of *HBB*, the β-globin gene, is a **carrier** of β-thalassemia. Carriers usually have no symptoms or only mild anemia. A child who inherits two non-working copies cannot make enough β-globin.
+The same logic applies to people. A person with one working and one non-working copy of *HBB*, the β-globin gene, is a **carrier** of β-thalassemia. Carriers usually have no symptoms or only mild anemia, a shortage of healthy red blood cells. A child who inherits two non-working copies cannot make enough β-globin and has β-thalassemia.
 
 ```{mermaid}
 %%| fig-cap: "Mendel's seed-shape crosses. The wrinkled trait disappears in the first generation and returns in about a quarter of the second."
@@ -74,11 +74,11 @@ flowchart TB
 
 If an egg and a sperm each carried 46 chromosomes, a child would have 92. Instead, eggs and sperm, together called **gametes**, carry 23 chromosomes: one from each pair.
 
-They are made by a special kind of cell division called **meiosis**. The cell first copies its DNA, as in Chapter 1. It then divides twice. The first division separates the two chromosomes of each pair. The second division separates the two copies of each chromosome. The result is four cells, each with one chromosome from every pair. In males, all four become sperm. In females, only one of them becomes an egg.
+They are made by a special kind of cell division called **meiosis**. The cell first copies its DNA, as in Chapter 1. It then divides twice. The first division separates the two chromosomes of each pair. The second division separates the two identical copies of each chromosome that were made when the DNA was copied. The result is four cells, each with one chromosome from every pair. In males, all four become sperm. In females, only one of them becomes an egg.
 
 Because each gamete receives one chromosome of each pair, it carries only one allele of each gene. A parent with genotype *Aa* makes gametes of which half carry *A* and half carry *a*. This is Mendel's **law of segregation**: the two alleles separate when gametes form.
 
-At **fertilization**, an egg and a sperm join. The fertilized egg again has 46 chromosomes in 23 pairs, one of each pair from each parent. It then divides by ordinary cell division, which copies all 46 chromosomes into every new cell.
+At **fertilization**, an egg and a sperm join. The fertilized egg again has 46 chromosomes in 23 pairs, one of each pair from each parent. It then divides by ordinary cell division, called **mitosis**, which copies all 46 chromosomes into every new cell.
 
 ![Meiosis, simplified to one chromosome pair. The two copies are separated so that each egg or sperm carries one. Fertilization restores the pair.](../assets/svg/ch03-meiosis.svg){#fig-ch3-meiosis fig-alt="Top to bottom: a body cell with two copies of one chromosome; the DNA is copied; division 1 separates the pair; division 2 separates the copies; four cells each carry one copy; an egg and a sperm, each with one copy, join at fertilization to give a cell with two copies."}
 
@@ -88,9 +88,9 @@ Brothers and sisters have the same parents, yet apart from identical twins they 
 
 The first is **independent assortment**. When the chromosome pairs separate, each pair separates on its own. Whether a gamete receives the mother's or the father's copy of chromosome 1 says nothing about which copy of chromosome 2 it receives. It is like tossing a coin once for each of the 23 pairs. That gives 2^23^, or about 8.4 million, possible combinations from each parent. Mendel saw the same effect in peas: seed shape and seed color were inherited independently of each other.
 
-The second is **crossing over**, also called **recombination**. Before the pairs separate, the two chromosomes of each pair line up side by side and swap matching pieces. Each chromosome that goes into a gamete is therefore a new mixture of the two copies the parent carried. Your mother's egg contained pieces of your grandmother's and grandfather's chromosomes stitched together.
+The second is **crossing over**, also called **recombination**. Before the pairs separate, the two chromosomes of each pair line up side by side and swap matching pieces. Each chromosome that goes into a gamete is therefore a new mixture of the two copies the parent carried. The egg you came from contained pieces of your mother's parents' chromosomes stitched together.
 
-Together, these two processes mean that practically every egg and sperm is unique. On average, siblings share about half of their DNA variants inherited from their parents, but which half differs from child to child.
+Together, these two processes mean that practically every egg and sperm is unique. On average, two siblings share about half of the variants they inherited from their parents, but which half differs from one pair of siblings to another.
 
 ![Crossing over. The two chromosomes of a pair swap matching pieces, so each carries a new combination of the parent's two copies.](../assets/svg/ch03-crossing-over.svg){#fig-ch3-crossing-over fig-alt="Before: one blue and one orange chromosome side by side. Crossing over: they touch and exchange pieces. After: two chromosomes, each made of blue and orange segments."}
 
@@ -211,8 +211,8 @@ Why are two siblings who are not identical twins genetically different?
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception"}
-**"Dominant means stronger or more common."** Dominance describes how two alleles of one gene act together in one person. It says nothing about how common an allele is, or whether it is helpful.
+::: {.callout-warning title="Common misconception: “Dominant means stronger or more common”"}
+Dominance describes how two alleles of one gene act together in one person. It says nothing about how common an allele is, or whether it is helpful.
 
 Huntington disease is caused by a dominant allele, yet it affects only about 3 to 7 in every 100,000 people of European ancestry [@medlineplus_hd]. The O allele of the ABO blood group gene is recessive, yet blood group O is the most common group in most populations [@dean2005].
 

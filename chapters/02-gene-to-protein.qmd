@@ -46,7 +46,7 @@ Proteins do most of the work in a cell. Some, called **enzymes**, speed up chemi
 
 A protein is a chain of smaller units called **amino acids**. Twenty kinds of amino acid make up nearly all human proteins. The order of the amino acids determines how the chain folds, and the folded shape determines what the protein does.
 
-The human genome contains about 19,400 protein-coding genes [@gencode_stats]. Yet the protein-coding parts of these genes make up only about 1% of the genome [@medlineplus_exome]. The rest includes DNA that controls when genes are used and genes for RNA molecules that are never translated into protein. It also includes long stretches whose function, if any, is still debated.
+The human genome contains about 19,400 protein-coding genes [@gencode_stats]. Yet the protein-coding parts of these genes make up only about 1% of the genome [@medlineplus_exome]. The rest includes DNA that controls when genes are used and genes for RNA molecules that never become protein. It also includes long stretches whose function, if any, is still debated.
 
 This chapter follows the path from a gene's DNA sequence to a finished protein. Biologists summarize it as **DNA → RNA → protein**.
 
@@ -56,11 +56,11 @@ This chapter follows the path from a gene's DNA sequence to a finished protein. 
 
 DNA stays inside the nucleus, but proteins are built outside it. The cell therefore makes a working copy of a gene in a related molecule, **RNA** (ribonucleic acid).
 
-RNA differs from DNA in three ways. It is usually single-stranded. Its sugar is ribose rather than deoxyribose. And it uses the base **uracil (U)** in place of thymine (T). Uracil pairs with adenine, just as thymine does.
+RNA differs from DNA in three ways. It is usually single-stranded. Its sugar is ribose rather than deoxyribose, which is where the names ribonucleic acid (RNA) and deoxyribonucleic acid (DNA) come from. And it uses the base **uracil (U)** in place of thymine (T). Uracil pairs with adenine, just as thymine does.
 
-Copying a gene into RNA is called **transcription**. An enzyme called **RNA polymerase** opens a short stretch of the double helix. It uses one DNA strand as a template and builds an RNA strand by base pairing. The RNA that carries the instructions for a protein is called **messenger RNA (mRNA)**. Its sequence matches the gene's other DNA strand, the coding strand, except that it has U wherever the DNA has T.
+Copying a gene into RNA is called **transcription**. An enzyme called **RNA polymerase** opens a short stretch of the double helix. It uses one DNA strand as a template and builds an RNA strand by base pairing. The RNA that carries the instructions for a protein is called **messenger RNA (mRNA)**. Because it is built against the template strand, the mRNA has the same sequence as the other DNA strand, called the coding strand, except that it has U wherever the DNA has T.
 
-In human cells, the first RNA copy is processed before it leaves the nucleus. Some sections, called **introns**, are cut out, and the remaining sections, called **exons**, are joined together. The finished mRNA then moves out of the nucleus to be translated.
+In human cells, the first RNA copy is processed before it leaves the nucleus. Some sections that do not code for protein, called **introns**, are cut out, and the remaining sections, called **exons**, are joined together. The finished mRNA then moves out of the nucleus to be translated.
 
 ```{mermaid}
 %%| fig-cap: "The flow of genetic information: DNA is transcribed into mRNA, and mRNA is translated into protein."
@@ -87,7 +87,7 @@ Because codons are read in groups of three from a fixed starting point, that sta
 
 The set of rules that links each codon to an amino acid is the **genetic code**. With four bases, there are 4 × 4 × 4 = 64 possible codons. Sixty-one specify amino acids and three are stop signals. Because only 20 amino acids are used, most amino acids are encoded by more than one codon. Glutamate, for example, is encoded by both GAA and GAG. This feature is called the **redundancy** of the code.
 
-Bacteria, plants, fungi and animals all use the same code, with only minor exceptions. In the **mitochondria** of vertebrates, for example, the small energy-producing compartments of the cell, a handful of codons are read differently [@ncbi_geneticcodes]. Because the code is so nearly universal, a bacterium reads a human insulin gene the same way a human cell does. That is what made bacterial insulin possible.
+Bacteria, plants, fungi and animals all use the same code, with only minor exceptions. **Mitochondria**, the small energy-producing compartments of the cell, are one example. In the mitochondria of vertebrates, a handful of codons are read differently [@ncbi_geneticcodes]. Because the code is so nearly universal, a bacterium reads a human insulin gene the same way a human cell does. That is what made bacterial insulin possible.
 
 The codon table below is the standard way to look up the code. Find the first base of the codon in the left column, the second base along the top, and the third base within the box.
 
@@ -204,7 +204,7 @@ A pancreatic beta cell makes insulin, but a rod cell in the retina does not. Why
 ## Common misconception
 
 ::: {.callout-warning title="Common misconception: “Every gene is about a disease”"}
-News stories often mention genes only in connection with illness, and many genes are even named after diseases. *CFTR* stands for “cystic fibrosis transmembrane conductance regulator”, and *BRCA1* for “breast cancer 1”. These names record how the genes were discovered, not what they are for. *CFTR* makes a channel that moves chloride ions across cell membranes, and *BRCA1* helps repair damaged DNA. Every gene has a normal job. A disease can result when a variant disrupts that job.
+News stories often mention genes only in connection with illness, and many genes are even named after diseases. *CFTR* stands for “cystic fibrosis transmembrane conductance regulator”, and *BRCA1* for “breast cancer 1”. These names record how the genes were discovered, not what they are for. *CFTR* makes a channel that moves chloride, one of the components of salt, in and out of cells, and *BRCA1* helps repair damaged DNA. Every gene has a normal job. A disease can result when a variant disrupts that job.
 :::
 
 ## In depth
@@ -262,7 +262,7 @@ The first human insulin made in bacteria came from chemically synthesized genes 
 - A **gene** is a DNA sequence used to make a functional product, usually a **protein**. Proteins are chains of amino acids.
 - In **transcription**, a gene is copied into **mRNA**, which uses uracil (U) in place of thymine. In human cells, introns are removed before the mRNA leaves the nucleus.
 - In **translation**, ribosomes read mRNA three bases (one **codon**) at a time, from a start codon (AUG) to a stop codon.
-- The **genetic code** has 64 codons for 20 amino acids and 3 stop signals. It is redundant and nearly universal across life.
+- The **genetic code** has 64 codons: 61 for the 20 amino acids and 3 stop signals. It is redundant and nearly universal across life.
 - **Gene regulation** decides which genes each cell uses, and when. It explains how cells with the same genome become different.
 
 ## Looking ahead

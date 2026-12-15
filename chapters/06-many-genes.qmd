@@ -30,7 +30,7 @@ True or false: most of the variants in a person's genome harm their health.
 
 After this chapter, you should be able to:
 
-1. Tell apart traits shaped mostly by one gene from traits shaped by many genes.
+1. Distinguish traits shaped mostly by one gene from traits shaped by many genes.
 2. Explain why many genes of small effect produce a smooth, bell-shaped spread of values.
 3. Give examples of the environment changing a trait, including a trait controlled by one gene.
 4. Say what heritability measures, and what it does not.
@@ -65,7 +65,7 @@ Genes set a range of possible heights. Where a person ends up in that range depe
 
 The environment matters even for some single-gene conditions. **Phenylketonuria (PKU)** is caused by variants in both copies of the *PAH* gene. This gene makes an enzyme that breaks down phenylalanine, an amino acid found in protein-rich food. Without the enzyme, phenylalanine builds up and damages the developing brain. Untreated, PKU causes severe intellectual disability [@vanspronsen2021].
 
-Many countries now test newborn babies for PKU with a drop of blood from the heel. A baby with PKU starts a special low-phenylalanine diet soon after birth, and this prevents most of the brain damage [@blau2010]. Children who are treated early and stay on the diet usually have intelligence in the normal range [@vanspronsen2021]. The gene variants have not changed. The diet has changed what they do.
+Many countries now test newborn babies for PKU with a drop of blood from the heel. A baby with PKU starts a special low-phenylalanine diet soon after birth, and this prevents most of the brain damage [@blau2010]. Children who are treated early and stay on the diet usually have intelligence in the normal range [@vanspronsen2021]. The variants are still there, but the diet changes their effect on the child.
 
 So "Is it genes or environment?" is usually the wrong question. For most traits, the answer is both, working together.
 
@@ -83,7 +83,7 @@ Heritability is easy to misread. It describes differences within a group, in one
 
 ## Eye color, earlobes and other "one-gene" traits
 
-Many school books describe eye color as a single-gene trait: brown is dominant and blue is recessive. The real story is more interesting.
+Many school books describe eye color as a single-gene trait: brown is dominant and blue is recessive. The real picture is more complicated.
 
 Much of the difference between blue and brown eyes comes from one variant, but it is not in the gene that makes pigment. It sits inside a gene called *HERC2*, in a stretch of DNA that works as a switch for the neighboring gene *OCA2* [@eiberg2008; @visser2012]. The OCA2 protein helps cells in the iris make the brown pigment melanin. With the brown-associated allele, the switch works well: plenty of OCA2 protein, plenty of pigment, brown eyes. With the blue-associated allele, the switch is weaker: less OCA2 protein, little pigment, blue eyes. This is an example of one gene controlling another.
 
@@ -99,7 +99,7 @@ Other "classic" single-gene traits fare worse. A study of nearly 75,000 people f
 
 Almost every cell in your body has the same DNA. Yet a liver cell and a skin cell use very different sets of genes (Chapter 2). Part of what keeps each cell type using the right genes is a set of chemical marks attached to the DNA and to the proteins it is wrapped around. These marks are called **epigenetic** marks ("epi" means "on top of"). They do not change the letters of the DNA. They change which genes a cell uses.
 
-Some epigenetic marks change in response to the environment, such as diet, stress or smoking. This has led to exciting headlines claiming that people pass the effects of their life experiences to their children and grandchildren through these marks.
+Some epigenetic marks change in response to the environment, such as diet, stress or smoking. This has led to headlines claiming that people pass the effects of their life experiences to their children and grandchildren through these marks.
 
 The evidence for that in humans is weak. Epigenetic marks are largely erased and rewritten when eggs and sperm are made, and again in the early embryo [@horsthemke2018]. Studies that seem to show effects across generations are hard to interpret, because families also share genes, homes, food and habits [@horsthemke2018]. Epigenetics is a real and important part of how genes are used. Whether it carries experiences from one generation to the next in humans is still an open question.
 
@@ -187,12 +187,12 @@ What do epigenetic marks change?
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception"}
-**"There is a gene for X."** Headlines often announce "the gene for" height, intelligence or a common disease. For most traits, no such gene exists. Height is shaped by thousands of variants. Each one has only a tiny effect, and many change height by less than a millimeter [@wood2014]. A study of 5.4 million people found more than 12,000 of them [@yengo2022].
+::: {.callout-warning title="Common misconception: “There is a gene for X”"}
+Headlines often announce "the gene for" height, intelligence or a common disease. For most traits, no such gene exists. Height is shaped by thousands of variants. Each one has only a tiny effect, and many change height by less than a millimeter [@wood2014]. A study of 5.4 million people found more than 12,000 of them [@yengo2022].
 
 "Gene for" thinking also makes traits seem fixed and set at birth. Psychologists call this **genetic essentialism**, and it leads people to overrate genetic explanations even when the evidence is weak [@darnimrod2011].
 
-When you read "scientists find the gene for X", it usually means "scientists find a variant linked to a small change in the chance of X". A gene of large effect, like *HBB* for β-thalassemia or *HERC2* for eye color, is the exception, not the rule.
+When you read "scientists find the gene for X", it usually means "scientists find a variant linked to a small change in the chance of X". A gene of large effect, like *HBB* for β-thalassemia, or a single strong switch, like the one in *HERC2* for eye color, is the exception, not the rule.
 :::
 
 ## In depth

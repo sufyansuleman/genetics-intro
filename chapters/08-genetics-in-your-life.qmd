@@ -54,7 +54,7 @@ Genetic tests answer different questions for different people. The main kinds ar
 
 A **screening test** checks many people who have no symptoms, to find the few who need a closer look. A **diagnostic test** gives a firm answer for one person. A positive screening result should always be followed by a diagnostic test.
 
-**Pharmacogenetic** tests are a newer use of genetics. Abacavir is a medicine for HIV. A small share of people who take it have a dangerous allergic reaction. Confirmed reactions happen almost only in people who carry an immune-system allele called *HLA-B\*57:01*. In a large trial, testing people for this allele before prescribing, and giving abacavir only to those without it, prevented every immunologically confirmed reaction [@mallal2008]. The test is not about disease at all. It is about choosing a safe medicine.
+**Pharmacogenetic** tests are a newer use of genetics. Abacavir is a medicine for HIV. A small share of people who take it have a dangerous allergic reaction. Confirmed reactions happen almost only in people who carry an immune-system allele called *HLA-B\*57:01*. In a large trial, testing people for this allele before prescribing, and giving abacavir only to those without it, prevented every reaction confirmed by a skin patch test [@mallal2008]. Here the test is not about disease but about choosing a safe medicine.
 
 ## Reading a test result
 
@@ -86,9 +86,9 @@ Genetic counselors do not tell people what to decide. Their job is to make sure 
 
 Chloe and Ben are first cousins, and both are grandchildren of John, who carries the family's *HBB* variant. Before any testing, each of them has a 1 in 4 chance of being a carrier (Chapter 4). The chance that both are carriers is 1/4 × 1/4 = 1/16. If both are carriers, each pregnancy has a 1 in 4 chance of a child with β-thalassemia. So, before testing, the chance for each pregnancy is 1/16 × 1/4 = 1/64.
 
-Fractions like 1/64 are hard to picture. **Natural frequencies** help: of 1,000 couples like Chloe and Ben, about 16 would have a pregnancy affected by β-thalassemia, and about 984 would not. Many people find counts like these easier to picture than fractions or percentages.
+Fractions like 1/64 are hard to picture. **Natural frequencies** help: of 1,000 couples like Chloe and Ben, about 16 would have a pregnancy affected by β-thalassemia, and about 984 would not.
 
-Testing replaces these averages with facts about this couple. Chloe's test shows that she carries the family variant. Ben's test finds no disease-causing variant in *HBB*. Ben is almost certainly not a carrier, so none of their children will have β-thalassemia from the family variant. Each child still has a 1 in 2 chance of being a carrier like Chloe. A very small chance remains that Ben carries a variant the test could not detect.
+Testing replaces these averages with facts about this couple. Chloe's test shows that she carries the family variant. Ben's test finds no disease-causing variant in *HBB*. Ben is almost certainly not a carrier, so their children are very unlikely to have β-thalassemia. Each child still has a 1 in 2 chance of being a carrier like Chloe. A very small chance remains that Ben carries a variant the test could not detect.
 
 Like all couples, they still have the background chance of about 3 to 4 in 100 that any baby has a serious birth defect or genetic condition. As first cousins, they also have a small extra chance from other recessive variants they might share (Chapter 4) [@bennett2002].
 
@@ -211,8 +211,8 @@ Which of these is *not* part of a genetic counselor's job?
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception"}
-**"Cousin marriage always means sick children."** Out of 100 babies born to unrelated parents, about 3 or 4 have a serious birth defect or genetic condition. Out of 100 babies born to first cousins, about 2 or 3 more do [@bennett2002]. So most children of first cousins, more than 9 in 10, are born without such a condition.
+::: {.callout-warning title="Common misconception: “Cousin marriage always means sick children”"}
+Out of 100 babies born to unrelated parents, about 3 or 4 have a serious birth defect or genetic condition. Out of 100 babies born to first cousins, about 2 or 3 more do [@bennett2002]. So most children of first cousins, more than 9 in 10, are born without such a condition.
 
 The extra chance is real, and it is larger in families where a recessive condition is already known, as in Chloe and Ben's family. Carrier testing can then turn a general figure into the couple's own risk, which is often much lower.
 :::
