@@ -2,7 +2,7 @@
 
 ## Introduction
 
-In the 1970s, β-thalassemia was so common in Cyprus that about 1 in every 135 babies was expected to be born with the severe form. In 1973, the island started a prevention program: public education, carrier testing, genetic counseling and testing during pregnancy. In 1978, 23 babies with the condition were born, where 71 had been expected [@angastiniotis1981]. Today, fewer than five are born each year, compared with 30 to 50 expected [@kountouris2016]. How can a test change a whole country's future, and what choices does it bring?
+In the 1970s, β-thalassemia was so common in Cyprus that about 1 in every 135 babies was expected to be born with the severe form. In 1973, the island started a prevention program: public education, carrier testing, genetic counseling and testing during pregnancy. In 1978, 23 babies with the condition were born, where 71 had been expected [@angastiniotis1981]. Today, fewer than five are born each year, compared with 30 to 50 expected [@kountouris2016]. Behind those numbers lie decisions made by individual couples. This chapter looks at both the tests and the choices they bring.
 
 ## Recap
 
@@ -54,11 +54,11 @@ Genetic tests answer different questions for different people. The main kinds ar
 
 A **screening test** checks many people who have no symptoms, to find the few who need a closer look. A **diagnostic test** gives a firm answer for one person. A positive screening result should always be followed by a diagnostic test.
 
-**Pharmacogenetic** tests are a newer use of genetics. Abacavir is a medicine for HIV. A small share of people who take it have a dangerous allergic reaction. Confirmed reactions happen almost only in people who carry an immune-system allele called *HLA-B\*57:01*. In a large trial, testing people for this allele before prescribing, and giving abacavir only to those without it, prevented every reaction confirmed by a skin patch test [@mallal2008]. Here the test is not about disease but about choosing a safe medicine.
+**Pharmacogenetic** tests are a newer use of genetics. Abacavir, a medicine for HIV, causes a dangerous allergic reaction in a small share of the people who take it, and confirmed reactions happen almost only in people who carry an immune-system allele called *HLA-B\*57:01*. In a large trial, testing people for this allele before prescribing, and giving abacavir only to those without it, prevented every reaction confirmed by a skin patch test [@mallal2008]. Here the test is not about disease but about choosing a safe medicine.
 
 ## Reading a test result
 
-A genetic test report usually gives the gene tested and any variant found, written in the standard notation from Chapter 5. It says how many copies of the variant the person has. It also gives a **classification**: how sure the laboratory is that the variant causes disease. Laboratories use five categories: **pathogenic**, **likely pathogenic**, **uncertain significance**, **likely benign** and **benign** [@richards2015].
+A genetic test report usually gives the gene tested and any variant found, written in a standard notation, and how many copies of the variant the person has. It also gives a **classification**: how sure the laboratory is that the variant causes disease. Laboratories use five categories: **pathogenic**, **likely pathogenic**, **uncertain significance**, **likely benign** and **benign** [@richards2015].
 
 The result is often summed up in one of three ways:
 
@@ -80,7 +80,7 @@ A counselor usually does three things [@resta2006]:
 - explains how the condition is inherited, which tests exist, and what can be done;
 - helps people make informed choices and adjust to what they have learned.
 
-Genetic counselors do not tell people what to decide. Their job is to make sure people understand their options and choose what fits their own values and circumstances.
+Genetic counselors do not tell people what to decide, but make sure they understand their options and can choose what fits their own values and circumstances.
 
 ## Carrier testing for Chloe and Ben
 
@@ -88,7 +88,7 @@ Chloe and Ben are first cousins, and both are grandchildren of John, who carries
 
 Fractions like 1/64 are hard to picture. **Natural frequencies** help: of 1,000 couples like Chloe and Ben, about 16 would have a pregnancy affected by β-thalassemia, and about 984 would not.
 
-Testing replaces these averages with facts about this couple. Chloe's test shows that she carries the family variant. Ben's test finds no disease-causing variant in *HBB*. Ben is almost certainly not a carrier, so their children are very unlikely to have β-thalassemia. Each child still has a 1 in 2 chance of being a carrier like Chloe. A very small chance remains that Ben carries a variant the test could not detect.
+Testing replaces these averages with facts about this couple. Chloe's test shows that she carries the family variant, but Ben's test finds no disease-causing variant in *HBB*. Ben is almost certainly not a carrier, so their children are very unlikely to have β-thalassemia. Each child still has a 1 in 2 chance of being a carrier like Chloe. A very small chance remains that Ben carries a variant the test could not detect.
 
 Like all couples, they still have the background chance of about 3 to 4 in 100 that any baby has a serious birth defect or genetic condition. As first cousins, they also have a small extra chance from other recessive variants they might share (Chapter 4) [@bennett2002].
 
@@ -106,7 +106,7 @@ There is no "right" choice. People's values, religious beliefs, cultures and cir
 
 ## Living with thalassemia
 
-Lily has transfusion-dependent β-thalassemia. Her body cannot make enough working hemoglobin, so she will need regular **blood transfusions** all her life. Transfusions bring in iron, which the body cannot get rid of on its own. Over time, the iron builds up and damages the heart, liver and other organs. So people with thalassemia also take **iron chelation** medicines, which bind the extra iron so the body can remove it. Together, transfusions and chelation have turned severe thalassemia into a long-term condition with a much longer life expectancy [@kattamis2022].
+Lily has transfusion-dependent β-thalassemia. Her body cannot make enough working hemoglobin, so she will need regular **blood transfusions** all her life. Transfusions bring in iron, which the body cannot get rid of on its own, and over time the iron builds up and damages the heart, liver and other organs. People with thalassemia therefore also take **iron chelation** medicines, which bind the extra iron so the body can remove it. Together, transfusions and chelation have turned severe thalassemia into a long-term condition with a much longer life expectancy [@kattamis2022].
 
 ![Treatment for transfusion-dependent β-thalassemia: transfusions bring in iron, which chelation medicine removes. A transplant can cure the condition, and in trials gene therapy freed most patients from regular transfusions.](../assets/svg/ch08-thal-treatment.svg){#fig-ch8-treatment fig-alt="A flow of three boxes: regular blood transfusions, then iron builds up in the body, then iron chelation medicine removes iron. A separate box lists possible cures: stem cell transplant from a matched donor, and gene therapy using the person's own cells, see Chapter 9."}
 
@@ -287,6 +287,6 @@ Abacavir is a medicine for HIV. In a trial, 1,956 patients in 19 countries were 
 - Carrier couples have several options. Values differ, and there is no single right choice.
 - Transfusion-dependent β-thalassemia is treated with transfusions and iron chelation. A stem cell transplant can cure it, and gene therapies have shown strong results in trials.
 
-## Looking ahead
+## Next: Genome editing, privacy and ethics
 
 Gene therapy for thalassemia already exists, and one form uses CRISPR to edit a patient's own blood stem cells. In 2018, a researcher went much further: he edited human embryos, and babies were born. Chapter 9 looks at how gene editing works, and at the questions it raises.

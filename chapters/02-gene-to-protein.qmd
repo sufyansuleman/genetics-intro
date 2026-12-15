@@ -2,7 +2,7 @@
 
 ## Introduction
 
-In October 1982, the US Food and Drug Administration approved a new kind of medicine: human insulin made by bacteria [@fda_humulin]. Scientists had given the bacterium *Escherichia coli* synthetic copies of the instructions for the two chains of human insulin. The bacteria made each chain, and the two chains were then joined to form human insulin [@goeddel1979]. Until then, people with diabetes had mostly injected insulin extracted from pigs and cattle. Bacteria and humans are about as distantly related as two living things can be. Yet a bacterium can read human instructions and build the correct protein chains. What does it mean for a cell to “read” a gene, and why can such different organisms read the same instructions?
+In October 1982, the US Food and Drug Administration approved a new kind of medicine: human insulin made by bacteria [@fda_humulin]. Scientists had given the bacterium *Escherichia coli* synthetic copies of the instructions for the two chains of human insulin. The bacteria made each chain, and the two chains were then joined to form human insulin [@goeddel1979]. Until then, people with diabetes had mostly injected insulin extracted from pigs and cattle. Bacteria and humans are about as distantly related as two living things can be. Yet a bacterium can read human instructions and build the correct protein chains.
 
 ## Recap
 
@@ -40,7 +40,7 @@ After this chapter, you should be able to:
 
 ## What a gene is
 
-Chapter 1 described a gene as a stretch of DNA that carries instructions. More precisely, a **gene** is a DNA sequence that a cell uses to make a functional product. For most genes, that product is a **protein**.
+The introduction described a gene as a stretch of DNA that carries instructions. More precisely, a **gene** is a DNA sequence that a cell uses to make a functional product. For most genes, that product is a **protein**.
 
 Proteins do most of the work in a cell. Some, called **enzymes**, speed up chemical reactions such as the digestion of food. Others give cells their shape, carry molecules from place to place, or pass signals between cells. Hemoglobin, which carries oxygen in red blood cells, and insulin, which helps control blood sugar, are both proteins.
 
@@ -58,7 +58,7 @@ DNA stays inside the nucleus, but proteins are built outside it. The cell theref
 
 RNA differs from DNA in three ways. It is usually single-stranded. Its sugar is ribose rather than deoxyribose, which is where the names ribonucleic acid (RNA) and deoxyribonucleic acid (DNA) come from. And it uses the base **uracil (U)** in place of thymine (T). Uracil pairs with adenine, just as thymine does.
 
-Copying a gene into RNA is called **transcription**. An enzyme called **RNA polymerase** opens a short stretch of the double helix. It uses one DNA strand as a template and builds an RNA strand by base pairing. The RNA that carries the instructions for a protein is called **messenger RNA (mRNA)**. Because it is built against the template strand, the mRNA has the same sequence as the other DNA strand, called the coding strand, except that it has U wherever the DNA has T.
+Copying a gene into RNA is called **transcription**. An enzyme called **RNA polymerase** opens a short stretch of the double helix, uses one DNA strand as a template and builds an RNA strand by base pairing. The RNA that carries the instructions for a protein is called **messenger RNA (mRNA)**. Because it is built against the template strand, the mRNA has the same sequence as the other DNA strand, called the coding strand, except that it has U wherever the DNA has T.
 
 In human cells, the first RNA copy is processed before it leaves the nucleus. Some sections that do not code for protein, called **introns**, are cut out, and the remaining sections, called **exons**, are joined together. The finished mRNA then moves out of the nucleus to be translated.
 
@@ -87,7 +87,7 @@ Because codons are read in groups of three from a fixed starting point, that sta
 
 The set of rules that links each codon to an amino acid is the **genetic code**. With four bases, there are 4 × 4 × 4 = 64 possible codons. Sixty-one specify amino acids and three are stop signals. Because only 20 amino acids are used, most amino acids are encoded by more than one codon. Glutamate, for example, is encoded by both GAA and GAG. This feature is called the **redundancy** of the code.
 
-Bacteria, plants, fungi and animals all use the same code, with only minor exceptions. **Mitochondria**, the small energy-producing compartments of the cell, are one example. In the mitochondria of vertebrates, a handful of codons are read differently [@ncbi_geneticcodes]. Because the code is so nearly universal, a bacterium reads a human insulin gene the same way a human cell does. That is what made bacterial insulin possible.
+Bacteria, plants, fungi and animals all use the same code, with only minor exceptions. One is found in **mitochondria**, the small energy-producing compartments of the cell: in vertebrate mitochondria, a handful of codons are read differently [@ncbi_geneticcodes]. Because the code is so nearly universal, a bacterium reads a human insulin gene the same way a human cell does, which is what made bacterial insulin possible.
 
 The codon table below is the standard way to look up the code. Find the first base of the codon in the left column, the second base along the top, and the third base within the box.
 
@@ -265,7 +265,7 @@ The first human insulin made in bacteria came from chemically synthesized genes 
 - The **genetic code** has 64 codons: 61 for the 20 amino acids and 3 stop signals. It is redundant and nearly universal across life.
 - **Gene regulation** decides which genes each cell uses, and when. It explains how cells with the same genome become different.
 
-## Looking ahead
+## Next: Principles of inheritance
 
 How are genes passed from parents to children? In the 1860s, a monk counting thousands of pea plants worked out the rules of inheritance, long before anyone knew what a gene was. Chapter 3 begins with his experiments.
 

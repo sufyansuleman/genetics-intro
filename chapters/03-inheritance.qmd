@@ -40,9 +40,9 @@ After this chapter, you should be able to:
 
 ## Genes come in pairs: alleles
 
-Chapter 1 showed that a body cell has 46 chromosomes in 23 pairs. One chromosome of each pair comes from your mother and one from your father. The two chromosomes of a pair carry the same genes in the same order. So for almost every gene, you have two copies.^[Genes on the X and Y chromosomes are an exception in males, who have one X and one Y. Chapter 4 returns to them.]
+Chapter 1 showed that a body cell has 46 chromosomes in 23 pairs, one of each pair from your mother and one from your father. Because the two chromosomes of a pair carry the same genes in the same order, you have two copies of almost every gene.^[Genes on the X and Y chromosomes are an exception in males, who have one X and one Y. Chapter 4 returns to them.]
 
-The two copies are not always identical. Chapter 2 showed that a gene is a DNA sequence, and sequences can differ by one letter or more. Each version of a gene is called an **allele**. Geneticists often write alleles as letters, such as *A* and *a*.
+The two copies are not always identical, because their DNA sequences can differ by one letter or more. Each version of a gene is called an **allele**. Geneticists often write alleles as letters, such as *A* and *a*.
 
 The pair of alleles a person carries for a gene is their **genotype**. If both alleles are the same (*AA* or *aa*), the person is **homozygous** for that gene. If they differ (*Aa*), the person is **heterozygous**.
 
@@ -54,9 +54,9 @@ The trait that we can see or measure is the **phenotype**. A phenotype can be th
 
 Mendel began with pea plants that were **true-breeding**: plants with round seeds produced only round seeds, generation after generation, and plants with wrinkled seeds produced only wrinkled seeds.
 
-He then crossed a round plant with a wrinkled plant. Every plant in the first generation of offspring had round seeds. The wrinkled trait seemed to have disappeared. Next, he let these plants pollinate themselves. In the second generation, wrinkled seeds came back, in about one seed out of four.
+He then crossed a round plant with a wrinkled plant. Every plant in the first generation of offspring had round seeds, and the wrinkled trait seemed to have disappeared. But when he let these plants pollinate themselves, wrinkled seeds came back in the second generation, in about one seed out of four.
 
-Mendel explained this with a simple idea. Each plant carries two "factors" for seed shape and passes one of them to each offspring. Today we call these factors alleles. Write the round allele as *R* and the wrinkled allele as *r*. The first-generation plants were all *Rr*. They had round seeds because one *R* allele is enough to make a seed round.
+Mendel explained this with a simple idea. Each plant carries two "factors" for seed shape and passes one of them to each offspring. Today we call these factors alleles. Write the round allele as *R* and the wrinkled allele as *r*. The first-generation plants were all *Rr*, and they had round seeds because one *R* allele is enough to make a seed round.
 
 An allele that shows its effect with only one copy is **dominant**. An allele that shows its effect only with two copies is **recessive**. A recessive allele is often a version of a gene that does not work. One working copy usually makes enough protein, so the faulty copy stays hidden.
 
@@ -74,7 +74,7 @@ flowchart TB
 
 If an egg and a sperm each carried 46 chromosomes, a child would have 92. Instead, eggs and sperm, together called **gametes**, carry 23 chromosomes: one from each pair.
 
-They are made by a special kind of cell division called **meiosis**. The cell first copies its DNA, as in Chapter 1. It then divides twice. The first division separates the two chromosomes of each pair. The second division separates the two identical copies of each chromosome that were made when the DNA was copied. The result is four cells, each with one chromosome from every pair. In males, all four become sperm. In females, only one of them becomes an egg.
+They are made by a special kind of cell division called **meiosis**. The cell first copies its DNA, as in Chapter 1, and then divides twice. The first division separates the two chromosomes of each pair. The second division separates the two identical copies of each chromosome that were made when the DNA was copied. The result is four cells, each with one chromosome from every pair. In males all four become sperm, whereas in females only one becomes an egg.
 
 Because each gamete receives one chromosome of each pair, it carries only one allele of each gene. A parent with genotype *Aa* makes gametes of which half carry *A* and half carry *a*. This is Mendel's **law of segregation**: the two alleles separate when gametes form.
 
@@ -86,7 +86,7 @@ At **fertilization**, an egg and a sperm join. The fertilized egg again has 46 c
 
 Brothers and sisters have the same parents, yet apart from identical twins they are genetically different. Two steps of meiosis explain why.
 
-The first is **independent assortment**. When the chromosome pairs separate, each pair separates on its own. Whether a gamete receives the mother's or the father's copy of chromosome 1 says nothing about which copy of chromosome 2 it receives. It is like tossing a coin once for each of the 23 pairs. That gives 2^23^, or about 8.4 million, possible combinations from each parent. Mendel saw the same effect in peas: seed shape and seed color were inherited independently of each other.
+The first is **independent assortment**. When the chromosome pairs separate, each pair separates on its own. Whether a gamete receives the mother's or the father's copy of chromosome 1 says nothing about which copy of chromosome 2 it receives. It is like tossing a coin once for each of the 23 pairs, which gives 2^23^, or about 8.4 million, possible combinations from each parent. Mendel saw the same effect in peas: seed shape and seed color were inherited independently of each other.
 
 The second is **crossing over**, also called **recombination**. Before the pairs separate, the two chromosomes of each pair line up side by side and swap matching pieces. Each chromosome that goes into a gamete is therefore a new mixture of the two copies the parent carried. The egg you came from contained pieces of your mother's parents' chromosomes stitched together.
 
@@ -98,7 +98,7 @@ Together, these two processes mean that practically every egg and sperm is uniqu
 
 A **Punnett square** is a grid for working out the possible children of a couple. It is named after the British geneticist Reginald Punnett.
 
-Take two carriers, both *Aa*. Each makes gametes carrying *A* or *a*, half of each. Write one parent's gametes across the top and the other's down the side. Each box shows one combination. The four boxes give one *AA*, two *Aa* and one *aa*. So each child has a 1 in 4 chance of being *aa*, a 1 in 2 chance of being a carrier like the parents, and a 1 in 4 chance of being *AA*.
+Take two carriers, both *Aa*. Each makes gametes carrying *A* or *a*, half of each. Write one parent's gametes across the top and the other's down the side, so that each box shows one combination. The four boxes give one *AA*, two *Aa* and one *aa*. So each child has a 1 in 4 chance of being *aa*, a 1 in 2 chance of being a carrier like the parents, and a 1 in 4 chance of being *AA*.
 
 Two rules of probability matter here.
 
@@ -291,6 +291,6 @@ Thomas and Sarah are both healthy. Their baby daughter, Lily, has just been diag
 - **Independent assortment** and **crossing over** give every egg and sperm a different mix, which is why siblings differ.
 - A **Punnett square** gives the chance of each genotype. The chance applies to each pregnancy separately.
 
-## Looking ahead
+## Next: Family trees and patterns of inheritance
 
 Lily's diagnosis raises a question for the whole family: who else carries the allele? Chapter 4 shows how geneticists read the answer from family trees, beginning with a royal family whose sons kept bleeding.

@@ -65,25 +65,25 @@ Where an edit happens matters as much as what it changes.
 
 **Somatic editing** changes **somatic cells**, the body cells of one person, such as blood or liver cells. The change can treat that person, but it is not passed on, because their eggs or sperm are not changed.
 
-**Germline editing** changes an egg, a sperm or an early embryo. Every cell that grows from an edited embryo carries the change, including the egg or sperm cells. So the change can be passed to the person's children, and through them to later generations. None of those future people can agree to the change before it is made.
+**Germline editing** changes an egg, a sperm or an early embryo. Every cell that grows from an edited embryo carries the change, including the egg or sperm cells, so the change can be passed to the person's children, and through them to later generations. None of those future people can agree to the change before it is made.
 
 ![Somatic editing changes one person and is not passed on. Germline editing can be passed on to future generations.](../assets/svg/ch09-somatic-germline.svg){#fig-ch9-somatic-germline fig-alt="Two family trees side by side. Left, somatic editing: one person in the middle generation is marked as edited, and their children are not edited. Right, germline editing: an edited embryo grows into a person, and the edit is passed to that person's children and to one of the two grandchildren."}
 
 ## Editing blood cells: the first approved CRISPR therapy
 
-Remember from Chapter 2 that a baby before birth makes **fetal hemoglobin**, which uses γ-globin instead of β-globin. After birth, a gene called *BCL11A* helps switch fetal hemoglobin off. People with sickle cell disease or β-thalassemia have problems only with β-globin. So if their red blood cells kept making fetal hemoglobin, the disease would be much milder.
+Remember from Chapter 2 that a baby before birth makes **fetal hemoglobin**, which uses γ-globin instead of β-globin. After birth, a gene called *BCL11A* helps switch fetal hemoglobin off. People with sickle cell disease or β-thalassemia have problems only with β-globin, so if their red blood cells kept making fetal hemoglobin, the disease would be much milder.
 
 **Exa-cel** (exagamglogene autotemcel, brand name Casgevy) does exactly this. Blood stem cells are collected from the patient. In a lab, CRISPR cuts a small "switch" region inside *BCL11A* that works only in developing red blood cells, so *BCL11A* is turned down there [@frangoul2024]. The patient then has strong chemotherapy to clear out the old bone marrow, and the edited cells are put back.
 
 In the main trial for sickle cell disease, 29 of the 30 patients followed long enough had no severe pain crises for at least 12 months in a row [@frangoul2024]. In the trial for transfusion-dependent β-thalassemia, 32 of 35 no longer needed regular transfusions [@locatelli2024]. The UK approved exa-cel in November 2023. The US approved it for sickle cell disease in December 2023 and for β-thalassemia in January 2024. Both first approved it for people aged 12 and over [@mhra2023; @fda2023casgevy; @fda2024casgevy]. It is also very expensive.
 
-This is somatic editing. It treats one person, and their children cannot inherit the edit.
+This is somatic editing: it treats one person, and their children cannot inherit the edit.
 
 ![How exa-cel works: the patient's own blood stem cells are edited outside the body and returned.](../assets/svg/ch09-exacel.svg){#fig-ch9-exacel fig-alt="A loop of five steps: collect blood stem cells from the patient; edit the cells in a lab so CRISPR switches off the BCL11A enhancer; chemotherapy clears the old bone marrow; the edited cells are put back; new red blood cells make fetal hemoglobin. A note says the cells are edited outside the body and the change is not passed to children."}
 
 ## The 2018 gene-edited babies
 
-He Jiankui edited embryos so that they would lack working *CCR5*, a gene that HIV uses to enter cells. Some people naturally carry a 32-letter deletion in *CCR5* that protects them. But the edits in the twins were different from this natural deletion. The babies were also **mosaics**: some of their cells were edited and others were not [@greely2019]. A court later confirmed that a third edited child had been born [@mittr2019].
+He Jiankui edited embryos so that they would lack working *CCR5*, a gene that HIV uses to enter cells. Some people naturally carry a 32-letter deletion in *CCR5* that protects them, but the edits in the twins were different from this natural deletion. The babies were also **mosaics**: some of their cells were edited and others were not [@greely2019]. A court later confirmed that a third edited child had been born [@mittr2019].
 
 Scientists condemned the work for several reasons [@greely2019]:
 
@@ -91,13 +91,13 @@ Scientists condemned the work for several reasons [@greely2019]:
 - **Unknown risks.** Nobody knew what these unusual edits would do, to the children or to their descendants.
 - **Consent and secrecy.** The consent process was flawed, it was unclear who had approved the work, and it was kept secret.
 
-In 2023, the international summit of scientists on genome editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. The World Health Organization has published recommendations on how genome editing should be governed [@who2021]. Many European countries have ratified (formally accepted) the Oviedo Convention. It allows changes to the human genome only if they do not aim "to introduce any modification in the genome of any descendants" [@oviedo1997].
+In 2023, the international summit of scientists on genome editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. The World Health Organization has published recommendations on how genome editing should be governed [@who2021]. Many European countries have ratified (formally accepted) the Oviedo Convention, which allows changes to the human genome only if they do not aim "to introduce any modification in the genome of any descendants" [@oviedo1997].
 
 ## Who can see your DNA? Genetic privacy
 
 Millions of people have sent saliva to **direct-to-consumer** companies to learn about their ancestry (Chapter 8). Some then upload their results to genealogy websites to find relatives. But you share DNA with your relatives: about half with a parent or sibling, and smaller amounts with cousins. So when you share your DNA, you also share information about people who never agreed to it.
 
-This became front-page news in April 2018. Police in California arrested a suspect in the "Golden State Killer" cases, crimes that had gone unsolved for decades. Investigators had uploaded crime-scene DNA to a free online genealogy database, found some of the suspect's distant relatives, and built family trees until they reached him [@guerrini2018]. This method is called **forensic genealogy**.
+This became front-page news in April 2018, when police in California arrested a suspect in the "Golden State Killer" cases, crimes that had gone unsolved for decades. Investigators had uploaded crime-scene DNA to a free online genealogy database, found some of the suspect's distant relatives, and built family trees until they reached him [@guerrini2018]. This method is called **forensic genealogy**.
 
 How far can it reach? Researchers studied a database of 1.28 million people. They estimated that about 60% of searches for a person of European descent in the US would find a third cousin or closer [@erlich2018]. Since then, some genealogy sites have changed their rules so that users choose whether police can search their data [@pbs2019].
 
@@ -290,6 +290,6 @@ Thomas and Sarah are both carriers of the family's *HBB* variant. Their daughter
 - Laws such as GINA limit **genetic discrimination**, but they have gaps that differ between countries.
 - Secular and religious traditions reason differently about gene editing, and many share caution about heritable changes.
 
-## Looking ahead
+## Next: One family at the genetics clinic
 
 You now have all the tools of this book: DNA, genes, inheritance, family trees, variants, many genes, populations, testing and editing. In Chapter 10 you will use them all to follow one family from their first questions to their answers.

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Queen Victoria's youngest son, Leopold, had hemophilia, a condition in which blood does not clot properly. Victoria herself was healthy, and so were her daughters. Yet over the next two generations, hemophilia appeared among her grandsons and great-grandsons in the royal families of Germany, Spain and Russia [@retief2013]. The best known was Alexei, heir to the Russian throne. In 2009, DNA from the remains of the Russian royal family revealed the cause: a variant in *F9*, the gene for a clotting protein called factor IX [@rogaev2009]. How could a condition pass silently through healthy women, and how can a family tree reveal who carried it?
+Queen Victoria's youngest son, Leopold, had hemophilia, a condition in which blood does not clot properly. Victoria herself was healthy, and so were her daughters. Yet over the next two generations, hemophilia appeared among her grandsons and great-grandsons in the royal families of Germany, Spain and Russia [@retief2013]. The best known was Alexei, heir to the Russian throne. In 2009, DNA from the remains of the Russian royal family revealed the cause: a variant in *F9*, the gene for a clotting protein called factor IX [@rogaev2009]. Long before DNA testing, the pattern was already visible in the royal family tree.
 
 ## Recap
 
@@ -40,7 +40,7 @@ After this chapter, you should be able to:
 
 ## Drawing a family tree
 
-When a family comes to a genetics clinic, one of the first things the genetic counselor does is draw a family tree. Geneticists call it a **pedigree**. A pedigree records who is related to whom and who has the condition being studied. Clinics around the world use the same symbols, so that any geneticist can read any pedigree [@bennett2008; @bennett2022].
+When a family comes to a genetics clinic, one of the first things the genetic counselor does is draw a family tree, which geneticists call a **pedigree**. It records who is related to whom and who has the condition being studied. Clinics around the world use the same symbols, so that any geneticist can read any pedigree [@bennett2008; @bennett2022].
 
 - A **square** is a male and a **circle** is a female.
 - A **filled** symbol means the person is affected. An unfilled symbol means unaffected.
@@ -59,7 +59,7 @@ A pedigree is a kind of evidence. Different patterns of inheritance leave differ
 
 A condition caused by a recessive allele on one of the 22 autosomes follows an **autosomal recessive** pattern. You met it in Chapter 3: an affected child has inherited one non-working copy from each parent.
 
-Lily's family shows the typical signs. Her parents, Thomas and Sarah, are both unaffected. So are her brother Jack and all four of her grandparents. Lily is the only affected person in the family. When a pedigree shows these features, an autosomal recessive condition is a likely explanation:
+Lily's family shows the typical signs. Her parents, Thomas and Sarah, are unaffected, and so are her brother Jack and all four of her grandparents. Lily is the only affected person in the family. When a pedigree shows these features, an autosomal recessive condition is a likely explanation:
 
 - **Unaffected parents have an affected child.** Both parents must be carriers.
 - **The condition often appears in only one set of brothers and sisters.** It may seem to come from nowhere, because carriers in earlier generations had no symptoms.
@@ -71,7 +71,7 @@ Each child of two carriers has a 1 in 4 chance of being affected. In a small fam
 
 ## Autosomal dominant inheritance
 
-A condition caused by a dominant allele on an autosome follows an **autosomal dominant** pattern. One copy of the allele is enough to cause it. An affected person is usually heterozygous (*Aa*), and their partner is usually unaffected (*aa*). A Punnett square for *Aa* × *aa* gives two boxes of *Aa* and two of *aa*, so **each child has a 1 in 2 chance** of inheriting the condition.
+A condition caused by a dominant allele on an autosome follows an **autosomal dominant** pattern, in which one copy of the allele is enough to cause it. An affected person is usually heterozygous (*Aa*), and their partner is usually unaffected (*aa*). A Punnett square for *Aa* × *aa* gives two boxes of *Aa* and two of *aa*, so **each child has a 1 in 2 chance** of inheriting the condition.
 
 The pedigree looks very different from a recessive one:
 
@@ -88,7 +88,7 @@ Huntington disease, which you met in Chapter 3, follows this pattern. Some domin
 
 Some genes lie on the X chromosome. Females have two X chromosomes, but males have one X and one Y. This changes the pattern for recessive alleles on the X.
 
-A female with one non-working copy usually has a working copy on her other X, so she is a carrier. A male has no second X. If his only X carries the non-working allele, he is affected. Such conditions are **X-linked recessive**. Their pedigrees show three clues:
+A female with one non-working copy usually has a working copy on her other X, so she is a carrier. A male has no second X, so if his only X carries the non-working allele, he is affected. Such conditions are called **X-linked recessive**. Their pedigrees show three clues:
 
 - **Mostly males are affected.**
 - **The condition passes through unaffected carrier women.** Each son of a carrier mother has a 1 in 2 chance of being affected, and each daughter has a 1 in 2 chance of being a carrier.
@@ -98,7 +98,7 @@ Hemophilia is the classic example. Blood clotting depends on a set of proteins c
 
 ![Hemophilia in Queen Victoria's descendants (simplified; only some family members are shown).](../assets/svg/ch04-victoria.svg){#fig-ch4-victoria fig-alt="A simplified pedigree. Generation I: Queen Victoria, a carrier, and Prince Albert. Generation II: Alice, a carrier; Leopold, affected; Beatrice, a carrier. Generation III: Alice's son Friedrich, affected, and daughter Alix, a carrier; Leopold's daughter Alice of Albany, a carrier; Beatrice's son Leopold, affected, and daughter Victoria Eugenie, a carrier. Generation IV: Alix's son Alexei, affected; Alice of Albany's son Rupert, affected; Victoria Eugenie's son Alfonso, affected."}
 
-Leopold's own family shows the father-to-daughter rule. He passed his X to his daughter, Alice, who was therefore a carrier. Her son Rupert had hemophilia.
+Leopold's own family shows the father-to-daughter rule: he passed his X to his daughter, Alice, who was therefore a carrier, and her son Rupert had hemophilia.
 
 ## Could a healthy sibling be a carrier?
 
@@ -106,7 +106,7 @@ Lily's brother Jack is six and healthy. Is he a carrier?
 
 Before anyone knew about Lily, Jack's chances were those of any child of two carriers: 1/4 *BB*, 1/2 *Bb* and 1/4 *bb*. But we know something more: Jack is unaffected, so he cannot be *bb*. That rules out one of the four boxes in the Punnett square.
 
-Three boxes remain: one *BB* and two *Bb*. Each was equally likely to begin with, so they are still equally likely. Two of the three are carriers. **Jack's chance of being a carrier is 2/3**, not 1/2.
+Three boxes remain, one *BB* and two *Bb*, and since each was equally likely to begin with, they are still equally likely. Two of the three are carriers, so **Jack's chance of being a carrier is 2/3**, not 1/2.
 
 This kind of reasoning is called **conditional probability**: the chance of something, given what we already know. Each new piece of information can rule out possibilities and change the answer. If Jack later had a carrier test, the uncertainty would disappear: he would know for certain whether he is a carrier.
 
@@ -118,9 +118,9 @@ The same reasoning applies to every unaffected brother or sister of a child with
 
 Thomas and Sarah are first cousins: their fathers, Peter and John, are brothers. Cousin marriage is common in many communities. In one large study in Bradford, England, 18% of babies had parents who were first cousins [@sheridan2013]. Cousin marriage also changes the genetics of a family in one specific way.
 
-Peter and John share the same parents. If one of those grandparents carried a rare recessive allele, it could have passed down to Peter and on to Thomas, and also down to John and on to Sarah. Two unrelated people are unlikely to carry the same rare allele. Two cousins are more likely to, because they share ancestors. On average, first cousins share about one-eighth of their DNA through their common grandparents.
+Peter and John share the same parents. If one of those grandparents carried a rare recessive allele, it could have passed down to Peter and on to Thomas, and also down to John and on to Sarah. Two unrelated people are unlikely to carry the same rare allele, but two cousins are more likely to, because they share ancestors. On average, first cousins share about one-eighth of their DNA through their common grandparents.
 
-The double line in a pedigree flags this situation. It tells the geneticist to think about recessive conditions.
+The double line in a pedigree flags this situation and reminds the geneticist to think about recessive conditions.
 
 Queen Victoria's family, in which several cousins married, is sometimes given as an example of the harm of cousin marriage, but it is a poor example. Hemophilia is X-linked recessive, and it would have spread in the same way without any cousin marriages [@bennett2002].
 
@@ -328,6 +328,6 @@ Look at Lily's extended family tree (@fig-ch4-case). Assume that the partners wh
 - An unaffected brother or sister of a child with a recessive condition has a **2 in 3** chance of being a carrier.
 - Related parents are more likely to carry the same rare recessive allele.
 
-## Looking ahead
+## Next: Genetic variants and their effects
 
 Lily's condition comes down to a change in a single gene, *HBB*. Chapter 5 asks what kinds of changes happen in DNA, starting with the first disease traced to a single change in a protein: sickle cell anemia.

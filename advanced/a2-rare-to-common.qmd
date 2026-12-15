@@ -46,7 +46,7 @@ After this chapter, you should be able to:
 
 Variants differ in two ways: how **common** they are, and how large an **effect** they have. The two are linked.
 
-A variant that causes a serious disease early in life lowers its carriers' chances of having children. Natural selection (Chapter 7) keeps such variants rare. A variant with only a tiny effect is barely touched by selection, so it can drift to any frequency, and many become common.
+A variant that causes a serious disease early in life lowers its carriers' chances of having children, so natural selection (Chapter 7) keeps such variants rare. A variant with only a tiny effect is barely touched by selection, so it can drift to any frequency, and many become common.
 
 So the variants we find fall mostly along a diagonal. **Rare variants with large effects** cause single-gene (Mendelian) conditions, like Lily's thalassemia. **Common variants with small effects** together shape traits like height and conditions like type 2 diabetes. In between are **low-frequency variants with intermediate effects**.
 
@@ -58,7 +58,7 @@ Two corners are nearly empty. Common variants with large effects are rare except
 
 If you read the In depth box in Chapter 6, you have already met **genome-wide association studies** (GWAS). A GWAS compares millions of variants in people with and without a condition, or across a range of a trait such as height, and asks which variants are more common in one group.
 
-Because each common variant has only a tiny effect, a GWAS needs very large samples. And because it tests millions of variants, a few would look important by chance alone. So researchers use a strict threshold: a variant counts only if the chance of seeing such a strong association by luck is below 5 in 100 million (5 × 10⁻⁸) [@fadista2016]. The largest GWAS of type 2 diabetes combined data from more than 2.5 million people and found 1,289 separate signals in 611 regions of the genome [@suzuki2024].
+Because each common variant has only a tiny effect, a GWAS needs very large samples, and because it tests millions of variants, a few would look important by chance alone. Researchers therefore use a strict threshold: a variant counts only if the chance of seeing such a strong association by luck is below 5 in 100 million (5 × 10⁻⁸) [@fadista2016]. The largest GWAS of type 2 diabetes combined data from more than 2.5 million people and found 1,289 separate signals in 611 regions of the genome [@suzuki2024].
 
 The results are shown in a **Manhattan plot**, named for its skyline of peaks. Each dot is one variant, and higher dots show stronger associations.
 
@@ -68,7 +68,7 @@ A peak marks a *region*, not necessarily the gene that causes the effect. Neighb
 
 ## Polygenic scores: risk, not certainty
 
-A **polygenic score** adds up the small effects of many variants a person carries (Chapter 6). People with high scores have a higher chance of a condition on average. But a score is not a diagnosis.
+A **polygenic score** adds up the small effects of many variants a person carries (Chapter 6). People with high scores have a higher chance of a condition on average, but a score is not a diagnosis.
 
 - **Many people with a high score do not develop the condition, and many people who develop it do not have a high score.** In one analysis, 50-year-olds in the top 2.5% of a polygenic score for coronary artery disease had about a 1 in 8 chance of developing coronary artery disease over 10 years, and this group contributed only 7% of all cases [@hingorani2023].
 - **Lifestyle still matters.** Among people at high genetic risk of coronary disease, those with a healthy lifestyle had about half the risk (46% lower) of a heart attack or similar coronary event than those with an unhealthy lifestyle [@khera2016].
@@ -288,6 +288,6 @@ The number of people diagnosed with MODY by genetic testing was about 5 per mill
 - **Polygenic scores** estimate risk, not certainty. Many affected people are not in the high-score group, lifestyle still matters, and scores work less well across ancestries.
 - The same trait can have single-gene and many-gene forms. In diabetes, a genetic diagnosis of **MODY** can change treatment.
 
-## Looking ahead
+## Where to go from here
 
 This is the end of the book. [Further reading and next steps](../chapters/where-next.qmd) suggests free resources to keep learning.

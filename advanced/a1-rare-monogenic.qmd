@@ -6,7 +6,7 @@ You'll need Chapters 3–6 first. This chapter goes further than the core chapte
 
 ## Introduction
 
-Around Lake Maracaibo in Venezuela live some of the largest families ever studied with Huntington disease. Researchers have traced more than 18,000 of their members across 10 generations [@wexler2004]. In 1983, a team studying families with the disease found a DNA marker on chromosome 4 that was inherited together with it [@gusella1983]. Ten years later, the gene itself was found: in every one of 75 families studied, people with the disease had a stretch of repeated CAG letters that was longer than usual [@hdcrg1993]. A single variant was enough to cause the disease. How do geneticists prove that a variant causes a disease, and why do the same variant's effects differ from person to person?
+Around Lake Maracaibo in Venezuela live some of the largest families ever studied with Huntington disease. Researchers have traced more than 18,000 of their members across 10 generations [@wexler2004]. In 1983, a team studying families with the disease found a DNA marker on chromosome 4 that was inherited together with it [@gusella1983]. Ten years later, the gene itself was found: in every one of 75 families studied, people with the disease had a stretch of repeated CAG letters that was longer than usual [@hdcrg1993]. A single variant was enough to cause the disease. But finding a variant is only the first step. Geneticists must also show that it causes the disease, and explain why its effects differ from person to person.
 
 ## Recap
 
@@ -91,7 +91,7 @@ So "having the variant" is not the whole story. Other genes, the environment and
 
 How can a dominant condition appear in a child whose parents are both unaffected? Usually because the variant is **de novo**. About 80% of people with achondroplasia have parents of average height, and their variant is new [@gr_achon]. You saw in Chapter 5 that this is more likely when the father is older.
 
-For most such families, the chance that another child will have the same condition is very low. But it is a little higher than for other families [@gr_achon]. The reason is **germline mosaicism**. Sometimes the new variant arose not in one sperm or egg, but earlier, in a cell that went on to make many of them. The parent is healthy, because their body cells do not carry the variant, but some of their eggs or sperm do. A "de novo" variant can then appear in two children. In osteogenesis imperfecta caused by *COL1A1* or *COL1A2*, up to 16% of the parents of affected children have been found to be mosaic [@gr_oi].
+For most such families, the chance that another child will have the same condition is very low, though a little higher than for other families [@gr_achon]. The reason is **germline mosaicism**. Sometimes the new variant arose not in one sperm or egg, but earlier, in a cell that went on to make many of them. The parent is healthy, because their body cells do not carry the variant, but some of their eggs or sperm do, so a "de novo" variant can then appear in two children. In osteogenesis imperfecta caused by *COL1A1* or *COL1A2*, up to 16% of the parents of affected children have been found to be mosaic [@gr_oi].
 
 Mosaicism can also affect body cells. In **somatic mosaicism**, a variant that arose after conception is present in only some of a person's body cells. Recall that the 2018 gene-edited babies were mosaics (Chapter 9).
 
@@ -314,6 +314,6 @@ Hypertrophic cardiomyopathy is an inherited thickening of the heart muscle. Rese
 - A dominant condition in a child of unaffected parents is usually **de novo**. **Germline mosaicism** explains why it can occasionally recur.
 - Variants range from single letters to **repeat expansions**, **copy-number variants** and whole chromosomes.
 
-## Looking ahead
+## Next: The genetics of common complex disorders
 
 Lily's condition is caused by one variant in one gene. The diabetes on Paul's side of the family may be different. Chapter A2 looks at how rare variants and thousands of common ones contribute to diseases such as diabetes.

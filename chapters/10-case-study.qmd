@@ -17,7 +17,7 @@ After this chapter, you should be able to:
 
 ## Presentation
 
-Lily is 8 months old. Her parents, Thomas and Sarah, bring her to their family doctor. Over the last few months she has become paler and more tired, she feeds poorly, and she is not gaining weight as expected.
+Lily is 8 months old when her parents, Thomas and Sarah, bring her to their family doctor. Over the last few months she has become paler and more tired, she feeds poorly, and she is not gaining weight as expected.
 
 These signs are typical of severe β-thalassemia, which usually appears between 6 and 24 months of age [@galanello2010]. Remember from Chapter 2 why it starts then: before birth, red blood cells make fetal hemoglobin, which does not need β-globin. In the months after birth, the cells switch to adult hemoglobin, which does. A baby who cannot make β-globin is healthy at birth and becomes ill as the switch happens.
 
@@ -404,6 +404,6 @@ In the US, GINA protects against genetic discrimination in:
 - One family's questions used every part of this book: DNA and proteins, inheritance, family trees, variants, many-gene traits, populations, testing and editing.
 - Good genetic counseling explains risks clearly, often as natural frequencies, lists the options without pushing one, and respects each family's values.
 
-## Looking ahead
+## Where to go from here
 
 You have completed the core chapters. Your [record of completion](completion.qmd) lets you print a personal record of your learning. [Further reading and next steps](where-next.qmd) suggests free resources, including the optional advanced chapters, which return to this family to look at rare and common diseases in more depth.

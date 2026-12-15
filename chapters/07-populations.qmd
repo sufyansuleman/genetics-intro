@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Almost every baby can digest lactose, the sugar in milk, using an enzyme called lactase. In most people, the body makes much less lactase after early childhood: an estimated 65% of adults worldwide lose most of the ability [@itan2010]. But in people of European ancestry, and in some groups in Africa, the Middle East and South Asia, adults who can digest milk are common [@itan2010]. In Europe, Arabia and East Africa, different variants have the same effect, and each arose separately [@tishkoff2007; @enattah2008]. Why did the same ability become common in some places and stay rare in others?
+Almost every baby can digest lactose, the sugar in milk, using an enzyme called lactase. In most people, the body makes much less lactase after early childhood: an estimated 65% of adults worldwide lose most of the ability [@itan2010]. But in people of European ancestry, and in some groups in Africa, the Middle East and South Asia, adults who can digest milk are common [@itan2010]. In Europe, Arabia and East Africa, different variants have the same effect, and each arose separately [@tishkoff2007; @enattah2008]. Milk is one of the clearest examples of how human populations have changed over time.
 
 ## Recap
 
@@ -40,11 +40,11 @@ After this chapter, you should be able to:
 
 So far this book has followed one family. Geneticists also study **populations**: groups of people who live in the same area and mostly have children with each other. All the alleles of all the people in a population together are called its **gene pool**.
 
-A simple way to describe a gene pool is the **allele frequency**: the share of all copies of a gene in the population that are one particular allele. Each person has two copies of each gene on the autosomes. So a population of 100 people holds 200 copies of each gene. If 10 of those copies are the β-thalassemia allele, its frequency is 10 out of 200, or 0.05 (5%).
+A simple way to describe a gene pool is the **allele frequency**: the share of all copies of a gene in the population that are one particular allele. Each person has two copies of each gene on the autosomes, so a population of 100 people holds 200 copies of each gene. If 10 of those copies are the β-thalassemia allele, its frequency is 10 out of 200, or 0.05 (5%).
 
 ![Allele frequency is the share of all copies of a gene that are one allele.](../assets/svg/ch07-bead-jar.svg){#fig-ch7-jar fig-alt="A jar holding 20 beads. 15 beads are labeled A and 5 are labeled a. The label reads: 5 of 20 copies are a, so the frequency of a is 5 divided by 20, which is 0.25."}
 
-Allele frequencies differ from place to place. That is why some genetic conditions are much more common in some parts of the world than in others. Lily's *HBB* variant, for example, is especially common on the island of Sardinia (Chapter 5).
+Allele frequencies differ from place to place, which is why some genetic conditions are much more common in some parts of the world than in others. Lily's *HBB* variant, for example, is especially common on the island of Sardinia (Chapter 5).
 
 Allele frequencies also change over time. When the allele frequencies of a population change from one generation to the next, the population is evolving. **Evolution**, in genetics, means exactly this: change in allele frequencies over generations.
 
@@ -70,9 +70,9 @@ The next three sections look at selection, drift and migration in human populati
 
 ## Natural selection: digesting milk as an adult
 
-The lactase enzyme is made from the gene *LCT*. Being able to digest milk as an adult is called **lactase persistence**. In Europe, it is mostly caused by one variant, known as −13910T. This variant lies in a switch region about 14,000 DNA letters before the start of *LCT*. Chapter 6 met a similar switch for eye color. The variant helps keep *LCT* switched on in adults [@lewinsky2005]. Lactase persistence is dominant: one copy is enough [@itan2010].
+The lactase enzyme is made from the gene *LCT*. Being able to digest milk as an adult is called **lactase persistence**. In Europe, it is mostly caused by one variant, known as −13910T, which lies in a switch region about 14,000 DNA letters before the start of *LCT*, much like the eye-color switch in Chapter 6. The variant helps keep *LCT* switched on in adults [@lewinsky2005]. Lactase persistence is dominant: one copy is enough [@itan2010].
 
-Why did this variant become common? Thousands of years ago, some groups began herding cattle, goats or camels. In those groups, adults who could digest fresh milk probably had an extra source of food and drink. They were more likely to survive and have children, so they passed on the variant more often. Over many generations it became common. The DNA around the variant shows the signs of strong, recent selection [@bersaglieri2004].
+Why did this variant become common? Thousands of years ago, some groups began herding cattle, goats or camels. In those groups, adults who could digest fresh milk probably had an extra source of food and drink. They were more likely to survive and have children, so they passed on the variant more often, and over many generations it became common. The DNA around the variant shows the signs of strong, recent selection [@bersaglieri2004].
 
 The same thing happened more than once. Herding peoples in East Africa carry different lactase persistence variants that arose separately from the European one. The spread of one of them happened within roughly the last 7,000 years [@tishkoff2007]. In Arabia, yet another variant became common, perhaps linked to drinking camel milk [@enattah2008]. Five such variants are now known [@segurel2017]. When the same advantage appears independently in different populations, it is called **convergent evolution**.
 
@@ -84,7 +84,7 @@ Jack's grandfather Peter is 80 and drinks milk every day without trouble. He car
 
 **Malaria** is a disease caused by a tiny parasite that mosquitoes carry from person to person. It has been a major cause of death in many parts of the world for thousands of years, especially among young children.
 
-Chapter 5 showed that people who carry one copy of the sickle cell variant are strongly protected against severe malaria [@taylor2012]. People with two copies have sickle cell anemia. So in a region with malaria, the variant both helps and harms. Carriers do better than people with no copies, because they are protected from malaria. They also do better than people with two copies, who have the disease. When carriers have the advantage, it is called **heterozygote advantage**. Selection then keeps both alleles in the population: neither disappears.
+Chapter 5 showed that people who carry one copy of the sickle cell variant are strongly protected against severe malaria [@taylor2012]. People with two copies have sickle cell anemia, so in a region with malaria the variant both helps and harms. Carriers do better than people with no copies, because they are protected from malaria, and better than people with two copies, who have the disease. When carriers have the advantage, it is called **heterozygote advantage**. Selection then keeps both alleles in the population: neither disappears.
 
 β-thalassemia follows the same pattern. In 1948, the geneticist J. B. S. Haldane suggested that thalassemia carriers might be protected against malaria. Since then, surveys around the world have confirmed that thalassemia and sickle cell variants are common where malaria was common [@desanctis2017]. Hemoglobin conditions are frequent in the Mediterranean, the Middle East and large parts of Africa, all regions where malaria is or was common [@kountouris2016].
 
@@ -106,7 +106,7 @@ The drift simulator in the Interactive model section lets you watch this happen.
 
 Our species arose in Africa. Over a very long time, groups of people spread from Africa across the world [@nielsen2017]. As they moved, they carried their alleles with them, and when groups met, they had children together and mixed their gene pools. Migration has never stopped. It is one reason why human populations share most of their variants.
 
-Because people have always moved and mixed, allele frequencies usually change gradually from one region to the next. There are no sharp genetic borders between human groups. A large study looked at people from 52 populations. It found that 93 to 95% of human genetic variation lies within populations, as differences between people from the same population. Only 3 to 5% lies between major groups [@rosenberg2002].
+Because people have always moved and mixed, allele frequencies usually change gradually from one region to the next. There are no sharp genetic borders between human groups. A large study of people from 52 populations found that 93 to 95% of human genetic variation lies within populations, as differences between people from the same population. Only 3 to 5% lies between major groups [@rosenberg2002].
 
 ![Allele frequencies change gradually across geography. Humans do not fall into separate genetic groups.](../assets/svg/ch07-clines.svg){#fig-ch7-clines fig-alt="Top, labeled Like this: a bar shading smoothly from dark to light from west to east, captioned allele frequency changes gradually across geography. Bottom, labeled Not like this and crossed out: three separate boxes, group 1, 2 and 3, captioned separate groups with sharp borders. This is the misconception."}
 
@@ -292,6 +292,6 @@ Peter carries the lactase persistence variant −13910T and can digest milk. His
 - Drift is strongest in small populations. A **founder effect** can make a rare variant common in a new population.
 - Human variation changes gradually across geography. Most variation lies within populations. Ancestry tests give estimates, not exact facts.
 
-## Looking ahead
+## Next: Genetic testing and counseling
 
-Chloe and Ben, who are first cousins, are engaged. Both are grandchildren of John, who carries the family's *HBB* variant. What tests could they take, what would the results mean, and what choices would they have? Chapter 8 looks at genetics in everyday life: genetic tests, risk and counseling.
+Chloe and Ben, who are first cousins, are engaged. Both are grandchildren of John, who carries the family's *HBB* variant. Chapter 8 follows them through carrier testing, and looks at what the results would mean and the choices they would face.

@@ -46,19 +46,19 @@ You may know the word **mutation**. Geneticists now use it mostly for the *event
 
 The simplest variant is a change in a single letter. A single-letter variant that is common in the population is called a **SNP** (pronounced "snip"), short for single-nucleotide polymorphism.
 
-A typical person's genome differs from the reference sequence at 4.1 to 5.0 million places [@kgp2015]. Almost all of these variants are harmless. Many lie outside genes. Others change a gene's sequence without changing what the gene does. Only a small number change a protein in a way that matters for health.
+A typical person's genome differs from the reference sequence at 4.1 to 5.0 million places [@kgp2015]. Almost all of these variants are harmless: many lie outside genes, and others change a gene's sequence without changing what the gene does. Only a small number change a protein in a way that matters for health.
 
 Whether a variant matters depends on two things: where it is, and what it changes. The next two sections look at what a variant can do to a gene that codes for a protein.
 
 ## Single-letter changes
 
-Chapter 2 showed that a gene is read three letters at a time, in codons. A change in one letter alters one codon. That can have three different results.
+A gene is read three letters at a time, in codons, so a change in one letter alters one codon. That can have three different results.
 
 - **Silent:** the new codon codes for the same amino acid. The protein is unchanged.
 - **Missense:** the new codon codes for a different amino acid. The protein has one amino acid swapped for another. The effect can be anything from none to severe, depending on where the change is and how different the new amino acid is.
 - **Nonsense:** the new codon is a stop codon. Translation ends early, and the protein is cut short. A shortened protein usually does not work.
 
-A sentence made of three-letter words shows the idea. Take "THE CAT ATE THE RAT". Changing one letter can turn RAT into HAT. That is like a missense change: one word is different, but the sentence is still readable. Or it can turn a word into a full stop. That is like a nonsense change: the sentence is cut short.
+A sentence made of three-letter words shows the idea. Take "THE CAT ATE THE RAT". Changing one letter can turn RAT into HAT, which is like a missense change: one word is different, but the sentence is still readable. Or it can turn a word into a full stop, which is like a nonsense change: the sentence is cut short.
 
 Both of the hemoglobin conditions in this book start with a single-letter change in *HBB*, the β-globin gene. In sickle cell anemia, the codon GAG becomes GTG. GAG codes for glutamate and GTG for valine: a missense change. In Lily's family, the codon CAG becomes TAG. CAG codes for glutamine, but TAG is a stop codon: a nonsense change.
 
@@ -68,7 +68,7 @@ Both of the hemoglobin conditions in this book start with a single-letter change
 
 Some variants add letters (**insertions**) or remove them (**deletions**). Their effect depends on how many letters change.
 
-If the number is not a multiple of three, every codon after the change is read in the wrong groups of three. This is a **frameshift**. In the sentence analogy, deleting the C of CAT turns "THE CAT ATE THE RAT" into "THE ATA TET HER AT". Every word after the change is garbled. In a gene, the misread codons usually soon include a stop codon, so the protein is both wrong and short.
+If the number is not a multiple of three, every codon after the change is read in the wrong groups of three, which is called a **frameshift**. In the sentence analogy, deleting the C of CAT turns "THE CAT ATE THE RAT" into "THE ATA TET HER AT". Every word after the change is garbled. In a gene, the misread codons usually soon include a stop codon, so the protein is both wrong and short.
 
 If the number is a multiple of three, the rest of the sequence is still read correctly. The protein gains or loses one or a few amino acids, but everything else is intact. This is an **in-frame** insertion or deletion. Removing the whole word ATE gives "THE CAT THE RAT": one word missing, the rest still readable.
 
@@ -80,11 +80,11 @@ So the size of a change is a poor guide to its effect. Losing three letters can 
 
 *HBB* shows how different variants in one gene can cause different conditions.
 
-In **sickle cell anemia**, the missense change swaps one amino acid in β-globin. The protein is still made, in normal amounts. But when oxygen levels are low, the changed hemoglobin molecules stick together into long fibers. These bend the red blood cells into stiff, curved "sickle" shapes that can block small blood vessels and break down early.
+In **sickle cell anemia**, the missense change swaps one amino acid in β-globin. The protein is still made, in normal amounts, but when oxygen levels are low, the changed hemoglobin molecules stick together into long fibers. These bend the red blood cells into stiff, curved "sickle" shapes that can block small blood vessels and break down early.
 
 In **β-thalassemia**, the problem is not the shape of β-globin but the amount. Many different variants in *HBB* reduce the amount of β-globin a cell makes, or stop it altogether. More than 200 such variants were known by 2010 [@cao2010]. Without enough β-globin, red blood cells cannot make enough hemoglobin.
 
-Lily's variant is one of the most common causes of β-thalassemia around the Mediterranean. It changes codon 39 of *HBB* from CAG to TAG, a stop codon [@trecartin1981]. No working β-globin is made from a gene with this variant, so geneticists call it a **β⁰** ("beta zero") variant. Thomas and Sarah each carry one copy, and their other copy works. Lily has two copies, so she cannot make the main adult form of hemoglobin, HbA. That is why she needs regular blood transfusions.
+Lily's variant is one of the most common causes of β-thalassemia around the Mediterranean. It changes codon 39 of *HBB* from CAG to TAG, a stop codon [@trecartin1981]. No working β-globin is made from a gene with this variant, so geneticists call it a **β⁰** ("beta zero") variant. Thomas and Sarah each carry one copy, and their other copy works. Lily has two copies, so she cannot make the main adult form of hemoglobin, HbA, and needs regular blood transfusions.
 
 ![Two kinds of *HBB* variant. The sickle cell variant changes the shape of β-globin; Lily's variant stops it being made.](../assets/svg/ch05-hbb-two-diseases.svg){#fig-ch5-hbb fig-alt="A table with three columns: typical β-globin, sickle cell variant, and β-zero thalassemia variant at codon 39. Rows: DNA change (none; GAG to GTG at codon 6, now numbered 7; CAG to TAG at codon 39, now numbered 40). Protein made: yes, yes, no. Protein shape: normal; altered, sticks together when oxygen is low; none. Result: healthy red cells; sickled red cells; too little hemoglobin."}
 
@@ -114,7 +114,7 @@ Where a variant arises decides who carries it and whether it can be passed on.
 
 - An **inherited** variant (also called a **germline** variant) was already present in a parent's egg or sperm. The child carries it in every cell of the body and can pass it on to their own children. Lily's β-thalassemia variants are inherited: one from each parent.
 - A **de novo** variant (Latin for "anew") is new. It arose in one egg or sperm, or very early in the embryo. The child usually carries it in every cell, even though neither parent has it, and can pass it on.
-- A **somatic** variant arises in a body cell later in life, for example in a skin cell exposed to sunlight. Only the descendants of that one cell carry it. It is not in the eggs or sperm, so it cannot be passed on to children. Somatic variants that accumulate in one group of cells can lead to cancer.
+- A **somatic** variant arises in a body cell later in life, for example in a skin cell exposed to sunlight. Only the descendants of that one cell carry it, and because it is not in the eggs or sperm, it cannot be passed on to children. Somatic variants that accumulate in one group of cells can lead to cancer.
 
 This explains a puzzle that genetic counselors meet often: a child with a genetic condition whose parents both test negative for the variant. The variant is most likely de novo.
 
@@ -283,6 +283,6 @@ Achondroplasia is a condition that causes short stature, with short arms and leg
 - New variants come from copying errors and DNA damage that escape repair.
 - **Inherited** and **de novo** variants are usually in every cell and can be passed on. **Somatic** variants are not passed on.
 
-## Looking ahead
+## Next: Complex traits, genes and environment
 
 Lily's condition depends on a single gene. Most human traits do not. In about 150 years, the Dutch became one of the tallest nations in the world, far too fast for their genes to have changed much. Chapter 6 asks what did.

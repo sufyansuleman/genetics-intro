@@ -31,9 +31,9 @@ The instructions behind these traits are stored in **DNA**, a long molecule foun
 
 The complete set of DNA instructions is called the **genome**. One copy of the human genome is about 3 billion letters long [@nhgri_variation]. Most of your cells carry two copies: one inherited from your mother and one from your father.
 
-Within the genome are **genes**, stretches of DNA that carry the instructions for making a particular product, usually a protein. Genes are not separate objects. They are sections of the same long DNA molecules, separated by stretches of DNA that do other jobs or whose function is still unknown. Chapter 2 explains how a cell reads a gene.
+Within the genome are **genes**, stretches of DNA that carry the instructions for making a particular product, usually a protein. Genes are not separate objects but sections of the same long DNA molecules, separated by stretches of DNA that do other jobs or whose function is still unknown. Chapter 2 explains how a cell reads a gene.
 
-The genome is often compared to an instruction book. The comparison is useful, but it has limits. A book is read from beginning to end, whereas a cell reads only the parts it needs, when it needs them.
+The genome is often compared to an instruction book, and the comparison is useful up to a point: a book is read from beginning to end, whereas a cell reads only the parts it needs, when it needs them.
 
 ```{mermaid}
 %%| fig-cap: "Genetics connects the traits we observe in a person to instructions written in DNA."
@@ -48,17 +48,17 @@ flowchart LR
 
 If two people are 99.6% identical, the remaining 0.4% may seem trivial. Because the genome is so long, however, 0.4% of about 3 billion letters is about 12 million letters. Even the narrower figure of 0.1% amounts to about 3 million.
 
-A place in the genome where people differ is called a **variant**. You will also meet the word **mutation**. Geneticists use it for a change in DNA, but in everyday speech it suggests something harmful, so this book uses *variant* as the neutral term. Most variants have no noticeable effect. Some shape harmless traits such as eye color. A small number change how the body works and can contribute to disease.
+A place in the genome where people differ is called a **variant**. You will also meet the word **mutation**. Geneticists use it for a change in DNA, but in everyday speech it suggests something harmful, so this book uses *variant* as the neutral term. Most variants have no noticeable effect. Some shape harmless traits such as eye color, and a small number change how the body works and can contribute to disease.
 
-Why do siblings differ? Each parent carries two copies of the genome. When a parent makes an egg or a sperm cell, that cell receives a single copy. This copy is a new mixture of the parent's two copies. Each child therefore inherits a different combination of variants. Apart from identical twins, no two siblings receive the same combination. Chapter 3 shows how this mixing works.
+Why do siblings differ? Each parent carries two copies of the genome, but an egg or sperm cell receives only one, and that copy is a new mixture of the parent's two. Each child therefore inherits a different combination of variants, and apart from identical twins, no two siblings receive the same one. Chapter 3 shows how this mixing works.
 
-Genes are only part of the explanation. Siblings also differ in what they eat, which illnesses they catch, and many chance events during development. The next section asks how these influences combine.
+Genes are only part of the explanation. Siblings also differ in what they eat, which illnesses they catch, and many chance events during development.
 
 ![Two people share most of their genome. The small fraction that differs is still millions of letters long.](assets/svg/ch00-alike-different.svg){#fig-ch0-alike fig-alt="A long horizontal bar labeled 'shared, about 99.6 to 99.9 percent' with a thin slice at the end labeled 'different'. A magnified view of the slice reads 'about 3 to 12 million letters'."}
 
 ## Genes and environment
 
-Some traits depend mainly on a single gene. **β-thalassemia** is an inherited blood disorder. It affects hemoglobin, the protein that carries oxygen in red blood cells. The condition develops when both copies of the *HBB* gene carry variants that reduce or stop the production of β-globin, one of the protein chains of hemoglobin. People with only one such copy are carriers and usually have no symptoms [@galanello2010]. Whether a person has the condition is decided by their genes. How well they live with it, however, depends strongly on their environment, including access to treatment.
+Some traits depend mainly on a single gene. One example is **β-thalassemia**, an inherited blood disorder that affects hemoglobin, the protein that carries oxygen in red blood cells. The condition develops when both copies of the *HBB* gene carry variants that reduce or stop the production of β-globin, one of the protein chains of hemoglobin. People with only one such copy are carriers and usually have no symptoms [@galanello2010]. Whether a person has the condition is decided by their genes, but how well they live with it depends strongly on their environment, including access to treatment.
 
 Most traits are different. Height is influenced by a very large number of genes, each with a small effect, and also by nutrition and health during childhood. The risk of type 2 diabetes is similar: many genes contribute, and so do diet, physical activity and age.
 
@@ -202,6 +202,6 @@ Two brothers grew up in the same home. As adults, one is 15 cm taller than the o
 - Siblings differ because each child inherits a different combination of each parent's variants, and because their environments differ.
 - Traits range from mostly genetic (β-thalassemia) through many genes plus environment (height) to mostly environmental (first language). Genes change probabilities; they rarely fix outcomes.
 
-## Looking ahead
+## Next: DNA, chromosomes and the genome
 
 Most of your cells hold about 2 meters of DNA, yet the nucleus that contains it is too small to see without a microscope. Chapter 1 shows how that is possible.
