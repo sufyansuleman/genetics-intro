@@ -230,7 +230,7 @@ Without the enzyme, the seed makes less starch and keeps more sugar. The sugar d
 
 **How close is close enough?** Mendel's 5,474 round and 1,850 wrinkled seeds give a ratio of 2.96 to 1, not exactly 3 to 1. With 7,324 seeds, a perfect 3:1 ratio would give 5,493 round and 1,831 wrinkled. Each count is off by 19. Is that a real difference, or just chance?
 
-A **chi-square test** answers this. For each group, it squares the difference between the observed and expected counts and divides by the expected count, then adds the results: 19²/5,493 + 19²/1,831 ≈ 0.26. Statistical tables show that a value this large or larger would arise by chance alone in about 6 out of 10 experiments. So Mendel's counts fit a 3:1 ratio well. The same test lets you check the results of the "Make 100 babies" simulation.
+A **chi-square test** answers this. For each group, it squares the difference between the observed and expected counts and divides by the expected count, then adds the results: 19²/5,493 + 19²/1,831 ≈ 0.26. Statistical tables show that a value this large or larger would arise by chance alone in about 6 out of 10 experiments, so Mendel's counts fit a 3:1 ratio well. The same test lets you check the results of the "Make 100 babies" simulation.
 :::
 
 ## Practice cases

@@ -272,7 +272,7 @@ This method is a simple form of **Bayes' theorem**, named after the 18th-century
 Two less common patterns complete the picture.
 
 - **X-linked dominant.** One copy of an allele on the X is enough to cause the condition. An affected father passes it to all his daughters and none of his sons. Each child of an affected mother, son or daughter, has a 1 in 2 chance of inheriting it. X-linked hypophosphatemia, a condition affecting the bones, follows this pattern.
-- **Mitochondrial.** Mitochondria have their own small genome (Chapter 2 mentioned its slightly different genetic code). A child inherits mitochondria from the egg, not the sperm. So a mitochondrial variant passes from a mother to all her children, but never from a father. Leber hereditary optic neuropathy, which causes loss of vision, is an example.
+- **Mitochondrial.** Mitochondria have their own small genome (Chapter 2 mentioned its slightly different genetic code). A child inherits mitochondria from the egg, not the sperm, so a mitochondrial variant passes from a mother to all her children, but never from a father. Leber hereditary optic neuropathy, which causes loss of vision, is an example.
 :::
 
 ## Practice cases

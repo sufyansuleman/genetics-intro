@@ -204,13 +204,13 @@ A pancreatic beta cell makes insulin, but a rod cell in the retina does not. Why
 ## Common misconception
 
 ::: {.callout-warning title="Common misconception: “Every gene is about a disease”"}
-News stories often mention genes only in connection with illness, and many genes are even named after diseases. *CFTR* stands for “cystic fibrosis transmembrane conductance regulator”, and *BRCA1* for “breast cancer 1”. These names record how the genes were discovered, not what they are for. *CFTR* makes a channel that moves chloride, one of the components of salt, in and out of cells, and *BRCA1* helps repair damaged DNA. Every gene has a normal job. A disease can result when a variant disrupts that job.
+News stories often mention genes only in connection with illness, and many genes are even named after diseases. *CFTR* stands for “cystic fibrosis transmembrane conductance regulator”, and *BRCA1* for “breast cancer 1”. These names record how the genes were discovered, not what they are for. *CFTR* makes a channel that moves chloride, one of the components of salt, in and out of cells, and *BRCA1* helps repair damaged DNA. Every gene has a normal job, and disease can result when a variant disrupts it.
 :::
 
 ## In depth
 
 ::: {.callout-note title="In depth: same function, different sequence" collapse="true"}
-**Proteins with the same job can differ in sequence.** Pig insulin and human insulin differ at a single position: the 30th amino acid of the B chain is alanine in pigs and threonine in humans [@morihara1979]. Despite this difference, pig insulin lowered blood sugar effectively in people with diabetes for decades. Across species, proteins that do the same job often differ at many positions, because only some positions are critical for the protein's shape and function. Changes elsewhere can be tolerated.
+**Proteins with the same job can differ in sequence.** Pig insulin and human insulin differ at a single position: the 30th amino acid of the B chain is alanine in pigs and threonine in humans [@morihara1979]. Despite this difference, pig insulin lowered blood sugar effectively in people with diabetes for decades. Across species, proteins that do the same job often differ at many positions, because only some positions are critical for the protein's shape and function, and changes elsewhere can be tolerated.
 
 **Redundancy of the code.** Most amino acids are encoded by two, four or six codons. These codons usually differ only in their third base: GGU, GGC, GGA and GGG all specify glycine. As a result, many single-letter changes in the third position of a codon leave the protein unchanged. This is one reason why many DNA variants have no effect, a theme of Chapter 5.
 :::

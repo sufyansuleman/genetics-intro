@@ -188,7 +188,7 @@ What do epigenetic marks change?
 ## Common misconception
 
 ::: {.callout-warning title="Common misconception: “There is a gene for X”"}
-Headlines often announce "the gene for" height, intelligence or a common disease. For most traits, no such gene exists. Height is shaped by thousands of variants. Each one has only a tiny effect, and many change height by less than a millimeter [@wood2014]. A study of 5.4 million people found more than 12,000 of them [@yengo2022].
+Headlines often announce "the gene for" height, intelligence or a common disease. For most traits, no such gene exists. Height is shaped by thousands of variants, each with only a tiny effect, and many change height by less than a millimeter [@wood2014]. A study of 5.4 million people found more than 12,000 of them [@yengo2022].
 
 "Gene for" thinking also makes traits seem fixed and set at birth. Psychologists call this **genetic essentialism**, and it leads people to overrate genetic explanations even when the evidence is weak [@darnimrod2011].
 
@@ -200,7 +200,7 @@ When you read "scientists find the gene for X", it usually means "scientists fin
 ::: {.callout-note title="In depth" collapse="true"}
 **Finding many small effects: GWAS**
 
-How do scientists find thousands of variants that each change height by only a tiny amount? They use a **genome-wide association study (GWAS)**. They read the DNA of many people at hundreds of thousands to millions of SNPs (Chapter 5). At each SNP, they ask: is one allele more common in taller people? Results are shown in a **Manhattan plot**, with one dot per SNP. Tall peaks mark regions linked to the trait.
+How do scientists find thousands of variants that each change height by only a tiny amount? They use a **genome-wide association study (GWAS)**, which reads the DNA of many people at hundreds of thousands to millions of SNPs (Chapter 5) and asks, at each one, whether one allele is more common in taller people. Results are shown in a **Manhattan plot**, with one dot per SNP. Tall peaks mark regions linked to the trait.
 
 ![A schematic Manhattan plot. Each dot is one SNP. Peaks above the dashed line mark regions linked to the trait.](../assets/svg/ch06-gwas.svg){#fig-ch6-gwas fig-alt="A schematic plot with chromosomes 1 to 22 along the bottom and strength of evidence up the side. Dots form low bands, with several tall peaks above a dashed significance line, labeled regions linked to height. Not real data."}
 
@@ -208,11 +208,11 @@ The largest height GWAS so far studied 5.4 million people and found 12,111 indep
 
 **Polygenic scores and their limits**
 
-Adding up a person's many small-effect alleles gives a **polygenic score**. In people of European ancestry, the height variants together accounted for about 40% of the differences in height. In people of other ancestries, they accounted for only about 10 to 20% [@yengo2022]. One reason is that most GWAS have studied people of European ancestry. Across 17 traits, polygenic scores built this way were 2.5 times less accurate in people of East Asian ancestry and 4.9 times less accurate in people of African ancestry [@martin2019]. Polygenic scores also predict averages for groups much better than they predict one person's trait.
+Adding up a person's many small-effect alleles gives a **polygenic score**. The height variants together accounted for about 40% of the differences in height in people of European ancestry, but only about 10 to 20% in people of other ancestries [@yengo2022]. One reason is that most GWAS have studied people of European ancestry. Across 17 traits, polygenic scores built this way were 2.5 times less accurate in people of East Asian ancestry and 4.9 times less accurate in people of African ancestry [@martin2019]. Polygenic scores also predict averages for groups much better than they predict one person's trait.
 
 **Heritability belongs to a population**
 
-In the same twin study, heritability of height in women was lower than in men and varied more between countries (0.68 to 0.84). The main reason was that the shared family environment mattered more for women [@silventoinen2003]. Heritability is not a fixed property of a trait. It can differ between countries, between groups and over time.
+In the same twin study, heritability of height in women was lower than in men and varied more between countries (0.68 to 0.84). The main reason was that the shared family environment mattered more for women [@silventoinen2003]. Heritability is not a fixed property of a trait: it can differ between countries, between groups and over time.
 
 **Can the same disease come from one gene in one family and many genes in another?** Advanced chapter A2 explains how.
 :::

@@ -156,7 +156,7 @@ A trait is common in one family across three generations. What can you conclude?
 ## Common misconception
 
 ::: {.callout-warning title="Common misconception: “Genes are destiny”"}
-Headlines often announce “a gene for” intelligence, obesity or happiness. The phrase suggests that genes fix the outcome. For most traits and common diseases, this is wrong. Many genes each shift the probability slightly, and the environment shifts it further. Even for conditions caused mainly by one gene, treatment and care can change the course of a person's life. A genetic influence is better understood as a change in probability than as a fixed destiny.
+Headlines often announce “a gene for” intelligence, obesity or happiness. The phrase suggests that genes fix the outcome, which for most traits and common diseases is wrong. Many genes each shift the probability slightly, and the environment shifts it further. Even for conditions caused mainly by one gene, treatment and care can change the course of a person's life. A genetic influence is better understood as a change in probability than as a fixed destiny.
 :::
 
 ## In depth
@@ -164,7 +164,7 @@ Headlines often announce “a gene for” intelligence, obesity or happiness. Th
 ::: {.callout-note title="In depth: what the 99.6% figure counts" collapse="true"}
 The 99.9% estimate counts only **single-nucleotide variants** (SNVs): positions where one letter is replaced by another. The 99.6% estimate also counts small insertions and deletions, and **structural variants**: stretches of 50 letters or more that are inserted, deleted, duplicated, inverted or moved [@nhgri_variation]. Compared with the reference sequence, a typical person has about 5 million SNVs but only about 25,000 structural variants. Each structural variant spans many letters, though, so together they cover more than 20 million letters [@nhgri_variation]. That is why including them lowers the estimate from about 99.9% to about 99.6%.
 
-These figures are averages. Each person also carries two copies of the genome, one from each parent, and the two copies differ from each other at many positions, a theme of Chapter 3. Estimates also depend on the reference sequence, the sequencing method and how inserted or deleted stretches are counted. That is why simply adding up the letters above does not give exactly 99.6%. The first complete, gap-free sequence of a human genome was published only in 2022 [@nurk2022].
+These figures are averages. Each person also carries two copies of the genome, one from each parent, and the two copies differ from each other at many positions, a theme of Chapter 3. Estimates also depend on the reference sequence, the sequencing method and how inserted or deleted stretches are counted, which is why simply adding up the letters above does not give exactly 99.6%. The first complete, gap-free sequence of a human genome was published only in 2022 [@nurk2022].
 :::
 
 ## Practice cases

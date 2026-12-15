@@ -224,7 +224,7 @@ The race categories people use every day are social and historical. They are rea
 ::: {.callout-note title="In depth" collapse="true"}
 **From carriers to affected births**
 
-In Cyprus, about 12% of people carry a β-thalassemia variant [@kountouris2016]. If two people have children without knowing their carrier status, the chance that both are carriers is 0.12 × 0.12 = 0.0144. The chance that a child of two carriers is affected is 1 in 4 (Chapter 3). So the chance of an affected birth would be about 0.0144 × 0.25 = 0.0036: about 1 in 280.
+In Cyprus, about 12% of people carry a β-thalassemia variant [@kountouris2016]. If two people have children without knowing their carrier status, the chance that both are carriers is 0.12 × 0.12 = 0.0144. Since a child of two carriers has a 1 in 4 chance of being affected (Chapter 3), the chance of an affected birth would be about 0.0144 × 0.25 = 0.0036: about 1 in 280.
 
 Geneticists usually do this kind of calculation with the **Hardy–Weinberg principle**. Suppose an allele has frequency *q* and the other allele has frequency *p* (so *p* + *q* = 1). Suppose also that people choose partners without regard to the gene. Then the expected share of people with two copies of the first allele is *q*², the share of carriers is 2*pq*, and the share with no copies is *p*². The principle lets you estimate carrier frequency from the frequency of a recessive condition, or the reverse.
 
@@ -236,7 +236,7 @@ Geneticists measure how much of the total variation lies between populations rat
 
 **Runs of homozygosity**
 
-In some people, both copies of long stretches of DNA are identical, because both came from one shared ancestor. These stretches are called **runs of homozygosity**. They are more common in children of related parents (Chapter 4) and in small or isolated populations. Lily's two copies of the *HBB* variant probably both came from one of the great-grandparents she shares through both parents. So the DNA around her *HBB* gene is probably such a run.
+In some people, both copies of long stretches of DNA are identical, because both came from one shared ancestor. These stretches are called **runs of homozygosity**. They are more common in children of related parents (Chapter 4) and in small or isolated populations. Lily's two copies of the *HBB* variant probably both came from one of the great-grandparents she shares through both parents, so the DNA around her *HBB* gene is probably such a run.
 :::
 
 ## Practice cases

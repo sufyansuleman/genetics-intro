@@ -217,7 +217,7 @@ Whether a variant is harmful depends on where it is, what it changes, how many c
 ::: {.callout-note title="In depth" collapse="true"}
 **What happens to a message with an early stop?**
 
-A nonsense variant does not stop transcription. The gene is still copied into mRNA as usual, and the problem appears only when the mRNA is translated. You might expect the ribosome simply to make a short protein. But cells have a quality-control system, **nonsense-mediated decay**, that recognizes many mRNAs with an early stop codon and destroys them before much protein is made. Lily's codon 39 variant is a textbook example: cells carrying it contain much less β-globin mRNA than normal [@baserga1988; @inacio2004]. So the variant does not lead to a short β-globin; it leads to almost none.
+A nonsense variant does not stop transcription. The gene is still copied into mRNA as usual, and the problem appears only when the mRNA is translated. You might expect the ribosome simply to make a short protein, but cells have a quality-control system, **nonsense-mediated decay**, that recognizes many mRNAs with an early stop codon and destroys them before much protein is made. Lily's codon 39 variant is a textbook example: cells carrying it contain much less β-globin mRNA than normal [@baserga1988; @inacio2004]. So the variant does not lead to a short β-globin; it leads to almost none.
 
 **Why is the sickle cell change at position 6 and also at position 7?**
 
@@ -225,7 +225,7 @@ Older papers number the amino acids of β-globin from the first amino acid of th
 
 **Somatic variants and cancer**
 
-Somatic variants build up in body cells throughout life, from copying errors and from damage such as UV light and tobacco smoke. Most do nothing. But if one cell collects variants in genes that control when cells divide, it can start to multiply out of control. This is why cancer is, at heart, a disease of DNA, and why it becomes more common with age.
+Somatic variants build up in body cells throughout life, from copying errors and from damage such as UV light and tobacco smoke. Most do nothing, but if one cell collects variants in genes that control when cells divide, it can start to multiply out of control. This is why cancer is, at heart, a disease of DNA, and why it becomes more common with age.
 
 **How do geneticists decide whether a variant causes disease?** Most variants found in a genetic test are harmless, and some are uncertain. Advanced chapter A1 explains how laboratories classify them.
 :::
