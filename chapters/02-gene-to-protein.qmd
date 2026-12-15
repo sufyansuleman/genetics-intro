@@ -4,7 +4,7 @@
 
 In October 1982, the US Food and Drug Administration approved a new kind of medicine: human insulin made by bacteria [@fda_humulin]. Scientists had given the bacterium *Escherichia coli* synthetic copies of the instructions for the two chains of human insulin. The bacteria made each chain, and the two chains were then joined to form human insulin [@goeddel1979]. Until then, people with diabetes had mostly injected insulin extracted from pigs and cattle. Bacteria and humans are about as distantly related as two living things can be. Yet a bacterium can read human instructions and build the correct protein chains. What does it mean for a cell to “read” a gene, and why can such different organisms read the same instructions?
 
-## Review
+## Recap
 
 ::: {.quiz #q2-1}
 One DNA strand reads **GGCAT**. What does its partner strand read?
@@ -93,7 +93,7 @@ The codon table below is the standard way to look up the code. Find the first ba
 
 ![The standard genetic code. Each codon of three mRNA bases specifies one amino acid or a stop signal. AUG is also the start codon.](../assets/svg/ch02-codon-table.svg){#fig-ch2-codon-table fig-alt="A codon table with the first base (U, C, A, G) as rows, the second base as columns and the third base within each box, giving the amino acid for each of the 64 codons. Stop codons UAA, UAG and UGA and the start codon AUG are marked."}
 
-## Switching genes on and off
+## Switching genes on and off: gene regulation
 
 Every cell carries the same genome, yet developing red blood cells make hemoglobin and beta cells in the pancreas make insulin. The difference lies in **gene regulation**: control over which genes are transcribed, when, and how much.
 
@@ -103,7 +103,7 @@ Regulation also changes over a lifetime. Before birth, developing red blood cell
 
 ![Gene regulation. Left: three cell types carry the same genes but switch on different ones. Right: around birth, developing red blood cells switch from fetal γ-globin to adult β-globin.](../assets/svg/ch02-regulation.svg){#fig-ch2-regulation fig-alt="Left: a red blood cell precursor, a pancreatic beta cell and a rod cell, each with the same strip of five genes, with a different gene lit in each. Right: a timeline from before birth to after birth in which a falling line for gamma-globin crosses a rising line for beta-globin around birth."}
 
-## Explore
+## Interactive model
 
 ::: {.callout-tip title="Explore: Secret message decoder"}
 Transcribe a short gene into mRNA, then translate it codon by codon with the codon table. The one-letter codes of the amino acids spell a hidden word.

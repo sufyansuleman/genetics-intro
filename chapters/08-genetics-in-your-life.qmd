@@ -1,10 +1,10 @@
-# Genetics in your life
+# Genetic testing and counseling
 
 ## Introduction
 
 In the 1970s, β-thalassemia was so common in Cyprus that about 1 in every 135 babies was expected to be born with the severe form. In 1973, the island started a prevention program: public education, carrier testing, genetic counseling and testing during pregnancy. In 1978, 23 babies with the condition were born, where 71 had been expected [@angastiniotis1981]. Today, fewer than five are born each year, compared with 30 to 50 expected [@kountouris2016]. How can a test change a whole country's future, and what choices does it bring?
 
-## Review
+## Recap
 
 ::: {.quiz #q8-1}
 Chloe's father, Mark, has a 1 in 2 chance of being a carrier of the family's *HBB* variant. Chloe's mother is not from the family. What is Chloe's chance of being a carrier?
@@ -56,7 +56,7 @@ A **screening test** checks many people who have no symptoms, to find the few wh
 
 **Pharmacogenetic** tests are a newer use of genetics. Abacavir is a medicine for HIV. A small share of people who take it have a dangerous allergic reaction. Confirmed reactions happen almost only in people who carry an immune-system allele called *HLA-B\*57:01*. In a large trial, testing people for this allele before prescribing, and giving abacavir only to those without it, prevented every immunologically confirmed reaction [@mallal2008]. The test is not about disease at all. It is about choosing a safe medicine.
 
-## Reading a result
+## Reading a test result
 
 A genetic test report usually gives the gene tested and any variant found, written in the standard notation from Chapter 5. It says how many copies of the variant the person has. It also gives a **classification**: how sure the laboratory is that the variant causes disease. Laboratories use five categories: **pathogenic**, **likely pathogenic**, **uncertain significance**, **likely benign** and **benign** [@richards2015].
 
@@ -68,7 +68,7 @@ The result is often summed up in one of three ways:
 
 Uncertain variants are often settled later, as more evidence builds up. In a study of one large laboratory's hereditary cancer tests, 7.7% of the uncertain variants it had found were reclassified over about ten years. Of those, 91% turned out to be benign or likely benign [@mersch2018]. Advanced chapter A1 explains how laboratories weigh the evidence.
 
-Chloe has had a carrier test. The Explore section lets you read her report.
+Chloe has had a carrier test. The Interactive model section lets you read her report.
 
 ## Genetic counseling
 
@@ -92,7 +92,7 @@ Testing replaces these averages with facts about this couple. Chloe's test shows
 
 Like all couples, they still have the background chance of about 3 to 4 in 100 that any baby has a serious birth defect or genetic condition. As first cousins, they also have a small extra chance from other recessive variants they might share (Chapter 4) [@bennett2002].
 
-## Options for carrier couples
+## Choices for couples who are both carriers
 
 If both partners are carriers of a recessive condition, each pregnancy has a 1 in 4 chance of an affected child. Couples in this situation have several options:
 
@@ -112,7 +112,7 @@ Lily has transfusion-dependent β-thalassemia. Her body cannot make enough worki
 
 Two treatments can do more. A **stem cell transplant**, also called a bone marrow transplant, from a matched donor replaces the cells that make blood. It can cure thalassemia, but it needs a suitable donor and carries serious risks [@kattamis2022]. **Gene therapy** adds a working copy of the β-globin gene, or edits the person's own blood stem cells, and then returns the cells to the body. In trials, about 9 in 10 treated patients no longer needed regular transfusions [@locatelli2022; @locatelli2024]. Chapter 9 explains how these therapies work.
 
-## Explore
+## Interactive model
 
 ::: {.callout-tip title="Explore"}
 **Read the report.** This is Chloe's carrier test report. It is fictional, made for learning. Select each part to see what it means.

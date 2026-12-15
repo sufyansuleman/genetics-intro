@@ -1,14 +1,14 @@
-# From rare to common: the genetics of complex disorders
+# The genetics of common complex disorders
 
 ::: {.callout-important title="Optional advanced chapter"}
-You'll need Chapters 3–6 first. Chapter A1 helps but is not required. The reading is a little harder than in the core course, and every new term is still explained.
+You'll need Chapters 3–6 first. Chapter A1 helps but is not required. The reading is a little harder than in the core chapters, and every new term is still explained.
 :::
 
 ## Introduction
 
 Some people develop diabetes because of a single variant in a single gene. This form is called **MODY** (maturity-onset diabetes of the young). It is inherited in a dominant pattern and usually starts before age 25 [@urakami2019]. In the UK, researchers estimated that more than 80% of people with MODY had never been diagnosed by a genetic test [@shields2010]. Many are treated for years as if they had type 1 or type 2 diabetes. Yet most diabetes is not caused by one gene at all, but by thousands of variants plus lifestyle. How can the same disease have such different genetic causes, and why does it matter which one a person has?
 
-## Review
+## Recap
 
 ::: {.quiz #qa2-1}
 Why does a trait affected by many genes, such as height, form a bell curve in a population?
@@ -42,7 +42,7 @@ After this chapter, you should be able to:
 4. Explain what polygenic scores can and cannot predict.
 5. Compare a single-gene and a many-gene form of the same trait, and explain why the diagnosis matters.
 
-## Rare and strong, common and weak
+## Rare variants with strong effects, common variants with weak effects
 
 Variants differ in two ways: how **common** they are, and how large an **effect** they have. The two are linked.
 
@@ -54,7 +54,7 @@ Two corners are nearly empty. Common variants with large effects are rare except
 
 ![Variants arranged by how common they are and how large their effect is. Most known variants lie along the diagonal.](../assets/svg/a2-freq-effect-chart.svg){#fig-a2-chart fig-alt="A chart with how common a variant is on the horizontal axis, from rare to common, and the size of its effect on the vertical axis, from small to large. Regions: rare with large effect, labeled Mendelian, top left; low frequency with intermediate effect, middle; common with small effect, found by GWAS, bottom right; common with large effect, rare exceptions, top right. A note explains that the bottom-left corner, rare variants with small effects, is hard to study."}
 
-## Finding common variants: GWAS
+## Finding common variants: genome-wide association studies (GWAS)
 
 You met **genome-wide association studies** (GWAS) in Chapter 6. A GWAS compares millions of variants in people with and without a condition, or across a range of a trait such as height, and asks which variants are more common in one group.
 
@@ -74,7 +74,7 @@ A **polygenic score** adds up the small effects of many variants a person carrie
 - **Lifestyle still matters.** Among people at high genetic risk of coronary disease, those with a healthy lifestyle had a 46% lower relative risk of coronary events than those with an unhealthy lifestyle [@khera2016].
 - **Scores work less well across ancestries.** Most GWAS have studied people of European ancestry, so scores built from them predict less well in other groups (Chapter 6) [@martin2019].
 
-## Diabetes at both ends
+## Diabetes: from rare single-gene forms to common type 2
 
 **MODY** and **type 2 diabetes** both raise blood sugar, but their genetics differ.
 
@@ -84,7 +84,7 @@ Type 2 diabetes, in contrast, is influenced by more than a thousand genetic sign
 
 ![MODY and type 2 diabetes compared.](../assets/svg/a2-diabetes-panel.svg){#fig-a2-diabetes fig-alt="Two columns comparing MODY caused by HNF1A and type 2 diabetes. Cause: one variant in one gene, versus many common variants plus lifestyle and age. Inheritance: dominant with a 1 in 2 chance for each child, versus no simple pattern. Typical onset: young adulthood or earlier, versus usually later adulthood. Treatment: often sulfonylurea tablets instead of insulin, versus lifestyle, metformin and other medicines, sometimes insulin."}
 
-## Obesity at both ends
+## Obesity: from rare single-gene forms to common obesity
 
 Body weight shows the same two ends. Variants in *MC4R*, a gene for a receptor in the brain's appetite-control system, are the most common single-gene cause of obesity. In a study of 500 people with severe obesity from childhood, 29 (5.8%) carried *MC4R* variants. They had intense hunger, and those with two altered copies were more severely affected than those with one [@farooqi2003].
 
@@ -92,7 +92,7 @@ At the other end, a GWAS of about 700,000 people found 941 variants linked to bo
 
 ![Rare MC4R variants and common polygenic obesity compared.](../assets/svg/a2-obesity-panel.svg){#fig-a2-obesity fig-alt="Two columns comparing MC4R variants and common polygenic obesity. Cause: rare variants in one gene, versus hundreds of common variants each with a tiny effect. Effect: strong, with intense hunger and severe obesity from early childhood, versus a slight shift in body weight per variant. Where they act: the brain's appetite control, versus many in the brain. Environment: food availability still matters, versus food availability, activity and sleep matter."}
 
-## Explore
+## Interactive model
 
 ::: {.callout-tip title="Explore"}
 **Place it on the map.** Select a variant or condition, then select the region of the chart where you think it belongs.
@@ -290,4 +290,4 @@ The number of people diagnosed with MODY by genetic testing was about 5 per mill
 
 ## Looking ahead
 
-This is the end of the course. [Where next?](../chapters/where-next.qmd) suggests free resources to keep learning.
+This is the end of the book. [Further reading and next steps](../chapters/where-next.qmd) suggests free resources to keep learning.

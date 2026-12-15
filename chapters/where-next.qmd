@@ -1,4 +1,4 @@
-# Where next? {.unnumbered}
+# Further reading and next steps {.unnumbered}
 
 If you want to keep learning, these resources are free to use.
 
@@ -6,8 +6,8 @@ If you want to keep learning, these resources are free to use.
 
 The **optional advanced chapters** return to Lily's family:
 
-- [When one variant is enough: rare and monogenic disorders](../advanced/a1-rare-monogenic.qmd) looks at how geneticists decide whether a variant causes disease.
-- [From rare to common: the genetics of complex disorders](../advanced/a2-rare-to-common.qmd) follows the diabetes on Paul's side of the family.
+- [Rare monogenic disorders](../advanced/a1-rare-monogenic.qmd) looks at how geneticists decide whether a variant causes disease.
+- [The genetics of common complex disorders](../advanced/a2-rare-to-common.qmd) follows the diabetes on Paul's side of the family.
 
 ## Free resources
 

@@ -5,7 +5,7 @@ Banner (spec): "Optional advanced chapter — you'll need Chapters 3–6 first."
 Case thread: Lily's sequencing (revisits Ch 10).
 Overlap to avoid: Ch 5 already did variant types (missense, nonsense, frameshift), de novo vs somatic, and an achondroplasia practice case (pc5-?, rousseau1994); Ch 4 In depth already covers mitochondrial inheritance (maternal) and names reduced penetrance; Ch 8 names the five ACMG classes and VUS reclassification (richards2015, mersch2018). A1 goes *one level deeper* on each and refers back rather than re-teaching.
 
-## Opening (≤100 words, Real)
+## Introduction (≤100 words, Real)
 Lake Maracaibo, Venezuela: very large families with many members affected by Huntington disease. Their blood samples helped place the gene on chromosome 4 in 1983 (Gusella 1983) and find it in 1993: a stretch of repeated CAG that is longer than usual (HD Collaborative Research Group 1993). Wexler 2004: >18,000 people in the kindreds. Question: how do geneticists prove that one variant is enough to cause a disease?
 
 ## Review (2 items)

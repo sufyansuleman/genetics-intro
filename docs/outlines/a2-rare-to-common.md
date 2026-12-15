@@ -5,7 +5,7 @@ Banner: "Optional advanced chapter — you'll need Chapters 3–6 first." (A1 he
 Case thread: the diabetes on Paul's side (Paul, his mother, Oliver 17), left unexplained in Ch 10 (Decision A).
 Overlap to avoid: Ch 6 already teaches bell curves from many genes, heritability as a population statistic (silventoinen2003), GWAS and polygenic scores in its In depth (yengo2022, wood2014, martin2019 2.5×/4.9× ancestry drop), and the "gene for X" myth. A2 goes one level deeper and refers back.
 
-## Opening (≤100 words, Real)
+## Introduction (≤100 words, Real)
 MODY (maturity-onset diabetes of the young) is a form of diabetes caused by a single gene. In the UK, Shields 2010 estimated that more than 80% of MODY had not been diagnosed by a genetic test; many people are treated for years as if they had type 1 or type 2 diabetes. A correct genetic diagnosis can change treatment. Question: how can the same disease, diabetes, be caused by one gene in one family and by thousands of variants in another?
 
 ## Review (2 items)

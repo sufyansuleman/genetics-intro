@@ -1,18 +1,18 @@
-# Why are you you? {#sec-ch0 .unnumbered}
+# Introduction: similar yet different {#sec-ch0 .unnumbered}
 
-::: {.callout-note title="Who this course is for"}
-This course is a first step into human genetics for anyone who has not studied it before. It assumes no background in biology. It was written with three groups of readers in mind:
+::: {.callout-note title="Who this book is for"}
+This book is a first step into human genetics for anyone who has not studied it before. It assumes no background in biology. It was written with three groups of readers in mind:
 
 - **University students** starting out in genetics, medicine or the life sciences.
 - **Doctors and other health professionals** who meet genetic tests and results in their work and want a clear foundation.
 - **Researchers in other fields**, such as epidemiology, psychology or data science, who need to read and discuss genetic studies.
 
-Each idea is explained in plain words, and each technical term is defined when it first appears. The course uses the terms geneticists really use, so that you can move on to textbooks, clinical guidelines and research papers. Optional *In depth* boxes and an advanced track add detail for readers who want more. The course is for education only and is not medical advice.
+Each idea is explained in plain words, and each technical term is defined when it first appears. The book uses the standard terms of the field, so that you can move on to textbooks, clinical guidelines and research papers. Optional *In depth* boxes and an advanced track add detail for readers who want more. The course is for education only and is not medical advice.
 :::
 
 ## Introduction
 
-Compare your DNA with that of a stranger sitting next to you on a bus. Letter for letter, the two of you are about 99.9% identical. Count larger differences as well, such as stretches of DNA that are missing or repeated, and the figure is still about 99.6% [@nhgri_variation]. Yet nobody on that bus looks exactly like you. Even two siblings with the same parents can differ in height, eye color and health. Both observations are true. How can people be so alike in their DNA and still so different from one another?
+Compare your DNA with that of a stranger sitting next to you on a bus. Letter for letter, the two of you are about 99.9% identical. Count larger differences as well, such as stretches of DNA that are missing or repeated, and the figure is still about 99.6% [@nhgri_variation]. Yet nobody on that bus looks exactly like you, and even two siblings with the same parents can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another?
 
 ## Learning objectives
 
@@ -21,9 +21,9 @@ After this chapter, you should be able to:
 1. Define genetics, heredity, variation and the genome.
 2. Explain why a difference of less than half a percent still adds up to millions of DNA letters.
 3. Distinguish traits shaped mostly by one gene, by many genes together with the environment, and mostly by the environment.
-4. Describe how this course is organized and how to use it.
+4. Describe how this book is organized and how to use it.
 
-## What genetics studies
+## What is genetics?
 
 **Genetics** is the study of **heredity**, the passing of traits from parents to children, and of **variation**, the differences between individuals. A **trait** is any feature that can be observed or measured: eye color, height, blood group, or the risk of developing a disease.
 
@@ -44,11 +44,11 @@ flowchart LR
   C --> D["Genes<br/>sections of DNA that code for products"]
 ```
 
-## Alike and different
+## Similarity and difference between people
 
-If two people are 99.6% identical, the remaining 0.4% sounds trivial. It is not. Because the genome is so long, 0.4% of about 3 billion letters is about 12 million letters. Even the narrower figure of 0.1% amounts to about 3 million.
+If two people are 99.6% identical, the remaining 0.4% may seem trivial. Because the genome is so long, however, 0.4% of about 3 billion letters is about 12 million letters. Even the narrower figure of 0.1% amounts to about 3 million.
 
-A place in the genome where people differ is called a **variant**. You will also meet the word **mutation**. Geneticists use it for a change in DNA, but in everyday speech it suggests something harmful, so this course uses *variant* as the neutral term. Most variants have no noticeable effect. Some shape harmless traits such as eye color. A small number change how the body works and can contribute to disease.
+A place in the genome where people differ is called a **variant**. You will also meet the word **mutation**. Geneticists use it for a change in DNA, but in everyday speech it suggests something harmful, so this book uses *variant* as the neutral term. Most variants have no noticeable effect. Some shape harmless traits such as eye color. A small number change how the body works and can contribute to disease.
 
 Why do siblings differ? Each parent carries two copies of the genome. When a parent makes an egg or a sperm cell, that cell receives a single copy. This copy is a new mixture of the parent's two copies. Each child therefore inherits a different combination of variants. Apart from identical twins, no two siblings receive the same combination. Chapter 3 shows how this mixing works.
 
@@ -73,9 +73,9 @@ flowchart LR
   A["Mostly one gene<br/>β-thalassemia"] --- B["Many genes + environment<br/>height, type 2 diabetes"] --- C["Mostly environment<br/>the language you speak"]
 ```
 
-## How this course works
+## How this book is organized
 
-The course follows one core path, from DNA to disease. Chapters 1 to 9 each open with a real story or discovery. Each one explains the key ideas with diagrams and lets you explore them with an interactive model. Each chapter ends with a short self-assessment, practice cases and a summary. Chapter 10 is an integrative case study: a hypothetical family in which you apply everything you have learned.
+The book follows one core path, from DNA to disease. Each of Chapters 1 to 9 opens with a real story or discovery, explains the key ideas with diagrams, and offers an interactive model to explore them. It ends with a short self-assessment, practice cases and a summary. Chapter 10 is an integrative case study: a hypothetical family in which you apply everything you have learned.
 
 Several features are optional:
 
@@ -84,22 +84,22 @@ Several features are optional:
 - **Practice cases** are marked *Real*, with a citation, or *Hypothetical*, when a constructed example teaches the point more clearly.
 - The **advanced track** (chapters A1 and A2) follows the case study. It covers rare and common disorders in more depth and assumes you have finished Chapters 3 to 6.
 
-A PDF version of the course is available from the download link. In the PDF, the interactive models appear as static figures, and the answers to the self-assessments and practice cases are collected in an appendix.
+A PDF version of the book is available from the download link. In the PDF, the interactive models appear as static figures, and the answers to the self-assessments and practice cases are collected in an appendix.
 
 ```{mermaid}
-%%| fig-cap: "Map of the course."
+%%| fig-cap: "Map of the book."
 %%| fig-alt: "Flowchart. Chapter 0 leads to chapters 1 to 9, grouped as DNA and genes (1 to 2), inheritance (3 to 4), variation (5 to 7) and genetics in society (8 to 9). These lead to chapter 10, the integrative case study, which leads to the optional advanced track, chapters A1 and A2."
 %%{init: {"themeVariables": {"fontSize": "18px"}}}%%
 flowchart TB
-  C0["0 · Why are you you?"] --> G1["1–2 · DNA and genes"]
+  C0["0 · Introduction"] --> G1["1–2 · DNA and genes"]
   G1 --> G2["3–4 · Inheritance"]
   G2 --> G3["5–7 · Variation, traits and populations"]
   G3 --> G4["8–9 · Genetics in society"]
-  G4 --> C10["10 · Integrative case study"]
+  G4 --> C10["10 · Case study: one family at the genetics clinic"]
   C10 -.-> ADV["A1–A2 · Advanced track (optional)"]
 ```
 
-## Explore
+## Interactive model
 
 ::: {.callout-tip title="Explore: How similar are we?"}
 Before reading on, guess how much of your DNA you share with a stranger. Then reveal the answer and see what the difference means in letters.
@@ -204,4 +204,4 @@ Two brothers grew up in the same home. As adults, one is 15 cm taller than the o
 
 ## Looking ahead
 
-Most of your cells hold about 2 meters of DNA, yet the nucleus that contains it is far too small to see. Chapter 1 shows how that is possible.
+Most of your cells hold about 2 meters of DNA, yet the nucleus that contains it is too small to see without a microscope. Chapter 1 shows how that is possible.

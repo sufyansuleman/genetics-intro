@@ -5,7 +5,7 @@ Spec flags this chapter as sensitive (race, ancestry, evolution): review gate af
 Coverage (docs/coverage-matrix.md): concepts 15, 17, 18, 19 (variation → evolution; selection; populations over generations).
 Case thread: Peter's lactase persistence; the family's *HBB* variant as a Mediterranean variant (Ch 5).
 
-## Opening (≤100 words, Real)
+## Introduction (≤100 words, Real)
 Most babies can digest lactose, the sugar in milk. In most of the world, the ability fades after childhood. But most adults in northern Europe, and in some herding peoples of Africa and the Middle East, keep it for life (TODO(verify) frequencies, Itan 2010). The variants that let adults digest milk arose separately in Europe, Arabia and East Africa [Tishkoff 2007; Enattah 2008]. Question: why did the same ability become common in some places and stay rare in others?
 
 ## Review (2 items, from Ch 5 and Ch 6)

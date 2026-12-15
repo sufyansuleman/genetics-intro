@@ -1,6 +1,6 @@
 # Completion page {.unnumbered}
 
-You have worked through the core course. Type your name to add it to the page, then print it or save it as a PDF.
+You have worked through the core chapters. Type your name to add it to the page, then print it or save it as a PDF.
 
 ::: {.content-visible when-format="html"}
 ```{ojs}

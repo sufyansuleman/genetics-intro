@@ -7,7 +7,7 @@ In the online version, each quiz question gives instant feedback on every option
 :::
 
 ::: {.content-visible unless-format="html"}
-## DNA: the instruction book in every cell {.unnumbered}
+## DNA, chromosomes and the genome {.unnumbered}
 
 **Question 1.1.** Correct answer: A.
 
@@ -71,7 +71,7 @@ In the online version, each quiz question gives instant feedback on every option
 - B. Different transcription factors switch the insulin gene on in beta cells but not in rod cells — Correct. Cell types differ in which genes they use, not in which genes they carry.
 - C. The insulin gene has been damaged in rod cells — The gene is intact in rod cells. It is simply not switched on.
 
-## Inheritance: the rules of the game {.unnumbered}
+## Principles of inheritance {.unnumbered}
 
 **Question 3.1.** Correct answer: B.
 
@@ -109,7 +109,7 @@ In the online version, each quiz question gives instant feedback on every option
 - B. Independent assortment and crossing over give each egg and sperm a different mix — Correct. Each child receives a different combination of each parent's DNA.
 - C. The older sibling receives more of the father's DNA — Every child receives one set of chromosomes from each parent, whatever their birth order.
 
-## Family trees: reading the evidence {.unnumbered}
+## Family trees and patterns of inheritance {.unnumbered}
 
 **Question 4.1.** Correct answer: B.
 
@@ -147,7 +147,7 @@ In the online version, each quiz question gives instant feedback on every option
 - B. 2 in 3 — Correct. Of the three remaining boxes (*BB*, *Bb*, *Bb*), two are carriers.
 - C. 1 in 4 — 1 in 4 is the chance of being affected, not of being a carrier.
 
-## Variants: typos in the instructions {.unnumbered}
+## Genetic variants and their effects {.unnumbered}
 
 **Question 5.1.** Correct answer: A.
 
@@ -185,7 +185,7 @@ In the online version, each quiz question gives instant feedback on every option
 - B. The variant is de novo — Correct. It arose in an egg, a sperm or the very early embryo.
 - C. The variant is somatic in the baby's skin — A somatic variant in one tissue would not usually cause a condition affecting the whole body from birth.
 
-## Many genes plus environment {.unnumbered}
+## Complex traits: genes and environment {.unnumbered}
 
 **Question 6.1.** Correct answer: C.
 
@@ -222,7 +222,7 @@ In the online version, each quiz question gives instant feedback on every option
 - B. Which genes a cell uses — Correct. The marks help decide which genes are switched on in each cell.
 - C. The number of chromosomes in a cell — Epigenetic marks do not add or remove chromosomes.
 
-## Populations, history and ancestry {.unnumbered}
+## Population genetics and human ancestry {.unnumbered}
 
 **Question 7.1.** Correct answer: B.
 
@@ -258,7 +258,7 @@ In the online version, each quiz question gives instant feedback on every option
 - A. True — Studies find the opposite.
 - B. False — Correct. Most human genetic variation, about 93 to 95%, lies within populations.
 
-## Genetics in your life {.unnumbered}
+## Genetic testing and counseling {.unnumbered}
 
 **Question 8.1.** Correct answer: B.
 
@@ -295,7 +295,7 @@ In the online version, each quiz question gives instant feedback on every option
 - B. Taking a family history and drawing a pedigree — Counselors do this to work out the chance of a condition.
 - C. Telling a couple which option to choose — Correct. Counselors help people make informed choices of their own.
 
-## Editing life: the future and its questions {.unnumbered}
+## Genome editing, privacy and ethics {.unnumbered}
 
 **Question 9.1.** Correct answer: B.
 
@@ -333,7 +333,7 @@ In the online version, each quiz question gives instant feedback on every option
 - B. No, GINA does not cover life insurance — Correct. GINA covers health insurance and employment, but not life, disability or long-term care insurance.
 - C. Only if the test was done by a doctor — Who ordered the test does not change what GINA covers.
 
-## Integrative case study {.unnumbered}
+## Case study: one family at the genetics clinic {.unnumbered}
 
 **Question 10.1.** Correct answer: C.
 
@@ -425,7 +425,7 @@ In the online version, each quiz question gives instant feedback on every option
 - B. Health insurance and employment — Correct (Chapter 9).
 - C. Nothing; it is only advice — GINA is a federal law.
 
-## When one variant is enough: rare and monogenic disorders {.unnumbered}
+## Rare monogenic disorders {.unnumbered}
 
 **Question qa1-1.** Correct answer: B.
 
@@ -463,7 +463,7 @@ In the online version, each quiz question gives instant feedback on every option
 - B. De novo variants always run in families — A de novo variant is new, but germline mosaicism can make it appear twice.
 - C. The first child passes it to the second — Siblings do not pass DNA to each other.
 
-## From rare to common: the genetics of complex disorders {.unnumbered}
+## The genetics of common complex disorders {.unnumbered}
 
 **Question qa2-1.** Correct answer: B.
 
@@ -503,7 +503,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 ## Practice case answers {.unnumbered}
 
-### DNA: the instruction book in every cell {.unnumbered}
+### DNA, chromosomes and the genome {.unnumbered}
 
 **Practice case 1** (Erwin Chargaff found that DNA contains roughly equal amounts of A a...)
 
@@ -540,7 +540,7 @@ In the online version, each quiz question gives instant feedback on every option
 1. Bacteria and humans use the same genetic code, so the same codons specify the same amino acids.
 2. The introns would remain in the mRNA and be translated as if they were coding sequence. The protein would contain extra amino acids or stop early, and would almost certainly not work.
 
-### Inheritance: the rules of the game {.unnumbered}
+### Principles of inheritance {.unnumbered}
 
 **Practice case 1** (In his seed-shape experiment, Mendel grew 253 first-generation plan...)
 
@@ -561,7 +561,7 @@ In the online version, each quiz question gives instant feedback on every option
 2. 1 in 4, as for every pregnancy of two carriers. Lily's diagnosis does not change it.
 3. A recessive allele is hidden when a working copy is present. Carriers usually have no symptoms or only mild anemia, so the allele can pass silently through several generations. Only a test would reveal it: carriers of β-thalassemia usually have unusually small red blood cells on a routine blood count, and a DNA test can confirm the variant [@galanello2010].
 
-### Family trees: reading the evidence {.unnumbered}
+### Family trees and patterns of inheritance {.unnumbered}
 
 **Practice case 1** (Look at the simplified royal pedigree (@fig-ch4-victoria). Queen Vi...)
 
@@ -581,7 +581,7 @@ In the online version, each quiz question gives instant feedback on every option
 2. 1 in 2. John is a carrier (*Bb*) and Anne is not (*BB*), so each of their children had a 1 in 2 chance of receiving the *b* allele.
 3. 1 in 4. Her father Mark has a 1 in 2 chance of being a carrier. If he is, he passes the allele to Chloe with a 1 in 2 chance. 1/2 × 1/2 = 1/4. Ben's chance is also 1/4, through his mother Helen. Chapter 8 returns to Chloe and Ben.
 
-### Variants: typos in the instructions {.unnumbered}
+### Genetic variants and their effects {.unnumbered}
 
 **Practice case 1** (In the typical *HBB* gene, the codon for amino acid 6 of β-globin (...)
 
@@ -601,7 +601,7 @@ In the online version, each quiz question gives instant feedback on every option
 2. Sperm-producing cells keep dividing throughout a man's life. The older the father, the more divisions, and the more chances for a new variant to arise. For *FGFR3* there is a second reason: sperm-producing cells that carry the variant multiply slightly faster than their neighbors, so their share grows as a man ages [@goriely2012].
 3. 1 in 2. A de novo variant is in every cell of the child, including the cells that will make eggs or sperm. As with any dominant condition, each child of an affected parent has a 1 in 2 chance of inheriting it.
 
-### Many genes plus environment {.unnumbered}
+### Complex traits: genes and environment {.unnumbered}
 
 **Practice case 1** (A study pooled 30,111 pairs of twins from eight wealthy countries [...)
 
@@ -621,7 +621,7 @@ In the online version, each quiz question gives instant feedback on every option
 2. 1 in 4, as in any cross between two carriers (Chapter 3).
 3. The *HERC2* variant explains only part of the variation in eye color (about two-thirds in one study). Other genes also affect how much pigment the iris makes, giving greens, hazels and shades, and occasionally an eye color the simple model does not predict.
 
-### Populations, history and ancestry {.unnumbered}
+### Population genetics and human ancestry {.unnumbered}
 
 **Practice case 1** (About 12% of people in Cyprus carry a β-thalassemia variant, one of...)
 
@@ -641,7 +641,7 @@ In the online version, each quiz question gives instant feedback on every option
 2. CT. He can digest milk, so he has at least one T. Margaret could only pass on C, so his T came from Peter.
 3. 1 in 2. Thomas passes on either his T or his C. Sarah is CC, so each child who gets the T from Thomas will be able to digest milk as an adult.
 
-### Genetics in your life {.unnumbered}
+### Genetic testing and counseling {.unnumbered}
 
 **Practice case 1** (In Cyprus in the 1970s, about 1 in 135 births was expected to be a ...)
 
@@ -661,7 +661,7 @@ In the online version, each quiz question gives instant feedback on every option
 2. Confirmed reactions happen almost only in people who carry the allele. Not giving abacavir to carriers removed nearly all of the people at risk.
 3. They should be given a different HIV medicine.
 
-### Editing life: the future and its questions {.unnumbered}
+### Genome editing, privacy and ethics {.unnumbered}
 
 **Practice case 1** (**Exa-cel: somatic or germline?**)
 
@@ -681,7 +681,7 @@ In the online version, each quiz question gives instant feedback on every option
 2. For example: embryo testing with IVF (costly, may not work, and some people object to unused embryos); testing during pregnancy (a small risk of miscarriage, and a hard decision if the baby is affected); accepting the chance (a 1 in 4 risk of another child with thalassemia, though treatments keep improving). Other options are donor eggs or sperm, adoption, and not having more children.
 3. Very little: on average, 3 in 4 embryos are unaffected, so testing can usually find one. Editing embryos to start a pregnancy is not accepted at present [@summit2023] and is ruled out in countries that have ratified the Oviedo Convention [@oviedo1997]. Its safety is unknown.
 
-### Integrative case study {.unnumbered}
+### Case study: one family at the genetics clinic {.unnumbered}
 
 **Practice case 1** (**Step 1: How did Lily inherit thalassemia?** *(Chapter 3)*)
 
@@ -720,7 +720,7 @@ In the online version, each quiz question gives instant feedback on every option
 1. Accepting the 1 in 4 chance; testing during pregnancy; IVF with embryo testing; donor eggs or sperm; adoption; or not having more children. Each raises different medical, practical, ethical and religious considerations, and the choice is theirs.
 2. No. Exa-cel edits blood stem cells, which is somatic editing. Lily's eggs would not be changed. Each of her children would inherit one of her two *HBB* copies, both of which carry the family variant, so every child would be at least a carrier. (When exa-cel was first approved, it was for people aged 12 and over.)
 
-### When one variant is enough: rare and monogenic disorders {.unnumbered}
+### Rare monogenic disorders {.unnumbered}
 
 **Practice case 1** (**Lily's sequencing panel**)
 
@@ -739,7 +739,7 @@ In the online version, each quiz question gives instant feedback on every option
 2. Patients may have been told they had a serious inherited heart condition, had unnecessary tests or treatment, and relatives may have been tested and given wrong answers.
 3. Databases need people from many ancestries. Otherwise, people from under-studied groups receive more uncertain and more wrong results.
 
-### From rare to common: the genetics of complex disorders {.unnumbered}
+### The genetics of common complex disorders {.unnumbered}
 
 **Practice case 1** (**Oliver's high blood sugar**)
 

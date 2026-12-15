@@ -1,14 +1,14 @@
-# When one variant is enough: rare and monogenic disorders
+# Rare monogenic disorders
 
 ::: {.callout-important title="Optional advanced chapter"}
-You'll need Chapters 3–6 first. This chapter goes further than the core course, and the reading is a little harder. Every new term is still explained.
+You'll need Chapters 3–6 first. This chapter goes further than the core chapters, and the reading is a little harder. Every new term is still explained.
 :::
 
 ## Introduction
 
 Around Lake Maracaibo in Venezuela live some of the largest families ever studied with Huntington disease. Researchers have traced more than 18,000 of their members across 10 generations [@wexler2004]. In 1983, a team studying families with the disease found a DNA marker on chromosome 4 that was inherited together with it [@gusella1983]. Ten years later, the gene itself was found: in every one of 75 families studied, people with the disease had a stretch of repeated CAG letters that was longer than usual [@hdcrg1993]. One variant was enough. How do geneticists prove that a variant causes a disease, and why do the same variant's effects differ from person to person?
 
-## Review
+## Recap
 
 ::: {.quiz #qa1-1}
 A parent has Huntington disease, a dominant condition. What is the chance that each of their children inherits the variant?
@@ -95,9 +95,9 @@ For most such families, the chance that another child will have the same conditi
 
 Mosaicism can also affect body cells. In **somatic mosaicism**, a variant that arose after conception is present in only some of a person's body cells. Recall that the 2018 edited babies were mosaics (Chapter 9).
 
-## Beyond single letters
+## Beyond single letters: larger variants
 
-So far, most variants in this course have changed one or a few letters. Some variants are much larger.
+So far, most variants in this book have changed one or a few letters. Some variants are much larger.
 
 - **Repeat expansions.** A short sequence repeated many times can grow longer from one generation to the next. In Huntington disease, expansion of the CAG repeat happens far more often when the gene is passed on by the father [@gr_hd]. Because the repeat can grow, the disease can start earlier in the next generation, a pattern called **anticipation**. In fragile X syndrome, a CGG repeat in *FMR1* causes the condition when it grows beyond 200 repeats (a full mutation). People with 55 to 200 repeats have a **premutation**. When a woman passes on a premutation, it can expand into a full mutation in her children [@gr_fmr1].
 - **Copy-number variants.** A stretch of thousands to millions of letters can be deleted or duplicated. The 22q11.2 deletion removes about 3 million letters from chromosome 22, and in more than 90% of people it is new rather than inherited [@gr_22q].
@@ -105,7 +105,7 @@ So far, most variants in this course have changed one or a few letters. Some var
 
 ![Variants range in size from a single letter to a whole chromosome.](../assets/svg/a1-variant-ladder.svg){#fig-a1-ladder fig-alt="A ladder with five rungs from smallest to largest: single-letter change, for example the sickle cell variant in HBB; small insertion or deletion, for example a frameshift; repeat expansion, for example the CAG repeat in HTT in Huntington disease; copy-number variant, a stretch of thousands to millions of letters deleted or duplicated, for example the 22q11.2 deletion; aneuploidy, a whole extra or missing chromosome, for example trisomy 21, which causes Down syndrome."}
 
-## Explore
+## Interactive model
 
 ::: {.callout-tip title="Explore"}
 **Variant detective.** Five people, five variants. Reveal the evidence for each and decide where it belongs on the five-tier scale. Only Lily's variant is real; the other four are fictional, made for learning.

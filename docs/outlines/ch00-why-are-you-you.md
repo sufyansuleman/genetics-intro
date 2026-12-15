@@ -1,9 +1,9 @@
-# Ch 0 outline — Why are you you?
+# Ch 0 outline — Who is this course for?
 
 Status: **outline for review**. No prose is written until this is approved.
 Length target: ~25 min. Ch 0 is an orientation chapter: it has no Review section.
 
-## Opening (≤100 words, Real)
+## Introduction (≤100 words, Real)
 Any two people share about 99.6% of their DNA, counting larger variants, or about 99.9% counting single letters only [NHGRI]. Yet two full siblings, with the same parents, can differ in height, eye color and health. Both statements are true. Question to the reader: how can people be so alike in their DNA and still so different?
 
 ## Learning objectives

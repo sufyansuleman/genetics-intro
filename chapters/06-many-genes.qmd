@@ -1,10 +1,10 @@
-# Many genes plus environment
+# Complex traits: genes and environment
 
 ## Introduction
 
 Records from the Netherlands show that the average height of Dutch people has been rising since 1858. In a national survey in 2009, young Dutch men averaged 183.8 cm and young women 170.7 cm [@schonbeck2013]. The Dutch are now among the tallest people in the world [@ncdrisc2016]. The rise took about 150 years, only five or six generations. That is far too short a time for the genes of a whole country to change much. Height clearly runs in families. So what changed?
 
-## Review
+## Recap
 
 ::: {.quiz #q6-1}
 Thomas and Sarah are both carriers of β-thalassemia, and their daughter Lily has the condition. What is the chance that their next child will *not* have it?
@@ -59,7 +59,7 @@ Something else happens as genes are added. Extreme values become rare. To be ver
 
 The shuffle of Chapter 3 also explains why brothers and sisters can differ so much. Oliver is 17 and tall. His sister Grace is 14 and short for her age. Their parents, Emma and Paul, are of average height. Each parent passes on a different random half of their alleles to each child. Part of the reason for the difference is probably that Oliver happened to get more "tall" alleles from both parents, and Grace fewer. Children of the same parents can land at quite different places on the curve.
 
-## The environment matters too
+## The role of the environment
 
 Genes set a range of possible heights. Where a person ends up in that range depends partly on how they grow up. Children who are well fed and rarely seriously ill tend to grow taller than they would otherwise. Researchers link the large rises in height seen in many countries over the past century to better nutrition and fewer childhood illnesses [@ncdrisc2016]. That is how the Dutch could grow so much taller without their genes changing much.
 
@@ -95,7 +95,7 @@ This one variant predicts eye color well, but not perfectly. In one large study 
 
 Other "classic" single-gene traits fare worse. A study of nearly 75,000 people found 49 regions of the genome linked to whether earlobes are attached [@shaffer2017]. And a 1975 study found no evidence for a genetic basis of tongue rolling at all [@martin1975].
 
-## Epigenetics: switches on top of DNA
+## Epigenetics: chemical marks that switch genes on and off
 
 Almost every cell in your body has the same DNA. Yet a liver cell and a skin cell use very different sets of genes (Chapter 2). Part of what keeps each cell type using the right genes is a set of chemical marks attached to the DNA and to the proteins it is wrapped around. These marks are called **epigenetic** marks ("epi" means "on top of"). They do not change the letters of the DNA. They change which genes a cell uses.
 
@@ -103,7 +103,7 @@ Some epigenetic marks change in response to the environment, such as diet, stres
 
 The evidence for that in humans is weak. Epigenetic marks are largely erased and rewritten when eggs and sperm are made, and again in the early embryo [@horsthemke2018]. Studies that seem to show effects across generations are hard to interpret, because families also share genes, homes, food and habits [@horsthemke2018]. Epigenetics is a real and important part of how genes are used. Whether it carries experiences from one generation to the next in humans is still an open question.
 
-## Explore
+## Interactive model
 
 ::: {.callout-tip title="Explore"}
 **Build a height.** Each gene in this model has two copies, and each copy adds a little height or none. Start with one gene, then add more. Watch the shape of the bars. Then change the nutrition setting.

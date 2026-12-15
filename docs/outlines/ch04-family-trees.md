@@ -3,7 +3,7 @@
 Status: **approved 2026-12-07** (A: pedigree as drawn; B: short core section; C: fictional family; D: XLD/mito in In depth only). ~40 min. Model: Ch 1, Ch 3.
 Uses: Ch 3 tools (alleles, Punnett, per-pregnancy chance). Introduces the full case-family pedigree (case bible §1).
 
-## Opening (≤100 words, Real)
+## Introduction (≤100 words, Real)
 Queen Victoria's youngest son, Leopold, had hemophilia, a condition in which blood does not clot properly. Through her daughters, it reached the royal families of Spain, Germany and Russia; Tsarevich Alexei, heir to the Russian throne, was among those affected. In 2009, DNA from the remains of the Russian royal family identified the cause: a variant in *F9*, the gene for clotting factor IX (hemophilia B) [@rogaev2009]. Victoria and her daughters were healthy. Question: how could a condition pass silently through healthy women, and how can a family tree reveal who carried it?
 
 ## Review (2 items, from Ch 3)

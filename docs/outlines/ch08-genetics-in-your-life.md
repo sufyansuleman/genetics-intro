@@ -5,7 +5,7 @@ Spec handling: non-judgmental; facts and options; respect personal and religious
 Case thread: Chloe and Ben (first cousins, engaged) ask about carrier testing; Lily's treatment.
 Overlap to avoid: Ch 6 already teaches PKU biology and newborn screening (pc6-2); Ch 4 already gives the related-parents numbers (bennett2002, sheridan2013); Ch 7 In depth already mentions Cyprus's premarital program.
 
-## Opening (≤100 words, Real) — see Decision A
+## Introduction (≤100 words, Real) — see Decision A
 Option 1 (spec): PKU heel-prick test (Guthrie & Susi 1963), already met in Ch 6, now told from the test's side: one drop of blood on a card, now used to screen every newborn for many conditions (TODO(verify) number of conditions, e.g. UK 9, US RUSP ~35 core).
 Option 2: Cyprus 1970s: thalassemia was so common that ~1 in 135 births was expected to be affected; within a few years of a prevention program, far fewer affected babies were born (23 vs 71 expected in 1978) [Angastiniotis & Hadjiminas 1981]. Question: how can a test change a whole country's future?
 

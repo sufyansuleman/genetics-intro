@@ -5,7 +5,7 @@ Spec handling: ethics presented neutrally; secular and religious perspectives qu
 Case thread: Lily (8 months, TDT) and whether gene editing could one day treat her; Thomas and Sarah (both carriers) think about another child (they already have Jack and Lily) (Decision A).
 Overlap to avoid: Ch 8 already lists reproductive options neutrally and names gene therapy (kattamis2022, locatelli2022/2024). Ch 9 adds *how* editing works and the *questions*, not the list again.
 
-## Opening (≤100 words, Real)
+## Introduction (≤100 words, Real)
 November 2018: He Jiankui announced that twin girls had been born from embryos he had edited with CRISPR, aiming to make them resistant to HIV. Scientists around the world condemned it; in December 2019 a court in Shenzhen sentenced him to three years in prison. Question: if we *can* change the DNA of future children, *should* we, and who decides?
 
 ## Review (2 items)

@@ -6,7 +6,7 @@ Adaptation: the spec planned to introduce the family only here, but the family h
 Consistency: every fact checked against `docs/case-bible.md` (genotypes, ages, Ch 8 results: Chloe carrier, Ben negative; Peter −13910T; Jack blue eyes; Lily `HBB c.118C>T p.(Gln40Ter)` homozygous).
 Tone: clinical, neutral, respectful; no stigma toward cousin marriage, disability or any community.
 
-## Opening (≤60 words)
+## Introduction (≤60 words)
 "You now have every tool you need. Apply them to one family." One paragraph: how to use the chapter (work each step, hints optional, links back).
 
 ## Learning objectives (Decision C)

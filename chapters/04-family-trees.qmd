@@ -1,10 +1,10 @@
-# Family trees: reading the evidence
+# Family trees and patterns of inheritance
 
 ## Introduction
 
 Queen Victoria's youngest son, Leopold, had hemophilia, a condition in which blood does not clot properly. Victoria herself was healthy, and so were her daughters. Yet over the next two generations, hemophilia appeared among her grandsons and great-grandsons in the royal families of Germany, Spain and Russia [@retief2013]. The best known was Alexei, heir to the Russian throne. In 2009, DNA from the remains of the Russian royal family revealed the cause: a variant in *F9*, the gene for a clotting protein called factor IX [@rogaev2009]. How could a condition pass silently through healthy women, and how can a family tree reveal who carried it?
 
-## Review
+## Recap
 
 ::: {.quiz #q4-1}
 Both parents are carriers (*Aa*). What is the chance that a child is *aa*?
@@ -100,7 +100,7 @@ Hemophilia is the classic example. Blood clotting depends on a set of proteins c
 
 Leopold's own family shows the father-to-daughter rule. He passed his X to his daughter, Alice, who was therefore a carrier. Her son Rupert had hemophilia.
 
-## The healthy sibling's chances
+## Could a healthy sibling be a carrier?
 
 Lily's brother Jack is six and healthy. Is he a carrier?
 
@@ -114,7 +114,7 @@ The same reasoning applies to every unaffected brother or sister of a child with
 
 ![Jack's chances. Once the *bb* box is ruled out, two of the three remaining boxes are carriers.](../assets/fallback/sibling-chance.svg){#fig-ch4-sibling fig-alt="A Punnett square for two Bb parents with the bb box crossed out. The two Bb boxes are highlighted, showing a 2 in 3 chance that an unaffected sibling is a carrier."}
 
-## Related parents
+## When parents are related: consanguinity
 
 Thomas and Sarah are first cousins: their fathers, Peter and John, are brothers. Cousin marriage is common in many communities. In one large study in Bradford, England, 18% of babies had parents who were first cousins [@sheridan2013]. Cousin marriage also changes the genetics of a family in one specific way.
 
@@ -130,7 +130,7 @@ The full family tree shows the loop: two lines of descent leave the same pair of
 
 ![Lily's extended family over four generations. The shaded lines trace how one variant from the shared great-grandparents could reach both Thomas and Sarah. Sarah is drawn next to Thomas, out of birth order: she is the youngest of her siblings.](../assets/svg/ch04-case-pedigree.svg){#fig-ch4-case fig-alt="A four-generation pedigree. Generation I: deceased great-grandparents. Generation II: their sons Peter and John with their wives Margaret and Anne. Generation III: Emma and Thomas, children of Peter; Helen, Mark and Sarah, children of John; with their partners. Thomas and Sarah are joined by a double line and marked as carriers. Generation IV: Oliver and Grace; Jack and Lily, with Lily affected and marked as proband; Chloe and Ben, joined by a dashed line labeled engaged. The lines from the great-grandparents through Peter to Thomas and through John to Sarah are highlighted."}
 
-## Explore
+## Interactive model
 
 ::: {.callout-tip title="Explore"}
 **Pedigree detective.** Five family trees, from easy to hard. For each, decide which pattern of inheritance fits and see which clue settles it.
@@ -190,7 +190,7 @@ Then:
 2. Which people **must** be carriers? Add a dot to their symbols.
 3. Write "2/3" next to Jack. Which other people **might** be carriers?
 
-Compare your drawing with the full family tree in the "Related parents" section.
+Compare your drawing with the full family tree in the "When parents are related: consanguinity" section.
 :::
 
 ## Self-assessment

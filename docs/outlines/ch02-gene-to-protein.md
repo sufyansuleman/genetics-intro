@@ -3,7 +3,7 @@
 Status: **outline for review**. ~35 min. Model: Ch 1.
 Coverage additions: gene regulation as core content (ASHG concept 10), not an optional widget.
 
-## Opening (≤100 words, Real)
+## Introduction (≤100 words, Real)
 Since the early 1980s, much of the insulin used by people with diabetes has been made by bacteria carrying the human insulin gene. A bacterium and a human last shared an ancestor billions of years ago (or drop this clause), yet the bacterium reads the human instructions correctly. Question: what does it mean to "read" a gene, and why can such different organisms read the same one?
 Facts: Humulin, FDA approval Oct 1982 (TODO(verify) from FDA or Lilly source).
 

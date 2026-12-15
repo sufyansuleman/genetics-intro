@@ -1,10 +1,10 @@
-# Variants: typos in the instructions
+# Genetic variants and their effects
 
 ## Introduction
 
 In 1949, the chemist Linus Pauling and his colleagues compared hemoglobin from people with and without sickle cell anemia. When they placed the two proteins in an electric field, they moved at different speeds: the hemoglobin itself was different. They called sickle cell anemia "a molecular disease", the first disease traced to a change in a specific protein [@pauling1949]. In 1957, Vernon Ingram found the difference. Of nearly 300 amino acids in each half of the hemoglobin molecule, just one had changed: a glutamate had been replaced by a valine [@ingram1957]. How can one changed building block, made by one changed letter of DNA, cause a lifelong disease?
 
-## Review
+## Recap
 
 ::: {.quiz #q5-1}
 The codons GAA and GAG both code for the amino acid glutamate. A DNA change turns GAA into GAG. What happens to the protein?
@@ -60,7 +60,7 @@ Chapter 2 showed that a gene is read three letters at a time, in codons. A chang
 
 A sentence made of three-letter words shows the idea. Take "THE CAT ATE THE RAT". Changing one letter can turn RAT into HAT. That is like a missense change: one word is different, but the sentence is still readable. Or it can turn a word into a full stop. That is like a nonsense change: the sentence is cut short.
 
-Both of the hemoglobin conditions in this course start with a single-letter change in *HBB*, the β-globin gene. In sickle cell anemia, the codon GAG becomes GTG. GAG codes for glutamate and GTG for valine: a missense change. In Lily's family, the codon CAG becomes TAG. CAG codes for glutamine, but TAG is a stop codon: a nonsense change.
+Both of the hemoglobin conditions in this book start with a single-letter change in *HBB*, the β-globin gene. In sickle cell anemia, the codon GAG becomes GTG. GAG codes for glutamate and GTG for valine: a missense change. In Lily's family, the codon CAG becomes TAG. CAG codes for glutamine, but TAG is a stop codon: a nonsense change.
 
 ![Kinds of variant, shown as changes to a sentence of three-letter words.](../assets/svg/ch05-sentence-analogy.svg){#fig-ch5-analogy fig-alt="Five rows of three-letter words. Original: THE CAT ATE THE RAT. Missense: THE CAT ATE THE HAT, with the H highlighted. Nonsense: THE CAT ATE followed by a stop box. Frameshift, after deleting the C of CAT: THE ATA TET HER AT. In-frame deletion, after removing the word ATE: THE CAT THE RAT. A footnote says silent changes have no sentence equivalent."}
 
@@ -108,7 +108,7 @@ flowchart TB
   B -->|"No"| D["Change copied when the cell divides: a new variant"]
 ```
 
-## Inherited, de novo or somatic
+## When and where a variant arises: inherited, de novo or somatic
 
 Where a variant arises decides who carries it and whether it can be passed on.
 
@@ -120,7 +120,7 @@ This explains a puzzle that genetic counselors meet often: a child with a geneti
 
 ![Where a variant arises decides who carries it and whether it can be passed on.](../assets/svg/ch05-origins.svg){#fig-ch5-origins fig-alt="A flowchart with three paths. A variant already in a parent's egg or sperm cells leads to an inherited variant: in every cell of the child, can be passed on. A new variant in one egg or sperm or the early embryo leads to a de novo variant: in every or most cells of the child, neither parent has it, can be passed on. A variant that arises in one body cell later in life leads to a somatic variant: only in that cell's descendants, such as a tumor, not passed on."}
 
-## Explore
+## Interactive model
 
 ::: {.callout-tip title="Explore"}
 **Edit the gene.** These are the first 11 codons of the real *HBB* gene, with a stop codon added to end the excerpt. Change, add or delete letters and watch the protein change. Try the presets, including the sickle cell variant.

@@ -1,10 +1,10 @@
-# Inheritance: the rules of the game
+# Principles of inheritance
 
 ## Introduction
 
 In February and March 1865, a monk named Gregor Mendel read a paper to the Natural History Society of Brno, in what is now the Czech Republic [@mendel1866]. He described experiments on pea plants that, in his own words, had taken eight years. He had crossed plants and counted their offspring by the thousand: one experiment alone produced 7,324 seeds. The counts fell into simple ratios that repeated from trait to trait. Nobody in the room knew about DNA, chromosomes or genes. How could counting peas reveal rules that still predict the chances for a human family today?
 
-## Review
+## Recap
 
 ::: {.quiz #q3-1}
 How many chromosomes does a typical human body cell contain?
@@ -50,7 +50,7 @@ The trait that we can see or measure is the **phenotype**. A phenotype can be th
 
 ![A pair of chromosomes, one from each parent. The same gene sits at the same position on both, but the two copies can be different alleles.](../assets/svg/ch03-alleles.svg){#fig-ch3-alleles fig-alt="Two matching chromosomes labeled from mother and from father, with a gene marked at the same position. One copy is allele A and the other allele a, giving genotype Aa, heterozygous. Below, three examples: AA homozygous, Aa heterozygous, aa homozygous."}
 
-## Mendel's peas: dominant and recessive
+## Mendel's peas: dominant and recessive alleles
 
 Mendel began with pea plants that were **true-breeding**: plants with round seeds produced only round seeds, generation after generation, and plants with wrinkled seeds produced only wrinkled seeds.
 
@@ -109,7 +109,7 @@ A Punnett square gives expected proportions, not a forecast for a particular fam
 
 ![A Punnett square for two carriers (*Aa* × *Aa*). One box in four is *aa*.](../assets/svg/ch03-punnett.svg){#fig-ch3-punnett fig-alt="A two-by-two grid. Gametes A and a from one parent along the top, A and a from the other down the side. Boxes: AA, Aa, Aa, aa; the aa box is hatched. Below: 1 AA to 2 Aa to 1 aa, giving 3 with the dominant trait to 1 with the recessive trait."}
 
-## Explore
+## Interactive model
 
 ::: {.callout-tip title="Explore"}
 **Punnett square builder.** Choose a genotype for each parent and see the possible children and their proportions.

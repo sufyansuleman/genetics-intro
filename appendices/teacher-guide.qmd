@@ -6,7 +6,7 @@ This guide is for teachers who use the book with a class. Each chapter section g
 
 The book has one core path, Chapters 0 to 10, which moves from DNA to disease and ends with an integrative case study. The two chapters of the advanced track (A1 and A2) are optional. They follow the case study and assume learners have finished Chapters 3 to 6. Every chapter has an interactive widget with a static PDF fallback, a hands-on activity, a short quiz and practice cases. Chapter 0 has no activity, so use its widget in that slot.
 
-A family thread runs through the course. Lily's family appears in the pedigrees of Chapter 4 and the variants of Chapter 5, and returns in the case study in Chapter 10. Learners who finish a chapter can see the same family in a new light. Keep the answer pages and this guide's answer key for yourself: in the PDF, answers to the quizzes and practice cases are collected in an appendix.
+A family thread runs through the book. Lily's family appears in the pedigrees of Chapter 4 and the variants of Chapter 5, and returns in the case study in Chapter 10. Learners who finish a chapter can see the same family in a new light. Keep the answer pages and this guide's answer key for yourself: in the PDF, answers to the quizzes and practice cases are collected in an appendix.
 
 ## Pacing {.unnumbered}
 
@@ -14,28 +14,28 @@ Lesson counts assume 45-minute lessons and are suggestions. Shorten them by sett
 
 | Chapter | Title | Suggested lessons | Activity |
 |:--|:----------------------|:--:|:------------------|
-| 0 | Why are you you? | 1 | None (use the widget) |
-| 1 | DNA: the instruction book in every cell | 2 | Extract DNA from strawberries |
+| 0 | Introduction: similar yet different | 1 | None (use the widget) |
+| 1 | DNA, chromosomes and the genome | 2 | Extract DNA from strawberries |
 | 2 | From gene to protein | 2 | Translate on paper |
-| 3 | Inheritance: the rules of the game | 2 | Coin babies |
-| 4 | Family trees: reading the evidence | 2 | Draw Lily's family tree |
-| 5 | Variants: typos in the instructions | 2 | Mutate a message |
-| 6 | Many genes plus environment | 2 | Dice heights |
-| 7 | Populations, history and ancestry | 2 | Bag of alleles |
-| 8 | Genetics in your life | 2 | Draw the risk |
-| 9 | Editing life: the future and its questions | 2 | Where do you stand? |
-| 10 | Integrative case study | 2 | Counseling role-play |
-| A1 | When one variant is enough: rare and monogenic disorders | 2 | Count the repeats |
-| A2 | From rare to common: the genetics of complex disorders | 2 | Sort the cards |
+| 3 | Principles of inheritance | 2 | Coin babies |
+| 4 | Family trees and patterns of inheritance | 2 | Draw Lily's family tree |
+| 5 | Genetic variants and their effects | 2 | Mutate a message |
+| 6 | Complex traits: genes and environment | 2 | Dice heights |
+| 7 | Population genetics and human ancestry | 2 | Bag of alleles |
+| 8 | Genetic testing and counseling | 2 | Draw the risk |
+| 9 | Genome editing, privacy and ethics | 2 | Where do you stand? |
+| 10 | Case study: one family at the genetics clinic | 2 | Counseling role-play |
+| A1 | Rare monogenic disorders | 2 | Count the repeats |
+| A2 | The genetics of common complex disorders | 2 | Sort the cards |
 
-## Chapter 0: Why are you you? {.unnumbered}
+## Chapter 0: Introduction: similar yet different {.unnumbered}
 
 ### Objectives
 
 1. Define genetics, heredity, variation and the genome.
 2. Explain why a difference of less than half a percent still adds up to millions of DNA letters.
 3. Distinguish traits shaped mostly by one gene, by many genes together with the environment, and mostly by the environment.
-4. Describe how this course is organized and how to use it.
+4. Describe how this book is organized and how to use it.
 
 ### Timing
 
@@ -51,7 +51,7 @@ This chapter has no activity. Use the widget "How similar are we?" instead: ask 
 ### Discussion questions
 
 1. Two people are about 99.6 to 99.9% identical in their DNA, yet they look different. How can both be true?
-2. Why does the course prefer the word *variant* to *mutation*?
+2. Why does the book prefer the word *variant* to *mutation*?
 3. A trait is common in one family across three generations. What evidence would you want before deciding whether it is genetic, environmental or both?
 
 ### Worksheet
@@ -72,7 +72,7 @@ This chapter has no activity. Use the widget "How similar are we?" instead: ask 
 5. Genetic: each child inherits a different combination of each parent's variants. Environmental: siblings differ in diet, illnesses and chance events during development.
 :::
 
-## Chapter 1: DNA: the instruction book in every cell {.unnumbered}
+## Chapter 1: DNA, chromosomes and the genome {.unnumbered}
 
 ### Objectives
 
@@ -174,7 +174,7 @@ Learners write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of t
 5. Gene regulation. Each cell type has its own combination of transcription factors, which bind regulatory DNA next to genes and switch on its own set of genes.
 :::
 
-## Chapter 3: Inheritance: the rules of the game {.unnumbered}
+## Chapter 3: Principles of inheritance {.unnumbered}
 
 ### Objectives
 
@@ -225,7 +225,7 @@ Both parents are carriers (*Aa*); heads means the gamete carries *A* and tails m
 5. 1 in 4, because the chance applies to each pregnancy separately. Both children: 1/4 × 1/4 = 1/16.
 :::
 
-## Chapter 4: Family trees: reading the evidence {.unnumbered}
+## Chapter 4: Family trees and patterns of inheritance {.unnumbered}
 
 ### Objectives
 
@@ -250,7 +250,7 @@ Materials: paper, a pencil and a ruler.
 
 Safety: No hazards. Use the fictional family below rather than your own: family trees can reveal private information, such as adoption or unknown relatives.
 
-Learners use the standard symbols to draw the family described in the chapter, starting with the oldest generation at the top. They mark Lily as the proband, add a dot to the people who must be carriers, write "2/3" next to Jack, and say which other people might be carriers. They then compare their drawing with the full family tree in the "Related parents" section. The chapter marks Thomas and Sarah as carriers, joined by a double line because they are first cousins.
+Learners use the standard symbols to draw the family described in the chapter, starting with the oldest generation at the top. They mark Lily as the proband, add a dot to the people who must be carriers, write "2/3" next to Jack, and say which other people might be carriers. They then compare their drawing with the full family tree in the "When parents are related: consanguinity" section. The chapter marks Thomas and Sarah as carriers, joined by a double line because they are first cousins.
 
 ### Discussion questions
 
@@ -276,7 +276,7 @@ Learners use the standard symbols to draw the family described in the chapter, s
 5. The child of two carriers is 1/4 *BB*, 1/2 *Bb* and 1/4 *bb*. Being unaffected rules out *bb*, leaving three equally likely boxes, two of which are carriers: 2/3.
 :::
 
-## Chapter 5: Variants: typos in the instructions {.unnumbered}
+## Chapter 5: Genetic variants and their effects {.unnumbered}
 
 ### Objectives
 
@@ -327,7 +327,7 @@ Learners write a sentence of five three-letter words, such as THE DOG SAW THE CA
 5. Deleting three letters keeps the rest of the sequence in frame, so only one amino acid is lost. For example, F508del in the *CFTR* gene removes one phenylalanine, whereas deleting one letter shifts the reading frame.
 :::
 
-## Chapter 6: Many genes plus environment {.unnumbered}
+## Chapter 6: Complex traits: genes and environment {.unnumbered}
 
 ### Objectives
 
@@ -377,7 +377,7 @@ Learners roll one die 20 times and tally the results, then roll five dice togeth
 5. Which genes a cell uses. The marks do not change the DNA letters.
 :::
 
-## Chapter 7: Populations, history and ancestry {.unnumbered}
+## Chapter 7: Population genetics and human ancestry {.unnumbered}
 
 ### Objectives
 
@@ -428,7 +428,7 @@ Each group starts with 5 beads of each color (frequency 0.5 for each allele), dr
 5. About 93 to 95%.
 :::
 
-## Chapter 8: Genetics in your life {.unnumbered}
+## Chapter 8: Genetic testing and counseling {.unnumbered}
 
 ### Objectives
 
@@ -479,7 +479,7 @@ Learners shade one grid per card, write each number as a percentage and a fracti
 5. Transfusions bring in iron, which the body cannot get rid of. Chelation medicines bind the extra iron so the body can remove it.
 :::
 
-## Chapter 9: Editing life: the future and its questions {.unnumbered}
+## Chapter 9: Genome editing, privacy and ethics {.unnumbered}
 
 ### Objectives
 
@@ -531,7 +531,7 @@ The teacher reads a statement (the chapter's examples are "Parents should be all
 5. Life, disability and long-term care insurance. GINA covers health insurance and employment.
 :::
 
-## Chapter 10: Integrative case study {.unnumbered}
+## Chapter 10: Case study: one family at the genetics clinic {.unnumbered}
 
 ### Objectives
 
@@ -579,7 +579,7 @@ The counselor explains Lily's result and the chance for another pregnancy, using
 5. No. Exa-cel edits blood stem cells (somatic editing), so Lily's eggs would not be changed.
 :::
 
-## Advanced chapter A1: When one variant is enough: rare and monogenic disorders {.unnumbered}
+## Advanced chapter A1: Rare monogenic disorders {.unnumbered}
 
 ### Objectives
 
@@ -636,7 +636,7 @@ Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38
 5. One parent may have germline mosaicism: the variant is in some of their eggs or sperm. The chance is low, but higher than for other families.
 :::
 
-## Advanced chapter A2: From rare to common: the genetics of complex disorders {.unnumbered}
+## Advanced chapter A2: The genetics of common complex disorders {.unnumbered}
 
 ### Objectives
 

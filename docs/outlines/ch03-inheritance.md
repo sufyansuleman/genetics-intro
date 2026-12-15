@@ -3,7 +3,7 @@
 Status: **approved 2026-12-03** (A: keep all core; B: family introduced here; C: as proposed). ~40 min. Model: Ch 1.
 Coverage additions (docs/coverage-matrix.md, concepts 4, 5, 13): meiosis made explicit; independent assortment in the core path; crossing over / recombination as the reason siblings differ.
 
-## Opening (≤100 words, Real)
+## Introduction (≤100 words, Real)
 In 1865 a monk named Gregor Mendel stood before the Natural History Society of Brno and described eight years of work with pea plants. He had crossed plants, counted their offspring by the thousand, and found that traits came back in fixed ratios. Nobody in the room knew what DNA or a gene was. Question: how could counting peas reveal rules that still predict the chances for a human family today?
 Facts: read Feb 8 and Mar 8 1865; published 1866 (hooks-and-cases, TODO(verify) primary citation). "Eight years" TODO(verify) (Mendel states his experiments ran ~1856–1863) or drop.
 

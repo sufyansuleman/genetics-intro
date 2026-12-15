@@ -5,7 +5,7 @@ Coverage addition (docs/coverage-matrix.md, concept 11): one gene–gene interac
 Case thread: Jack's blue eyes (*HERC2/OCA2*); Oliver (tall) and Grace (short) as siblings who differ in height.
 Resolves the Ch 5 Looking-ahead `TODO verify Dutch height claim`.
 
-## Opening (≤100 words, Real)
+## Introduction (≤100 words, Real)
 Around 1860, Dutch men were among the shorter men in Europe (TODO(verify) starting height, e.g. ~165 cm for conscripts). Today young Dutch men average about 184 cm and young women about 171 cm, among the tallest people in the world [Schönbeck 2013; NCD-RisC 2016]. That took about 150 years, only five or six generations: far too fast for the gene pool to have changed much. Question: if height is "in the genes", what changed?
 
 ## Review (2 items, from Ch 3 and Ch 5)

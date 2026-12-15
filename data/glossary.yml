@@ -581,7 +581,7 @@
 - term: mutation
   slug: mutation
   aliases: [mutations]
-  def: "A word geneticists use for a change in DNA. In everyday speech it suggests something harmful, so this course uses *variant* as the neutral term."
+  def: "A word geneticists use for a change in DNA. In everyday speech it suggests something harmful, so this book uses *variant* as the neutral term."
   chapter: index.qmd
 - term: natural frequencies
   slug: natural-frequencies

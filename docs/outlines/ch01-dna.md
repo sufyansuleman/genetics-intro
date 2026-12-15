@@ -3,7 +3,7 @@
 Status: **outline for review**. Length target ~35 min. No Review section (first content chapter).
 Includes the coverage-matrix addition for Ch 1: **DNA replication** (ASHG concept 4).
 
-## Opening (≤100 words, Real)
+## Introduction (≤100 words, Real)
 Stretched end to end, the DNA in one of your cells would be about 2 meters long. The nucleus that holds it is only 5–10 micrometers across, smaller than the width of a hair. Question: how does a cell pack it, and how does it copy all of it every time it divides?
 Sources: 2 m shown as a calculation (≈ 6 billion letters × 0.34 nm per letter); nucleus size from BioNumbers. TODO: a citable source for 0.34 nm per base pair (Watson & Crick 1953).
 

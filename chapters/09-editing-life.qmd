@@ -1,10 +1,10 @@
-# Editing life: the future and its questions
+# Genome editing, privacy and ethics
 
 ## Introduction
 
 On 25 November 2018, the world learned that a researcher in China, He Jiankui, had edited the DNA of human embryos. Two of those embryos had become twin girls. He had tried to change a gene called *CCR5* so that the girls could not be infected with HIV [@greely2019]. Scientists around the world condemned the experiment. In December 2019, a Chinese court sentenced him to three years in prison [@mittr2019]. If we *can* change the DNA of future children, *should* we? And who gets to decide?
 
-## Review
+## Recap
 
 ::: {.quiz #q9-1}
 Lily has two copies of a nonsense variant in *HBB*. What happens to the β-globin protein made from these copies?
@@ -39,7 +39,7 @@ After this chapter, you should be able to:
 5. Describe risks to genetic privacy and the laws that limit genetic discrimination.
 6. Compare arguments from different ethical and religious viewpoints without judging them.
 
-## CRISPR: find and cut
+## How CRISPR edits DNA
 
 **CRISPR** began as a defense system in bacteria, which use it to cut up the DNA of viruses that attack them. In 2012, Jennifer Doudna, Emmanuelle Charpentier and their colleagues showed that one part of this system could be programmed to cut almost any DNA sequence they chose [@jinek2012]. In 2020, Charpentier and Doudna won the Nobel Prize in Chemistry "for the development of a method for genome editing" [@nobel2020].
 
@@ -59,7 +59,7 @@ flowchart TB
   C --> E["Repair using a supplied template:<br/>a new sequence is written in."]
 ```
 
-## Somatic or germline?
+## Body cells or reproductive cells: somatic and germline editing
 
 Where an edit happens matters as much as what it changes.
 
@@ -69,7 +69,7 @@ Where an edit happens matters as much as what it changes.
 
 ![Somatic editing changes one person and is not passed on. Germline editing can be passed on to future generations.](../assets/svg/ch09-somatic-germline.svg){#fig-ch9-somatic-germline fig-alt="Two family trees side by side. Left, somatic editing: one person in the middle generation is marked as edited, and their children are not edited. Right, germline editing: an edited embryo grows into a person, and the edit is passed to that person's children and to one of the two grandchildren."}
 
-## Editing blood cells: exa-cel
+## Editing blood cells: the first approved CRISPR therapy
 
 Remember from Chapter 2 that a baby before birth makes **fetal hemoglobin**, which uses γ-globin instead of β-globin. After birth, a gene called *BCL11A* helps switch fetal hemoglobin off. People with sickle cell disease or β-thalassemia have problems only with β-globin. So if their red blood cells kept making fetal hemoglobin, the disease would be much milder.
 
@@ -81,7 +81,7 @@ This is somatic editing. It treats one person, and their children cannot inherit
 
 ![How exa-cel works: the patient's own blood stem cells are edited outside the body and returned.](../assets/svg/ch09-exacel.svg){#fig-ch9-exacel fig-alt="A loop of five steps: collect blood stem cells from the patient; edit the cells in a lab so CRISPR switches off the BCL11A enhancer; chemotherapy clears the old bone marrow; the edited cells are put back; new red blood cells make fetal hemoglobin. A note says the cells are edited outside the body and the change is not passed to children."}
 
-## The 2018 edited babies
+## The 2018 gene-edited babies
 
 He Jiankui edited embryos so that they would lack working *CCR5*, a gene that HIV uses to enter cells. Some people naturally carry a 32-letter deletion in *CCR5* that protects them. But the edits in the twins were different from this natural deletion. The babies were also **mosaics**: some of their cells were edited and others were not [@greely2019]. A court later confirmed that a third edited child had been born [@mittr2019].
 
@@ -93,7 +93,7 @@ Scientists condemned the work for several reasons [@greely2019]:
 
 In 2023, the international summit of scientists on genome editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. The World Health Organization has published recommendations on how genome editing should be governed [@who2021]. Many European countries have ratified (formally accepted) the Oviedo Convention. There, any change to the human genome must not aim "to introduce any modification in the genome of any descendants" [@oviedo1997].
 
-## Your DNA, your privacy
+## Who can see your DNA? Genetic privacy
 
 Millions of people have sent saliva to **direct-to-consumer** companies to learn about their ancestry (Chapter 8). Some then upload their results to genealogy websites to find relatives. But you share DNA with your relatives: about half with a parent or sibling, and smaller amounts with cousins. So when you share your DNA, you also share information about people who never agreed to it.
 
@@ -112,7 +112,7 @@ How far can it reach? Researchers studied a database of 1.28 million people. The
 | Council of Europe | Oviedo Convention, 1997 | Bans discrimination "on grounds of ... genetic heritage" | Only in countries that have ratified it [@oviedo1997] |
 | European Union | Charter of Fundamental Rights, Article 21 | Bans discrimination based on "genetic features" | Applies to EU bodies, and to EU countries when they apply EU law [@eucharter2000] |
 
-## Perspectives
+## Different views on gene editing
 
 People reach different answers about gene editing because they start from different values. The quotes below are examples of how some thinkers and traditions reason. They do not speak for everyone who shares a background, and you do not have to agree with any of them.
 
@@ -128,7 +128,7 @@ People reach different answers about gene editing because they start from differ
 
 Notice that the views above agree more than you might expect: most accept somatic treatment of disease and are cautious about heritable changes, at least for now. They differ on *why*, and on what might change their minds.
 
-## Explore
+## Interactive model
 
 ::: {.callout-tip title="Explore"}
 **You decide.** Four real-life situations. Pick a choice in each and see the arguments people make for it and the concerns they raise. There are no right or wrong answers, and nothing is scored.
@@ -292,4 +292,4 @@ Thomas and Sarah are both carriers of the family's *HBB* variant. Their daughter
 
 ## Looking ahead
 
-You now have all the tools of this course: DNA, genes, inheritance, family trees, variants, many genes, populations, testing and editing. In Chapter 10 you will use them all to follow one family from their first questions to their answers.
+You now have all the tools of this book: DNA, genes, inheritance, family trees, variants, many genes, populations, testing and editing. In Chapter 10 you will use them all to follow one family from their first questions to their answers.

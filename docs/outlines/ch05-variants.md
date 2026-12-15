@@ -4,7 +4,7 @@ Status: **approved 2026-12-07** (A: name codon 39 nonsense; B: six sections; C: 
 Coverage addition (docs/coverage-matrix.md, concept 12): causes of variants (replication errors, UV, chemicals; repair; de novo rate).
 Case thread: Lily's *HBB* variant is named here (Decision A).
 
-## Opening (≤100 words, Real)
+## Introduction (≤100 words, Real)
 In 1949, Linus Pauling and colleagues compared hemoglobin from people with and without sickle cell anemia. The two proteins moved differently in an electric field: the disease came from a change in one protein. They called it "a molecular disease" [Pauling 1949]. A few years later, Vernon Ingram showed that the difference was a single amino acid out of nearly 150 in each β-globin chain [Ingram 1957]. Question: how can one changed building block, and one changed DNA letter, cause a lifelong disease?
 
 ## Review (2 items, from Ch 2 and Ch 4)

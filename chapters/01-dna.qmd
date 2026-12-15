@@ -1,8 +1,8 @@
-# DNA: the instruction book in every cell
+# DNA, chromosomes and the genome
 
 ## Introduction
 
-Stretched out end to end, the DNA inside one of your cells would be about 2 meters long. You can check this figure yourself. A typical cell holds two copies of the genome, about 6 billion letters in total [@nhgri_variation], and neighboring letters sit about 0.34 nanometers apart [@watson1953]. Yet the nucleus that holds all this DNA is only 5–10 micrometers across [@bionumbers_nucleus], far too small to see without a microscope. Every time a cell divides, it must also copy all of it. How does a cell pack so much DNA into so little space, and how does it copy it accurately?
+Stretched out end to end, the DNA inside one of your cells would be about 2 meters long. You can check this figure yourself. A typical cell holds two copies of the genome, about 6 billion letters in total [@nhgri_variation], and neighboring letters sit about 0.34 nanometers apart [@watson1953]. Multiply the two: 6 billion × 0.34 nanometers is about 2 meters. Yet the nucleus that holds all this DNA is only 5–10 micrometers across [@bionumbers_nucleus], far too small to see without a microscope. Every time a cell divides, it must also copy all of it. How does a cell pack so much DNA into so little space, and how does it copy it accurately?
 
 ## Learning objectives
 
@@ -14,15 +14,15 @@ After this chapter, you should be able to:
 4. Explain how base pairing allows DNA to be copied.
 5. Explain why nearly every cell carries the same genome, and name the exceptions.
 
-## From body to base pair
+## From the body to the DNA molecule
 
 Your body is built from organs such as the heart, lungs and skin. Each organ is made of **cells**, the smallest units that can live on their own. Human cells are tiny. A small white blood cell called a lymphocyte is about 7 micrometers (µm) across [@bionumbers_lymphocyte]. A micrometer is a thousandth of a millimeter.
 
-Most human cells contain a **nucleus**, a compartment enclosed by a membrane. A typical nucleus is 5–10 µm across [@bionumbers_nucleus], so in a small cell such as a lymphocyte it fills most of the cell. The nucleus holds the cell's DNA, packed into structures called **chromosomes**. Each chromosome is a single, very long DNA molecule wrapped around proteins.
+Most human cells contain a **nucleus**, a compartment enclosed by a membrane, a thin flexible layer that separates it from the rest of the cell. A typical nucleus is 5–10 µm across [@bionumbers_nucleus], so in a small cell such as a lymphocyte it fills most of the cell. The nucleus holds the cell's DNA, packed into structures called **chromosomes**. Each chromosome is a single, very long DNA molecule wrapped around proteins, the large molecules that do most of the work in a cell (Chapter 2).
 
 DNA itself is a **double helix**: two strands twisted around each other, like a twisted ladder. The helix is about 2 nanometers (nm) wide [@watson1953], and a nanometer is a thousandth of a micrometer. The rungs of the ladder are pairs of chemical units called **bases**. Neighboring base pairs sit about 0.34 nm apart [@watson1953].
 
-Most steps from the body down to a base pair are many times smaller than the one before. The diagram summarizes the levels, and the Explore section below lets you move through them.
+Each level, from the body down to a base pair, is usually many times smaller than the one above it. The diagram summarizes the levels, and the Interactive model section below lets you move through them.
 
 ```{mermaid}
 %%| fig-cap: "Levels of organization, from the whole body to a single base pair."
@@ -41,7 +41,7 @@ flowchart TB
 
 Most human cells contain **46 chromosomes**, arranged in **23 pairs**. One chromosome of each pair comes from the mother, through the egg, and the other from the father, through the sperm. The two chromosomes of a pair carry the same genes in the same order, although they may carry different variants of those genes.
 
-Twenty-two of the pairs are numbered 1 to 22 and are called **autosomes**. They are numbered roughly from largest to smallest. The remaining pair are the **sex chromosomes**. Most females have two X chromosomes (XX), and most males have one X and one Y (XY). There is natural variation in sex chromosomes and in sex development, which the advanced track touches on.
+Twenty-two of the pairs are numbered 1 to 22 and are called **autosomes**. They are numbered roughly from largest to smallest. The remaining pair are the **sex chromosomes**. Most females have two X chromosomes (XX), and most males have one X and one Y (XY). Some people have other combinations, such as a single X or XXY, and sex development also varies naturally.
 
 An image of all the chromosomes of a cell, sorted into pairs, is called a **karyotype**. Clinical laboratories use karyotypes to check whether a person has the usual number and structure of chromosomes.
 
@@ -55,17 +55,17 @@ Each strand of DNA is a chain of building blocks called **nucleotides**. Every n
 
 The two strands are held together by their bases, which pair in a fixed way: **A pairs with T, and G pairs with C**. This rule is called **complementary base pairing**. Because of it, if you know the sequence of one strand, you can work out the other. If one strand reads ATGC, its partner reads TACG.
 
-James Watson and Francis Crick published the double-helix model in 1953 [@watson1953]. Their model depended on X-ray diffraction images of DNA produced by Rosalind Franklin and Raymond Gosling, published in the same issue of *Nature* [@franklin1953]. A few years earlier, Erwin Chargaff had found that DNA contains roughly equal amounts of A and T, and of G and C [@chargaff1950]. Base pairing explains this pattern.
+James Watson and Francis Crick published the double-helix model in 1953 [@watson1953]. Their model depended on X-ray images of DNA fibers produced by Rosalind Franklin and Raymond Gosling, which revealed its helical shape. These images were published in the same issue of *Nature* [@franklin1953]. A few years earlier, Erwin Chargaff had found that DNA contains roughly equal amounts of A and T, and of G and C [@chargaff1950]. Base pairing explains this pattern.
 
 The order of the bases along a strand is called the **DNA sequence**. The sequence, not the shape of the molecule, carries the genetic information.
 
 ![DNA as a ladder (left) and as a double helix (right). The backbones form the sides; base pairs (A–T and G–C) form the rungs.](../assets/svg/ch01-base-pairing.svg){#fig-ch1-pairing fig-alt="Left: a straight ladder of six base pairs, A–T, G–C, T–A, C–G, A–T and G–C, between two labeled sugar-phosphate backbones. Right: the same ladder twisted into a double helix."}
 
-## How DNA copies itself
+## How DNA copies itself: replication
 
 Before a cell divides, it must copy its entire genome so that each new cell receives a complete set. This process is called **DNA replication**.
 
-Base pairing makes replication possible. The two strands of the helix separate, much like a zipper opening. Each separated strand then serves as a **template**. Enzymes read the template and build a new partner strand by placing the matching base opposite each letter: A opposite T, and G opposite C. The result is two DNA molecules, each with the same sequence as the original.
+Base pairing makes replication possible. The two strands of the helix separate, much like a zipper opening. Each separated strand then serves as a **template**. Enzymes, proteins that carry out chemical reactions in the cell, read the template and build a new partner strand by placing the matching base opposite each letter: A opposite T, and G opposite C. The result is two DNA molecules, each with the same sequence as the original.
 
 Each new molecule contains one original strand and one newly built strand. Biologists call this **semiconservative replication**, because half of each original molecule is kept. Matthew Meselson and Franklin Stahl demonstrated it experimentally in bacteria in 1958 [@meselson1958]; the In depth box below describes how.
 
@@ -83,7 +83,7 @@ There are a few exceptions to “the same genome everywhere”. Mature red blood
 
 ![Three cell types with the same genome. Each uses a different set of genes.](../assets/svg/ch01-same-genome.svg){#fig-ch1-same-genome fig-alt="A skin cell, a heart muscle cell and a cell in the eye, each containing the same DNA icon. Below each, a row of four gene boxes with different boxes highlighted as genes in use."}
 
-## Explore
+## Interactive model
 
 ::: {.callout-tip title="Explore: Zoom into you"}
 Move the slider from the whole body down to a single base pair. At each level, note the size and how it compares with the level above.
@@ -239,7 +239,7 @@ Mature red blood cells lose their nucleus as they develop, yet genetic tests are
 
 ## Summary
 
-- The body is organized in levels: organs, cells, the nucleus, chromosomes, DNA and base pairs, each far smaller than the one before.
+- The body is organized in levels: organs, cells, the nucleus, chromosomes, DNA and base pairs, each usually much smaller than the one before.
 - Most human cells carry **46 chromosomes** in **23 pairs**: 22 pairs of autosomes and one pair of sex chromosomes. One chromosome of each pair comes from each parent.
 - DNA is a double helix of two strands held together by **complementary base pairing**: A with T, and G with C.
 - In **replication**, each strand serves as a template for a new partner, so each new molecule keeps one original strand.

@@ -1,4 +1,4 @@
-# Integrative case study
+# Case study: one family at the genetics clinic
 
 ::: {.callout-important title="A hypothetical case"}
 This is a hypothetical case constructed for teaching. Any resemblance to real persons is coincidental.
@@ -6,7 +6,7 @@ This is a hypothetical case constructed for teaching. Any resemblance to real pe
 
 You now have every tool you need. Apply them to one family.
 
-You have met Lily's family throughout this course. In this chapter, they come to a genetics clinic together. You will work through their case the way a clinical team does: what brought them in, their family history, the test results, the questions they ask and a final summary. Each step uses tools from earlier chapters. Hints are there if you need them, and each step links back to the chapter it draws on.
+You have met Lily's family throughout this book. In this chapter, they come to a genetics clinic together. You will work through their case the way a clinical team does: what brought them in, their family history, the test results, the questions they ask and a final summary. Each step uses tools from earlier chapters. Hints are there if you need them, and each step links back to the chapter it draws on.
 
 ## Learning objectives
 
@@ -403,9 +403,9 @@ In the US, GINA protects against genetic discrimination in:
 ## Summary
 
 - A clinical case moves from **presentation** to **family history**, **investigations**, **questions** and a **summary**.
-- One family's questions used every part of this course: DNA and proteins, inheritance, family trees, variants, many-gene traits, populations, testing and editing.
+- One family's questions used every part of this book: DNA and proteins, inheritance, family trees, variants, many-gene traits, populations, testing and editing.
 - Good genetic counseling explains risks clearly, often as natural frequencies, lists the options without pushing one, and respects each family's values.
 
 ## Looking ahead
 
-You have completed the core course. Your [completion page](completion.qmd) lets you print a personal record of your learning. [Where next?](where-next.qmd) suggests free resources, including the optional advanced chapters, which return to this family to look at rare and common diseases in more depth.
+You have completed the core chapters. Your [completion page](completion.qmd) lets you print a personal record of your learning. [Further reading and next steps](where-next.qmd) suggests free resources, including the optional advanced chapters, which return to this family to look at rare and common diseases in more depth.

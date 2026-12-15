@@ -1,10 +1,10 @@
-# Populations, history and ancestry
+# Population genetics and human ancestry
 
 ## Introduction
 
 Almost every baby can digest lactose, the sugar in milk, using an enzyme called lactase. In most people, the body makes much less lactase after early childhood: an estimated 65% of adults worldwide lose most of the ability [@itan2010]. But in people of European ancestry, and in some groups in Africa, the Middle East and South Asia, adults who can digest milk are common [@itan2010]. In Europe, Arabia and East Africa, different variants have the same effect, and each arose separately [@tishkoff2007; @enattah2008]. Why did the same ability become common in some places and stay rare in others?
 
-## Review
+## Recap
 
 ::: {.quiz #q7-1}
 People who carry one copy of the sickle cell variant are protected against what?
@@ -38,7 +38,7 @@ After this chapter, you should be able to:
 
 ## Allele frequency
 
-So far this course has followed one family. Geneticists also study **populations**: groups of people who live in the same area and mostly have children with each other. All the alleles of all the people in a population together are called its **gene pool**.
+So far this book has followed one family. Geneticists also study **populations**: groups of people who live in the same area and mostly have children with each other. All the alleles of all the people in a population together are called its **gene pool**.
 
 A simple way to describe a gene pool is the **allele frequency**: the share of all copies of a gene in the population that are one particular allele. Each person has two copies of each gene on the autosomes. So a population of 100 people holds 200 copies of each gene. If 10 of those copies are the β-thalassemia allele, its frequency is 10 out of 200, or 0.05 (5%).
 
@@ -48,7 +48,7 @@ Allele frequencies differ from place to place. That is why some genetic conditio
 
 Allele frequencies also change over time. When the allele frequencies of a population change from one generation to the next, the population is evolving. **Evolution**, in genetics, means exactly this: change in allele frequencies over generations.
 
-## Four forces of change
+## Four forces that change populations
 
 What changes allele frequencies? Geneticists describe four main forces.
 
@@ -68,7 +68,7 @@ flowchart TB
 
 The next three sections look at selection, drift and migration in human populations, starting with one of the clearest examples of natural selection in humans: drinking milk.
 
-## Natural selection: milk
+## Natural selection: digesting milk as an adult
 
 The lactase enzyme is made from the gene *LCT*. Being able to digest milk as an adult is called **lactase persistence**. In Europe, it is mostly caused by one variant, known as −13910T. This variant lies in a switch region about 14,000 DNA letters before the start of *LCT*. Chapter 6 met a similar switch for eye color. The variant helps keep *LCT* switched on in adults [@lewinsky2005]. Lactase persistence is dominant: one copy is enough [@itan2010].
 
@@ -90,9 +90,9 @@ Chapter 5 showed that people who carry one copy of the sickle cell variant are s
 
 This explains why Lily's variant is common in Sardinia, which lies in the Mediterranean, a former malaria region. Carriers of thalassemia variants were more likely to survive it, so the variants became common. Today malaria is gone from Sardinia, but the variants remain.
 
-The malaria widget in the Explore section shows how the balance works.
+The malaria widget in the Interactive model section shows how the balance works.
 
-## Chance: drift and founders
+## Chance: genetic drift and founder effects
 
 In every generation, each parent passes on one of their two alleles at random (Chapter 3). Over a whole population, these coin tosses mostly balance out. But not exactly. By luck alone, one allele may be passed on a little more often than the other. Over many generations, these small chance changes add up. This is **genetic drift**.
 
@@ -100,7 +100,7 @@ Drift is strongest in small populations. Toss a coin 10 times and you may easily
 
 A special case of drift happens when a small group leaves a large population and starts a new one, for example in a new land. The few founders carry only a sample of the original gene pool. By chance, an allele that was rare in the original population may be carried by one of the founders. As the new population grows, that allele can end up much more common than it was in the original population. This is called the **founder effect**. Founder effects explain why some rare conditions are unusually common in particular communities.
 
-The drift simulator in the Explore section lets you watch this happen. The second practice case is a real example.
+The drift simulator in the Interactive model section lets you watch this happen. The second practice case is a real example.
 
 ## Migration, ancestry and "race"
 
@@ -114,7 +114,7 @@ Geneticists therefore talk about **ancestry**: where a person's ancestors lived 
 
 Ancestry tests sold to the public compare your DNA with DNA from reference groups of people living today. They then estimate which groups your DNA most resembles. The results are estimates, not exact facts about your ancestors. They depend on which reference groups the company uses, and scientists have raised concerns about how well some of these estimates hold up [@royal2010].
 
-## Explore
+## Interactive model
 
 ::: {.callout-tip title="Explore"}
 **Drift.** Each line follows one allele in a separate population over 100 generations. Start with 10 people, then try 500. In which populations does the allele disappear or take over?
