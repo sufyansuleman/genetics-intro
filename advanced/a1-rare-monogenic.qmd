@@ -208,7 +208,12 @@ A pathogenic variant is one that can cause disease. Whether it does depends on p
 :::
 
 ::: {.callout-warning title="Common misconception: “If neither parent has it, it can't be genetic”"}
-A genetic condition can appear in a child of unaffected parents in several ways: both parents may be healthy carriers of a recessive variant (as with Lily), the variant may be de novo (as in most cases of achondroplasia [@gr_achon]), a parent may have germline mosaicism, or a parent may carry a variant with reduced penetrance.
+A genetic condition can appear in a child of unaffected parents in several ways:
+
+- both parents may be healthy carriers of a recessive variant, as with Lily;
+- the variant may be de novo, as in most cases of achondroplasia [@gr_achon];
+- a parent may have germline mosaicism;
+- a parent may carry a variant with reduced penetrance.
 :::
 
 ## In depth

@@ -88,7 +88,7 @@ The codon table below is the standard way to look up the code. Find the first ba
 
 ## Switching genes on and off: gene regulation
 
-Every cell carries the same genome, yet developing red blood cells make hemoglobin and the insulin-making beta cells in the pancreas make insulin, while the rod cells at the back of the eye, which sense dim light, make the light-sensitive protein rhodopsin. The difference lies in **gene regulation**: control over which genes are expressed, that is, copied into RNA and used to make protein, when, and how much.
+Every cell carries the same genome, yet different cells make different proteins. Developing red blood cells make hemoglobin, and the beta cells of the pancreas make insulin. The rod cells at the back of the eye, which sense dim light, make the light-sensitive protein rhodopsin. The difference lies in **gene regulation**: control over which genes are expressed, that is, copied into RNA and used to make protein, when, and how much.
 
 Next to each gene lie stretches of regulatory DNA. Proteins called **transcription factors** bind to these stretches and either help or block RNA polymerase. Each cell type has its own combination of transcription factors, so each cell type switches on its own set of genes. Signals from outside the cell, such as hormones, can change which transcription factors are active. Gene regulation is therefore one of the ways in which the environment influences the body.
 

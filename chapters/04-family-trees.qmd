@@ -98,7 +98,7 @@ Hemophilia is the classic example. Blood clotting depends on a set of proteins c
 
 ![Hemophilia in Queen Victoria's descendants (simplified; only some family members are shown).](../assets/svg/ch04-victoria.svg){#fig-ch4-victoria fig-alt="A simplified pedigree. Generation I: Queen Victoria, a carrier, and Prince Albert. Generation II: Alice, a carrier; Leopold, affected; Beatrice, a carrier. Generation III: Alice's son Friedrich, affected, and daughter Alix, a carrier; Leopold's daughter Alice of Albany, a carrier; Beatrice's son Leopold, affected, and daughter Victoria Eugenie, a carrier. Generation IV: Alix's son Alexei, affected; Alice of Albany's son Rupert, affected; Victoria Eugenie's son Alfonso, affected."}
 
-Leopold's own family shows the father-to-daughter rule: he passed his X to his daughter, Alice, who was therefore a carrier, and her son Rupert had hemophilia.
+Leopold's own family shows the father-to-daughter rule. He passed his X to his daughter, Alice, so she was a carrier, and her son Rupert had hemophilia.
 
 ## Could a healthy sibling be a carrier?
 
