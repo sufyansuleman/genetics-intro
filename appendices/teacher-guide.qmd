@@ -93,9 +93,9 @@ This chapter has no activity. Use the widget "How similar are we?" instead: ask 
 
 **Extract DNA from strawberries.**
 
-Materials: 2–3 strawberries; a sealable plastic bag; 2 teaspoons of dish detergent; 1 teaspoon of salt; ½ cup of water; a coffee filter; a clear glass or cup; rubbing alcohol, chilled in the freezer beforehand; a wooden skewer or toothpick.
+Materials: 2–3 strawberries; a sealable plastic bag; 2 teaspoons (10 mL) of dish detergent; 1 teaspoon (5 g) of salt; ½ cup (about 120 mL) of water; a coffee filter; a clear glass or cup; rubbing alcohol (isopropyl alcohol), chilled in the freezer beforehand; a wooden skewer or toothpick.
 
-Safety: Rubbing alcohol is flammable and poisonous if swallowed. Keep it away from flames, do not drink it, and have an adult handle it when children take part.
+Safety: Rubbing alcohol (isopropyl alcohol) is flammable and poisonous if swallowed. Keep it away from flames, do not drink it, and have an adult handle it when children take part.
 
 Learners should see white, cloudy strands form where the alcohol and the strawberry liquid meet. The chapter explains that the detergent breaks open the cell and nuclear membranes, the salt helps the DNA molecules clump together, and DNA does not dissolve in alcohol. Each strand is a tangle of millions of DNA molecules mixed with other cell material, not a single molecule.
 
@@ -146,7 +146,7 @@ Learners should see white, cloudy strands form where the alcohol and the strawbe
 
 Materials: a printed copy of the codon table; paper and a pencil.
 
-Safety: No special hazards. If you use scissors to cut the strips, take normal care.
+Safety: No hazards.
 
 Learners write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of three, replace every T with U, translate each codon with the table, and stop at the stop codon. The codons CAU (H), GAA (E), CUG (L) and CCU (P) spell HELP, after the start codon AUG (M). Learners then make a new sequence for a partner that spells a word of their choice.
 
@@ -396,7 +396,7 @@ Learners roll one die 20 times and tally the results, then roll five dice togeth
 
 ### Activity
 
-**Bag of alleles.** Materials: a paper bag per group; 10 beads or paper slips of one color and 10 of another color, plus spares.
+**Bag of alleles.** Materials: a paper bag per group; 25 beads or paper slips of one color and 25 of another color (10 of each are enough without the larger run).
 
 Safety: Beads are a choking hazard for young children. Use paper slips instead if needed.
 
@@ -475,7 +475,7 @@ Learners shade one grid per card, write each number as a percentage and a fracti
 1. A carrier test.
 2. Positive, negative, or variant of uncertain significance (VUS).
 3. Any two of: take a family and medical history (often drawing a pedigree); explain how the condition is inherited, which tests exist and what can be done; help people make informed choices and adjust to what they have learned.
-4. 1 in 64 (1/4 × 1/4 for both being carriers, then × 1/4). In natural frequencies, about 16 in 1,000 couples like them.
+4. 1 in 64 (1/4 × 1/4 for both being carriers, then × 1/4). In natural frequencies, about 16 in 1,000 pregnancies of couples like them.
 5. Transfusions bring in iron, which the body cannot get rid of. Chelation medicines bind the extra iron so the body can remove it.
 :::
 
@@ -511,7 +511,7 @@ The teacher reads a statement (the chapter's examples are "Parents should be all
 2. When you share your DNA with a genealogy site, you also share information about relatives. Who should decide how that information is used?
 3. The perspectives in the chapter reach different views for different reasons. Which reasons do you find strongest, including any from a view you do not hold?
 
-**Running this discussion.** Learners may hold strong personal, family or religious views, and some may have a disability or a relative with a genetic condition. Set ground rules first: respond to arguments, not to people, and respect every view. No one has to share personal or family information. The chapter's quotations show how some thinkers and traditions reason, and they do not speak for everyone who shares a background, so do not ask a learner to speak for a religion or group. Avoid ranking groups, traditions or ways of living as better or worse.
+**Running this discussion.** Learners may hold strong personal, family or religious views, and some may have a disability or a relative with a genetic condition. Set ground rules first: respond to arguments, not to people, and respect every view. No one has to share personal or family information. The chapter's quoted and summarized views show how some thinkers and traditions reason, and they do not speak for everyone who shares a background, so do not ask a learner to speak for a religion or group. Avoid ranking groups, traditions or ways of living as better or worse.
 
 ### Worksheet
 
@@ -575,7 +575,7 @@ The counselor explains Lily's result and the chance for another pregnancy, using
 1. Lily is bb. Thomas and Sarah are both Bb.
 2. 2 in 3. Jack is healthy, so he cannot be bb. That leaves three equally likely boxes (BB, Bb, bB), and two of the three are carriers.
 3. In the protein, amino acid 40 (glutamine) is replaced by a stop signal.
-4. 1/64, or about 16 in 1,000 couples like them.
+4. 1/64, or about 16 in 1,000 pregnancies of couples like them.
 5. No. Exa-cel edits blood stem cells (somatic editing), so Lily's eggs would not be changed.
 :::
 

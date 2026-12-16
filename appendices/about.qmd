@@ -12,7 +12,7 @@ Lily's family, the case study in Chapter 10 and every practice case marked *Hypo
 
 ## How the facts were checked
 
-Every number and factual claim in the book comes from a published source. You can find each source in the References. As each chapter was written, every claim was checked against its source, and the claim, the source and the date of the check were logged. Where the original paper could not be read, its abstract or a trusted summary, such as MedlinePlus, was used, and details that could not be confirmed were left out.
+Every number and factual claim in the book comes from a published source. You can find each source in the References. As each chapter was written, every claim was checked against its source, and the claim, the source and the date of the check were logged. Where the original paper could not be read, its abstract or an authoritative review was used, and details that could not be confirmed were left out.
 
 Science changes, and mistakes happen. If you find an error, use the **Report an issue** link in the sidebar to report it on GitHub.
 

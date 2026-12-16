@@ -413,6 +413,11 @@
   aliases: [hardy–weinberg principle]
   def: "A rule for working out how common each genotype is from allele frequencies, assuming people choose partners without regard to the gene. For example, it lets you estimate how many people are carriers from how often a recessive condition occurs."
   chapter: chapters/07-populations.qmd
+- term: hemoglobin
+  slug: hemoglobin
+  aliases: []
+  def: "The protein in red blood cells that carries oxygen. In adults it is built mainly from two α-globin and two β-globin chains; before birth, fetal hemoglobin uses γ-globin instead of β-globin."
+  chapter: chapters/02-gene-to-protein.qmd
 - term: heredity
   slug: heredity
   aliases: []
@@ -596,7 +601,7 @@
 - term: natural frequencies
   slug: natural-frequencies
   aliases: []
-  def: "A way to express risk as counts of people, such as about 16 of 1,000 couples, instead of percentages."
+  def: "A way to express risk as counts, such as about 16 in 1,000 pregnancies, instead of percentages."
   chapter: chapters/08-genetics-in-your-life.qmd
 - term: natural selection
   slug: natural-selection
@@ -741,7 +746,7 @@
 - term: redundancy
   slug: redundancy
   aliases: [redundancy of the code]
-  def: "A feature of the genetic code in which most amino acids are encoded by two, four, or six codons."
+  def: "A feature of the genetic code in which most amino acids are encoded by two, four or six codons."
   chapter: chapters/02-gene-to-protein.qmd
 - term: reference sequence
   slug: reference-sequence
@@ -871,7 +876,7 @@
 - term: stop codon
   slug: stop-codon
   aliases: [stop codons]
-  def: "One of three codons, UAA, UAG, or UGA, where translation ends. They do not code for any amino acid."
+  def: "One of three codons, UAA, UAG or UGA, where translation ends. They do not code for any amino acid."
   chapter: chapters/02-gene-to-protein.qmd
 - term: structural variant
   slug: structural-variant
@@ -886,7 +891,7 @@
 - term: trait
   slug: trait
   aliases: [traits]
-  def: "Any feature that can be observed or measured, such as eye color, height, blood group, or the risk of developing a disease."
+  def: "Any feature that can be observed or measured, such as eye color, height, blood group or the risk of developing a disease."
   chapter: index.qmd
 - term: transcription
   slug: transcription
@@ -961,5 +966,5 @@
 - term: β⁰
   slug: beta-zero
   aliases: [beta zero, beta-zero]
-  def: "Said 'beta-zero'. The name for an *HBB* variant that stops the gene from making any working β-globin."
+  def: "Said \"beta-zero\". The name for an *HBB* variant that stops the gene from making any working β-globin."
   chapter: chapters/05-variants.qmd
