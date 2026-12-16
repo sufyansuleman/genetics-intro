@@ -1,7 +1,7 @@
 # The genetics of common complex disorders
 
 ::: {.callout-important title="Optional advanced chapter"}
-You'll need Chapters 3–6 first. Chapter A1 helps but is not required. The reading is a little harder than in the core chapters, and every new term is still explained.
+This chapter assumes you have read Chapters 3 to 6. Chapter A1 helps but is not required. The reading is a little harder than in the core chapters, and every new term is still explained.
 :::
 
 ## Introduction
@@ -46,7 +46,7 @@ After this chapter, you should be able to:
 
 Variants differ in two ways: how **common** they are, and how large an **effect** they have. The two are linked.
 
-A variant that causes a serious disease early in life lowers its carriers' chances of having children, so natural selection (Chapter 7) keeps such variants rare. A variant with only a tiny effect is barely touched by selection, so it can drift to any frequency, and many become common.
+A variant that causes a serious disease early in life lowers its carriers' chances of having children, so natural selection (Chapter 7) keeps such variants rare. A variant with only a tiny effect is barely touched by selection, so it can drift to any frequency, and some become common.
 
 So the variants we find fall mostly along a diagonal. **Rare variants with large effects** cause single-gene (Mendelian) conditions, like Lily's thalassemia. **Common variants with small effects** together shape traits like height and conditions like type 2 diabetes. In between are **low-frequency variants with intermediate effects**.
 
@@ -94,7 +94,7 @@ At the other end, a GWAS of about 700,000 people found 941 variants linked to bo
 
 ## Interactive model
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Place it on the map.** Select a variant or condition, then select the region of the chart where you think it belongs.
 :::
 
@@ -111,7 +111,7 @@ freqEffectMap()
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a2-rare-to-common.html>*
 :::
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Monogenic or polygenic?** Four fictional patients. For each, decide whether a single-gene or a many-gene cause is more likely, and what should happen next.
 :::
 
@@ -128,7 +128,7 @@ monoOrPoly()
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a2-rare-to-common.html>*
 :::
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Polygenic score explorer.** A simulated population of 10,000 people. Choose how large the "high score" group is and see who develops the condition.
 :::
 

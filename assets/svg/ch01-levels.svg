@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="762" viewBox="0 0 760 762" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Levels of organization</title>
+<desc id="d">A vertical chain of seven levels from the body to base pairs, with approximate sizes: body, organ, cell about 7 micrometers, nucleus 5 to 10 micrometers, chromosome, DNA double helix about 2 nanometers wide, base pairs about 0.34 nanometers apart.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#343a40"/></marker></defs>
+<rect x="170" y="12" width="420" height="66" rx="10" fill="#f8f9fa" stroke="#6c757d" stroke-width="2.5"/>
+<text x="380" y="39" font-size="16" font-weight="700" text-anchor="middle">Body</text>
+<text x="380" y="61" font-size="16" text-anchor="middle">about the height of a person</text>
+<rect x="170" y="124" width="420" height="66" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
+<text x="380" y="151" font-size="16" font-weight="700" text-anchor="middle">Organ</text>
+<text x="380" y="173" font-size="16" text-anchor="middle">centimeters</text>
+<line x1="380" y1="80" x2="380" y2="121" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="170" y="236" width="420" height="66" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
+<text x="380" y="263" font-size="16" font-weight="700" text-anchor="middle">Cell</text>
+<text x="380" y="285" font-size="16" text-anchor="middle">about 7 µm (small white blood cell)</text>
+<line x1="380" y1="192" x2="380" y2="233" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="170" y="348" width="420" height="66" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
+<text x="380" y="375" font-size="16" font-weight="700" text-anchor="middle">Nucleus</text>
+<text x="380" y="397" font-size="16" text-anchor="middle">about 5–10 µm</text>
+<line x1="380" y1="304" x2="380" y2="345" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="170" y="460" width="420" height="66" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
+<text x="380" y="487" font-size="16" font-weight="700" text-anchor="middle">Chromosome</text>
+<text x="380" y="509" font-size="16" text-anchor="middle">visible only when tightly packed</text>
+<line x1="380" y1="416" x2="380" y2="457" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="170" y="572" width="420" height="66" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
+<text x="380" y="599" font-size="16" font-weight="700" text-anchor="middle">DNA double helix</text>
+<text x="380" y="621" font-size="16" text-anchor="middle">about 2 nm wide</text>
+<line x1="380" y1="528" x2="380" y2="569" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="170" y="684" width="420" height="66" rx="10" fill="#e0f4ee" stroke="#009E73" stroke-width="2.5"/>
+<text x="380" y="711" font-size="16" font-weight="700" text-anchor="middle">Base pairs</text>
+<text x="380" y="733" font-size="16" text-anchor="middle">about 0.34 nm apart</text>
+<line x1="380" y1="640" x2="380" y2="681" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+</svg>

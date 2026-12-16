@@ -577,7 +577,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Practice case 3** (Look at Lily's extended family tree (@fig-ch4-case). Assume that th...)
 
-1. From her father, John. Anne married into the family, and we assume she is not a carrier. John is Peter's brother, so he could have inherited the allele from the shared great-grandparents, as Thomas's side did.
+1. From her father, John. Anne married into the family, and we assume she is not a carrier. John could have inherited the allele from his parents, who are also Peter's parents (Lily's great-grandparents), just as Thomas's side did.
 2. 1 in 2. John is a carrier (*Bb*) and Anne is not (*BB*), so each of their children had a 1 in 2 chance of receiving the *b* allele.
 3. 1 in 4. Her father Mark has a 1 in 2 chance of being a carrier. If he is, he passes the allele to Chloe with a 1 in 2 chance. 1/2 × 1/2 = 1/4. Ben's chance is also 1/4, through his mother Helen. Chapter 8 returns to Chloe and Ben.
 
@@ -631,7 +631,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Practice case 2** (Variegate porphyria is a rare inherited condition. It is much more ...)
 
-1. Drift, in the form of a **founder effect**. One founder happened to carry the variant, and the population of the founder's descendants grew large.
+1. Drift, in the form of a **founder effect**. The founder arrived by migration, but it was chance that one founder carried the variant and that their descendants became a large part of the population.
 2. In the large Dutch population, one person's variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
 3. They are distant relatives who all inherited the variant from the same ancestor, rather than each family having a different new variant.
 
@@ -700,7 +700,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Practice case 4** (**Step 4: Eyes and height** *(Chapter 6)*)
 
-1. In the simple model, Thomas and Sarah each carry one blue-associated allele (Bb) and have brown eyes. Jack inherited the blue-associated allele from both of them (bb).
+1. In the simple model, Thomas and Sarah each carry one brown-associated and one blue-associated allele, and have brown eyes. Jack inherited the blue-associated allele from both of them.
 2. Height is affected by thousands of variants. Each child inherits a different random mix of their parents' variants, so one child can get more "taller" variants and another more "shorter" ones. Food and health during childhood also matter.
 3. No. Eye color is mostly explained by one region (*HERC2*/*OCA2*), although other genes have small effects. Height depends on very many genes plus the environment.
 

@@ -1,0 +1,27 @@
+<script>
+// Show a clear "Download PDF" button above the "On this page" contents on the right.
+// It reuses the link of Quarto's small PDF icon, so the file name always matches the build.
+document.addEventListener("DOMContentLoaded", function () {
+  var icon = document.querySelector('a.quarto-navigation-tool[title="Download PDF"]');
+  var margin = document.getElementById("quarto-margin-sidebar");
+  if (!icon || !margin) return;
+  var btn = document.createElement("a");
+  btn.className = "pdf-download-btn";
+  btn.href = icon.getAttribute("href");
+  btn.setAttribute("download", "");
+  btn.innerHTML = '<i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> Download the book (PDF)';
+  margin.insertBefore(btn, margin.firstChild);
+});
+</script>
+<style>
+.pdf-download-btn {
+  display: flex; align-items: center; justify-content: center; gap: .45rem;
+  margin: 0 0 1.25rem 0; padding: .55rem .9rem;
+  font-size: .95rem; font-weight: 600; line-height: 1.2; text-decoration: none;
+  color: #fff !important; background: #0072B2; border-radius: 6px;
+}
+.pdf-download-btn:hover { background: #005a8c; text-decoration: none; }
+.pdf-download-btn:focus-visible { outline: 3px solid #E69F00; outline-offset: 2px; }
+.pdf-download-btn .bi { font-size: 1.15rem; }
+@media print { .pdf-download-btn { display: none; } }
+</style>

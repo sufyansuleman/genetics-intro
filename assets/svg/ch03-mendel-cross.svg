@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="314" viewBox="0 0 760 314" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Mendel&#x27;s seed-shape crosses</title>
+<desc id="d">Three boxes top to bottom: parents, round RR crossed with wrinkled rr; first generation, all round, Rr; after self-pollination, second generation, about 3 round to 1 wrinkled.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#343a40"/></marker></defs>
+<rect x="150" y="12" width="460" height="66" rx="10" fill="#f8f9fa" stroke="#6c757d" stroke-width="2.5"/>
+<text x="380" y="39" font-size="16" font-weight="700" text-anchor="middle">Parents</text>
+<text x="380" y="61" font-size="16" text-anchor="middle">round RR × wrinkled rr</text>
+<rect x="150" y="124" width="460" height="66" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
+<text x="380" y="151" font-size="16" font-weight="700" text-anchor="middle">First generation</text>
+<text x="380" y="173" font-size="16" text-anchor="middle">all round (Rr)</text>
+<line x1="380" y1="80" x2="380" y2="121" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="150" y="236" width="460" height="66" rx="10" fill="#e0f4ee" stroke="#009E73" stroke-width="2.5"/>
+<text x="380" y="263" font-size="16" font-weight="700" text-anchor="middle">Second generation</text>
+<text x="380" y="285" font-size="16" text-anchor="middle">about 3 round : 1 wrinkled</text>
+<line x1="380" y1="192" x2="380" y2="233" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<text x="388" y="218" font-size="14" font-style="italic" fill="#343a40" stroke="#fff" stroke-width="5" paint-order="stroke">self-pollinated</text>
+</svg>

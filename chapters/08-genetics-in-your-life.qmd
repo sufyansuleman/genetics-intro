@@ -114,7 +114,7 @@ Two treatments can do more. A **stem cell transplant**, also called a bone marro
 
 ## Interactive model
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Read the report.** This is Chloe's carrier test report. It is fictional, made for learning. Select each part to see what it means.
 :::
 
@@ -131,7 +131,7 @@ readReport()
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/08-genetics-in-your-life.html>*
 :::
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Risk in 100.** Each figure is one child. Compare the chances for different couples, shown as counts out of 100 or 1,000.
 :::
 
@@ -240,7 +240,7 @@ This is why a positive screening result should always be followed by a diagnosti
 In Cyprus in the 1970s, about 1 in 135 births was expected to be a baby with severe β-thalassemia. A prevention program began in 1973: public education, carrier screening, genetic counseling and testing during pregnancy. In 1978, 23 affected babies were born compared with 71 expected; in 1979, 18 compared with 77 expected [@angastiniotis1981]. Today, fewer than five are born each year, from an expected 30 to 50 [@kountouris2016].
 
 1. By what share did affected births fall in 1978 compared with the number expected?
-2. Did the program mainly change the number of carriers, or the number of affected births? (Think back to practice case 7.1.)
+2. Did the program mainly change the number of carriers, or the number of affected births? (Think back to the Cyprus practice case in Chapter 7.)
 3. Why is it important that such a program is voluntary, and that it respects people's own decisions?
 
 ::: answer

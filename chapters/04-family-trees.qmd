@@ -132,7 +132,7 @@ The full family tree shows the loop: two lines of descent leave the same pair of
 
 ## Interactive model
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Pedigree detective.** Five family trees, from easy to hard. For each, decide which pattern of inheritance fits and see which clue settles it.
 :::
 
@@ -149,7 +149,7 @@ pedigreeDetective()
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/04-family-trees.html>*
 :::
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **The healthy sibling's chances.** Step through the reasoning behind Jack's 2 in 3 chance of being a carrier.
 :::
 
@@ -313,7 +313,7 @@ Look at Lily's extended family tree (@fig-ch4-case). Assume that the partners wh
 3. Chloe and Ben are engaged. They are also first cousins: Chloe is Mark's daughter, and Ben is Helen's son. What is the chance that Chloe is a carrier?
 
 ::: answer
-1. From her father, John. Anne married into the family, and we assume she is not a carrier. John is Peter's brother, so he could have inherited the allele from the shared great-grandparents, as Thomas's side did.
+1. From her father, John. Anne married into the family, and we assume she is not a carrier. John could have inherited the allele from his parents, who are also Peter's parents (Lily's great-grandparents), just as Thomas's side did.
 2. 1 in 2. John is a carrier (*Bb*) and Anne is not (*BB*), so each of their children had a 1 in 2 chance of receiving the *b* allele.
 3. 1 in 4. Her father Mark has a 1 in 2 chance of being a carrier. If he is, he passes the allele to Chloe with a 1 in 2 chance. 1/2 × 1/2 = 1/4. Ben's chance is also 1/4, through his mother Helen. Chapter 8 returns to Chloe and Ben.
 :::

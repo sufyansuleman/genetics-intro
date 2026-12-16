@@ -87,7 +87,7 @@ export const strings =
     "practiceCase": "Practice case",
     "real": "Real",
     "hypothetical": "Hypothetical",
-    "workedAnswer": "Worked answer"
+    "answer": "Answer"
   },
   "punnett": {
     "title": "Punnett square builder",
@@ -740,7 +740,7 @@ export const strings =
       }
     ]
   },
-  "courseName": "An Interactive Introduction to Human Genetics",
+  "courseName": "Similar Yet Different: A Plain-Language Introduction to Human Genetics",
   "casePedigree": {
     "title": "Build the family tree",
     "intro": "Build Lily's family tree one step at a time. Read the family history, then answer the question. The drawing grows when you choose the right answer.",

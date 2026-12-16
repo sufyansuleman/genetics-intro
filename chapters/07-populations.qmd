@@ -57,20 +57,12 @@ What changes allele frequencies? Geneticists describe four main forces.
 - **Genetic drift** is change by chance. Which alleles happen to be passed on in each generation is partly luck.
 - **Migration**, also called **gene flow**, moves alleles between populations when people move and have children with people from other populations.
 
-```{mermaid}
-%%{init: {"themeVariables": {"fontSize": "18px"}}}%%
-flowchart TB
-    M["Mutation<br>makes new alleles"] --> F["Allele frequencies<br>in a population"]
-    S["Natural selection<br>favors helpful alleles"] --> F
-    D["Genetic drift<br>change by chance"] --> F
-    G["Migration<br>moves alleles between groups"] --> F
-```
 
 The next three sections look at selection, drift and migration in human populations, starting with one of the clearest examples of natural selection in humans: drinking milk.
 
 ## Natural selection: digesting milk as an adult
 
-The lactase enzyme is made from the gene *LCT*. Being able to digest milk as an adult is called **lactase persistence**. In Europe, it is mostly caused by one variant, known as −13910T, which lies in a switch region about 14,000 DNA letters before the start of *LCT*, much like the eye-color switch in Chapter 6. The variant helps keep *LCT* switched on in adults [@lewinsky2005]. Lactase persistence is dominant: one copy is enough [@itan2010].
+The lactase enzyme is made from the gene *LCT*. Being able to digest milk as an adult is called **lactase persistence**. In Europe, it is mostly caused by one variant, known as −13910T (the name gives its position, 13,910 DNA letters before the gene, and the new letter, T), which lies in a switch region about 14,000 DNA letters before the start of *LCT*, much like the eye-color switch in Chapter 6. The variant helps keep *LCT* switched on in adults [@lewinsky2005]. Lactase persistence is dominant: one copy is enough [@itan2010].
 
 Why did this variant become common? Thousands of years ago, some groups began herding cattle, goats or camels. In those groups, adults who could digest fresh milk probably had an extra source of food and drink. They were more likely to survive and have children, so they passed on the variant more often, and over many generations it became common. The DNA around the variant shows the signs of strong, recent selection [@bersaglieri2004].
 
@@ -90,7 +82,7 @@ Chapter 5 showed that people who carry one copy of the sickle cell variant are s
 
 This explains why Lily's variant is common in Sardinia, which lies in the Mediterranean, a former malaria region. Carriers of thalassemia variants were more likely to survive malaria, so the variants became common. Today malaria is gone from Sardinia, but the variants remain.
 
-The malaria widget in the Interactive model section shows how the balance works.
+The malaria model in the Interactive model section shows how the balance works.
 
 ## Chance: genetic drift and founder effects
 
@@ -116,7 +108,7 @@ Ancestry tests sold to the public compare your DNA with DNA from reference group
 
 ## Interactive model
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Drift.** Each line follows one allele in a separate population over 100 generations. Start with 10 people, then try 500. In which populations does the allele disappear or take over?
 :::
 
@@ -133,7 +125,7 @@ driftSim()
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/07-populations.html>*
 :::
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Malaria and hemoglobin.** This model follows the sickle cell allele over 100 generations. Switch malaria on and off. Where does the frequency settle?
 :::
 
@@ -263,7 +255,7 @@ Variegate porphyria is a rare inherited condition. It is much more common in Sou
 3. Nearly all South African patients share one variant. What does that suggest about the families' history?
 
 ::: answer
-1. Drift, in the form of a **founder effect**. One founder happened to carry the variant, and the population of the founder's descendants grew large.
+1. Drift, in the form of a **founder effect**. The founder arrived by migration, but it was chance that one founder carried the variant and that their descendants became a large part of the population.
 2. In the large Dutch population, one person's variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
 3. They are distant relatives who all inherited the variant from the same ancestor, rather than each family having a different new variant.
 :::

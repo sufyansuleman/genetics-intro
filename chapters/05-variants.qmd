@@ -48,7 +48,7 @@ The simplest variant is a change in a single letter. A single-letter variant tha
 
 A typical person's genome differs from the reference sequence at 4.1 to 5.0 million places [@kgp2015]. Almost all of these variants are harmless: many lie outside genes, and others change a gene's sequence without changing what the gene does. Only a small number change a protein in a way that matters for health.
 
-Whether a variant matters depends on two things: where it is, and what it changes. The next two sections look at what a variant can do to a gene that codes for a protein.
+Whether a variant matters depends on two things: where it is, and what it changes. A variant does not have to change a codon to cause harm. Some change how much of a gene's product is made, or how its RNA is cut and joined, and many β-thalassemia variants work this way. The next two sections look at what a variant can do to a gene that codes for a protein.
 
 ## Single-letter changes
 
@@ -56,7 +56,7 @@ A gene is read three letters at a time, in codons, so a change in one letter alt
 
 - **Silent:** the new codon codes for the same amino acid. The protein is unchanged.
 - **Missense:** the new codon codes for a different amino acid. The protein has one amino acid swapped for another. The effect can be anything from none to severe, depending on where the change is and how different the new amino acid is.
-- **Nonsense:** the new codon is a stop codon. Translation ends early, and the protein is cut short. A shortened protein usually does not work.
+- **Nonsense:** the new codon is a stop codon. Translation ends early, and the protein is cut short. The shortened protein usually does not work, and often hardly any is made (see the In depth box).
 
 A sentence made of three-letter words shows the idea. Take "THE CAT ATE THE RAT". Changing one letter can turn RAT into HAT, which is like a missense change: one word is different, but the sentence is still readable. Or it can turn a word into a full stop, which is like a nonsense change: the sentence is cut short.
 
@@ -72,7 +72,7 @@ If the number is not a multiple of three, every codon after the change is read i
 
 If the number is a multiple of three, the rest of the sequence is still read correctly. The protein gains or loses one or a few amino acids, but everything else is intact. This is an **in-frame** insertion or deletion. Removing the whole word ATE gives "THE CAT THE RAT": one word missing, the rest still readable.
 
-The most common variant behind cystic fibrosis is an in-frame deletion. It removes three letters from the *CFTR* gene, so the protein lacks a single amino acid, a phenylalanine, at position 508. Geneticists call it F508del. The protein is almost complete, yet that one missing amino acid stops it folding properly, and the cell destroys most of it [@medlineplus_cftr].
+The most common variant behind cystic fibrosis is an in-frame deletion. It removes three letters from the *CFTR* gene, so the protein lacks a single amino acid, a phenylalanine, at position 508. Geneticists call it F508del. The protein is almost complete, yet that one missing amino acid stops it folding properly, and the cell destroys most of it [@cheng1990].
 
 So the size of a change is a poor guide to its effect. Losing three letters can be less damaging than losing one, and a change in a single letter can be enough to stop a protein being made.
 
@@ -97,16 +97,9 @@ Every variant started as a change in one person's DNA. Changes arise in two main
 
 Cells have teams of **repair enzymes** that find and fix most errors and damage. A variant arises only when a change escapes repair and is then copied into new cells.
 
-New variants arise in every generation. A study of Icelandic families found that each child carries, on average, about 60 new single-letter variants that are present in neither parent [@kong2012]. Most of them arose in the father's sperm. Their number rises by about 1.5 for each extra year of the father's age, compared with about 0.4 for each year of the mother's age [@jonsson2017]. Sperm are made by cells that keep dividing throughout a man's life, and every division is another chance for a copying error.
+![Most DNA damage and copying errors are repaired. Those that escape repair become variants.](../assets/svg/ch05-repair.svg){#fig-ch05-repair fig-alt="A copying error or DNA damage leads to a question: repaired? If yes, in most cases, the original sequence is restored. If no, the change is copied when the cell divides and becomes a new variant."}
 
-```{mermaid}
-%%| fig-cap: "Most DNA damage and copying errors are repaired. Those that escape repair become variants."
-%%{init: {"themeVariables": {"fontSize": "18px"}}}%%
-flowchart TB
-  A["Copying error or DNA damage"] --> B{"Repaired?"}
-  B -->|"Yes (most cases)"| C["Original sequence restored"]
-  B -->|"No"| D["Change copied when the cell divides: a new variant"]
-```
+New variants arise in every generation. A study of Icelandic families found that each child carries, on average, about 60 new single-letter variants that are present in neither parent [@kong2012]. Most of them arose in the father's sperm. Their number rises by about 1.5 for each extra year of the father's age, compared with about 0.4 for each year of the mother's age [@jonsson2017]. Sperm are made by cells that keep dividing throughout a man's life, and every division is another chance for a copying error.
 
 ## When and where a variant arises: inherited, de novo or somatic
 
@@ -122,7 +115,7 @@ This explains a puzzle that genetic counselors meet often: a child with a geneti
 
 ## Interactive model
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Edit the gene.** These are the first 11 codons of the real *HBB* gene, with a stop codon added to end the excerpt. Change, add or delete letters and watch the protein change. Try the presets, including the sickle cell variant.
 :::
 
@@ -235,7 +228,7 @@ Somatic variants build up in body cells throughout life, from copying errors and
 ::: {.practice-case #pc5-1 tag="Real"}
 In the typical *HBB* gene, the codon for amino acid 6 of β-globin (7 in today's numbering) is GAG. In the sickle cell allele, it is GTG.
 
-1. Use the codon table from Chapter 2. Which amino acid does each codon specify?
+1. Use the codon table from Chapter 2 (replace T with U first). Which amino acid does each codon specify?
 2. What type of variant is this?
 3. The protein is still made in normal amounts. Why can one amino acid change cause disease?
 

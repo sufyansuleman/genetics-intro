@@ -25,7 +25,7 @@ These signs are typical of severe β-thalassemia, which usually appears between 
 
 At the genetics clinic, a genetic counselor takes the family history and draws a family tree (Chapter 4). Build the tree with the counselor, one step at a time.
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Build the family tree.** Read each part of the family history and choose how to draw it. If a choice is wrong, the feedback explains why, and you can try again.
 :::
 
@@ -132,7 +132,7 @@ For question 3, think about how many genes affect each trait, and whether the en
 :::
 
 ::: answer
-1. In the simple model, Thomas and Sarah each carry one blue-associated allele (Bb) and have brown eyes. Jack inherited the blue-associated allele from both of them (bb).
+1. In the simple model, Thomas and Sarah each carry one brown-associated and one blue-associated allele, and have brown eyes. Jack inherited the blue-associated allele from both of them.
 2. Height is affected by thousands of variants. Each child inherits a different random mix of their parents' variants, so one child can get more "taller" variants and another more "shorter" ones. Food and health during childhood also matter.
 3. No. Eye color is mostly explained by one region (*HERC2*/*OCA2*), although other genes have small effects. Height depends on very many genes plus the environment.
 :::

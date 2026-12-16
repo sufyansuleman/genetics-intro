@@ -105,7 +105,7 @@ The evidence for that in humans is weak. Epigenetic marks are largely erased and
 
 ## Interactive model
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Build a height.** Each gene in this model has two copies, and each copy adds a little height or none. Start with one gene, then add more. Watch the shape of the bars. Then change the nutrition setting.
 :::
 

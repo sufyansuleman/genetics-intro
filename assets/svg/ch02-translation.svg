@@ -4,7 +4,7 @@
   <desc id="d">A red mRNA strand reads AUG GGU GAA AAC, with each three-letter codon bracketed. A ribosome sits over the mRNA. Above it a growing chain of amino-acid beads reads Met, Gly, Glu, Asn, matching the four codons.</desc>
 <g id="ribosome"><path d="M230 270 Q230 150 510 150 Q790 150 790 270 Z" fill="#fdecc8" stroke="#000" stroke-width="3"/>
   <path d="M260 350 Q260 395 510 395 Q760 395 760 350 Z" fill="#f8d98d" stroke="#000" stroke-width="3"/>
-  <text x="710" y="215" font-size="22" font-weight="700" text-anchor="middle">ribosome</text></g>
+  <text x="420" y="235" font-size="22" font-weight="700" text-anchor="middle">ribosome</text></g>
 <path id="mrna" d="M40 330 H860" stroke="#D55E00" stroke-width="6" fill="none"/>
 <text x="40" y="316" font-size="20" font-weight="700" fill="#a34100">mRNA</text>
 <g id="codon-1"><text x="303" y="320" font-size="24" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">AUG</text>

@@ -19,7 +19,7 @@ local function load_strings()
   end
   quarto.log.error("boxes: could not read 'boxes' strings from components/strings.js")
   return { activity = "Activity", safety = "Safety", practiceCase = "Practice case",
-           real = "Real", hypothetical = "Hypothetical", workedAnswer = "Worked answer" }
+           real = "Real", hypothetical = "Hypothetical", answer = "Answer" }
 end
 local S = load_strings()
 
@@ -77,11 +77,28 @@ local function practice_case(el)
     out:insert(pandoc.RawBlock("html", string.format(
       '<p class="box-title"><span class="case-badge case-%s">%s</span> %s</p>',
       tag:lower(), esc(tag_label), esc(S.practiceCase))))
-    out:extend(body)
-    for _, a in ipairs(answers) do
-      out:insert(pandoc.RawBlock("html", '<details class="answer"><summary>' .. esc(S.workedAnswer) .. '</summary>'))
-      out:extend(a.content)
-      out:insert(pandoc.RawBlock("html", '</details>'))
+    -- When the questions and the answers are numbered lists of the same length,
+    -- put a hidden answer under each question. Otherwise show one answer box.
+    local qlist
+    for i = #body, 1, -1 do
+      if body[i].t == "OrderedList" then qlist = body[i]; break end
+    end
+    local alist = (#answers == 1 and #answers[1].content == 1
+      and answers[1].content[1].t == "OrderedList") and answers[1].content[1] or nil
+    if qlist and alist and #qlist.content == #alist.content then
+      for i, item in ipairs(qlist.content) do
+        item:insert(pandoc.RawBlock("html", '<details class="answer"><summary>' .. esc(S.answer) .. '</summary>'))
+        item:extend(alist.content[i])
+        item:insert(pandoc.RawBlock("html", '</details>'))
+      end
+      out:extend(body)
+    else
+      out:extend(body)
+      for _, a in ipairs(answers) do
+        out:insert(pandoc.RawBlock("html", '<details class="answer"><summary>' .. esc(S.answer) .. '</summary>'))
+        out:extend(a.content)
+        out:insert(pandoc.RawBlock("html", '</details>'))
+      end
     end
     el.content = out
     return el
@@ -89,7 +106,7 @@ local function practice_case(el)
   if is_typst() then out:insert(typst_open("#0072B2")) end
   out:insert(pandoc.Para({ pandoc.Strong({ pandoc.Str(S.practiceCase .. " [" .. tag_label .. "]") }) }))
   out:extend(body)
-  -- Print formats: worked answers are collected in appendices/answers.qmd (scripts/build-answers.ts).
+  -- Print formats: answers are collected in appendices/answers.qmd (scripts/build-answers.ts).
   if is_typst() then out:insert(pandoc.RawBlock("typst", "]")) end
   return out
 end

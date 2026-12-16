@@ -1,18 +1,20 @@
 # Introduction: similar yet different {#sec-ch0 .unnumbered}
 
 ::: {.callout-note title="Who this book is for"}
-This book is a first step into human genetics for anyone who has not studied it before. It assumes no background in biology. It was written with three groups of readers in mind:
+This book is for anyone who is curious about human genetics. You do not need any background in biology or genetics: it starts from the beginning and builds up step by step, through real stories and everyday examples.
+
+It is especially useful for three groups of readers:
 
 - **University students** starting out in genetics, medicine or the life sciences.
 - **Doctors and other health professionals** who meet genetic tests and results in their work and want a clear foundation.
 - **Researchers in other fields**, such as epidemiology, psychology or data science, who need to read and discuss genetic studies.
 
-Each idea is explained in plain words, and each technical term is defined when it first appears. The book uses the standard terms of the field, so that you can move on to textbooks, clinical guidelines and research papers. Optional *In depth* boxes and an advanced track add detail for readers who want more. The course is for education only and is not medical advice.
+Each idea is explained in plain words, and each technical term is defined when it first appears. The book uses the standard terms of the field, so that you can move on to textbooks, clinical guidelines and research papers. Optional *In depth* boxes and an advanced track add detail for readers who want more. The book is for education only and is not medical advice.
 :::
 
 ## The starting question
 
-Compare your DNA with that of a stranger sitting next to you on a bus. Letter for letter, the two of you are about 99.9% identical. Count larger differences as well, such as stretches of DNA that are missing or repeated, and the figure is still about 99.6% [@nhgri_variation]. Yet nobody on that bus looks exactly like you, and even two siblings with the same parents can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another?
+Compare your DNA with that of a stranger sitting next to you on a bus. Letter for letter, the two of you are about 99.9% identical. Count larger differences as well, such as stretches of DNA that are missing or repeated, and the figure is still about 99.6% [@kgp2015; @chaisson2019]. Yet nobody on that bus looks exactly like you, and even two siblings with the same parents can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another?
 
 ## Learning objectives
 
@@ -29,20 +31,13 @@ After this chapter, you should be able to:
 
 The instructions behind these traits are stored in **DNA**, a long molecule found in almost every cell of your body. DNA is written with only four chemical letters, abbreviated A, C, G and T. The order of the letters carries the information, just as the order of letters in a sentence carries its meaning.
 
-The complete set of DNA instructions is called the **genome**. One copy of the human genome is about 3 billion letters long [@nhgri_variation]. Most of your cells carry two copies: one inherited from your mother and one from your father.
+The complete set of DNA instructions is called the **genome**. One copy of the human genome is about 3 billion letters long [@nurk2022]. Most of your cells carry two copies: one inherited from your mother and one from your father.
 
 Within the genome are **genes**, stretches of DNA that carry the instructions for making a particular product, usually a protein. Genes are not separate objects but sections of the same long DNA molecules, separated by stretches of DNA that do other jobs or whose function is still unknown. Chapter 2 explains how a cell reads a gene.
 
 The genome is often compared to an instruction book, and the comparison is useful up to a point: a book is read from beginning to end, whereas a cell reads only the parts it needs, when it needs them.
 
-```{mermaid}
-%%| fig-cap: "Genetics connects the traits we observe in a person to instructions written in DNA."
-%%| fig-alt: "A left-to-right chain of four boxes: a person with observable traits, a cell, the DNA inside the cell, and genes as short sections of that DNA."
-flowchart LR
-  A["Person<br/>observable traits"] --> B["Cell<br/>the basic unit of life"]
-  B --> C["DNA<br/>the genome, about 3 billion letters per copy"]
-  C --> D["Genes<br/>sections of DNA that code for products"]
-```
+![Genetics connects the traits we observe in a person to instructions written in DNA.](assets/svg/ch00-traits-to-genes.svg){#fig-ch00-traits-to-genes fig-alt="A left-to-right chain of four boxes: a person with observable traits, a cell, the DNA inside the cell, and genes as short sections of that DNA."}
 
 ## Similarity and difference between people
 
@@ -64,44 +59,28 @@ Most traits are different. Height is influenced by a very large number of genes,
 
 At the other end, some traits depend almost entirely on the environment. The first language you speak is set by where and by whom you were raised, not by your genes.
 
-These examples sit on a spectrum rather than in separate boxes. For most traits, the useful question is not *whether* genes or environment matter, but how much each contributes and how they act together. Chapter 6 returns to this question in detail.
+These examples are points along a spectrum, not separate categories. For most traits, the useful question is not *whether* genes or environment matter, but how much each contributes and how they act together. Chapter 6 returns to this question in detail.
 
-```{mermaid}
-%%| fig-cap: "Traits range from mostly genetic to mostly environmental. Most traits lie in between."
-%%| fig-alt: "Three boxes in a row. Left: mostly one gene, for example beta-thalassemia. Middle: many genes plus environment, for example height and type 2 diabetes. Right: mostly environment, for example the language you speak."
-flowchart LR
-  A["Mostly one gene<br/>β-thalassemia"] --- B["Many genes + environment<br/>height, type 2 diabetes"] --- C["Mostly environment<br/>the language you speak"]
-```
+![Traits range from mostly genetic to mostly environmental. Most traits lie in between.](assets/svg/ch06-spectrum.svg){#fig-ch06-spectrum fig-alt="Three boxes in a row. Left: mostly one gene, for example beta-thalassemia. Middle: many genes plus environment, for example height and type 2 diabetes. Right: mostly environment, for example the language you speak."}
 
 ## How this book is organized
 
-The book follows one core path, from DNA to disease. Each of Chapters 1 to 9 opens with a real story or discovery, explains the key ideas with diagrams, and offers an interactive model to explore them. It ends with a short self-assessment, practice cases and a summary. Chapter 10 is an integrative case study: a hypothetical family in which you apply everything you have learned.
+The book follows one core path, from DNA to disease. Each of Chapters 1 to 9 opens with a real story or discovery, explains the key ideas with diagrams, and offers an interactive model to explore them. Each chapter ends with a short self-assessment, practice cases and a summary. Chapter 10 is an integrative case study: a hypothetical family in which you apply everything you have learned.
 
 Several features are optional:
 
 - **In depth** boxes are collapsed by default. They add detail for readers who want to go further. The core path makes complete sense without them.
 - **Activities** use household materials and can be done away from the screen.
-- **Practice cases** are marked *Real*, with a citation, or *Hypothetical*, when a constructed example teaches the point more clearly.
+- **Practice cases** are marked *Real*, with a citation, or *Hypothetical*, when a constructed example teaches the point more clearly. Each question has a hidden answer that you can open when you are ready.
 - The **advanced track** (chapters A1 and A2) follows the case study. It covers rare and common disorders in more depth and assumes you have finished Chapters 3 to 6.
 
-A PDF version of the book is available from the download link. In the PDF, the interactive models appear as static figures, and the answers to the self-assessments and practice cases are collected in an appendix.
+To get the whole book as a PDF, use the *Download the book (PDF)* button at the top right of each page. In the PDF, the interactive models appear as static figures, and the answers to the self-assessments and practice cases are collected in an appendix.
 
-```{mermaid}
-%%| fig-cap: "Map of the book."
-%%| fig-alt: "Flowchart. Chapter 0 leads to chapters 1 to 9, grouped as DNA and genes (1 to 2), inheritance (3 to 4), variation (5 to 7) and genetics in society (8 to 9). These lead to chapter 10, the integrative case study, which leads to the optional advanced track, chapters A1 and A2."
-%%{init: {"themeVariables": {"fontSize": "18px"}}}%%
-flowchart TB
-  C0["0 · Introduction"] --> G1["1–2 · DNA and genes"]
-  G1 --> G2["3–4 · Inheritance"]
-  G2 --> G3["5–7 · Variation, traits and populations"]
-  G3 --> G4["8–9 · Genetics in society"]
-  G4 --> C10["10 · Case study: one family at the genetics clinic"]
-  C10 -.-> ADV["A1–A2 · Advanced track (optional)"]
-```
+![Map of the book.](assets/svg/ch00-book-map.svg){#fig-ch00-book-map fig-alt="Flowchart. Chapter 0 leads to chapters 1 to 9, grouped as DNA and genes (1 to 2), inheritance (3 to 4), variation (5 to 7) and genetics in society (8 to 9). These lead to chapter 10, the integrative case study, which leads to the optional advanced track, chapters A1 and A2."}
 
 ## Interactive model
 
-::: {.callout-tip title="Explore: How similar are we?"}
+::: {.callout-tip title="Try it yourself: How similar are we?"}
 Before reading on, guess how much of your DNA you share with a stranger. Then reveal the answer and see what the difference means in letters.
 :::
 
@@ -162,7 +141,7 @@ Headlines often announce “a gene for” intelligence, obesity or happiness. Th
 ## In depth
 
 ::: {.callout-note title="In depth: what the 99.6% figure counts" collapse="true"}
-The 99.9% estimate counts only **single-nucleotide variants** (SNVs): positions where one letter is replaced by another. The 99.6% estimate also counts small insertions and deletions, and **structural variants**: stretches of 50 letters or more that are inserted, deleted, duplicated, inverted or moved [@nhgri_variation]. Compared with the reference sequence, a typical person has about 5 million SNVs but only about 25,000 structural variants. Each structural variant spans many letters, though, so together they cover more than 20 million letters [@nhgri_variation]. That is why including them lowers the estimate from about 99.9% to about 99.6%.
+The 99.9% estimate counts only **single-nucleotide variants** (SNVs): positions where one letter is replaced by another. The 99.6% estimate also counts small insertions and deletions, and **structural variants**: stretches of 50 letters or more that are inserted, deleted, duplicated, inverted or moved [@chaisson2019]. Compared with the reference sequence, a typical person has about 5 million SNVs but only about 25,000 to 30,000 structural variants. Each structural variant spans many letters, though, so together they cover more than 20 million letters [@kgp2015; @chaisson2019]. That is why including them lowers the estimate from about 99.9% to about 99.6%.
 
 These figures are averages. Each person also carries two copies of the genome, one from each parent, and the two copies differ from each other at many positions, a theme of Chapter 3. Estimates also depend on the reference sequence, the sequencing method and how inserted or deleted stretches are counted, which is why simply adding up the letters above does not give exactly 99.6%. The first complete, gap-free sequence of a human genome was published only in 2022 [@nurk2022].
 :::
@@ -170,7 +149,7 @@ These figures are averages. Each person also carries two copies of the genome, o
 ## Practice cases
 
 ::: {.practice-case #pc0-1 tag="Real"}
-According to the National Human Genome Research Institute, two people are about 99.9% identical when only single-letter differences are counted, and about 99.6% identical when larger variants are included [@nhgri_variation]. One copy of the genome is about 3 billion letters long.
+Large studies of human genomes show that two people are about 99.9% identical when only single-letter differences are counted, and about 99.6% identical when larger variants are included [@kgp2015; @chaisson2019]. One copy of the genome is about 3 billion letters long.
 
 1. How many letters differ between two people under each estimate?
 2. Express each estimate as “1 letter in every … letters”.

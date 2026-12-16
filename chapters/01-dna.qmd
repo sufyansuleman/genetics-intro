@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Stretched out end to end, the DNA inside one of your cells would be about 2 meters long. You can check this figure yourself. A typical cell holds two copies of the genome, about 6 billion letters in total [@nhgri_variation], and neighboring letters sit about 0.34 nanometers apart [@watson1953]. Multiply the two: 6 billion × 0.34 nanometers is about 2 meters. Yet the nucleus that holds all this DNA is only 5–10 micrometers across [@bionumbers_nucleus], far too small to see without a microscope. Every time a cell divides, it must also copy all of it.
+Stretched out end to end, the DNA inside one of your cells would be about 2 meters long. A typical cell holds two copies of the genome, about 6 billion letters in total [@nurk2022], and neighboring letters sit about 0.34 nanometers apart [@watson1953]. Multiply the two: 6 billion × 0.34 nanometers is about 2 meters. Yet the nucleus that holds all this DNA is only 5–10 micrometers across [@milo2010], far too small to see without a microscope. Every time a cell divides, it must also copy all of it.
 
 ## Learning objectives
 
@@ -16,26 +16,15 @@ After this chapter, you should be able to:
 
 ## From the body to the DNA molecule
 
-Your body is built from organs such as the heart, lungs and skin. Each organ is made of **cells**, the smallest units that can live on their own. Human cells are tiny: a small white blood cell called a lymphocyte is about 7 micrometers (µm) across [@bionumbers_lymphocyte], and a micrometer is a thousandth of a millimeter.
+Your body is built from organs such as the heart, lungs and skin. Each organ is made of **cells**, the smallest units that can live on their own. Human cells are tiny: a small white blood cell called a lymphocyte is about 7 micrometers (µm) across [@milo2010], and a micrometer is a thousandth of a millimeter.
 
-Most human cells contain a **nucleus**, a compartment enclosed by a membrane, a thin flexible layer that separates it from the rest of the cell. A typical nucleus is 5–10 µm across [@bionumbers_nucleus], so in a small cell such as a lymphocyte it fills most of the cell. The nucleus holds the cell's DNA, packed into structures called **chromosomes**. Each chromosome is a single, very long DNA molecule wrapped around proteins, the large molecules that do most of the work in a cell (Chapter 2).
+Most human cells contain a **nucleus**, a compartment enclosed by a membrane, a thin flexible layer that separates it from the rest of the cell. A typical nucleus is 5–10 µm across [@milo2010], so in a small cell such as a lymphocyte it fills most of the cell. The nucleus holds the cell's DNA, packed into structures called **chromosomes**. Each chromosome is a single, very long DNA molecule wrapped around proteins, the large molecules that do most of the work in a cell (Chapter 2).
 
 DNA itself is a **double helix**: two strands twisted around each other, like a twisted ladder. The helix is about 2 nanometers (nm) wide [@watson1953], and a nanometer is a thousandth of a micrometer. The rungs of the ladder are pairs of chemical units called **bases**. Neighboring base pairs sit about 0.34 nm apart [@watson1953].
 
 Each level, from the body down to a base pair, is usually many times smaller than the one above it. The diagram summarizes the levels, and the Interactive model section below lets you move through them.
 
-```{mermaid}
-%%| fig-cap: "Levels of organization, from the whole body to a single base pair."
-%%| fig-alt: "A top-to-bottom chain of seven boxes: body, about the height of a person; organ, centimeters; cell, about 7 micrometers for a small white blood cell; nucleus, 5 to 10 micrometers; chromosome, visible only when tightly packed; DNA double helix, about 2 nanometers wide; base pairs, about 0.34 nanometers apart."
-%%{init: {"themeVariables": {"fontSize": "18px"}}}%%
-flowchart TB
-  A["Body · about the height of a person"] --> B["Organ · centimeters"]
-  B --> C["Cell · about 7 µm (small white blood cell)"]
-  C --> D["Nucleus · about 5–10 µm"]
-  D --> E["Chromosome · visible only when tightly packed"]
-  E --> F["DNA double helix · about 2 nm wide"]
-  F --> G["Base pairs · about 0.34 nm apart"]
-```
+![Levels of organization, from the whole body to a single base pair.](../assets/svg/ch01-levels.svg){#fig-ch01-levels fig-alt="A top-to-bottom chain of seven boxes: body, about the height of a person; organ, centimeters; cell, about 7 micrometers for a small white blood cell; nucleus, 5 to 10 micrometers; chromosome, visible only when tightly packed; DNA double helix, about 2 nanometers wide; base pairs, about 0.34 nanometers apart."}
 
 ## Chromosomes
 
@@ -65,19 +54,19 @@ The order of the bases along a strand is called the **DNA sequence**. The sequen
 
 Before a cell divides, it must copy its entire genome so that each new cell receives a complete set. This process is called **DNA replication**.
 
-Base pairing makes replication possible. The two strands of the helix separate, much like a zipper opening. Each separated strand then serves as a **template**. Enzymes, proteins that carry out chemical reactions in the cell, read the template and build a new partner strand by placing the matching base opposite each letter: A opposite T, and G opposite C. The result is two DNA molecules, each with the same sequence as the original.
+Base pairing makes replication possible. The two strands of the helix separate, much like a zipper opening. Each separated strand then serves as a **template**. An enzyme called DNA polymerase reads the template and builds a new partner strand by placing the matching base opposite each letter: A opposite T, and G opposite C. (Enzymes are proteins that carry out chemical reactions in the cell.) The result is two DNA molecules, each with the same sequence as the original. The figure marks the two ends of each strand, called 5′ and 3′. The In depth box explains what they mean.
 
 Each new molecule contains one original strand and one newly built strand. Biologists call this **semiconservative replication**, because half of each original molecule is kept. Matthew Meselson and Franklin Stahl demonstrated it experimentally in bacteria in 1958 [@meselson1958]; the In depth box below describes how.
 
 Replication is highly accurate, but not perfect. Rare copying errors are one source of new variants, a topic for Chapter 5.
 
-![DNA replication. The two strands separate, and each acts as a template for a new strand. Each daughter molecule keeps one original strand.](../assets/svg/ch01-replication.svg){#fig-ch1-replication fig-alt="One double-stranded DNA molecule unzips into two. Each of the two resulting molecules has one solid original strand and one dashed new strand."}
+![DNA replication. The two strands separate, and each acts as a template. New letters are added one at a time, following the pairing rule (A with T, G with C), so each new molecule keeps one original strand and gains one new strand.](../assets/svg/ch01-replication.svg){#fig-ch1-replication fig-alt="Three panels. Panel 1: original DNA with two paired strands, 5′-ATGCCGTA-3′ on top and 3′-TACGGCAT-5′ below. Panel 2: the strands have separated. Under the top strand a new strand has been built for the last four letters, GCAT, growing toward the left; above the bottom strand a new strand has been built for the first four letters, ATGC, growing toward the right. Loose letters wait nearby. Panel 3: two identical molecules. Molecule 1 has the original top strand and a new bottom strand; molecule 2 has a new top strand and the original bottom strand."}
 
 ## One genome, many cell types
 
 Your body contains many kinds of cells: skin cells, muscle cells, nerve cells, blood cells and more. They look and behave very differently, yet nearly all of them carry the same genome, copied from the single fertilized egg from which you developed.
 
-What differs between cell types is which genes they *use*. Developing red blood cells use the genes for hemoglobin, cells in the eye use genes for light-sensitive proteins, and heart muscle cells use genes for contraction. In each cell type, most other genes are present but switched off. Chapter 2 explains how genes are switched on and off.
+What differs between cell types is which genes they *use*. A cell uses a gene when it reads the gene's instructions and makes its product, usually a protein. Geneticists say that such a gene is **expressed**, or switched on. Developing red blood cells use the genes for hemoglobin, cells in the eye use genes for light-sensitive proteins, and heart muscle cells use genes for contraction. In each cell type, most other genes are present but switched off. Chapter 2 explains how genes are switched on and off.
 
 There are a few exceptions to “the same genome everywhere”. Mature red blood cells lose their nucleus as they develop, so they carry no nuclear DNA. Eggs and sperm carry one copy of each chromosome instead of two: 23 chromosomes rather than 46. And small changes arise in individual cells during life, so the genome is not perfectly identical in every cell.
 
@@ -85,7 +74,7 @@ There are a few exceptions to “the same genome everywhere”. Mature red blood
 
 ## Interactive model
 
-::: {.callout-tip title="Explore: Zoom into you"}
+::: {.callout-tip title="Try it yourself: Zoom into you"}
 Move the slider from the whole body down to a single base pair. At each level, note the size and how it compares with the level above.
 :::
 
@@ -102,7 +91,7 @@ zoom()
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/01-dna.html>*
 :::
 
-::: {.callout-tip title="Explore: Complete the strand"}
+::: {.callout-tip title="Try it yourself: Complete the strand"}
 Type the partner strand for the sequence shown. The model checks each letter against the base-pairing rules.
 :::
 

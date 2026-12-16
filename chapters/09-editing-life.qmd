@@ -2,7 +2,7 @@
 
 ## Introduction
 
-On 25 November 2018, the world learned that a researcher in China, He Jiankui, had edited the DNA of human embryos. Two of those embryos had become twin girls. He had tried to change a gene called *CCR5* so that the girls could not be infected with HIV [@greely2019]. Scientists around the world condemned the experiment. In December 2019, a Chinese court sentenced him to three years in prison [@mittr2019]. If we *can* change the DNA of future children, *should* we? And who gets to decide?
+On 25 November 2018, the world learned that a researcher in China, He Jiankui, had edited the DNA of human embryos. Two of those embryos had become twin girls. He had tried to change a gene called *CCR5* so that the girls could not be infected with HIV [@greely2019]. Scientists around the world condemned the experiment. In December 2019, a Chinese court sentenced him to three years in prison [@cyranoski2020]. If we *can* change the DNA of future children, *should* we? And who gets to decide?
 
 ## Recap
 
@@ -48,16 +48,9 @@ The system has two parts:
 - A **guide RNA**: a short piece of RNA whose bases match the target DNA sequence. It pairs with the DNA by the same base-pairing rules you met in Chapter 1.
 - **Cas9**: a protein that acts like molecular scissors. The guide leads Cas9 to the matching sequence, and Cas9 cuts both strands of the DNA there.
 
-A cut DNA molecule is dangerous for a cell, so the cell repairs it. A quick repair often adds or removes a few letters at the cut. This usually breaks the gene, which switches it off. If scientists also supply a piece of DNA with the sequence they want, the cell can sometimes copy it into the gap. In this way, a new sequence can be written in.
+A cut DNA molecule is dangerous for a cell, so the cell repairs it. A quick repair often adds or removes a few letters at the cut. This usually breaks the gene, so it no longer makes a working protein. If scientists also supply a piece of DNA with the sequence they want, the cell can sometimes copy it into the gap. In this way, a new sequence can be written in.
 
-```{mermaid}
-%%{init: {"themeVariables": {"fontSize": "18px"}}}%%
-flowchart TB
-  A["Guide RNA finds the matching DNA sequence"] --> B["Cas9 cuts both DNA strands"]
-  B --> C["The cell repairs the cut"]
-  C --> D["Quick repair: a few letters added or lost.<br/>The gene is usually switched off."]
-  C --> E["Repair using a supplied template:<br/>a new sequence is written in."]
-```
+![How CRISPR edits DNA: find, cut and repair.](../assets/svg/ch09-crispr-steps.svg){#fig-ch09-crispr-steps fig-alt="Guide RNA finds the matching DNA sequence; Cas9 cuts both DNA strands; the cell repairs the cut. Two outcomes: a quick repair adds or loses a few letters and usually switches the gene off, or repair using a supplied template writes in a new sequence."}
 
 ## Body cells or reproductive cells: somatic and germline editing
 
@@ -83,7 +76,7 @@ This is somatic editing: it treats one person, and their children cannot inherit
 
 ## The 2018 gene-edited babies
 
-He Jiankui edited embryos so that they would lack working *CCR5*, a gene that HIV uses to enter cells. Some people naturally carry a 32-letter deletion in *CCR5* that protects them, but the edits in the twins were different from this natural deletion. The babies were also **mosaics**: some of their cells were edited and others were not [@greely2019]. A court later confirmed that a third edited child had been born [@mittr2019].
+He Jiankui edited embryos so that they would lack working *CCR5*, a gene that HIV uses to enter cells. Some people naturally carry a 32-letter deletion in *CCR5* that protects them, but the edits in the twins were different from this natural deletion. The babies were also **mosaics**: some of their cells were edited and others were not [@greely2019]. A court later confirmed that a third edited child had been born [@cyranoski2020].
 
 Scientists condemned the work for several reasons [@greely2019]:
 
@@ -99,7 +92,7 @@ Millions of people have sent saliva to **direct-to-consumer** companies to learn
 
 This became front-page news in April 2018, when police in California arrested a suspect in the "Golden State Killer" cases, crimes that had gone unsolved for decades. Investigators had uploaded crime-scene DNA to a free online genealogy database, found some of the suspect's distant relatives, and built family trees until they reached him [@guerrini2018]. This method is called **forensic genealogy**.
 
-How far can it reach? Researchers studied a database of 1.28 million people. They estimated that about 60% of searches for a person of European descent in the US would find a third cousin or closer [@erlich2018]. Since then, some genealogy sites have changed their rules so that users choose whether police can search their data [@pbs2019].
+How far can it reach? Researchers studied a database of 1.28 million people. They estimated that about 60% of searches for a person of European descent in the US would find a third cousin or closer [@erlich2018]. Since then, some genealogy sites have changed their rules so that users choose whether police can search their data [@ram2021].
 
 ## Genetic discrimination laws
 
@@ -107,7 +100,7 @@ How far can it reach? Researchers studied a database of 1.28 million people. The
 
 | Where | Law or agreement | What it covers | Gaps |
 |---|---|---|---|
-| United States | Genetic Information Nondiscrimination Act (GINA), 2008 | Health insurance and employment | Not life, disability or long-term care insurance [@nhgri_gina] |
+| United States | Genetic Information Nondiscrimination Act (GINA), 2008 | Health insurance and employment | Not life, disability or long-term care insurance [@gina2008; @hudson2008] |
 | United Kingdom | Code on Genetic Testing and Insurance, 2018 (voluntary, government and insurers) | Insurers do not ask for or use predictive test results | Except Huntington disease, for life insurance over £500,000 [@ukcode2018] |
 | Council of Europe | Oviedo Convention, 1997 | Bans discrimination "on grounds of ... genetic heritage" | Only in countries that have ratified it [@oviedo1997] |
 | European Union | Charter of Fundamental Rights, Article 21 | Bans discrimination based on "genetic features" | Applies to EU bodies, and to EU countries when they apply EU law [@eucharter2000] |
@@ -130,7 +123,7 @@ Notice that the views above agree more than you might expect: most accept somati
 
 ## Interactive model
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **You decide.** Four real-life situations. Pick a choice in each and see the arguments people make for it and the concerns they raise. There are no right or wrong answers, and nothing is scored.
 :::
 
@@ -282,7 +275,7 @@ Thomas and Sarah are both carriers of the family's *HBB* variant. Their daughter
 
 ## Summary
 
-- **CRISPR** uses a **guide RNA** to find a DNA sequence and **Cas9** to cut it. The cell's repair can switch a gene off or write in a new sequence.
+- **CRISPR** uses a **guide RNA** to find a DNA sequence and **Cas9** to cut it. The cell's repair can break a gene or write in a new sequence.
 - **Somatic editing** treats one person. **Germline editing** changes eggs, sperm or embryos and is passed to future generations.
 - **Exa-cel** edits a patient's own blood stem cells so that they make fetal hemoglobin. It is approved for sickle cell disease and transfusion-dependent β-thalassemia.
 - The 2018 embryo editing was condemned. An international summit of scientists has stated that heritable genome editing is unacceptable at present.

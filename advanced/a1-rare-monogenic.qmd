@@ -1,7 +1,7 @@
 # Rare monogenic disorders
 
 ::: {.callout-important title="Optional advanced chapter"}
-You'll need Chapters 3–6 first. This chapter goes further than the core chapters, and the reading is a little harder. Every new term is still explained.
+This chapter assumes you have read Chapters 3 to 6. This chapter goes further than the core chapters, and the reading is a little harder. Every new term is still explained.
 :::
 
 ## Introduction
@@ -54,15 +54,7 @@ Sequencing one person's genes finds thousands of variants. Almost all are harmle
 
 No single kind of evidence usually settles the question. The laboratory combines them by agreed rules and places the variant in one of the five tiers you met in Chapter 8: **pathogenic**, **likely pathogenic**, **uncertain significance**, **likely benign** or **benign**.
 
-```{mermaid}
-%%{init: {"themeVariables": {"fontSize": "18px"}}}%%
-flowchart TB
-  A["A variant is found"] --> B["Gather evidence:<br/>frequency, predicted effect,<br/>family, de novo, lab tests"]
-  B --> C{"Does the evidence point<br/>toward disease or away from it?"}
-  C -->|"Strongly toward"| D["Pathogenic or<br/>likely pathogenic"]
-  C -->|"Not enough either way"| E["Uncertain significance"]
-  C -->|"Strongly away"| F["Benign or<br/>likely benign"]
-```
+![Laboratories weigh several kinds of evidence before classifying a variant.](../assets/svg/a1-classify-variant.svg){#fig-a1-classify-variant fig-alt="A variant is found; evidence is gathered (frequency, predicted effect, family, de novo status, lab tests); the question is whether the evidence points toward disease or away from it. Strongly toward: pathogenic or likely pathogenic. Not enough either way: uncertain significance. Strongly away: benign or likely benign."}
 
 ## How variants break genes
 
@@ -91,7 +83,7 @@ So "having the variant" is not the whole story. Other genes, the environment and
 
 How can a dominant condition appear in a child whose parents are both unaffected? Usually because the variant is **de novo**. About 80% of people with achondroplasia have parents of average height, and their variant is new [@gr_achon]. You saw in Chapter 5 that this is more likely when the father is older.
 
-For most such families, the chance that another child will have the same condition is very low, though a little higher than for other families [@gr_achon]. The reason is **germline mosaicism**. Sometimes the new variant arose not in one sperm or egg, but earlier, in a cell that went on to make many of them. The parent is healthy, because their body cells do not carry the variant, but some of their eggs or sperm do, so a "de novo" variant can then appear in two children. In osteogenesis imperfecta caused by *COL1A1* or *COL1A2*, up to 16% of the parents of affected children have been found to be mosaic [@gr_oi].
+For most such families, the chance that another child will have the same condition is very low, though a little higher than for other families [@gr_achon]. The reason is **germline mosaicism**. Sometimes the new variant arose not in one sperm or egg, but earlier, in a cell that went on to make many of them. The parent is healthy, because few or none of their body cells carry the variant, but some of their eggs or sperm do, so a "de novo" variant can then appear in two children. In osteogenesis imperfecta caused by *COL1A1* or *COL1A2*, up to 16% of the parents of affected children have been found to be mosaic [@gr_oi].
 
 Mosaicism can also affect body cells. In **somatic mosaicism**, a variant that arose after conception is present in only some of a person's body cells. Recall that the 2018 gene-edited babies were mosaics (Chapter 9).
 
@@ -101,13 +93,13 @@ So far, most variants in this book have changed one or a few letters. Some varia
 
 - **Repeat expansions.** A short sequence repeated many times can grow longer from one generation to the next. In Huntington disease, expansion of the CAG repeat happens far more often when the gene is passed on by the father [@gr_hd]. Because the repeat can grow, the disease can start earlier in the next generation, a pattern called **anticipation**. In fragile X syndrome, a CGG repeat in *FMR1* causes the condition when it grows beyond 200 repeats (a full mutation). People with 55 to 200 repeats have a **premutation**. When a woman passes on a premutation, it can expand into a full mutation in her children [@gr_fmr1].
 - **Copy-number variants.** A stretch of thousands to millions of letters can be deleted or duplicated. The 22q11.2 deletion removes about 3 million letters from chromosome 22, and in more than 90% of people it is new rather than inherited [@gr_22q].
-- **Aneuploidy.** A whole chromosome can be extra or missing. Most cases of Down syndrome are caused by an extra copy of chromosome 21 (trisomy 21). The error usually happens when an egg is made, and the chance increases as a mother gets older [@medlineplus_down].
+- **Aneuploidy.** A whole chromosome can be extra or missing. Most cases of Down syndrome are caused by an extra copy of chromosome 21 (trisomy 21). The error usually happens when an egg is made, and the chance increases as a mother gets older [@antonarakis2020].
 
 ![Variants range in size from a single letter to a whole chromosome.](../assets/svg/a1-variant-ladder.svg){#fig-a1-ladder fig-alt="A ladder with five rungs from smallest to largest: single-letter change, for example the sickle cell variant in HBB; small insertion or deletion, for example a frameshift; repeat expansion, for example the CAG repeat in HTT in Huntington disease; copy-number variant, a stretch of thousands to millions of letters deleted or duplicated, for example the 22q11.2 deletion; aneuploidy, a whole extra or missing chromosome, for example trisomy 21, which causes Down syndrome."}
 
 ## Interactive model
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Variant detective.** Five people, five variants. Reveal the evidence for each and decide where it belongs on the five-tier scale. Only Lily's variant is real; the other four are fictional, made for learning.
 :::
 
@@ -124,7 +116,7 @@ variantDetective()
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a1-rare-monogenic.html>*
 :::
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Penetrance simulator.** Every person marked with a dot or filled in carries a dominant variant. Change the penetrance and see how many carriers develop the condition. Select "New family" to see how much chance matters.
 :::
 
@@ -246,9 +238,9 @@ Two free public databases are central. **gnomAD** collects sequence data to show
 ::: {.callout-note title="In depth" collapse="true"}
 **When it matters which parent a gene came from, and mixtures of mitochondria**
 
-For a few genes, only one parent's copy is switched on. This is called **imprinting**. On chromosome 15, some genes are active only on the copy inherited from the father. If that part of the father's chromosome 15 is lost, the result is Prader-Willi syndrome [@medlineplus_pws]. Nearby, the gene *UBE3A* is active in the brain only on the copy inherited from the mother. If the mother's copy is lost or does not work, the result is Angelman syndrome [@medlineplus_as]. The same region of DNA can therefore lead to two different conditions, depending on which parent's copy is missing.
+For a few genes, only one parent's copy is switched on. This is called **imprinting**. On chromosome 15, some genes are active only on the copy inherited from the father. If that part of the father's chromosome 15 is lost, the result is Prader-Willi syndrome [@cassidy2012]. Nearby, the gene *UBE3A* is active in the brain only on the copy inherited from the mother. If the mother's copy is lost or does not work, the result is Angelman syndrome [@buiting2016]. The same region of DNA can therefore lead to two different conditions, depending on which parent's copy is missing.
 
-Each cell contains many mitochondria, each with its own small genome (Chapter 4). A cell can contain a mixture of normal mitochondrial DNA and copies with a variant, which is called **heteroplasmy**. A higher share of variant copies usually means more severe disease [@medlineplus_mito].
+Each cell contains many mitochondria, each with its own small genome (Chapter 4). A cell can contain a mixture of normal mitochondrial DNA and copies with a variant, which is called **heteroplasmy**. A higher share of variant copies usually means more severe disease [@stewart2015].
 :::
 
 ## Practice cases

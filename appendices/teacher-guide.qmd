@@ -6,7 +6,7 @@ This guide is for teachers who use the book with a class. Each chapter section g
 
 The book has one core path, Chapters 0 to 10, which moves from DNA to disease and ends with an integrative case study. The two chapters of the advanced track (A1 and A2) are optional. They follow the case study and assume learners have finished Chapters 3 to 6. Every chapter has an interactive widget with a static PDF fallback, a hands-on activity, a short quiz and practice cases. Chapter 0 has no activity, so use its widget in that slot.
 
-A family thread runs through the book. Lily's family appears in the pedigrees of Chapter 4 and the variants of Chapter 5, and returns in the case study in Chapter 10. Learners who finish a chapter can see the same family in a new light. Keep the answer pages and this guide's answer key for yourself: in the PDF, answers to the quizzes and practice cases are collected in an appendix.
+A family thread runs through the book. Lily's family appears in the pedigrees of Chapter 4 and the variants of Chapter 5, and returns in the case study in Chapter 10. Each time the family returns, learners can apply what they have learned since. The answers to the quizzes and practice cases are collected in an appendix, and each chapter section below ends with worksheet answers. Keep these to yourself if learners are to work without them.
 
 ## Pacing {.unnumbered}
 
@@ -301,7 +301,7 @@ Materials: paper and a pen; six small cards. Write "change one letter" on two, "
 
 Safety: No hazards.
 
-Learners write a sentence of five three-letter words, such as THE DOG SAW THE CAT. A partner draws a card and applies it to one letter. The learner copies the new letters out in blocks of three from the first letter and reads the result. Together they decide which kind of variant they made: missense, nonsense, frameshift or in-frame. They then swap roles and ask which kind of change did the most damage to the sentence. The chapter gives no fixed answer; its sentence analogy shows that a frameshift garbles every word after the change.
+Learners write a sentence of five three-letter words, such as THE DOG SAW THE CAT. A partner draws a card and applies it to one letter. The learner copies the new letters out in blocks of three from the first letter and reads the result. Together they decide which kind of variant they made: missense, nonsense, frameshift or in-frame. They then swap roles and ask which kind of change did the most damage to the sentence. There is no fixed answer, but the chapter's sentence example shows that a frameshift garbles every word after the change.
 
 ### Discussion questions
 
@@ -341,8 +341,8 @@ Learners write a sentence of five three-letter words, such as THE DOG SAW THE CA
 ### Timing
 
 - Reading: 15 minutes
-- Widget (Build a height): 5 minutes
-- Activity (Dice heights): 15 minutes
+- Widget ("Build a height"): 5 minutes
+- Activity: 15 minutes
 - Quiz and practice cases: 10 minutes (the three practice cases may need a further lesson)
 
 ### Activity
@@ -351,7 +351,7 @@ Learners write a sentence of five three-letter words, such as THE DOG SAW THE CA
 
 Safety: No hazards.
 
-Learners roll one die 20 times and tally the results, then roll five dice together 20 times and tally the totals (between 5 and 30). After combining tallies and drawing a bar chart for each, they compare the shapes. One die gives the flat shape. The sum of five dice gives most results in the middle and few at the ends. Treating each die as one gene that adds to height, the five-dice chart looks more like the heights of real people. The chapter does not state exact tallies, so none are given here.
+Learners roll one die 20 times and tally the results, then roll five dice together 20 times and tally the totals (between 5 and 30). After combining tallies and drawing a bar chart for each, they compare the shapes. One die gives the flat shape. The sum of five dice gives most results in the middle and few at the ends. Treating each die as one gene that adds to height, the five-dice chart looks more like the heights of real people. Results will vary between groups.
 
 ### Discussion questions
 
@@ -390,8 +390,8 @@ Learners roll one die 20 times and tally the results, then roll five dice togeth
 ### Timing
 
 - Reading: 20 minutes
-- Widgets (Drift; Malaria and hemoglobin): 10 minutes
-- Activity (Bag of alleles): 20 minutes
+- Widgets ("Drift", "Malaria and hemoglobin"): 10 minutes
+- Activity: 20 minutes
 - Quiz and practice cases: 15 minutes (plan a second lesson if all three practice cases are used)
 
 ### Activity
@@ -441,8 +441,8 @@ Each group starts with 5 beads of each color (frequency 0.5 for each allele), dr
 ### Timing
 
 - Reading: 20 minutes
-- Widgets (Read the report; Risk in 100): 10 minutes
-- Activity (Draw the risk): 15 minutes
+- Widgets ("Read the report", "Risk in 100"): 10 minutes
+- Activity: 15 minutes
 - Quiz and practice cases: 15 minutes
 
 ### Activity
@@ -451,7 +451,7 @@ Each group starts with 5 beads of each color (frequency 0.5 for each allele), dr
 
 Safety: No hazards. Use the cards provided, not your own family's health information.
 
-Learners shade one grid per card, write each number as a percentage and a fraction, and in pairs decide which form (grid, percentage or fraction) makes each chance easiest to understand. They then write two honest sentences that answer a friend who asks "Is 5 in 100 a big risk?" without frightening or falsely reassuring. The chapter states no single correct answer to this last step. The Explore widget's matching figures are about 3 in 100 for any couple, about 5 in 100 for first cousins and 25 in 100 for two carriers of the same recessive condition.
+Learners shade one grid per card, write each number as a percentage and a fraction, and in pairs decide which form (grid, percentage or fraction) makes each chance easiest to understand. They then write two honest sentences that answer a friend who asks "Is 5 in 100 a big risk?" without frightening or falsely reassuring. There is no single correct answer to this last step. The matching figures in the chapter's interactive model are about 3 in 100 for any couple, about 5 in 100 for first cousins and 25 in 100 for two carriers of the same recessive condition.
 
 ### Discussion questions
 
@@ -493,8 +493,8 @@ Learners shade one grid per card, write each number as a percentage and a fracti
 ### Timing
 
 - Reading: 20 minutes
-- Widget (You decide): 10 minutes
-- Activity (Where do you stand?): 20 minutes
+- Widget ("You decide"): 10 minutes
+- Activity: 20 minutes
 - Quiz and practice cases: 15 minutes
 
 ### Activity
@@ -543,17 +543,17 @@ The teacher reads a statement (the chapter's examples are "Parents should be all
 ### Timing
 
 - Reading (presentation, family history, investigations, letter): 15 minutes
-- Widget (Build the family tree): 10 minutes
-- Activity (Counseling role-play): 20 minutes
+- Widget ("Build the family tree"): 10 minutes
+- Activity: 20 minutes
 - Guided questions (seven steps) and final quiz (15 questions): about 45 minutes, best split across a second lesson
 
 ### Activity
 
-**Counseling role-play.** Materials: none are listed in the chapter. Learners work in groups of three: a genetic counselor, Sarah and an observer. Paper for the observer's notes is a suggestion, not a requirement of the chapter.
+**Counseling role-play.** Materials: paper for the observer's notes. Learners work in groups of three: a genetic counselor, Sarah and an observer.
 
 Safety: No hazards. Use the case family only; nobody shares personal or family information.
 
-The counselor explains Lily's result and the chance for another pregnancy, using a natural frequency such as "1 in 4". Sarah asks two questions, such as "Did we do something wrong?" or "Should we test Jack?" The observer checks whether the counselor used plain words, explained the chance clearly, listed options without pushing one, and checked that Sarah understood. The observer gives feedback, and roles are swapped until everyone has played the counselor. The chapter's model: good counseling explains risks clearly, often as natural frequencies, lists options without pushing one, and respects each family's values.
+The counselor explains Lily's result and the chance for another pregnancy, using a natural frequency such as "1 in 4". Sarah asks two questions, such as "Did we do something wrong?" or "Should we test Jack?" The observer checks whether the counselor used plain words, explained the chance clearly, listed options without pushing one, and checked that Sarah understood. The observer gives feedback, and roles are swapped until everyone has played the counselor. This follows the chapter's description of good counseling, which explains risks clearly, often as natural frequencies, lists options without pushing one, and respects each family's values.
 
 ### Discussion questions
 
@@ -592,8 +592,8 @@ The counselor explains Lily's result and the chance for another pregnancy, using
 ### Timing
 
 - Reading: 25 minutes
-- Widgets (Variant detective; Penetrance simulator): 15 minutes
-- Activity (Count the repeats): 15 minutes
+- Widgets ("Variant detective", "Penetrance simulator"): 15 minutes
+- Activity: 15 minutes
 - Quiz and practice cases: 20 minutes (the three practice cases may need a further lesson)
 
 ### Activity
@@ -602,7 +602,7 @@ The counselor explains Lily's result and the chance for another pregnancy, using
 
 Safety: No hazards. All sequences are fictional.
 
-Answer key (counts confirmed against the sequences in the chapter, using the chapter's thresholds: fewer than 36 repeats, 36 to 39 reduced penetrance, 40 or more full penetrance):
+Answer key (using the chapter's thresholds: fewer than 36 repeats, 36 to 39 reduced penetrance, 40 or more full penetrance):
 
 | Person | CAG repeats | Group |
 |---|---|---|
@@ -649,8 +649,8 @@ Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38
 ### Timing
 
 - Reading: 25 minutes
-- Widgets (Place it on the map; Monogenic or polygenic?; Polygenic score explorer): 15 minutes
-- Activity (Sort the cards): 15 minutes
+- Widgets ("Place it on the map", "Monogenic or polygenic?", "Polygenic score explorer"): 15 minutes
+- Activity: 15 minutes
 - Quiz and practice cases: 20 minutes (the three practice cases may need a further lesson)
 
 ### Activity
@@ -659,7 +659,7 @@ Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38
 
 Safety: No hazards.
 
-In groups, learners place each card on the chart and write one sentence explaining its position, then say which cards were hardest to place and compare their chart with the interactive version. From the chapter: rare variants with large effects cause single-gene conditions (such as thalassemia); common variants with small effects shape traits such as height and type 2 diabetes; common variants with large effects are rare exceptions that became common because selection favored them (lactase persistence, and thalassemia and sickle cell variants where malaria was common). The chapter does not place every card on the chart in its text, so check the interactive version for the remaining placements.
+In groups, learners place each card on the chart and write one sentence explaining its position, then say which cards were hardest to place and compare their chart with the interactive version. From the chapter: rare variants with large effects cause single-gene conditions (such as thalassemia); common variants with small effects shape traits such as height and type 2 diabetes; common variants with large effects are rare exceptions that became common because selection favored them (lactase persistence, and thalassemia and sickle cell variants where malaria was common). For cards the chapter text does not place, use the interactive version.
 
 ### Discussion questions
 

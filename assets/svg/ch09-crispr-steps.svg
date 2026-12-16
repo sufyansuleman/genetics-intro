@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="382" viewBox="0 0 760 382" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">How CRISPR edits DNA</title>
+<desc id="d">Guide RNA finds the matching DNA sequence; Cas9 cuts both DNA strands; the cell repairs the cut. Two outcomes: a quick repair adds or loses a few letters and usually switches the gene off, or repair using a supplied template writes in a new sequence.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#343a40"/></marker></defs>
+<rect x="150" y="12" width="460" height="44" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
+<text x="380" y="39" font-size="16" font-weight="700" text-anchor="middle">Guide RNA finds the matching DNA sequence</text>
+<rect x="150" y="102" width="460" height="44" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
+<text x="380" y="129" font-size="16" font-weight="700" text-anchor="middle">Cas9 cuts both DNA strands</text>
+<line x1="380" y1="58" x2="380" y2="99" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="150" y="192" width="460" height="44" rx="10" fill="#fbe9dd" stroke="#D55E00" stroke-width="2.5"/>
+<text x="380" y="219" font-size="16" font-weight="700" text-anchor="middle">The cell repairs the cut</text>
+<line x1="380" y1="148" x2="380" y2="189" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="12" y="282" width="359" height="88" rx="10" fill="#f8f9fa" stroke="#6c757d" stroke-width="2.5"/>
+<text x="192" y="309" font-size="16" font-weight="700" text-anchor="middle">Quick repair</text>
+<text x="192" y="331" font-size="16" text-anchor="middle">a few letters added or lost;</text>
+<text x="192" y="353" font-size="16" text-anchor="middle">the gene is usually switched off</text>
+<rect x="389" y="282" width="359" height="66" rx="10" fill="#e0f4ee" stroke="#009E73" stroke-width="2.5"/>
+<text x="568" y="309" font-size="16" font-weight="700" text-anchor="middle">Repair with a supplied template</text>
+<text x="568" y="331" font-size="16" text-anchor="middle">a new sequence is written in</text>
+<line x1="380" y1="238" x2="192" y2="279" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="380" y1="238" x2="568" y2="279" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+</svg>

@@ -9,8 +9,8 @@ lang: en-US
 from: markdown-implicit_header_references
 
 book:
-  title: "An Interactive Introduction to Human Genetics"
-  subtitle: "Genes, Families, Populations and Society"
+  title: "Similar Yet Different"
+  subtitle: "A Plain-Language Introduction to Human Genetics"
   author: "Sufyan Suleman"
   site-url: https://sufyansuleman.github.io/genetics-intro
   repo-url: https://github.com/sufyansuleman/genetics-intro-feedback
@@ -48,7 +48,9 @@ execute:
 format:
   html:
     theme: [cosmo, assets/css/course.scss]
-    include-after-body: assets/callout-a11y.html
+    include-after-body:
+      - assets/callout-a11y.html
+      - assets/pdf-button.html
     toc: true
     number-sections: false
   typst:

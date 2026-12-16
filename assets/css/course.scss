@@ -27,8 +27,8 @@ figcaption, .figure-caption { color: #555f69; }
 @media (max-width: 480px) {
   main table th, main table td { padding: .3rem .25rem; overflow-wrap: anywhere; hyphens: auto; }
 }
-// Callouts: Explore (tip), Common misconception (warning), In depth (note).
-// Authors set the title, e.g. ::: {.callout-tip title="Explore"}.
+// Callouts: Try it yourself (tip), Common misconception (warning), In depth (note).
+// Authors set the title, e.g. ::: {.callout-tip title="Try it yourself"}.
 // Meaning is carried by the title text and icon, not colour alone.
 .callout {
   border-radius: 3px;
@@ -78,6 +78,13 @@ figcaption, .figure-caption { color: #555f69; }
     padding-top: .5rem;
     summary { cursor: pointer; font-weight: 600; }
     summary:focus-visible { outline: 3px solid $oi-blue; outline-offset: 2px; }
+  }
+  // One hidden answer under each question.
+  li > details.answer {
+    margin: .3rem 0 .6rem;
+    border-top: none;
+    padding-top: 0;
+    summary { font-size: .9em; color: $oi-blue; }
   }
 }
 

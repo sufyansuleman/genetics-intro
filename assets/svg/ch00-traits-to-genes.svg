@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="134" viewBox="0 0 760 134" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">From traits to genes</title>
+<desc id="d">A left-to-right chain of four boxes: a person with observable traits, a cell, the DNA inside the cell, and genes as short sections of that DNA.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#343a40"/></marker></defs>
+<rect x="12" y="34" width="144" height="66" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
+<text x="84" y="61" font-size="16" font-weight="700" text-anchor="middle">Person</text>
+<text x="84" y="83" font-size="16" text-anchor="middle">observable traits</text>
+<rect x="210" y="23" width="144" height="88" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
+<text x="281" y="50" font-size="16" font-weight="700" text-anchor="middle">Cell</text>
+<text x="281" y="72" font-size="16" text-anchor="middle">the basic unit</text>
+<text x="281" y="94" font-size="16" text-anchor="middle">of life</text>
+<line x1="158" y1="67" x2="206" y2="67" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="407" y="12" width="144" height="110" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
+<text x="479" y="39" font-size="16" font-weight="700" text-anchor="middle">DNA</text>
+<text x="479" y="61" font-size="16" text-anchor="middle">the genome, about</text>
+<text x="479" y="83" font-size="16" text-anchor="middle">3 billion letters</text>
+<text x="479" y="105" font-size="16" text-anchor="middle">per copy</text>
+<line x1="356" y1="67" x2="403" y2="67" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="604" y="12" width="144" height="110" rx="10" fill="#e0f4ee" stroke="#009E73" stroke-width="2.5"/>
+<text x="676" y="39" font-size="16" font-weight="700" text-anchor="middle">Genes</text>
+<text x="676" y="61" font-size="16" text-anchor="middle">sections of DNA</text>
+<text x="676" y="83" font-size="16" text-anchor="middle">that code for</text>
+<text x="676" y="105" font-size="16" text-anchor="middle">products</text>
+<line x1="554" y1="67" x2="600" y2="67" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+</svg>

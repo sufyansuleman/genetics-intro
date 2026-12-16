@@ -62,13 +62,7 @@ An allele that shows its effect with only one copy is **dominant**. An allele th
 
 The same logic applies to people. A person with one working and one non-working copy of *HBB*, the β-globin gene, is a **carrier** of β-thalassemia. Carriers usually have no symptoms or only mild anemia, a shortage of healthy red blood cells. A child who inherits two non-working copies cannot make enough β-globin and has β-thalassemia.
 
-```{mermaid}
-%%| fig-cap: "Mendel's seed-shape crosses. The wrinkled trait disappears in the first generation and returns in about a quarter of the second."
-%%{init: {"themeVariables": {"fontSize": "18px"}}}%%
-flowchart TB
-  P["Parents: round RR × wrinkled rr"] --> F1["First generation: all round (Rr)"]
-  F1 -->|"self-pollinated"| F2["Second generation: about 3 round : 1 wrinkled"]
-```
+![Mendel's seed-shape crosses. The wrinkled trait disappears in the first generation and returns in about a quarter of the second.](../assets/svg/ch03-mendel-cross.svg){#fig-ch03-mendel-cross fig-alt="Three boxes top to bottom: parents, round RR crossed with wrinkled rr; first generation, all round, Rr; after self-pollination, second generation, about 3 round to 1 wrinkled."}
 
 ## Making eggs and sperm: meiosis
 
@@ -111,7 +105,7 @@ A Punnett square gives expected proportions, not a forecast for a particular fam
 
 ## Interactive model
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Punnett square builder.** Choose a genotype for each parent and see the possible children and their proportions.
 :::
 
@@ -128,7 +122,7 @@ punnett()
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/03-inheritance.html>*
 :::
 
-::: {.callout-tip title="Explore"}
+::: {.callout-tip title="Try it yourself"}
 **Make 100 babies.** Choose the parents' genotypes and how many children to simulate. With 10 children the counts jump around. With 1,000 they settle close to the Punnett square's prediction.
 :::
 
@@ -214,7 +208,7 @@ Why are two siblings who are not identical twins genetically different?
 ::: {.callout-warning title="Common misconception: “Dominant means stronger or more common”"}
 Dominance describes how two alleles of one gene act together in one person. It says nothing about how common an allele is, or whether it is helpful.
 
-Huntington disease is caused by a dominant allele, yet it affects only about 3 to 7 in every 100,000 people of European ancestry [@medlineplus_hd]. The O allele of the ABO blood group gene is recessive, yet blood group O is the most common group in most populations [@dean2005].
+Huntington disease is caused by a dominant allele, yet it affects only about 3 to 7 in every 100,000 people of European ancestry [@gr_hd]. The O allele of the ABO blood group gene is recessive, yet blood group O is the most common group in most populations [@dean2005].
 
 This misconception is widespread. In a survey of about 1,000 Japanese junior high school students who had already studied Mendel's laws, about 90% thought that the most common traits in a population come from dominant alleles [@yamanoi2020].
 :::
@@ -270,7 +264,7 @@ Mendel also followed two traits at once: seed shape (round *R* is dominant to wr
 :::
 
 ::: {.practice-case #pc3-3 tag="Hypothetical"}
-Thomas and Sarah are both healthy. Their baby daughter, Lily, has just been diagnosed with transfusion-dependent β-thalassemia, a recessive condition. She cannot make enough β-globin and will need regular blood transfusions. Their son, Jack, is six and healthy.
+Thomas and Sarah are both healthy. Their baby daughter, Lily, has just been diagnosed with transfusion-dependent β-thalassemia, a recessive condition. She cannot make enough β-globin and will need regular blood transfusions. Their son, Jack, is six and healthy. You will meet this family again in later chapters, up to the case study in Chapter 10.
 
 1. What are Thomas's and Sarah's genotypes for *HBB*? Use *B* for the working allele and *b* for the non-working allele.
 2. What is the chance that their next child will have β-thalassemia?

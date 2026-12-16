@@ -1,18 +1,15 @@
-# An Interactive Introduction to Human Genetics: Genes, Families, Populations and Society
+# Similar Yet Different
 
-An open Quarto book that teaches introductory genetics through a family mystery, with interactive widgets (Observable JS) in the HTML version and a PDF version via Typst. Work in progress.
+*A Plain-Language Introduction to Human Genetics*
 
-## Render
+A free introduction to human genetics, from DNA to families, populations and society. Written for readers with no background in biology.
 
-Requires [Quarto](https://quarto.org) (with Typst, bundled).
+**Read it online:** https://sufyansuleman.github.io/genetics-intro/ (a PDF download is available on the site)
 
-```sh
-quarto render          # build all formats into _book/
-quarto render --to html
-quarto preview         # live-reloading local preview
-```
+**Found a mistake?** Use the "Report an issue" link on any page.
 
-## Licences
+**Build it yourself:** install [Quarto](https://quarto.org), then run `quarto preview` in this folder.
 
-- Code: MIT (`LICENSE`)
-- Text, diagrams and other content: CC BY 4.0 (`LICENSE-content`)
+**License:** text and figures [CC BY 4.0](LICENSE-content); code [MIT](LICENSE).
+
+Written by Sufyan Suleman.

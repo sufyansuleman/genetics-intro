@@ -1,7 +1,7 @@
 - term: 3′ end
   slug: three-prime-end
   aliases: [3' end, three prime end]
-  def: "The other end of a DNA strand, named after numbered carbon atoms in the sugar."
+  def: "The end of a DNA strand opposite the 5′ end. Both names come from the numbered carbon atoms in the sugar."
   chapter: chapters/01-dna.qmd
 - term: 5′ end
   slug: five-prime-end
@@ -21,7 +21,7 @@
 - term: amino acid
   slug: amino-acid
   aliases: [amino acids]
-  def: "One of the smaller units that make up a protein chain."
+  def: "One of 20 kinds of small building blocks that link in a chain to make a protein."
   chapter: chapters/02-gene-to-protein.qmd
 - term: ancestry
   slug: ancestry
@@ -31,12 +31,12 @@
 - term: aneuploidy
   slug: aneuploidy
   aliases: []
-  def: "A whole chromosome that is extra or missing."
+  def: "Having an extra or a missing whole chromosome."
   chapter: advanced/a1-rare-monogenic.qmd
 - term: anticipation
   slug: anticipation
   aliases: []
-  def: "A pattern in which a disease starts earlier in the next generation because the repeat can grow."
+  def: "A pattern in which a condition starts earlier, or is more severe, in each new generation. It happens when a repeated stretch of DNA grows longer as it is passed on."
   chapter: advanced/a1-rare-monogenic.qmd
 - term: antiparallel
   slug: antiparallel
@@ -76,7 +76,7 @@
 - term: Bayes' theorem
   slug: bayes-theorem
   aliases: [bayes theorem]
-  def: "A method for working out conditional probability, named after the 18th-century mathematician Thomas Bayes."
+  def: "A method for updating a probability when new information arrives, named after the 18th-century mathematician Thomas Bayes."
   chapter: chapters/04-family-trees.qmd
 - term: bell curve
   slug: bell-curve
@@ -131,7 +131,7 @@
 - term: chromatin
   slug: chromatin
   aliases: []
-  def: "The packed combination of DNA and protein."
+  def: "DNA together with the proteins it is wrapped around, packed so it fits inside the nucleus."
   chapter: chapters/01-dna.qmd
 - term: chromosome
   slug: chromosome
@@ -261,7 +261,7 @@
 - term: exon
   slug: exon
   aliases: [exons]
-  def: "A section of a gene that remains and is joined together with the other exons."
+  def: "A section of a gene that stays in the RNA after the introns are cut out. The exons are joined to form the final message."
   chapter: chapters/02-gene-to-protein.qmd
 - term: expressivity
   slug: expressivity
@@ -281,7 +281,7 @@
 - term: five-tier scale
   slug: five-tier-scale
   aliases: []
-  def: "The scale laboratories use to classify variants, combining frequency, predicted effect, family data, de novo status and lab tests."
+  def: "The five categories laboratories use to classify variants: pathogenic, likely pathogenic, uncertain significance, likely benign and benign. The decision combines frequency, predicted effect, family data, de novo status and lab tests."
   chapter: advanced/a1-rare-monogenic.qmd
 - term: forensic genealogy
   slug: forensic-genealogy
@@ -313,6 +313,11 @@
   aliases: [genes]
   def: "A stretch of DNA that carries the instructions for making a particular product, usually a protein."
   chapter: index.qmd
+- term: gene expression
+  slug: gene-expression
+  aliases: [expressed, expression, expressing]
+  def: "Using a gene: the cell copies the gene into RNA and, for most genes, uses the RNA to make a protein. A gene that is being used is said to be expressed, or switched on."
+  chapter: chapters/01-dna.qmd
 - term: gene pool
   slug: gene-pool
   aliases: []
@@ -321,7 +326,7 @@
 - term: gene regulation
   slug: gene-regulation
   aliases: []
-  def: "Control over which genes are transcribed, when, and how much."
+  def: "Control over which genes are expressed (copied into RNA and used to make protein), when, and how much."
   chapter: chapters/02-gene-to-protein.qmd
 - term: gene therapy
   slug: gene-therapy
@@ -336,7 +341,7 @@
 - term: genetic counselor
   slug: genetic-counselor
   aliases: [genetic counselors]
-  def: "A health professional trained in both genetics and counseling."
+  def: "A health professional trained in both genetics and counseling. They help people understand test results and make decisions about testing."
   chapter: chapters/08-genetics-in-your-life.qmd
 - term: genetic discrimination
   slug: genetic-discrimination
@@ -361,7 +366,7 @@
 - term: genome
   slug: genome
   aliases: []
-  def: "The complete set of DNA instructions."
+  def: "The complete set of DNA in a cell, about 3 billion letters long in humans."
   chapter: index.qmd
 - term: genome-wide association study
   slug: gwas
@@ -391,7 +396,7 @@
 - term: gnomAD
   slug: gnomad
   aliases: []
-  def: "A collection of sequence data that shows how common each variant is."
+  def: "A large public database of DNA sequences from many thousands of people. It shows how common each variant is."
   chapter: advanced/a1-rare-monogenic.qmd
 - term: guide RNA
   slug: guide-rna
@@ -406,7 +411,7 @@
 - term: Hardy-Weinberg principle
   slug: hardy-weinberg-principle
   aliases: [hardy–weinberg principle]
-  def: "A rule for estimating how common genotypes are from allele frequencies when people choose partners without regard to the gene. It lets you estimate carrier frequency from the frequency of a recessive condition, or the reverse."
+  def: "A rule for working out how common each genotype is from allele frequencies, assuming people choose partners without regard to the gene. For example, it lets you estimate how many people are carriers from how often a recessive condition occurs."
   chapter: chapters/07-populations.qmd
 - term: heredity
   slug: heredity
@@ -436,7 +441,7 @@
 - term: HGVS
   slug: hgvs
   aliases: []
-  def: "Today's standard notation for naming variants, which counts from the start codon."
+  def: "Today's standard way of writing variant names, set by the Human Genome Variation Society. Positions are counted from the start codon."
   chapter: chapters/05-variants.qmd
 - term: histone
   slug: histone
@@ -476,7 +481,7 @@
 - term: intron
   slug: intron
   aliases: [introns]
-  def: "A section of a gene that is cut out of the RNA."
+  def: "A section of a gene that is copied into RNA but cut out before the protein is made."
   chapter: chapters/02-gene-to-protein.qmd
 - term: iron chelation
   slug: iron-chelation
@@ -526,7 +531,7 @@
 - term: Manhattan plot
   slug: manhattan-plot
   aliases: [manhattan plots]
-  def: "A plot of GWAS results with one dot per SNP."
+  def: "A plot of GWAS results with one dot per SNP. The higher a dot, the stronger the link to the trait. The tallest columns look like a city skyline, which gives the plot its name."
   chapter: chapters/06-many-genes.qmd
 - term: meiosis
   slug: meiosis
@@ -558,6 +563,11 @@
   aliases: [mitochondrial]
   def: "Inheritance of a variant in the small genome of the mitochondria. A child gets mitochondria from the egg, so the variant passes from a mother to all her children, but never from a father."
   chapter: chapters/04-family-trees.qmd
+- term: mitosis
+  slug: mitosis
+  aliases: []
+  def: "Ordinary cell division, in which a cell copies all 46 chromosomes and divides into two identical cells. It is how the body grows and replaces cells."
+  chapter: chapters/03-inheritance.qmd
 - term: MODY
   slug: mody
   aliases: [maturity-onset diabetes of the young]
@@ -776,7 +786,7 @@
 - term: semiconservative replication
   slug: semiconservative-replication
   aliases: []
-  def: "The way DNA is copied, so called because half of each original molecule is kept."
+  def: "The way DNA is copied, so called because each new DNA molecule keeps one strand of the original."
   chapter: chapters/01-dna.qmd
 - term: sensitivity
   slug: sensitivity
@@ -843,6 +853,11 @@
   aliases: []
   def: "The share of people without the condition whom a test correctly clears."
   chapter: chapters/08-genetics-in-your-life.qmd
+- term: splicing
+  slug: splicing
+  aliases: [spliced, splice]
+  def: "The step in which introns are cut out of the first RNA copy of a gene and the exons are joined together."
+  chapter: chapters/02-gene-to-protein.qmd
 - term: start codon
   slug: start-codon
   aliases: []
@@ -896,7 +911,7 @@
 - term: transposon
   slug: transposon
   aliases: []
-  def: "A piece of mobile DNA that can insert itself into a gene."
+  def: "A piece of mobile DNA that can insert itself into a gene. Sometimes called a jumping gene."
   chapter: chapters/03-inheritance.qmd
 - term: true-breeding
   slug: true-breeding
@@ -946,5 +961,5 @@
 - term: β⁰
   slug: beta-zero
   aliases: [beta zero, beta-zero]
-  def: "The name geneticists give to a variant that leaves no working β-globin made from the gene."
+  def: "Said 'beta-zero'. The name for an *HBB* variant that stops the gene from making any working β-globin."
   chapter: chapters/05-variants.qmd

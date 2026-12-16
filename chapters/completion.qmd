@@ -12,7 +12,7 @@ completion()
 ::: {.content-visible unless-format="html"}
 Name: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-has completed **An Interactive Introduction to Human Genetics**.
+has completed **Similar Yet Different: A Plain-Language Introduction to Human Genetics**.
 
 Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

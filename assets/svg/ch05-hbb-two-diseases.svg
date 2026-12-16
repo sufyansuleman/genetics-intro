@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="530" viewBox="0 0 760 530" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
 <title id="t">One gene, two diseases: HBB variants</title>
 <desc id="d">Three columns compare typical beta-globin, the sickle cell variant and the beta-zero thalassemia variant at codon 39. DNA change: none; GAG to GTG at codon 6, now numbered 7; CAG to TAG at codon 39, now numbered 40. Protein made: yes, yes, no. Protein shape: normal; altered, sticks together when oxygen is low; none. Result: healthy red cells with round discs; sickled red cells with crescent shapes; too little hemoglobin with small pale discs.</desc>
 <rect x="130" y="10" width="206" height="76" fill="#e0f4ee" stroke="#009E73" stroke-width="4"/>
@@ -9,8 +9,8 @@
 <text x="445" y="40" font-size="18" font-weight="700" text-anchor="middle">Sickle cell</text>
 <text x="445" y="64" font-size="18" font-weight="700" text-anchor="middle">variant</text>
 <rect x="554" y="10" width="206" height="76" fill="#e6f1f8" stroke="#0072B2" stroke-width="4"/>
-<text x="657" y="40" font-size="18" font-weight="700" text-anchor="middle">β⁰-thalassemia variant</text>
-<text x="657" y="64" font-size="18" font-weight="700" text-anchor="middle">(codon 39)</text>
+<text x="657" y="40" font-size="18" font-weight="700" text-anchor="middle">Beta-zero thalassemia</text>
+<text x="657" y="64" font-size="18" font-weight="700" text-anchor="middle">variant (codon 39)</text>
 <line x1="10" y1="92" x2="750" y2="92" stroke="#6c757d" stroke-width="1"/>
 <text x="10" y="118" font-size="18" font-weight="700">DNA change</text>
 <text x="233" y="118" font-size="16" text-anchor="middle">none</text>
@@ -41,5 +41,4 @@
 <g id="icon-healthy"><circle cx="233" cy="402" r="30" fill="#D55E00" stroke="#000" stroke-width="3"/><circle cx="233" cy="402" r="11" fill="#fbe9dd" stroke="#000" stroke-width="2"/></g>
 <g id="icon-sickled"><path d="M415 424 C423 372 467 368 479 380 C457 384 437 400 415 424 Z" fill="#D55E00" stroke="#000" stroke-width="3" stroke-linejoin="round"/></g>
 <g id="icon-too-little"><circle cx="657" cy="402" r="17" fill="#fbe9dd" stroke="#000" stroke-width="3" stroke-dasharray="5 3"/></g>
-<text x="10" y="518" font-size="16">Shape and words carry the meaning, not color alone.</text>
 </svg>

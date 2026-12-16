@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Most DNA changes are repaired</title>
+<desc id="d">A copying error or DNA damage leads to a question: repaired? If yes, in most cases, the original sequence is restored. If no, the change is copied when the cell divides and becomes a new variant.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#343a40"/></marker></defs>
+<rect x="150" y="12" width="460" height="44" rx="10" fill="#f8f9fa" stroke="#6c757d" stroke-width="2.5"/>
+<text x="380" y="39" font-size="16" font-weight="700" text-anchor="middle">Copying error or DNA damage</text>
+<rect x="150" y="102" width="460" height="44" rx="10" fill="#fbe9dd" stroke="#D55E00" stroke-width="2.5"/>
+<text x="380" y="129" font-size="16" font-weight="700" text-anchor="middle">Repaired?</text>
+<line x1="380" y1="58" x2="380" y2="99" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="12" y="192" width="359" height="44" rx="10" fill="#e0f4ee" stroke="#009E73" stroke-width="2.5"/>
+<text x="192" y="219" font-size="16" font-weight="700" text-anchor="middle">Original sequence restored</text>
+<rect x="389" y="192" width="359" height="66" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
+<text x="568" y="219" font-size="16" font-weight="700" text-anchor="middle">Change copied when the cell</text>
+<text x="568" y="241" font-size="16" text-anchor="middle">divides: a new variant</text>
+<line x1="380" y1="148" x2="192" y2="189" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<text x="294" y="174" font-size="14" font-style="italic" fill="#343a40" stroke="#fff" stroke-width="5" paint-order="stroke">yes (most cases)</text>
+<line x1="380" y1="148" x2="568" y2="189" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<text x="482" y="174" font-size="14" font-style="italic" fill="#343a40" stroke="#fff" stroke-width="5" paint-order="stroke">no</text>
+</svg>
