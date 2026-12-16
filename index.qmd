@@ -14,7 +14,7 @@ Each idea is explained in plain words, and each technical term is defined when i
 
 ## The starting question
 
-Compare your DNA with that of a stranger sitting next to you on a bus. Letter for letter, the two of you are about 99.9% identical. Count larger differences as well, such as stretches of DNA that are missing or repeated, and the figure is still about 99.6% [@kgp2015; @chaisson2019]. Yet nobody on that bus looks exactly like you, and even two siblings with the same parents can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another?
+Compare your DNA, the chemical instructions inside your cells, with that of a stranger sitting next to you on a bus. DNA is written in a four-letter chemical code, and letter for letter, the two of you are about 99.9% identical. Count larger differences as well, such as stretches of DNA that are missing or repeated, and the figure is still about 99.6% [@kgp2015; @chaisson2019]. Yet nobody on that bus looks exactly like you, and even two siblings with the same parents can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another?
 
 ## Learning objectives
 
@@ -33,7 +33,7 @@ The instructions behind these traits are stored in **DNA**, a long molecule foun
 
 The complete set of DNA instructions is called the **genome**. One copy of the human genome is about 3 billion letters long [@nurk2022]. Most of your cells carry two copies: one inherited from your mother and one from your father.
 
-Within the genome are **genes**, stretches of DNA that carry the instructions for making a particular product, usually a protein. Genes are not separate objects but sections of the same long DNA molecules, separated by stretches of DNA that do other jobs or whose function is still unknown. Chapter 2 explains how a cell reads a gene.
+Within the genome are **genes**, stretches of DNA that carry the instructions for making a particular product, usually a **protein**. Proteins are the molecules that do most of the work in the body, from carrying oxygen in the blood to digesting food. Genes are not separate objects but sections of the same long DNA molecules, separated by stretches of DNA that do other jobs or whose function is still unknown. Chapter 2 explains how a cell reads a gene.
 
 The genome is often compared to an instruction book, and the comparison is useful up to a point: a book is read from beginning to end, whereas a cell reads only the parts it needs, when it needs them.
 
@@ -53,7 +53,7 @@ Genes are only part of the explanation. Siblings also differ in what they eat, w
 
 ## Genes and environment
 
-Some traits depend mainly on a single gene. One example is **β-thalassemia**, an inherited blood disorder that affects hemoglobin, the protein that carries oxygen in red blood cells. The condition develops when both copies of the *HBB* gene carry variants that reduce or stop the production of β-globin, one of the protein chains of hemoglobin. People with only one such copy are carriers and usually have no symptoms [@galanello2010]. Whether a person has the condition is decided by their genes, but how well they live with it depends strongly on their environment, including access to treatment.
+Some traits depend mainly on a single gene. One example is **β-thalassemia**, an inherited blood disorder in which the body cannot make enough hemoglobin, the protein that carries oxygen in the blood. It is caused by changes in a single gene, called *HBB*. A person who inherits a faulty copy from both parents has the condition. A person with one faulty copy is a carrier and is usually healthy [@galanello2010]. Whether a person has the condition is decided by their genes, but how well they live with it depends strongly on their environment, including access to treatment.
 
 Most traits are different. Height is influenced by a very large number of genes, each with a small effect, and also by nutrition and health during childhood. The risk of type 2 diabetes is similar: many genes contribute, and so do diet, physical activity and age.
 
