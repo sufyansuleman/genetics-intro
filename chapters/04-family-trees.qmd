@@ -57,7 +57,7 @@ A pedigree is a kind of evidence. Different patterns of inheritance leave differ
 
 ## Autosomal recessive inheritance
 
-A condition caused by a recessive allele on one of the 22 autosomes follows an **autosomal recessive** pattern. You met it in Chapter 3: an affected child has inherited one non-working copy from each parent.
+A condition caused by a recessive allele on one of the 22 autosomes (the numbered chromosomes, not X or Y) follows an **autosomal recessive** pattern. You met it in Chapter 3: an affected child has inherited one non-working copy from each parent.
 
 Lily's family shows the typical signs. Her parents, Thomas and Sarah, are unaffected, and so are her brother Jack and all four of her grandparents. Lily is the only affected person in the family. When a pedigree shows these features, an autosomal recessive condition is a likely explanation:
 
@@ -144,7 +144,7 @@ pedigreeDetective()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: the first of five pedigree puzzles.](../assets/fallback/pedigree-detective.svg)
+![Static version of the interactive model: the first of five pedigree puzzles.](../assets/fallback/pedigree-detective.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/04-family-trees.html>*
 :::
@@ -281,7 +281,7 @@ Two less common patterns complete the picture.
 Look at the simplified royal pedigree (@fig-ch4-victoria). Queen Victoria and her daughters Alice and Beatrice never had hemophilia, yet the pedigree marks all three as carriers.
 
 1. What is the evidence that Alice and Beatrice were carriers?
-2. Leopold had hemophilia. Could he have passed it to a son? Could he have passed it to a daughter?
+2. Leopold had hemophilia. Could he have passed the variant to a son? Could he have passed it to a daughter, and would she be affected?
 3. Alix, Alice's daughter, married Tsar Nicholas II of Russia. What was the chance that each of her sons would have hemophilia?
 
 ::: answer
@@ -308,12 +308,12 @@ Huntington disease is a dominant condition that affects nerve cells in the brain
 ::: {.practice-case #pc4-3 tag="Hypothetical"}
 Look at Lily's extended family tree (@fig-ch4-case). Assume that the partners who married into the family (Margaret, Anne, Paul, Laura and David) are not carriers.
 
-1. Sarah is a carrier. From which of her parents did she most likely inherit the allele, and why?
+1. Sarah is a carrier. From which of her parents did she inherit the allele, and why?
 2. What is the chance that Sarah's sister Helen is a carrier?
 3. Chloe and Ben are engaged. They are also first cousins: Chloe is Mark's daughter, and Ben is Helen's son. What is the chance that Chloe is a carrier?
 
 ::: answer
-1. From her father, John. Anne married into the family, and we assume she is not a carrier. John could have inherited the allele from his parents, who are also Peter's parents (Lily's great-grandparents), just as Thomas's side did.
+1. From her father, John. We assume that Anne, who married into the family, is not a carrier, so the allele must have come from John. He in turn most likely inherited it from his parents, who are also Peter's parents (Lily's great-grandparents), just as Thomas's side did.
 2. 1 in 2. John is a carrier (*Bb*) and Anne is not (*BB*), so each of their children had a 1 in 2 chance of receiving the *b* allele.
 3. 1 in 4. Her father Mark has a 1 in 2 chance of being a carrier. If he is, he passes the allele to Chloe with a 1 in 2 chance. 1/2 × 1/2 = 1/4. Ben's chance is also 1/4, through his mother Helen. Chapter 8 returns to Chloe and Ben.
 :::

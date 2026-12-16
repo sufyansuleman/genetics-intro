@@ -62,7 +62,7 @@ The next three sections look at selection, drift and migration in human populati
 
 ## Natural selection: digesting milk as an adult
 
-The lactase enzyme is made from the gene *LCT*. Being able to digest milk as an adult is called **lactase persistence**. In Europe, it is mostly caused by one variant, known as −13910T (the name gives its position, 13,910 DNA letters before the gene, and the new letter, T), which lies in a switch region about 14,000 DNA letters before the start of *LCT*, much like the eye-color switch in Chapter 6. The variant helps keep *LCT* switched on in adults [@lewinsky2005]. Lactase persistence is dominant: one copy is enough [@itan2010].
+The lactase enzyme is made from the gene *LCT*. Being able to digest milk as an adult is called **lactase persistence**. In Europe, it is mostly caused by one variant, known as −13910T. The name gives its position, 13,910 DNA letters before the start of *LCT*, and the new letter, T. The variant lies in a switch region, much like the eye-color switch in Chapter 6, and helps keep *LCT* switched on in adults [@lewinsky2005]. Lactase persistence is dominant: one copy is enough [@itan2010].
 
 Why did this variant become common? Thousands of years ago, some groups began herding cattle, goats or camels. In those groups, adults who could digest fresh milk probably had an extra source of food and drink. They were more likely to survive and have children, so they passed on the variant more often, and over many generations it became common. The DNA around the variant shows the signs of strong, recent selection [@bersaglieri2004].
 
@@ -120,7 +120,7 @@ driftSim()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: allele frequency over 100 generations in five populations of 10 people and five of 500 people.](../assets/fallback/drift-sim.svg)
+![Static version of the interactive model: allele frequency over 100 generations in five populations of 10 people and five of 500 people.](../assets/fallback/drift-sim.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/07-populations.html>*
 :::
@@ -137,7 +137,7 @@ malariaSim()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: frequency of the sickle cell allele over 100 generations, with and without malaria.](../assets/fallback/malaria-sim.svg)
+![Static version of the interactive model: frequency of the sickle cell allele over 100 generations, with and without malaria.](../assets/fallback/malaria-sim.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/07-populations.html>*
 :::
@@ -150,7 +150,7 @@ malariaSim()
 **Materials**
 
 - A paper bag per group
-- 10 beads or paper slips of one color and 10 of another color, plus spares
+- 25 beads or paper slips of one color and 25 of another color (10 of each are enough without the larger run in step 5)
 
 1. Put 5 beads of each color in the bag. This is a population of 5 people with 10 copies of a gene. The frequency of each allele is 0.5.
 2. Without looking, draw one bead, note its color and put it back. Do this 10 times. These 10 draws are the next generation.

@@ -1,7 +1,7 @@
 # Rare monogenic disorders
 
 ::: {.callout-important title="Optional advanced chapter"}
-This chapter assumes you have read Chapters 3 to 6. This chapter goes further than the core chapters, and the reading is a little harder. Every new term is still explained.
+This chapter assumes you have read Chapters 3 to 6. It goes further than the core chapters, and the reading is a little harder. Every new term is still explained.
 :::
 
 ## Introduction
@@ -111,7 +111,7 @@ variantDetective()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: five variants with their key evidence and classification.](../assets/fallback/a1-variant-detective.svg)
+![Static version of the interactive model: five variants with their key evidence and classification.](../assets/fallback/a1-variant-detective.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a1-rare-monogenic.html>*
 :::
@@ -128,7 +128,7 @@ penetranceSim()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: a three-generation family at 50% penetrance, in which 4 of 7 carriers have the condition.](../assets/fallback/a1-penetrance.svg)
+![Static version of the interactive model: a three-generation family at 50% penetrance, in which 4 of 7 carriers have the condition.](../assets/fallback/a1-penetrance.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a1-rare-monogenic.html>*
 :::
@@ -221,7 +221,7 @@ The guidelines of the American College of Medical Genetics and Genomics and the 
 | Code | Strength | Meaning |
 |---|---|---|
 | PVS1 | Very strong, pathogenic | A null variant (for example, nonsense or frameshift) in a gene where loss of function is a known cause of disease |
-| PS2 | Strong, pathogenic | De novo, with both parents confirmed, in a patient with the disease and no family history |
+| PS2 | Strong, pathogenic | De novo, with both parents confirmed as the biological parents, in a patient with the disease and no family history |
 | PS3 | Strong, pathogenic | Well-established lab studies show a damaging effect |
 | PM2 | Moderate, pathogenic | Absent from population databases (or extremely rare, for recessive conditions) |
 | PP1 | Supporting, pathogenic | Travels with the disease in affected family members |

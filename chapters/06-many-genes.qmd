@@ -49,7 +49,7 @@ It helps to picture a spectrum. At one end are traits that depend almost entirel
 
 ## Why many genes make a bell curve
 
-Suppose height depended on one gene with two alleles, one "tall" and one "short". Chapter 3 showed that a gene like this gives three possible genotypes: two tall alleles, one of each, or two short alleles. Everyone would fall into one of three height groups.
+Suppose height depended on one gene with two alleles, one "tall" and one "short". Chapter 3 showed that a gene like this gives three possible genotypes: two tall alleles, one of each, or two short alleles. If each "tall" allele adds the same amount of height, everyone would fall into one of three height groups.
 
 Now add a second gene. Each person has four alleles that affect height, and anywhere from none to all four can be "tall" alleles. That gives five groups. With ten genes there are 21 groups, and with a hundred genes there are so many that the groups blur into a smooth range. This is called **continuous variation**: the values run smoothly from low to high, with no clear gaps.
 
@@ -117,7 +117,7 @@ heightSim({genes: 1})
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: heights of 1,000 simulated people when height depends on 1, 10 or 100 genes.](../assets/fallback/height-sim.svg)
+![Static version of the interactive model: heights of 1,000 simulated people when height depends on 1, 10 or 100 genes.](../assets/fallback/height-sim.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/06-many-genes.html>*
 :::
@@ -256,7 +256,7 @@ Thomas and Sarah both have brown eyes. Their son Jack has blue eyes. Use the sim
 
 ::: answer
 1. Both are Bb. Jack has blue eyes, so he is bb, and he got one b from each parent. Both parents have brown eyes, so each also has a B.
-2. 1 in 4, as in any cross between two carriers (Chapter 3).
+2. 1 in 4, as in any cross between two *Bb* parents (Chapter 3).
 3. The *HERC2* variant explains only part of the variation in eye color (about two-thirds in one study). Other genes also affect how much pigment the iris makes, giving greens, hazels and shades, and occasionally an eye color the simple model does not predict.
 :::
 :::

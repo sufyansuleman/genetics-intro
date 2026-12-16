@@ -86,7 +86,7 @@ Genetic counselors do not tell people what to decide, but make sure they underst
 
 Chloe and Ben are first cousins, and both are grandchildren of John, who carries the family's *HBB* variant. Before any testing, each of them has a 1 in 4 chance of being a carrier (Chapter 4). The chance that both are carriers is 1/4 × 1/4 = 1/16. If both are carriers, each pregnancy has a 1 in 4 chance of a child with β-thalassemia. So, before testing, the chance for each pregnancy is 1/16 × 1/4 = 1/64.
 
-Fractions like 1/64 are hard to picture. **Natural frequencies** help: of 1,000 couples like Chloe and Ben, about 16 would have a pregnancy affected by β-thalassemia, and about 984 would not.
+Fractions like 1/64 are hard to picture. **Natural frequencies** help: if 1,000 couples like Chloe and Ben each had one pregnancy, about 16 of those pregnancies would be affected by β-thalassemia, and about 984 would not.
 
 Testing replaces these averages with facts about this couple. Chloe's test shows that she carries the family variant, but Ben's test finds no disease-causing variant in *HBB*. Ben is almost certainly not a carrier, so their children are very unlikely to have β-thalassemia. Each child still has a 1 in 2 chance of being a carrier like Chloe. A very small chance remains that Ben carries a variant the test could not detect.
 
@@ -126,7 +126,7 @@ readReport()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: Chloe's fictional carrier test report, with each part explained.](../assets/fallback/read-report.svg)
+![Static version of the interactive model: Chloe's fictional carrier test report, with each part explained.](../assets/fallback/read-report.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/08-genetics-in-your-life.html>*
 :::
@@ -143,7 +143,7 @@ riskIcons()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: out of 100 children, about 3 for any couple, about 5 for first cousins and 25 for two carriers of the same recessive condition.](../assets/fallback/risk-icons.svg)
+![Static version of the interactive model: out of 100 children, about 3 for any couple, about 5 for first cousins and 25 for two carriers of the same recessive condition.](../assets/fallback/risk-icons.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/08-genetics-in-your-life.html>*
 :::
@@ -253,14 +253,14 @@ In Cyprus in the 1970s, about 1 in 135 births was expected to be a baby with sev
 ::: {.practice-case #pc8-2 tag="Hypothetical"}
 Before testing, Chloe and Ben each had a 1 in 4 chance of being a carrier of the family's *HBB* variant.
 
-1. What was the chance that a pregnancy of theirs would be affected by β-thalassemia, before testing? Express it as a fraction and as "about ... in 1,000 couples".
+1. What was the chance that a pregnancy of theirs would be affected by β-thalassemia, before testing? Express it as a fraction and as "about ... in 1,000 pregnancies".
 2. Chloe's test shows she is a carrier. Before Ben is tested, what is the chance for each pregnancy now?
 3. Ben's test is negative. What would you tell them, in two or three sentences?
 
 ::: answer
-1. 1/4 × 1/4 × 1/4 = 1/64: about 16 in 1,000 couples like them.
+1. 1/4 × 1/4 × 1/4 = 1/64: about 16 in 1,000 pregnancies of couples like them.
 2. Chloe is certainly a carrier, so the chance is 1 (Chloe) × 1/4 (Ben) × 1/4 (child) = 1/16: about 6 in 100.
-3. For example: "Ben's test shows he is almost certainly not a carrier, so your children will not have β-thalassemia from the family variant. Each child has a 1 in 2 chance of being a carrier like Chloe, which does not affect their health. Like every couple, you still have a small background chance of other conditions."
+3. For example: "Ben's test shows he is almost certainly not a carrier, so your children are very unlikely to have β-thalassemia from the family variant. Each child has a 1 in 2 chance of being a carrier like Chloe, which does not affect their health. Like every couple, you still have a small background chance of other conditions."
 :::
 :::
 

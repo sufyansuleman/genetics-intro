@@ -377,7 +377,7 @@ A screening test is very accurate, but the condition is very rare. Most positive
 :::
 
 ::: {.quiz #q10-14}
-CRISPR therapy edits a patient's liver cells. Which statement is true?
+A CRISPR therapy edits a patient's liver cells. Which statement is true?
 
 - [x] It is somatic editing and is not passed to the patient's children
   : Correct. Only egg, sperm or embryo editing is passed on (Chapter 9).

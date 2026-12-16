@@ -23,7 +23,7 @@ Two versions of a gene differ by a single DNA letter. What can that change?
 - [ ] Nothing, because one letter is too small to matter
   : One letter can change a codon, and so an amino acid, and so the protein.
 - [x] It can change a codon, and so possibly the protein
-  : Correct. Because of the code's redundancy, some changes leave the protein the same, but others alter it.
+  : Correct. Because several codons can stand for the same amino acid, some changes leave the protein the same, but others alter it.
 - [ ] It changes every protein in the cell
   : A change in one gene affects that gene's product, not every protein.
 :::
@@ -74,7 +74,7 @@ Because each gamete receives one chromosome of each pair, it carries only one al
 
 At **fertilization**, an egg and a sperm join. The fertilized egg again has 46 chromosomes in 23 pairs, one of each pair from each parent. It then divides by ordinary cell division, called **mitosis**, which copies all 46 chromosomes into every new cell.
 
-![Meiosis, simplified to one chromosome pair. The two copies are separated so that each egg or sperm carries one. Fertilization restores the pair.](../assets/svg/ch03-meiosis.svg){#fig-ch3-meiosis fig-alt="Top to bottom: a body cell with two copies of one chromosome; the DNA is copied; division 1 separates the pair; division 2 separates the copies; four cells each carry one copy; an egg and a sperm, each with one copy, join at fertilization to give a cell with two copies."}
+![Meiosis, simplified to one chromosome pair. The two chromosomes of the pair are separated so that each egg or sperm carries one. Fertilization restores the pair.](../assets/svg/ch03-meiosis.svg){#fig-ch3-meiosis fig-alt="Top to bottom: a body cell with two copies of one chromosome; the DNA is copied; division 1 separates the pair; division 2 separates the copies; four cells each carry one copy; an egg and a sperm, each with one copy, join at fertilization to give a cell with two copies."}
 
 ## Why siblings differ: shuffling and crossing over
 
@@ -82,7 +82,7 @@ Brothers and sisters have the same parents, yet apart from identical twins they 
 
 The first is **independent assortment**. When the chromosome pairs separate, each pair separates on its own. Whether a gamete receives the mother's or the father's copy of chromosome 1 says nothing about which copy of chromosome 2 it receives. It is like tossing a coin once for each of the 23 pairs, which gives 2^23^, or about 8.4 million, possible combinations from each parent. Mendel saw the same effect in peas: seed shape and seed color were inherited independently of each other.
 
-The second is **crossing over**, also called **recombination**. Before the pairs separate, the two chromosomes of each pair line up side by side and swap matching pieces. Each chromosome that goes into a gamete is therefore a new mixture of the two copies the parent carried. The egg you came from contained pieces of your mother's parents' chromosomes stitched together.
+The second is **crossing over**, also called **recombination**. Before the pairs separate, the two chromosomes of each pair line up side by side and swap matching pieces. Each chromosome that goes into a gamete is therefore a new mixture of the two copies the parent carried. The egg you came from carried chromosomes stitched together from pieces of your two maternal grandparents' chromosomes.
 
 Together, these two processes mean that practically every egg and sperm is unique. On average, two siblings share about half of the variants they inherited from their parents, but which half differs from one pair of siblings to another.
 
@@ -117,7 +117,7 @@ punnett()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: a Punnett square for two Aa parents.](../assets/fallback/punnett.svg)
+![Static version of the interactive model: a Punnett square for two Aa parents.](../assets/fallback/punnett.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/03-inheritance.html>*
 :::
@@ -134,7 +134,7 @@ babySim()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: 100 simulated children of two Aa parents, compared with the expected 25 AA, 50 Aa and 25 aa.](../assets/fallback/baby-sim.svg)
+![Static version of the interactive model: 100 simulated children of two Aa parents, compared with the expected 25 AA, 50 Aa and 25 aa.](../assets/fallback/baby-sim.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/03-inheritance.html>*
 :::

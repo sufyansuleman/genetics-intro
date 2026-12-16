@@ -88,7 +88,7 @@ The codon table below is the standard way to look up the code. Find the first ba
 
 ## Switching genes on and off: gene regulation
 
-Every cell carries the same genome, yet developing red blood cells make hemoglobin and the insulin-making beta cells in the pancreas make insulin. The difference lies in **gene regulation**: control over which genes are expressed, that is, copied into RNA and used to make protein, when, and how much.
+Every cell carries the same genome, yet developing red blood cells make hemoglobin and the insulin-making beta cells in the pancreas make insulin, while the rod cells at the back of the eye, which sense dim light, make the light-sensitive protein rhodopsin. The difference lies in **gene regulation**: control over which genes are expressed, that is, copied into RNA and used to make protein, when, and how much.
 
 Next to each gene lie stretches of regulatory DNA. Proteins called **transcription factors** bind to these stretches and either help or block RNA polymerase. Each cell type has its own combination of transcription factors, so each cell type switches on its own set of genes. Signals from outside the cell, such as hormones, can change which transcription factors are active. Gene regulation is therefore one of the ways in which the environment influences the body.
 
@@ -110,7 +110,7 @@ decoder()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: the DNA sequence ATG GGT GAA AAC GAA ACT ATT TGT TCT TAA is transcribed into mRNA and translated into the amino acids M G E N E T I C S, followed by a stop codon.](../assets/fallback/decoder.svg)
+![Static version of the interactive model: the DNA sequence ATG GGT GAA AAC GAA ACT ATT TGT TCT TAA is transcribed into mRNA and translated into the amino acids M G E N E T I C S, followed by a stop codon.](../assets/fallback/decoder.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/02-gene-to-protein.html>*
 :::
@@ -127,14 +127,14 @@ switchGenes()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: a grid of four cell types and five genes. Each cell type uses ACTB plus one specialized gene: HBB in developing red blood cells, INS in beta cells, RHO in rod cells and MYH7 in heart muscle cells.](../assets/fallback/switch-genes.svg)
+![Static version of the interactive model: a grid of four cell types and five genes. Each cell type uses ACTB plus one specialized gene: HBB in developing red blood cells, INS in beta cells, RHO in rod cells and MYH7 in heart muscle cells.](../assets/fallback/switch-genes.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/02-gene-to-protein.html>*
 :::
 
 ## Activity
 
-::: {.activity safety="No special hazards. If you use scissors to cut the strips, take normal care."}
+::: {.activity safety="No hazards."}
 **Translate on paper.** Work alone, or race in pairs.
 
 **Materials:** a printed copy of the codon table (@fig-ch2-codon-table); paper and a pencil.

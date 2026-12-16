@@ -86,7 +86,7 @@ zoom()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: seven levels of organization, from the body to base pairs, with approximate sizes.](../assets/fallback/zoom.svg)
+![Static version of the interactive model: seven levels of organization, from the body to base pairs, with approximate sizes.](../assets/fallback/zoom.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/01-dna.html>*
 :::
@@ -103,20 +103,20 @@ completeStrand()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: the template strand ATGCCGTA paired with its partner strand TACGGCAT.](../assets/fallback/complete-strand.svg)
+![Static version of the interactive model: the template strand ATGCCGTA paired with its partner strand TACGGCAT.](../assets/fallback/complete-strand.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/01-dna.html>*
 :::
 
 ## Activity
 
-::: {.activity safety="Rubbing alcohol is flammable and poisonous if swallowed. Keep it away from flames, do not drink it, and have an adult handle it when children take part."}
+::: {.activity safety="Rubbing alcohol (isopropyl alcohol) is flammable and poisonous if swallowed. Keep it away from flames, do not drink it, and have an adult handle it when children take part."}
 **Extract DNA from strawberries.** This activity is adapted from teaching protocols published by the National Human Genome Research Institute and the US Department of Agriculture [@nhgri_strawberry; @usda_strawberry].
 
-**Materials:** 2–3 strawberries; a sealable plastic bag; 2 teaspoons of dish detergent; 1 teaspoon of salt; ½ cup of water; a coffee filter; a clear glass or cup; rubbing alcohol, chilled in the freezer beforehand; a wooden skewer or toothpick.
+**Materials:** 2–3 strawberries; a sealable plastic bag; 2 teaspoons (10 mL) of dish detergent; 1 teaspoon (5 g) of salt; ½ cup (about 120 mL) of water; a coffee filter; a clear glass or cup; rubbing alcohol (isopropyl alcohol), chilled in the freezer beforehand; a wooden skewer or toothpick.
 
 1. Mix the water, detergent and salt. This is the extraction solution.
-2. Put the strawberries in the bag, add 2 tablespoons of the solution, seal the bag and mash the fruit thoroughly for a minute or two.
+2. Put the strawberries in the bag, add 2 tablespoons (30 mL) of the solution, seal the bag and mash the fruit thoroughly for a minute or two.
 3. Pour the mash through the coffee filter into the glass.
 4. Slowly pour an equal volume of cold rubbing alcohol down the side of the glass so that it forms a layer on top. Do not stir.
 5. Wait a few minutes. White, cloudy strands form where the two layers meet. Lift them out with the skewer.

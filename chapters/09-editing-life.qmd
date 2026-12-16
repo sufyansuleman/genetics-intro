@@ -107,7 +107,7 @@ How far can it reach? Researchers studied a database of 1.28 million people. The
 
 ## Different views on gene editing
 
-People reach different answers about gene editing because they start from different values. The quotes below are examples of how some thinkers and traditions reason. They do not speak for everyone who shares a background, and you do not have to agree with any of them.
+People reach different answers about gene editing because they start from different values. The views below, two quoted and two summarized, are examples of how some thinkers and traditions reason. They do not speak for everyone who shares a background, and you do not have to agree with any of them.
 
 ::: {.callout-note title="Perspectives"}
 **Secular bioethics.** The UK's Nuffield Council on Bioethics said that any heritable genome editing should "be intended to secure, and be consistent with, the welfare of a person who may be born", and "should not be expected to increase disadvantage, discrimination, or division in society" [@nuffield2018].
@@ -135,7 +135,7 @@ youDecide()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: four situations (choosing embryos, editing blood cells, sharing your DNA and an employer asking for a test), each with arguments for one choice and concerns about it.](../assets/fallback/ch09-you-decide.svg)
+![Static version of the interactive model: four situations (choosing embryos, editing blood cells, sharing your DNA and an employer asking for a test), each with arguments for one choice and concerns about it.](../assets/fallback/ch09-you-decide.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/09-editing-life.html>*
 :::

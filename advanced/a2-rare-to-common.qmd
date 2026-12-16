@@ -106,7 +106,7 @@ freqEffectMap()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: seven examples placed on the frequency–effect chart.](../assets/fallback/a2-freq-effect-map.svg)
+![Static version of the interactive model: seven examples placed on the frequency–effect chart.](../assets/fallback/a2-freq-effect-map.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a2-rare-to-common.html>*
 :::
@@ -123,7 +123,7 @@ monoOrPoly()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: four fictional patient profiles with the likely cause and next step.](../assets/fallback/a2-mono-or-poly.svg)
+![Static version of the interactive model: four fictional patient profiles with the likely cause and next step.](../assets/fallback/a2-mono-or-poly.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a2-rare-to-common.html>*
 :::
@@ -140,7 +140,7 @@ prsExplorer()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: score distribution in a simulated population, with the top 5% shaded.](../assets/fallback/a2-prs-explorer.svg)
+![Static version of the interactive model: score distribution in a simulated population, with the top 5% shaded.](../assets/fallback/a2-prs-explorer.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a2-rare-to-common.html>*
 :::
@@ -230,7 +230,7 @@ A GWAS hit marks a region. The strongest obesity signal lies in *FTO*, yet the v
 
 *Genetic correlation.* Comparing GWAS results for two conditions shows whether they share genetic influences. One study of 25 brain disorders found that psychiatric disorders shared much of their common-variant risk, whereas neurological disorders were more separate [@brainstorm2018].
 
-*Mendelian randomization.* Because alleles are shuffled at random when eggs and sperm are made (Chapter 3), genetic variants can act like a natural experiment [@davies2018]. Some people inherit variants that lower their LDL cholesterol (the 'bad' cholesterol that builds up in arteries) from birth. In one study, each 1 mmol/L drop in LDL from such variants went with about 55% less coronary heart disease. That is about three times the drop per unit seen with statins (cholesterol-lowering medicines) started later in life [@ference2012]. It suggests that lower LDL over a lifetime causes less heart disease.
+*Mendelian randomization.* Because alleles are shuffled at random when eggs and sperm are made (Chapter 3), genetic variants can act like a natural experiment [@davies2018]. Some people inherit variants that lower their LDL cholesterol (the "bad" cholesterol that builds up in arteries) from birth. In one study, each 1 mmol/L drop in LDL from such variants went with about 55% less coronary heart disease. That is about three times the drop per unit seen with statins (cholesterol-lowering medicines) started later in life [@ference2012]. It suggests that lower LDL over a lifetime causes less heart disease.
 :::
 
 ## Practice cases

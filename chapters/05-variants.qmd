@@ -2,7 +2,7 @@
 
 ## Introduction
 
-In 1949, the chemist Linus Pauling and his colleagues compared hemoglobin from people with and without sickle cell anemia. When they placed the two proteins in an electric field, they moved at different speeds: the hemoglobin itself was different. They called sickle cell anemia "a molecular disease", the first disease traced to a change in a specific protein [@pauling1949]. In 1957, Vernon Ingram found the difference. Of nearly 300 amino acids in each half of the hemoglobin molecule, just one had changed: a glutamate had been replaced by a valine [@ingram1957]. How can one changed building block, made by one changed letter of DNA, cause a lifelong disease?
+In 1949, the chemist Linus Pauling and his colleagues compared hemoglobin from people with and without sickle cell anemia. When they placed the two proteins in an electric field, they moved at different speeds: the hemoglobin itself was different. They called sickle cell anemia "a molecular disease", the first disease traced to a change in a specific protein [@pauling1949]. In 1957, Vernon Ingram found the difference. Hemoglobin is built from four chains, two of α-globin and two of β-globin. Of the 146 amino acids in each β-globin chain, just one had changed: a glutamate had been replaced by a valine [@ingram1957]. How can one changed building block, made by one changed letter of DNA, cause a lifelong disease?
 
 ## Recap
 
@@ -127,7 +127,7 @@ editGene()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the widget: the start of *HBB*, before and after the sickle cell change.](../assets/fallback/edit-gene.svg)
+![Static version of the interactive model: the start of *HBB*, before and after the sickle cell change.](../assets/fallback/edit-gene.svg)
 
 *Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/05-variants.html>*
 :::
