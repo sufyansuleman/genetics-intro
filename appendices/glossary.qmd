@@ -273,6 +273,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [Hardy-Weinberg principle]{#gl-hardy-weinberg-principle}
 : A rule for working out how common each genotype is from allele frequencies, assuming people choose partners without regard to the gene. For example, it lets you estimate how many people are carriers from how often a recessive condition occurs. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
+[hemoglobin]{#gl-hemoglobin}
+: The protein in red blood cells that carries oxygen. In adults it is built mainly from two α-globin and two β-globin chains; before birth, fetal hemoglobin uses γ-globin instead of β-globin. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+
 [heredity]{#gl-heredity}
 : The passing of traits from parents to children. Introduced in [Chapter 0](../index.qmd).
 
@@ -392,7 +395,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 ## N {.unnumbered}
 
 [natural frequencies]{#gl-natural-frequencies}
-: A way to express risk as counts of people, such as about 16 of 1,000 couples, instead of percentages. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+: A way to express risk as counts, such as about 16 in 1,000 pregnancies, instead of percentages. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [natural selection]{#gl-natural-selection}
 : Change in allele frequencies that happens when an allele helps or harms people's chances of surviving and having children. Introduced in [Chapter 7](../chapters/07-populations.qmd).
@@ -483,7 +486,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : Describes an allele that shows its effect only with two copies. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
 [redundancy]{#gl-redundancy}
-: A feature of the genetic code in which most amino acids are encoded by two, four, or six codons. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+: A feature of the genetic code in which most amino acids are encoded by two, four or six codons. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [reference sequence]{#gl-reference-sequence}
 : A standard DNA sequence that scientists use for comparison. A variant is a place where a person's DNA differs from it. Introduced in [Chapter 5](../chapters/05-variants.qmd).
@@ -563,7 +566,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : A treatment in which a matched donor's cells replace the cells that make blood. It can cure thalassemia, but it needs a suitable donor and carries serious risks. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [stop codon]{#gl-stop-codon}
-: One of three codons, UAA, UAG, or UGA, where translation ends. They do not code for any amino acid. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+: One of three codons, UAA, UAG or UGA, where translation ends. They do not code for any amino acid. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [structural variant]{#gl-structural-variant}
 : A stretch of 50 or more DNA letters that is inserted, deleted, duplicated, inverted or moved. Introduced in [Chapter 0](../index.qmd).
@@ -574,7 +577,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : A separated DNA strand that is used as the pattern for building a new partner strand. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
 [trait]{#gl-trait}
-: Any feature that can be observed or measured, such as eye color, height, blood group, or the risk of developing a disease. Introduced in [Chapter 0](../index.qmd).
+: Any feature that can be observed or measured, such as eye color, height, blood group or the risk of developing a disease. Introduced in [Chapter 0](../index.qmd).
 
 [transcription]{#gl-transcription}
 : Copying a gene into RNA. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
@@ -627,4 +630,4 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : An inherited blood disorder that develops when both copies of the *HBB* gene carry variants that reduce or stop the production of β-globin, one of the protein chains of hemoglobin. Introduced in [Chapter 0](../index.qmd).
 
 [β⁰]{#gl-beta-zero}
-: Said 'beta-zero'. The name for an *HBB* variant that stops the gene from making any working β-globin. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+: Said "beta-zero". The name for an *HBB* variant that stops the gene from making any working β-globin. Introduced in [Chapter 5](../chapters/05-variants.qmd).

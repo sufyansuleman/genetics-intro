@@ -15,7 +15,7 @@ Each idea is explained in plain words, and each technical term is defined when i
 
 ## The starting question
 
-Compare your DNA, the chemical instructions inside your cells, with that of a stranger sitting next to you on a bus. DNA is written in a four-letter chemical code, and letter for letter, the two of you are about 99.9% identical. Count larger differences as well, such as stretches of DNA that are missing or repeated, and the figure is still about 99.6% [@kgp2015; @chaisson2019]. Yet nobody on that bus looks exactly like you, and even two siblings with the same parents can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another?
+Compare your DNA, the chemical instructions inside your cells, with that of a stranger sitting next to you on a bus. DNA is written in a four-letter chemical code, and letter for letter, the two of you are about 99.9% identical. Count larger differences as well, such as stretches of DNA that are missing or repeated, and the figure is still about 99.6% [@nhgri_variation]. Yet nobody on that bus looks exactly like you, and even two siblings with the same parents can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another?
 
 ## Learning objectives
 
@@ -150,7 +150,7 @@ These figures are averages. Each person also carries two copies of the genome, o
 ## Practice cases
 
 ::: {.practice-case #pc0-1 tag="Real"}
-Large studies of human genomes show that two people are about 99.9% identical when only single-letter differences are counted, and about 99.6% identical when larger variants are included [@kgp2015; @chaisson2019]. One copy of the genome is about 3 billion letters long.
+Large studies of human genomes show that two people are about 99.9% identical when only single-letter differences are counted, and about 99.6% identical when larger variants are included [@nhgri_variation]. One copy of the genome is about 3 billion letters long.
 
 1. How many letters differ between two people under each estimate?
 2. Express each estimate as “1 letter in every … letters”.

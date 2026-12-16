@@ -82,7 +82,7 @@ In the online version, each quiz question gives instant feedback on every option
 **Question 3.2.** Correct answer: B.
 
 - A. Nothing, because one letter is too small to matter — One letter can change a codon, and so an amino acid, and so the protein.
-- B. It can change a codon, and so possibly the protein — Correct. Because of the code's redundancy, some changes leave the protein the same, but others alter it.
+- B. It can change a codon, and so possibly the protein — Correct. Because several codons can stand for the same amino acid, some changes leave the protein the same, but others alter it.
 - C. It changes every protein in the cell — A change in one gene affects that gene's product, not every protein.
 
 **Question 3.3.** Correct answer: B.
@@ -577,7 +577,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Practice case 3** (Look at Lily's extended family tree (@fig-ch4-case). Assume that th...)
 
-1. From her father, John. Anne married into the family, and we assume she is not a carrier. John could have inherited the allele from his parents, who are also Peter's parents (Lily's great-grandparents), just as Thomas's side did.
+1. From her father, John. We assume that Anne, who married into the family, is not a carrier, so the allele must have come from John. He in turn most likely inherited it from his parents, who are also Peter's parents (Lily's great-grandparents), just as Thomas's side did.
 2. 1 in 2. John is a carrier (*Bb*) and Anne is not (*BB*), so each of their children had a 1 in 2 chance of receiving the *b* allele.
 3. 1 in 4. Her father Mark has a 1 in 2 chance of being a carrier. If he is, he passes the allele to Chloe with a 1 in 2 chance. 1/2 × 1/2 = 1/4. Ben's chance is also 1/4, through his mother Helen. Chapter 8 returns to Chloe and Ben.
 
@@ -618,7 +618,7 @@ In the online version, each quiz question gives instant feedback on every option
 **Practice case 3** (Thomas and Sarah both have brown eyes. Their son Jack has blue eyes...)
 
 1. Both are Bb. Jack has blue eyes, so he is bb, and he got one b from each parent. Both parents have brown eyes, so each also has a B.
-2. 1 in 4, as in any cross between two carriers (Chapter 3).
+2. 1 in 4, as in any cross between two *Bb* parents (Chapter 3).
 3. The *HERC2* variant explains only part of the variation in eye color (about two-thirds in one study). Other genes also affect how much pigment the iris makes, giving greens, hazels and shades, and occasionally an eye color the simple model does not predict.
 
 ### Population genetics and human ancestry {.unnumbered}
@@ -629,7 +629,7 @@ In the online version, each quiz question gives instant feedback on every option
 2. Without malaria, carriers no longer have an advantage, but they also have no disadvantage. The variants will become rarer only very slowly, over many generations.
 3. Testing mostly reduces the number of affected births, because couples who are both carriers can make informed choices (Chapter 8). It changes the carrier rate much less, because carriers still have children. The fall in the estimate may also reflect better measurement and migration.
 
-**Practice case 2** (Variegate porphyria is a rare inherited condition. It is much more ...)
+**Practice case 2** (Variegate porphyria is a rare inherited condition that can cause sk...)
 
 1. Drift, in the form of a **founder effect**. The founder arrived by migration, but it was chance that one founder carried the variant and that their descendants became a large part of the population.
 2. In the large Dutch population, one person's variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
@@ -651,9 +651,9 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Practice case 2** (Before testing, Chloe and Ben each had a 1 in 4 chance of being a c...)
 
-1. 1/4 × 1/4 × 1/4 = 1/64: about 16 in 1,000 couples like them.
+1. 1/4 × 1/4 × 1/4 = 1/64: about 16 in 1,000 pregnancies of couples like them.
 2. Chloe is certainly a carrier, so the chance is 1 (Chloe) × 1/4 (Ben) × 1/4 (child) = 1/16: about 6 in 100.
-3. For example: "Ben's test shows he is almost certainly not a carrier, so your children will not have β-thalassemia from the family variant. Each child has a 1 in 2 chance of being a carrier like Chloe, which does not affect their health. Like every couple, you still have a small background chance of other conditions."
+3. For example: "Ben's test shows he is almost certainly not a carrier, so your children are very unlikely to have β-thalassemia from the family variant. Each child has a 1 in 2 chance of being a carrier like Chloe, which does not affect their health. Like every couple, you still have a small background chance of other conditions."
 
 **Practice case 3** (Abacavir is a medicine for HIV. In a trial, 1,956 patients in 19 co...)
 
