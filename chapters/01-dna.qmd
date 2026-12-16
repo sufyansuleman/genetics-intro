@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Stretched out end to end, the DNA inside one of your cells would be about 2 meters long. A typical cell holds two copies of the genome, about 6 billion letters in total [@nurk2022], and neighboring letters sit about 0.34 nanometers apart [@watson1953]. Multiply the two: 6 billion × 0.34 nanometers is about 2 meters. Yet the nucleus that holds all this DNA is only 5–10 micrometers across [@milo2010], far too small to see without a microscope. Every time a cell divides, it must also copy all of it.
+Stretched out end to end, the DNA inside one of your cells would be about 2 meters long. A typical cell holds two copies of the genome, about 6 billion letters in total [@nurk2022], and neighboring letters sit about 0.34 nanometers (millionths of a millimeter) apart [@watson1953]. Multiply the two: 6 billion × 0.34 nanometers is about 2 meters. Yet the nucleus that holds all this DNA is only 5–10 micrometers (thousandths of a millimeter) across [@milo2010], far too small to see without a microscope. Every time a cell divides, it must also copy all of it.
 
 ## Learning objectives
 
@@ -40,7 +40,7 @@ To fit into the nucleus, the DNA of each chromosome is wrapped around proteins c
 
 ## The four letters and base pairing
 
-Each strand of DNA is a chain of building blocks called **nucleotides**. Every nucleotide has three parts: a sugar, a phosphate group, and one of four **bases**: adenine (A), cytosine (C), guanine (G) or thymine (T). The sugars and phosphates link up to form a **backbone**, and the bases project from it like the teeth of a comb.
+Each strand of DNA is a chain of building blocks called **nucleotides**. Every nucleotide has three parts: a sugar, a phosphate group (a small cluster of atoms containing phosphorus), and one of four **bases**: adenine (A), cytosine (C), guanine (G) or thymine (T). The sugars and phosphates link up to form a **backbone**, and the bases project from it like the teeth of a comb.
 
 The two strands are held together by their bases, which pair in a fixed way: **A pairs with T, and G pairs with C**. This rule, called **complementary base pairing**, means that if you know the sequence of one strand, you can work out the other. If one strand reads ATGC, its partner reads TACG.
 

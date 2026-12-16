@@ -78,7 +78,7 @@ A **polygenic score** adds up the small effects of many variants a person carrie
 
 **MODY** and **type 2 diabetes** both raise blood sugar, but their genetics differ.
 
-MODY is caused by one variant in one of several genes, and the two most common in the UK are *HNF1A* and *GCK* [@shields2010]. The diagnosis changes treatment. People with *HNF1A*-MODY respond very strongly to sulfonylureas, an inexpensive type of diabetes tablet: in one trial, their blood sugar fell about five times more with the sulfonylurea gliclazide than with metformin [@pearson2003]. In another study, 34 of 43 people with *HNF1A*-MODY who had been using insulin were able to stop it after their genetic diagnosis [@shepherd2009]. People with *GCK*-MODY have mildly raised blood sugar from birth, and in 16 people who stopped taking medicine for it, long-term blood sugar levels did not change [@stride2014].
+MODY is caused by one variant in one of several genes, and the two most common in the UK are *HNF1A* and *GCK* [@shields2010]. The diagnosis changes treatment. People with *HNF1A*-MODY respond very strongly to sulfonylureas, an inexpensive type of diabetes tablet: in one trial, their blood sugar fell about five times more with the sulfonylurea gliclazide than with metformin, the usual first tablet for type 2 diabetes [@pearson2003]. In another study, 34 of 43 people with *HNF1A*-MODY who had been using insulin were able to stop it after their genetic diagnosis [@shepherd2009]. People with *GCK*-MODY have mildly raised blood sugar from birth, and in 16 people who stopped taking medicine for it, long-term blood sugar levels did not change [@stride2014].
 
 Type 2 diabetes, in contrast, is influenced by more than a thousand genetic signals, each with a small effect, together with body weight, activity and age [@suzuki2024].
 
@@ -230,7 +230,7 @@ A GWAS hit marks a region. The strongest obesity signal lies in *FTO*, yet the v
 
 *Genetic correlation.* Comparing GWAS results for two conditions shows whether they share genetic influences. One study of 25 brain disorders found that psychiatric disorders shared much of their common-variant risk, whereas neurological disorders were more separate [@brainstorm2018].
 
-*Mendelian randomization.* Because alleles are shuffled at random when eggs and sperm are made (Chapter 3), genetic variants can act like a natural experiment [@davies2018]. Some people inherit variants that lower their LDL cholesterol from birth. In one study, each 1 mmol/L drop in LDL from such variants went with about 55% less coronary heart disease. That is about three times the drop per unit seen with statins started later in life [@ference2012]. It suggests that lower LDL over a lifetime causes less heart disease.
+*Mendelian randomization.* Because alleles are shuffled at random when eggs and sperm are made (Chapter 3), genetic variants can act like a natural experiment [@davies2018]. Some people inherit variants that lower their LDL cholesterol (the 'bad' cholesterol that builds up in arteries) from birth. In one study, each 1 mmol/L drop in LDL from such variants went with about 55% less coronary heart disease. That is about three times the drop per unit seen with statins (cholesterol-lowering medicines) started later in life [@ference2012]. It suggests that lower LDL over a lifetime causes less heart disease.
 :::
 
 ## Practice cases

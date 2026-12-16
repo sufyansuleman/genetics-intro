@@ -248,7 +248,7 @@ About 12% of people in Cyprus carry a β-thalassemia variant, one of the highest
 :::
 
 ::: {.practice-case #pc7-2 tag="Real"}
-Variegate porphyria is a rare inherited condition. It is much more common in South Africa than elsewhere. In one study, 43 of 45 South African patients, from 26 of 27 families, carried the same variant in the *PPOX* gene, called R59W [@meissner1996]. The researchers suggest the patients descend from a Dutch immigrant who settled in South Africa in the 17th century [@meissner1996].
+Variegate porphyria is a rare inherited condition that can cause skin blisters in sunlight and attacks of severe pain. It is much more common in South Africa than elsewhere. In one study, 43 of 45 South African patients, from 26 of 27 families, carried the same variant in the *PPOX* gene, called R59W [@meissner1996]. The researchers suggest the patients descend from a Dutch immigrant who settled in South Africa in the 17th century [@meissner1996].
 
 1. Is variegate porphyria common in South Africa because of natural selection, drift or migration? What is this pattern called?
 2. Variegate porphyria is much rarer in the Netherlands, where the founder came from. Why?

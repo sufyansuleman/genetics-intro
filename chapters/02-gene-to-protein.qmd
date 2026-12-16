@@ -80,7 +80,7 @@ Because codons are read in groups of three from a fixed starting point, that sta
 
 The set of rules that links each codon to an amino acid is the **genetic code**. With four bases, there are 4 × 4 × 4 = 64 possible codons. Sixty-one specify amino acids and three are stop signals. Because only 20 amino acids are used, most amino acids are encoded by more than one codon. Glutamate, for example, is encoded by both GAA and GAG. This feature is called the **redundancy** of the code.
 
-Bacteria, plants, fungi and animals all use the same code, with only minor exceptions. One is found in **mitochondria**, the small energy-producing compartments of the cell: in vertebrate mitochondria, a handful of codons are read differently [@knight2001]. Because the code is so nearly universal, a bacterium reads a human insulin gene the same way a human cell does, which is what made bacterial insulin possible.
+Bacteria, plants, fungi and animals all use the same code, with only minor exceptions. One is found in **mitochondria**, the small energy-producing compartments of the cell: in the mitochondria of vertebrates (animals with a backbone), a handful of codons are read differently [@knight2001]. Because the code is so nearly universal, a bacterium reads a human insulin gene the same way a human cell does, which is what made bacterial insulin possible.
 
 The codon table below is the standard way to look up the code. Find the first base of the codon in the left column, the second base along the top, and the third base within the box.
 
@@ -88,11 +88,11 @@ The codon table below is the standard way to look up the code. Find the first ba
 
 ## Switching genes on and off: gene regulation
 
-Every cell carries the same genome, yet developing red blood cells make hemoglobin and beta cells in the pancreas make insulin. The difference lies in **gene regulation**: control over which genes are expressed, that is, copied into RNA and used to make protein, when, and how much.
+Every cell carries the same genome, yet developing red blood cells make hemoglobin and the insulin-making beta cells in the pancreas make insulin. The difference lies in **gene regulation**: control over which genes are expressed, that is, copied into RNA and used to make protein, when, and how much.
 
 Next to each gene lie stretches of regulatory DNA. Proteins called **transcription factors** bind to these stretches and either help or block RNA polymerase. Each cell type has its own combination of transcription factors, so each cell type switches on its own set of genes. Signals from outside the cell, such as hormones, can change which transcription factors are active. Gene regulation is therefore one of the ways in which the environment influences the body.
 
-Regulation also changes over a lifetime. Before birth, developing red blood cells mainly use the γ-globin (gamma-globin) genes and produce **fetal hemoglobin**. Around birth, they switch to the β-globin gene, *HBB*, and produce adult hemoglobin. In adults, more than 95% of hemoglobin is normally the adult form [@sankaran2013; @thom2013]. This switch matters in medicine: Chapter 9 describes a treatment for sickle cell disease and β-thalassemia that works by switching fetal hemoglobin back on.
+Regulation also changes over a lifetime. Hemoglobin is built from four protein chains, called globins. Adults mainly use two kinds, α-globin (alpha) and β-globin (beta). Before birth, developing red blood cells mainly use the γ-globin (gamma-globin) genes and produce **fetal hemoglobin**. Around birth, they switch to the β-globin gene, *HBB*, and produce adult hemoglobin. In adults, more than 95% of hemoglobin is normally the adult form [@sankaran2013; @thom2013]. This switch matters in medicine: Chapter 9 describes a treatment for sickle cell disease and β-thalassemia that works by switching fetal hemoglobin back on.
 
 ![Gene regulation. Left: three cell types carry the same genes but switch on different ones. Right: around birth, developing red blood cells switch from fetal γ-globin to adult β-globin.](../assets/svg/ch02-regulation.svg){#fig-ch2-regulation fig-alt="Left: a red blood cell precursor, a pancreatic beta cell and a rod cell, each with the same strip of five genes, with a different gene lit in each. Right: a timeline from before birth to after birth in which a falling line for gamma-globin crosses a rising line for beta-globin around birth."}
 

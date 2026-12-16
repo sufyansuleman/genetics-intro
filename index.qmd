@@ -29,7 +29,7 @@ After this chapter, you should be able to:
 
 **Genetics** is the study of **heredity**, the passing of traits from parents to children, and of **variation**, the differences between individuals. A **trait** is any feature that can be observed or measured: eye color, height, blood group, or the risk of developing a disease.
 
-The instructions behind these traits are stored in **DNA**, a long molecule found in almost every cell of your body. DNA is written with only four chemical letters, abbreviated A, C, G and T. The order of the letters carries the information, just as the order of letters in a sentence carries its meaning.
+The instructions behind these traits are stored in **DNA**, a long molecule (a chemical structure made of many atoms joined together) found in almost every cell of your body. DNA is written with only four chemical letters, abbreviated A, C, G and T. The order of the letters carries the information, just as the order of letters in a sentence carries its meaning.
 
 The complete set of DNA instructions is called the **genome**. One copy of the human genome is about 3 billion letters long [@nurk2022]. Most of your cells carry two copies: one inherited from your mother and one from your father.
 
@@ -114,7 +114,7 @@ Two people differ at about 0.4% of the letters in a genome of about 3 billion le
 Which of these traits is shaped mainly by a single gene?
 
 - [x] β-thalassemia
-  : Correct. β-thalassemia develops when both copies of the *HBB* gene carry variants that reduce β-globin production.
+  : Correct. β-thalassemia develops when both copies of the *HBB* gene are faulty.
 - [ ] Adult height
   : Height is influenced by a very large number of genes, each with a small effect, and by nutrition and health in childhood.
 - [ ] The first language a person speaks
