@@ -1,5 +1,20 @@
 # Introduction: similar yet different {#sec-ch0 .unnumbered}
 
+## Preface
+
+I wrote this book to help people understand the genetic basis of inherited disease.
+
+Reading DNA has become faster and cheaper every year. Genetic tests that were once rare are now part of ordinary medical care, and more families than ever receive a genetic diagnosis. Many of these families live with single-gene (monogenic) conditions that are passed down through the generations. In many communities in the Middle East, South Asia and elsewhere, marriage between relatives is common. This raises the chance that a child inherits the same rare variant from both parents (Chapter 4). Yet most people who receive a genetic diagnosis find it hard to understand what it means for them and their family. Clinical geneticists and genetic counselors work hard to explain it, but an appointment is short and the ideas are new to most people.
+
+My second reason is that genetics now reaches into everyday life. Medicine is becoming more personalized, and companies offer advice on exercise and nutrition based on a person's DNA. It is hard to judge any of this without the basic ideas of genetics. A reader who understands genes, variants and inheritance can make sense of these offers, and can also see what they cannot tell you.
+
+This book is for anyone who wants that understanding: students, teachers, patients and families, and professionals from other fields. It assumes no background in biology. Every term is explained when it first appears, and one fictional family runs through the book, so that each new idea answers a question a real family might ask.
+
+The facts in this book are correct as of December 2026. Genetics moves quickly, and some details, such as which treatments are approved, will change.
+
+Sufyan Suleman  
+December 2026
+
 ::: {.callout-note title="Who this book is for"}
 This book is for anyone who is curious about human genetics. You do not need any background in biology or genetics: it starts from the beginning and builds up step by step, through real stories and everyday examples.
 
