@@ -1,0 +1,10 @@
+# Review copy for colleagues: render with  quarto render --profile review --to typst
+project:
+  output-dir: _review
+book:
+  output-file: Similar-Yet-Different-review-draft
+format:
+  typst:
+    include-in-header:
+      text: |
+        #set par.line(numbering: "1", numbering-scope: "page")

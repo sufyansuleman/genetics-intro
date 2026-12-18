@@ -57,7 +57,7 @@ The book follows one core path, from DNA to disease. Each of Chapters 1 to 9 ope
 
 Several features are optional:
 
-- **In depth** boxes are collapsed by default. They add detail for readers who want to go further. The core path makes complete sense without them.
+- **In depth** boxes add detail for readers who want to go further. The core path makes complete sense without them.
 - **Activities** use household materials and can be done away from the screen.
 - **Practice cases** are marked *Real*, with a citation, or *Hypothetical*, when a constructed example teaches the point more clearly. [Each question has a hidden answer that you can open when you are ready.]{.content-visible when-format="html"}[The answers are in the Answers appendix at the back of the book.]{.content-visible unless-format="html"}
 - The **advanced track** (chapters A1 and A2) follows the case study. It covers rare and common disorders in more depth and assumes you have finished Chapters 3 to 9.

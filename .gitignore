@@ -16,3 +16,4 @@ _freeze/
 # Stray single-file render output
 /chapters/*.html
 /appendices/*.html
+_review/
