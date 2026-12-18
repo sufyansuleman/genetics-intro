@@ -18,12 +18,13 @@ December 2026
 ::: {.callout-note title="Who this book is for"}
 This book is for anyone who is curious about human genetics. You do not need any background in biology or genetics: it starts from the beginning and builds up step by step, through real stories and everyday examples.
 
-It is especially useful for four groups of readers:
+It is especially useful for five groups of readers:
 
 - **University students** starting out in genetics, medicine or the life sciences.
 - **Doctors and other health professionals** who meet genetic tests and results in their work and want a clear foundation.
 - **Researchers in other fields**, such as epidemiology, psychology or data science, who need to read and discuss genetic studies.
 - **Patients and families** who want to understand a genetic diagnosis, a test result or a condition that runs in their family.
+- **Teachers** who want ready-made activities, worksheets and answers (see the [teacher guide](appendices/teacher-guide.qmd)).
 
 Each idea is explained in plain words, and each technical term is defined when it first appears. The book uses the standard terms of the field, so that you can move on to textbooks, clinical guidelines and research papers. Optional *In depth* boxes and an advanced track add detail for readers who want more. The book is for education only and is not medical advice.
 :::
