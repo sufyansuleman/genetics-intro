@@ -88,6 +88,8 @@ end
 local function number_label(id)
   local a, b = id:match("^q(%d+)%-(%d+)$")
   if a then return a .. "." .. b end
+  a, b = id:match("^qa(%d+)%-(%d+)$")
+  if a then return "A" .. a .. "." .. b end
   return id
 end
 

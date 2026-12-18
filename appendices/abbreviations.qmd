@@ -1,0 +1,31 @@
+# Abbreviations {.unnumbered}
+
+Abbreviations used in this book, in alphabetical order. Gene names, such as *HBB* and *CFTR*, are not listed.
+
+| Abbreviation | Meaning |
+|---|---|
+| ACMG | American College of Medical Genetics and Genomics |
+| AMP | Association for Molecular Pathology |
+| BMI | Body mass index |
+| CRISPR | Clustered regularly interspaced short palindromic repeats |
+| DNA | Deoxyribonucleic acid |
+| EU | European Union |
+| GINA | Genetic Information Nondiscrimination Act |
+| GWAS | Genome-wide association study |
+| HbA | Adult hemoglobin |
+| HbF | Fetal hemoglobin |
+| HGVS | Human Genome Variation Society (the standard system for naming variants) |
+| HIV | Human immunodeficiency virus |
+| IVF | In vitro fertilization |
+| LDL | Low-density lipoprotein |
+| MODY | Maturity-onset diabetes of the young |
+| mRNA | Messenger RNA |
+| PKU | Phenylketonuria |
+| RNA | Ribonucleic acid |
+| SNP | Single-nucleotide polymorphism |
+| SNV | Single-nucleotide variant |
+| tRNA | Transfer RNA |
+| UK | United Kingdom |
+| US | United States |
+| UV | Ultraviolet |
+| VUS | Variant of uncertain significance |

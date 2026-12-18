@@ -68,7 +68,7 @@ The same logic applies to people. A person with one working and one non-working 
 
 If an egg and a sperm each carried 46 chromosomes, a child would have 92. Instead, eggs and sperm, together called **gametes**, carry 23 chromosomes: one from each pair.
 
-They are made by a special kind of cell division called **meiosis**. The cell first copies its DNA, as in Chapter 1, and then divides twice. The first division separates the two chromosomes of each pair. The second division separates the two identical copies of each chromosome that were made when the DNA was copied. The result is four cells, each with one chromosome from every pair. In males all four become sperm, whereas in females only one becomes an egg.
+They are made by a special kind of cell division called **meiosis**. The cell first copies its DNA, as in Chapter 1, and then divides twice. The first division separates the two chromosomes of each pair. The second division separates the two copies of each chromosome that were made when the DNA was copied. The result is four cells, each with one chromosome from every pair. In males all four become sperm, whereas in females only one becomes an egg.
 
 Because each gamete receives one chromosome of each pair, it carries only one allele of each gene. A parent with genotype *Aa* makes gametes of which half carry *A* and half carry *a*. This is Mendel's **law of segregation**: the two alleles separate when gametes form.
 
@@ -84,7 +84,7 @@ The first is **independent assortment**. When the chromosome pairs separate, eac
 
 The second is **crossing over**, also called **recombination**. Before the pairs separate, the two chromosomes of each pair line up side by side and swap matching pieces. Each chromosome that goes into a gamete is therefore a new mixture of the two copies the parent carried. The egg you came from carried chromosomes stitched together from pieces of your two maternal grandparents' chromosomes.
 
-Together, these two processes mean that practically every egg and sperm is unique. On average, two siblings share about half of the variants they inherited from their parents, but which half differs from one pair of siblings to another.
+Together, these two processes mean that practically every egg and sperm is unique. On average, two siblings inherit the same copy of any given stretch of DNA from a parent about half the time, but which stretches they share differs from one pair of siblings to another.
 
 ![Crossing over. The two chromosomes of a pair swap matching pieces, so each carries a new combination of the parent's two copies.](../assets/svg/ch03-crossing-over.svg){#fig-ch3-crossing-over fig-alt="Before: one blue and one orange chromosome side by side. Crossing over: they touch and exchange pieces. After: two chromosomes, each made of blue and orange segments."}
 
@@ -103,11 +103,19 @@ A Punnett square gives expected proportions, not a forecast for a particular fam
 
 ![A Punnett square for two carriers (*Aa* × *Aa*). One box in four is *aa*.](../assets/svg/ch03-punnett.svg){#fig-ch3-punnett fig-alt="A two-by-two grid. Gametes A and a from one parent along the top, A and a from the other down the side. Boxes: AA, Aa, Aa, aa; the aa box is hatched. Below: 1 AA to 2 Aa to 1 aa, giving 3 with the dominant trait to 1 with the recessive trait."}
 
+::: {.content-visible when-format="html"}
 ## Interactive model
+:::
 
+::: {.content-visible unless-format="html"}
+## The model in pictures
+:::
+
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Punnett square builder.** Choose a genotype for each parent and see the possible children and their proportions.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -117,14 +125,14 @@ punnett()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: a Punnett square for two Aa parents.](../assets/fallback/punnett.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/03-inheritance.html>*
+![A Punnett square for two Aa parents.](../assets/fallback/punnett.svg)
 :::
 
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Make 100 babies.** Choose the parents' genotypes and how many children to simulate. With 10 children the counts jump around. With 1,000 they settle close to the Punnett square's prediction.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -134,9 +142,7 @@ babySim()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: 100 simulated children of two Aa parents, compared with the expected 25 AA, 50 Aa and 25 aa.](../assets/fallback/baby-sim.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/03-inheritance.html>*
+![100 simulated children of two Aa parents, compared with the expected 25 AA, 50 Aa and 25 aa.](../assets/fallback/baby-sim.svg)
 :::
 
 ## Activity
@@ -195,7 +201,7 @@ Two carriers of a recessive condition have a first child who is affected. What i
 ::: {.quiz #q3-6}
 Why are two siblings who are not identical twins genetically different?
 
-- [ ] Each sibling gets new mutations, and that is the only reason
+- [ ] Each sibling gets new variants, and that is the only reason
   : New variants do arise, but they are few. Most differences come from how meiosis shuffles the parents' chromosomes.
 - [x] Independent assortment and crossing over give each egg and sperm a different mix
   : Correct. Each child receives a different combination of each parent's DNA.

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Stretched out end to end, the DNA inside one of your cells would be about 2 meters long. A typical cell holds two copies of the genome, about 6 billion letters in total [@nurk2022], and neighboring letters sit about 0.34 nanometers (millionths of a millimeter) apart [@watson1953]. Multiply the two: 6 billion × 0.34 nanometers is about 2 meters. Yet the nucleus that holds all this DNA is only 5–10 micrometers (thousandths of a millimeter) across [@milo2010], far too small to see without a microscope. Every time a cell divides, it must also copy all of it.
+Stretched out end to end, the DNA inside one of your cells would be about 2 meters long. A typical cell holds two copies of the genome, about 6 billion letters in total [@nurk2022], and neighboring letters sit about 0.34 nanometers (millionths of a millimeter) apart [@watson1953]. Multiply the two: 6 billion × 0.34 nanometers is about 2 meters. Yet the nucleus that holds all this DNA is only 5–10 micrometers (thousandths of a millimeter) across [@bionumbers_nucleus], far too small to see without a microscope. Every time a cell divides, it must also copy all of it.
 
 ## Learning objectives
 
@@ -16,13 +16,13 @@ After this chapter, you should be able to:
 
 ## From the body to the DNA molecule
 
-Your body is built from organs such as the heart, lungs and skin. Each organ is made of **cells**, the smallest units that can live on their own. Human cells are tiny: a small white blood cell called a lymphocyte is about 7 micrometers (µm) across [@milo2010], and a micrometer is a thousandth of a millimeter.
+Your body is built from organs such as the heart, lungs and skin. Each organ is made of **cells**, the basic units of life. Human cells are tiny: a small white blood cell called a lymphocyte is about 7 micrometers (µm) across [@bionumbers_lymphocyte], and a micrometer is a thousandth of a millimeter.
 
-Most human cells contain a **nucleus**, a compartment enclosed by a membrane, a thin flexible layer that separates it from the rest of the cell. A typical nucleus is 5–10 µm across [@milo2010], so in a small cell such as a lymphocyte it fills most of the cell. The nucleus holds the cell's DNA, packed into structures called **chromosomes**. Each chromosome is a single, very long DNA molecule wrapped around proteins, the large molecules that do most of the work in a cell (Chapter 2).
+Most human cells contain a **nucleus**, a compartment enclosed by a membrane, a thin flexible layer that separates it from the rest of the cell. A typical nucleus is about 5–10 µm across [@bionumbers_nucleus]; in a small cell such as a lymphocyte it fills most of the cell. The nucleus holds the cell's DNA, packed into structures called **chromosomes**. Each chromosome is a single, very long DNA molecule wrapped around proteins, the large molecules that do most of the work in a cell (Chapter 2).
 
 DNA itself is a **double helix**: two strands twisted around each other, like a twisted ladder. The helix is about 2 nanometers (nm) wide [@watson1953], and a nanometer is a thousandth of a micrometer. The rungs of the ladder are pairs of chemical units called **bases**. Neighboring base pairs sit about 0.34 nm apart [@watson1953].
 
-Each level, from the body down to a base pair, is usually many times smaller than the one above it. The diagram summarizes the levels, and the Interactive model section below lets you move through them.
+Each level, from the body down to a base pair, is usually many times smaller than the one above it. The diagram summarizes the levels, and [the Interactive model section below lets you move through them.]{.content-visible when-format="html"}[@fig-ch1-zoom shows their approximate sizes.]{.content-visible unless-format="html"}
 
 ![Levels of organization, from the whole body to a single base pair.](../assets/svg/ch01-levels.svg){#fig-ch01-levels fig-alt="A top-to-bottom chain of seven boxes: body, about the height of a person; organ, centimeters; cell, about 7 micrometers for a small white blood cell; nucleus, 5 to 10 micrometers; chromosome, visible only when tightly packed; DNA double helix, about 2 nanometers wide; base pairs, about 0.34 nanometers apart."}
 
@@ -48,7 +48,7 @@ James Watson and Francis Crick published the double-helix model in 1953 [@watson
 
 The order of the bases along a strand is called the **DNA sequence**. The sequence, not the shape of the molecule, carries the genetic information.
 
-![DNA as a ladder (left) and as a double helix (right). The backbones form the sides; base pairs (A–T and G–C) form the rungs.](../assets/svg/ch01-base-pairing.svg){#fig-ch1-pairing fig-alt="Left: a straight ladder of six base pairs, A–T, G–C, T–A, C–G, A–T and G–C, between two labeled sugar-phosphate backbones. Right: the same ladder twisted into a double helix."}
+![DNA as a ladder (left) and as a double helix (right). The backbones form the sides; base pairs (A–T and G–C) form the rungs.](../assets/svg/ch01-base-pairing.svg){#fig-ch1-pairing fig-alt="Left: a straight ladder of six base pairs, A–T, G–C, T–A, C–G, A–T and G–C, between two labeled sugar-phosphate backbones. Right: a double helix built the same way as the ladder."}
 
 ## How DNA copies itself: replication
 
@@ -72,11 +72,19 @@ There are a few exceptions to “the same genome everywhere”. Mature red blood
 
 ![Three cell types with the same genome. Each uses a different set of genes.](../assets/svg/ch01-same-genome.svg){#fig-ch1-same-genome fig-alt="A skin cell, a heart muscle cell and a cell in the eye, each containing the same DNA icon. Below each, a row of four gene boxes with different boxes highlighted as genes in use."}
 
+::: {.content-visible when-format="html"}
 ## Interactive model
+:::
 
+::: {.content-visible unless-format="html"}
+## The model in pictures
+:::
+
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself: Zoom into you"}
 Move the slider from the whole body down to a single base pair. At each level, note the size and how it compares with the level above.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -86,14 +94,14 @@ zoom()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: seven levels of organization, from the body to base pairs, with approximate sizes.](../assets/fallback/zoom.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/01-dna.html>*
+![Seven levels of organization, from the body to base pairs, with approximate sizes.](../assets/fallback/zoom.svg){#fig-ch1-zoom}
 :::
 
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself: Complete the strand"}
 Type the partner strand for the sequence shown. The model checks each letter against the base-pairing rules.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -103,9 +111,7 @@ completeStrand()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: the template strand ATGCCGTA paired with its partner strand TACGGCAT.](../assets/fallback/complete-strand.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/01-dna.html>*
+![The template strand ATGCCGTA paired with its partner strand TACGGCAT.](../assets/fallback/complete-strand.svg)
 :::
 
 ## Activity
@@ -113,7 +119,7 @@ completeStrand()
 ::: {.activity safety="Rubbing alcohol (isopropyl alcohol) is flammable and poisonous if swallowed. Keep it away from flames, do not drink it, and have an adult handle it when children take part."}
 **Extract DNA from strawberries.** This activity is adapted from teaching protocols published by the National Human Genome Research Institute and the US Department of Agriculture [@nhgri_strawberry; @usda_strawberry].
 
-**Materials:** 2–3 strawberries; a sealable plastic bag; 2 teaspoons (10 mL) of dish detergent; 1 teaspoon (5 g) of salt; ½ cup (about 120 mL) of water; a coffee filter; a clear glass or cup; rubbing alcohol (isopropyl alcohol), chilled in the freezer beforehand; a wooden skewer or toothpick.
+**Materials:** 2–3 strawberries; a sealable plastic bag; 2 teaspoons (10 mL) of dish detergent; 1 teaspoon (5 g) of salt; ½ cup (about 120 mL) of water; a coffee filter; a clear glass or cup; about 100 mL of rubbing alcohol (isopropyl alcohol, 70% or stronger), chilled in the freezer beforehand; a wooden skewer or toothpick.
 
 1. Mix the water, detergent and salt. This is the extraction solution.
 2. Put the strawberries in the bag, add 2 tablespoons (30 mL) of the solution, seal the bag and mash the fruit thoroughly for a minute or two.

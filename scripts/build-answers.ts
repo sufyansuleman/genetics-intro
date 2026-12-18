@@ -3,14 +3,20 @@
 // Idempotent: the file is rewritten only when the content changes.
 
 const dirs = ["chapters", "advanced"];
+// Chapter 0 lives in chapters/00-introduction.qmd and sorts first.
 const strings = { practiceCase: "Practice case", casesHeading: "Practice case answers", question: "Question", correct: "Correct answer", feedback: "Feedback" };
 
 type Opt = { correct: boolean; text: string; fb: string };
 type Quiz = { id: string; opts: Opt[] };
 
 function label(id: string): string {
-  const m = id.match(/^q(\d+)-(\d+)$/);
-  return m ? `${m[1]}.${m[2]}` : id;
+  const m = id.match(/^q(a?)(\d+)-(\d+)$/);
+  return m ? `${m[1].toUpperCase()}${m[2]}.${m[3]}` : id;
+}
+
+function caseLabel(id: string): string {
+  const m = id.match(/^pc(a?)(\d+)-(\d+)$/);
+  return m ? `${m[1].toUpperCase()}${m[2]}.${m[3]}` : "";
 }
 
 function parseQuizzes(src: string): Quiz[] {
@@ -35,13 +41,16 @@ function parseQuizzes(src: string): Quiz[] {
   return out;
 }
 
-type Case = { n: number; head: string; answer: string };
+type Case = { id: string; n: number; head: string; answer: string };
 
 function parseCases(src: string): Case[] {
   const lines = src.split(/\r?\n/);
   const out: Case[] = [];
   for (let i = 0; i < lines.length; i++) {
-    if (!/^:::+\s*\{[^}]*\.practice-case[^}]*\}\s*$/.test(lines[i])) continue;
+    const cm = lines[i].match(/^:::+\s*\{[^}]*\.practice-case[^}]*\}\s*$/);
+    if (!cm) continue;
+    const idm = lines[i].match(/#([\w-]+)/);
+    const cid = idm ? idm[1] : "";
     let depth = 1, head = "", inAns = false, ansDepth = 0;
     const ans: string[] = [];
     for (i++; i < lines.length && depth > 0; i++) {
@@ -60,7 +69,7 @@ function parseCases(src: string): Case[] {
       else if (!head && l.trim()) head = l.trim();
     }
     i--;
-    out.push({ n: out.length + 1, head, answer: ans.join("\n").trim() });
+    out.push({ id: cid, n: out.length + 1, head, answer: ans.join("\n").trim() });
   }
   return out;
 }
@@ -87,7 +96,7 @@ for (const d of dirs) {
       caseParts.push(`### ${chapterTitle(src, f)} {.unnumbered}\n`);
       for (const c of cases) {
         const h = c.head.length > 70 ? c.head.slice(0, 67) + "..." : c.head;
-        caseParts.push(`**${strings.practiceCase} ${c.n}** (${h})\n`, c.answer + "\n");
+        caseParts.push(`**${strings.practiceCase} ${caseLabel(c.id) || c.n}** (${h})\n`, c.answer + "\n");
       }
     }
     if (!quizzes.length) continue;

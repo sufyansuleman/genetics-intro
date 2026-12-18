@@ -4,9 +4,9 @@ This guide is for teachers who use the book with a class. Each chapter section g
 
 ## How to use this book in class {.unnumbered}
 
-The book has one core path, Chapters 0 to 10, which moves from DNA to disease and ends with an integrative case study. The two chapters of the advanced track (A1 and A2) are optional. They follow the case study and assume learners have finished Chapters 3 to 6. Every chapter has an interactive widget with a static PDF fallback, a hands-on activity, a short quiz and practice cases. Chapter 0 has no activity, so use its widget in that slot.
+The book has one core path, Chapters 0 to 10, which moves from DNA to disease and ends with an integrative case study. The two chapters of the advanced track (A1 and A2) are optional. They follow the case study and assume learners have finished Chapters 3 to 9. Every chapter has an interactive model, a hands-on activity, a short quiz and practice cases. Chapter 0 has no activity, so use its interactive model in that slot.
 
-A family thread runs through the book. Lily's family appears in the pedigrees of Chapter 4 and the variants of Chapter 5, and returns in the case study in Chapter 10. Each time the family returns, learners can apply what they have learned since. The answers to the quizzes and practice cases are collected in an appendix, and each chapter section below ends with worksheet answers. Keep these to yourself if learners are to work without them.
+A family thread runs through most chapters, with the main pedigree in Chapter 4 and the case study in Chapter 10. Lily's family also appears in the variants of Chapter 5. Each time the family returns, learners can apply what they have learned since. The answers to the quizzes and practice cases are collected in an appendix, and each chapter section below ends with worksheet answers. Keep these to yourself if learners are to work without them.
 
 ## Pacing {.unnumbered}
 
@@ -14,7 +14,7 @@ Lesson counts assume 45-minute lessons and are suggestions. Shorten them by sett
 
 | Chapter | Title | Suggested lessons | Activity |
 |:--|:----------------------|:--:|:------------------|
-| 0 | Introduction: similar yet different | 1 | None (use the widget) |
+| 0 | Introduction: similar yet different | 1 | None (use the interactive model) |
 | 1 | DNA, chromosomes and the genome | 2 | Extract DNA from strawberries |
 | 2 | From gene to protein | 2 | Translate on paper |
 | 3 | Principles of inheritance | 2 | Coin babies |
@@ -40,13 +40,13 @@ Lesson counts assume 45-minute lessons and are suggestions. Shorten them by sett
 ### Timing
 
 - Reading: 15 minutes
-- Widget ("How similar are we?"): 10 minutes
+- Interactive model ("How similar are we?"): 10 minutes
 - Activity: none
 - Quiz and practice cases: 15 to 20 minutes
 
 ### Activity
 
-This chapter has no activity. Use the widget "How similar are we?" instead: ask learners to guess how much of their DNA they share with a stranger, then reveal the answer and see what the difference means in letters. Materials: a screen, or the PDF fallback figure. Safety: none needed.
+This chapter has no activity. Use the interactive model "How similar are we?" instead: ask learners to guess how much of their DNA they share with a stranger, then reveal the answer and see what the difference means in letters. Materials: a screen, or the PDF fallback figure. Safety: none needed.
 
 ### Discussion questions
 
@@ -85,7 +85,7 @@ This chapter has no activity. Use the widget "How similar are we?" instead: ask 
 ### Timing
 
 - Reading: 20 minutes
-- Widgets ("Zoom into you", "Complete the strand"): 10 minutes
+- Interactive models ("Zoom into you", "Complete the strand"): 10 minutes
 - Activity: 20 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -93,7 +93,7 @@ This chapter has no activity. Use the widget "How similar are we?" instead: ask 
 
 **Extract DNA from strawberries.**
 
-Materials: 2–3 strawberries; a sealable plastic bag; 2 teaspoons (10 mL) of dish detergent; 1 teaspoon (5 g) of salt; ½ cup (about 120 mL) of water; a coffee filter; a clear glass or cup; rubbing alcohol (isopropyl alcohol), chilled in the freezer beforehand; a wooden skewer or toothpick.
+Materials: 2–3 strawberries; a sealable plastic bag; 2 teaspoons (10 mL) of dish detergent; 1 teaspoon (5 g) of salt; ½ cup (about 120 mL) of water; a coffee filter; a clear glass or cup; about 100 mL of rubbing alcohol (isopropyl alcohol, 70% or stronger), chilled in the freezer beforehand; a wooden skewer or toothpick.
 
 Safety: Rubbing alcohol (isopropyl alcohol) is flammable and poisonous if swallowed. Keep it away from flames, do not drink it, and have an adult handle it when children take part.
 
@@ -136,7 +136,7 @@ Learners should see white, cloudy strands form where the alcohol and the strawbe
 ### Timing
 
 - Reading: 20 minutes
-- Widgets ("Secret message decoder", "Switch genes on"): 10 minutes
+- Interactive models ("Secret message decoder", "Switch genes on"): 10 minutes
 - Activity: 15 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -187,7 +187,7 @@ Learners write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of t
 ### Timing
 
 - Reading: 20 minutes
-- Widgets ("Punnett square builder", "Make 100 babies"): 10 minutes
+- Interactive models ("Punnett square builder", "Make 100 babies"): 10 minutes
 - Activity: 20 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -238,7 +238,7 @@ Both parents are carriers (*Aa*); heads means the gamete carries *A* and tails m
 ### Timing
 
 - Reading: 20 minutes
-- Widgets ("Pedigree detective", "The healthy sibling's chances"): 10 minutes
+- Interactive models ("Pedigree detective", "The healthy sibling's chances"): 10 minutes
 - Activity: 25 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -271,7 +271,7 @@ Learners use the standard symbols to draw the family described in the chapter, s
 ::: {.callout-note collapse="true" title="Worksheet answers"}
 1. Square: a male. Circle: a female. Filled: the person is affected.
 2. Autosomal recessive. Both parents must be carriers.
-3. The condition appears in every generation and does not skip. Each affected person has an affected parent, and unaffected people do not pass it on.
+3. The condition usually appears in every generation (unless penetrance is reduced) and does not skip. Each affected person has an affected parent, and unaffected people do not pass it on.
 4. All his daughters get his X and are carriers. His sons get his Y, so the condition is never passed from father to son.
 5. The child of two carriers is 1/4 *BB*, 1/2 *Bb* and 1/4 *bb*. Being unaffected rules out *bb*, leaving three equally likely boxes, two of which are carriers: 2/3.
 :::
@@ -289,7 +289,7 @@ Learners use the standard symbols to draw the family described in the chapter, s
 ### Timing
 
 - Reading: 20 minutes
-- Widget ("Edit the gene"): 10 minutes
+- Interactive model ("Edit the gene"): 10 minutes
 - Activity: 15 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -331,7 +331,7 @@ Learners write a sentence of five three-letter words, such as THE DOG SAW THE CA
 
 ### Objectives
 
-1. Tell apart traits shaped mostly by one gene from traits shaped by many genes.
+1. Distinguish traits shaped mostly by one gene from traits shaped by many genes.
 2. Explain why many genes of small effect produce a smooth, bell-shaped spread of values.
 3. Give examples of the environment changing a trait, including a trait controlled by one gene.
 4. Say what heritability measures, and what it does not.
@@ -341,7 +341,7 @@ Learners write a sentence of five three-letter words, such as THE DOG SAW THE CA
 ### Timing
 
 - Reading: 15 minutes
-- Widget ("Build a height"): 5 minutes
+- Interactive model ("Build a height"): 5 minutes
 - Activity: 15 minutes
 - Quiz and practice cases: 10 minutes (the three practice cases may need a further lesson)
 
@@ -390,13 +390,13 @@ Learners roll one die 20 times and tally the results, then roll five dice togeth
 ### Timing
 
 - Reading: 20 minutes
-- Widgets ("Drift", "Malaria and hemoglobin"): 10 minutes
+- Interactive models ("Drift", "Malaria and hemoglobin"): 10 minutes
 - Activity: 20 minutes
 - Quiz and practice cases: 15 minutes (plan a second lesson if all three practice cases are used)
 
 ### Activity
 
-**Bag of alleles.** Materials: a paper bag per group; 25 beads or paper slips of one color and 25 of another color (10 of each are enough without the larger run).
+**Bag of alleles.** Materials: a paper bag per group; 50 beads or paper slips of each color for the larger run (10 of each for the small run).
 
 Safety: Beads are a choking hazard for young children. Use paper slips instead if needed.
 
@@ -441,7 +441,7 @@ Each group starts with 5 beads of each color (frequency 0.5 for each allele), dr
 ### Timing
 
 - Reading: 20 minutes
-- Widgets ("Read the report", "Risk in 100"): 10 minutes
+- Interactive models ("Read the report", "Risk in 100"): 10 minutes
 - Activity: 15 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -493,7 +493,7 @@ Learners shade one grid per card, write each number as a percentage and a fracti
 ### Timing
 
 - Reading: 20 minutes
-- Widget ("You decide"): 10 minutes
+- Interactive model ("You decide"): 10 minutes
 - Activity: 20 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -543,7 +543,7 @@ The teacher reads a statement (the chapter's examples are "Parents should be all
 ### Timing
 
 - Reading (presentation, family history, investigations, letter): 15 minutes
-- Widget ("Build the family tree"): 10 minutes
+- Interactive model ("Build the family tree"): 10 minutes
 - Activity: 20 minutes
 - Guided questions (seven steps) and final quiz (15 questions): about 45 minutes, best split across a second lesson
 
@@ -592,7 +592,7 @@ The counselor explains Lily's result and the chance for another pregnancy, using
 ### Timing
 
 - Reading: 25 minutes
-- Widgets ("Variant detective", "Penetrance simulator"): 15 minutes
+- Interactive models ("Variant detective", "Penetrance simulator"): 15 minutes
 - Activity: 15 minutes
 - Quiz and practice cases: 20 minutes (the three practice cases may need a further lesson)
 
@@ -649,7 +649,7 @@ Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38
 ### Timing
 
 - Reading: 25 minutes
-- Widgets ("Place it on the map", "Monogenic or polygenic?", "Polygenic score explorer"): 15 minutes
+- Interactive models ("Place it on the map", "Monogenic or polygenic?", "Polygenic score explorer"): 15 minutes
 - Activity: 15 minutes
 - Quiz and practice cases: 20 minutes (the three practice cases may need a further lesson)
 
@@ -659,7 +659,7 @@ Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38
 
 Safety: No hazards.
 
-In groups, learners place each card on the chart and write one sentence explaining its position, then say which cards were hardest to place and compare their chart with the interactive version. From the chapter: rare variants with large effects cause single-gene conditions (such as thalassemia); common variants with small effects shape traits such as height and type 2 diabetes; common variants with large effects are rare exceptions that became common because selection favored them (lactase persistence, and thalassemia and sickle cell variants where malaria was common). For cards the chapter text does not place, use the interactive version.
+In groups, learners place each card on the chart and write one sentence explaining its position, then say which cards were hardest to place and compare their chart with the interactive version. From the chapter: rare variants with large effects cause single-gene conditions (such as thalassemia); common variants with small effects shape traits such as height and type 2 diabetes; common variants with large effects are rare exceptions that became common because selection favored them (lactase persistence, and thalassemia and sickle cell variants where malaria was common). These two variants are rare worldwide but common where malaria was common, so both a "rare" and a "common" placement are defensible if the group explains it. For cards the chapter text does not place, use the interactive version.
 
 ### Discussion questions
 

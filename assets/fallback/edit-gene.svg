@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="372" viewBox="0 0 760 372" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
 <title id="t">Edit the gene: reference and sickle cell variant</title>
-<desc id="d">Two rows of codons for the start of HBB. Reference: ATG GTG CAC CTG ACT CCT GAG GAG AAG TCT GCC TAA, giving Met Val His Leu Thr Pro Glu Glu Lys Ser Ala then stop. Sickle cell variant: the seventh codon GAG becomes GTG, so the seventh amino acid changes from Glu to Val. All other codons are the same.</desc>
+<desc id="d">Two rows of codons for the start of HBB. Reference: ATG GTG CAT CTG ACT CCT GAG GAG AAG TCT GCC TAA, giving Met Val His Leu Thr Pro Glu Glu Lys Ser Ala then stop. Sickle cell variant: the seventh codon GAG becomes GTG, so the seventh amino acid changes from Glu to Val. All other codons are the same.</desc>
 <g id="reference">
 <text x="22" y="30" font-size="20" font-weight="700">Reference</text>
 <text x="50" y="56" font-size="16" text-anchor="middle">1</text>

@@ -59,6 +59,14 @@ local function hands_on(el)
   return out
 end
 
+local function case_number(id)
+  local a, b = id:match("^pc(%d+)%-(%d+)$")
+  if a then return a .. "." .. b end
+  a, b = id:match("^pca(%d+)%-(%d+)$")
+  if a then return "A" .. a .. "." .. b end
+  return nil
+end
+
 local function practice_case(el)
   local tag = el.attributes["tag"]
   if tag ~= "Real" and tag ~= "Hypothetical" then
@@ -68,6 +76,8 @@ local function practice_case(el)
   end
   el.attributes["tag"] = nil
   local tag_label = (tag == "Real") and S.real or S.hypothetical
+  local num = case_number(el.identifier or "")
+  local case_title = S.practiceCase .. (num and (" " .. num) or "")
   local body, answers = pandoc.List({}), pandoc.List({})
   for _, b in ipairs(el.content) do
     if b.t == "Div" and b.classes:includes("answer") then answers:insert(b) else body:insert(b) end
@@ -76,7 +86,7 @@ local function practice_case(el)
   if is_html() then
     out:insert(pandoc.RawBlock("html", string.format(
       '<p class="box-title"><span class="case-badge case-%s">%s</span> %s</p>',
-      tag:lower(), esc(tag_label), esc(S.practiceCase))))
+      tag:lower(), esc(tag_label), esc(case_title))))
     -- When the questions and the answers are numbered lists of the same length,
     -- put a hidden answer under each question. Otherwise show one answer box.
     local qlist
@@ -104,7 +114,7 @@ local function practice_case(el)
     return el
   end
   if is_typst() then out:insert(typst_open("#0072B2")) end
-  out:insert(pandoc.Para({ pandoc.Strong({ pandoc.Str(S.practiceCase .. " [" .. tag_label .. "]") }) }))
+  out:insert(pandoc.Para({ pandoc.Strong({ pandoc.Str(case_title .. " [" .. tag_label .. "]") }) }))
   out:extend(body)
   -- Print formats: answers are collected in appendices/answers.qmd (scripts/build-answers.ts).
   if is_typst() then out:insert(pandoc.RawBlock("typst", "]")) end

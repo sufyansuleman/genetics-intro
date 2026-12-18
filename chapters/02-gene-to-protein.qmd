@@ -92,15 +92,23 @@ Every cell carries the same genome, yet different cells make different proteins.
 
 Next to each gene lie stretches of regulatory DNA. Proteins called **transcription factors** bind to these stretches and either help or block RNA polymerase. Each cell type has its own combination of transcription factors, so each cell type switches on its own set of genes. Signals from outside the cell, such as hormones, can change which transcription factors are active. Gene regulation is therefore one of the ways in which the environment influences the body.
 
-Regulation also changes over a lifetime. Hemoglobin is built from four protein chains, called globins. Adults mainly use two kinds, α-globin (alpha) and β-globin (beta). Before birth, developing red blood cells mainly use the γ-globin (gamma-globin) genes and produce **fetal hemoglobin**. Around birth, they switch to the β-globin gene, *HBB*, and produce adult hemoglobin. In adults, more than 95% of hemoglobin is normally the adult form [@sankaran2013; @thom2013]. This switch matters in medicine: Chapter 9 describes a treatment for sickle cell disease and β-thalassemia that works by switching fetal hemoglobin back on.
+Regulation also changes over a lifetime. **Hemoglobin** is built from four protein chains, called globins. Adults mainly use two kinds, α-globin (alpha) and β-globin (beta). Before birth, developing red blood cells mainly use the γ-globin (gamma-globin) genes and produce **fetal hemoglobin**. Around birth and over the first months of life, they gradually switch to the β-globin gene, *HBB*, and produce adult hemoglobin [@thom2013]. In adults, more than 95% of hemoglobin is normally the adult form [@sankaran2013]. This switch matters in medicine: Chapter 9 describes a treatment for sickle cell disease and β-thalassemia that works by switching fetal hemoglobin back on.
 
-![Gene regulation. Left: three cell types carry the same genes but switch on different ones. Right: around birth, developing red blood cells switch from fetal γ-globin to adult β-globin.](../assets/svg/ch02-regulation.svg){#fig-ch2-regulation fig-alt="Left: a red blood cell precursor, a pancreatic beta cell and a rod cell, each with the same strip of five genes, with a different gene lit in each. Right: a timeline from before birth to after birth in which a falling line for gamma-globin crosses a rising line for beta-globin around birth."}
+![Gene regulation. Left: three cell types carry the same genes but switch on different ones. Right: around birth and over the first months of life, developing red blood cells gradually switch from fetal γ-globin to adult β-globin.](../assets/svg/ch02-regulation.svg){#fig-ch2-regulation fig-alt="Left: a red blood cell precursor, a pancreatic beta cell and a rod cell, each with the same strip of five genes, with a different gene lit in each. Right: a timeline from before birth to after birth in which a falling line for gamma-globin crosses a rising line for beta-globin around birth."}
 
+::: {.content-visible when-format="html"}
 ## Interactive model
+:::
 
+::: {.content-visible unless-format="html"}
+## The model in pictures
+:::
+
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself: Secret message decoder"}
 Transcribe a short gene into mRNA, then translate it codon by codon with the codon table. The one-letter codes of the amino acids spell a hidden word.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -110,14 +118,14 @@ decoder()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: the DNA sequence ATG GGT GAA AAC GAA ACT ATT TGT TCT TAA is transcribed into mRNA and translated into the amino acids M G E N E T I C S, followed by a stop codon.](../assets/fallback/decoder.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/02-gene-to-protein.html>*
+![The DNA sequence ATG GGT GAA AAC GAA ACT ATT TGT TCT TAA is transcribed into mRNA and translated into the amino acids M G E N E T I C S, followed by a stop codon.](../assets/fallback/decoder.svg)
 :::
 
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself: Switch genes on"}
 Choose a cell type and see which of five genes it uses. Every cell type carries all five.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -127,9 +135,7 @@ switchGenes()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: a grid of four cell types and five genes. Each cell type uses ACTB plus one specialized gene: HBB in developing red blood cells, INS in beta cells, RHO in rod cells and MYH7 in heart muscle cells.](../assets/fallback/switch-genes.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/02-gene-to-protein.html>*
+![A grid of four cell types and five genes. Each cell type uses ACTB plus one specialized gene: HBB in developing red blood cells, INS in beta cells, RHO in rod cells and MYH7 in heart muscle cells.](../assets/fallback/switch-genes.svg)
 :::
 
 ## Activity

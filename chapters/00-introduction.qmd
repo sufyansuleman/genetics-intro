@@ -1,0 +1,186 @@
+# Introduction: similar yet different {#sec-ch0 .unnumbered}
+
+## The starting question
+
+Compare your DNA, the chemical instructions inside your cells, with that of a stranger sitting next to you on a bus. DNA is written in a four-letter chemical code, and letter for letter, the two of you are about 99.9% identical. Count larger differences as well, such as stretches of DNA that are missing or repeated, and the figure is still about 99.6% [@nhgri_variation]. Yet nobody on that bus looks exactly like you, and even two siblings with the same parents can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another?
+
+## Learning objectives
+
+After this chapter, you should be able to:
+
+1. Define genetics, heredity, variation and the genome.
+2. Explain why a difference of less than half a percent still adds up to millions of DNA letters.
+3. Distinguish traits shaped mostly by one gene, by many genes together with the environment, and mostly by the environment.
+4. Describe how this book is organized and how to use it.
+
+## What is genetics?
+
+**Genetics** is the study of **heredity**, the passing of traits from parents to children, and of **variation**, the differences between individuals. A **trait** is any feature that can be observed or measured: eye color, height, blood group, or the risk of developing a disease.
+
+The instructions behind these traits are stored in **DNA**, a long molecule (a chemical structure made of many atoms joined together) found in almost every cell of your body. DNA is written with only four chemical letters, abbreviated A, C, G and T. The order of the letters carries the information, just as the order of letters in a sentence carries its meaning.
+
+The complete set of DNA instructions is called the **genome**. One copy of the human genome is about 3 billion letters long [@nurk2022]. Most of your cells carry two copies: one inherited from your mother and one from your father.
+
+Within the genome are **genes**, stretches of DNA that carry the instructions for making a particular product, usually a **protein**. Proteins are the molecules that do most of the work in the body, from carrying oxygen in the blood to digesting food. Genes are not separate objects but sections of the same long DNA molecules, separated by stretches of DNA that do other jobs or whose function is still unknown. Chapter 2 explains how a cell reads a gene.
+
+The genome is often compared to an instruction book. The comparison is useful up to a point. A book is read from beginning to end, whereas a cell reads only the parts it needs, when it needs them.
+
+![Genetics connects the traits we observe in a person to instructions written in DNA.](../assets/svg/ch00-traits-to-genes.svg){#fig-ch00-traits-to-genes fig-alt="A left-to-right chain of four boxes: a person with observable traits, a cell, the DNA inside the cell, and genes as short sections of that DNA."}
+
+## Similarity and difference between people
+
+If two people are 99.6% identical, the remaining 0.4% may seem trivial. Because the genome is so long, however, 0.4% of about 3 billion letters is about 12 million letters. Even the narrower figure of 0.1% amounts to about 3 million.
+
+A place in the genome where people differ is called a **variant**. You will also meet the word **mutation**. Geneticists use it for a change in DNA, but in everyday speech it suggests something harmful, so this book uses *variant* as the neutral term. Most variants have no noticeable effect. Some shape harmless traits such as eye color, and a small number change how the body works and can contribute to disease.
+
+Why do siblings differ? Each parent carries two copies of the genome, but an egg or sperm cell receives only one, and that copy is a new mixture of the parent's two. Each child therefore inherits a different combination of variants, and apart from identical twins, no two siblings receive the same one. Chapter 3 shows how this mixing works.
+
+Genes are only part of the explanation. Siblings also differ in what they eat, which illnesses they catch, and many chance events during development.
+
+![Two people share most of their genome. The small fraction that differs is still millions of letters long.](../assets/svg/ch00-alike-different.svg){#fig-ch0-alike fig-alt="A long horizontal bar labeled 'shared, about 99.6 to 99.9 percent' with a thin slice at the end labeled 'different'. A magnified view of the slice reads 'about 3 to 12 million letters'."}
+
+## Genes and environment
+
+Some traits depend mainly on a single gene. One example is **β-thalassemia**, an inherited blood disorder in which the body cannot make enough hemoglobin, the protein that carries oxygen in the blood. It is caused by changes in a single gene, called *HBB*. A person who inherits a faulty copy from both parents has the condition. A person with one faulty copy is a carrier and is usually healthy [@galanello2010]. Whether a person has the condition is decided by their genes, but how well they live with it depends strongly on their environment, including access to treatment.
+
+Most traits are different. Height is influenced by a very large number of genes, each with a small effect, and also by nutrition and health during childhood. The risk of type 2 diabetes is similar: many genes contribute, and so do diet, physical activity and age.
+
+At the other end, some traits depend almost entirely on the environment. The first language you speak is set by where and by whom you were raised, not by your genes.
+
+These examples are points along a spectrum, not separate categories. For most traits, the useful question is not *whether* genes or environment matter, but how much each contributes and how they act together. Chapter 6 returns to this question in detail.
+
+![Traits range from mostly genetic to mostly environmental. Most traits lie in between.](../assets/svg/ch06-spectrum.svg){#fig-ch06-spectrum fig-alt="Three boxes in a row. Left: mostly one gene, for example beta-thalassemia. Middle: many genes plus environment, for example height and type 2 diabetes. Right: mostly environment, for example the language you speak."}
+
+## How this book is organized
+
+The book follows one core path, from DNA to disease. Each of Chapters 1 to 9 opens with a real story or discovery, explains the key ideas with diagrams, and [offers an interactive model to explore them.]{.content-visible when-format="html"}[shows a model of the idea in a figure.]{.content-visible unless-format="html"} Each chapter ends with a short self-assessment, practice cases and a summary. Chapter 10 is an integrative case study: a hypothetical family in which you apply everything you have learned.
+
+Several features are optional:
+
+- **In depth** boxes are collapsed by default. They add detail for readers who want to go further. The core path makes complete sense without them.
+- **Activities** use household materials and can be done away from the screen.
+- **Practice cases** are marked *Real*, with a citation, or *Hypothetical*, when a constructed example teaches the point more clearly. [Each question has a hidden answer that you can open when you are ready.]{.content-visible when-format="html"}[The answers are in the Answers appendix at the back of the book.]{.content-visible unless-format="html"}
+- The **advanced track** (chapters A1 and A2) follows the case study. It covers rare and common disorders in more depth and assumes you have finished Chapters 3 to 9.
+
+::: {.content-visible when-format="html"}
+To get the whole book as a PDF, use the *Download the book (PDF)* button at the top right of each page. In the PDF, the interactive models appear as static figures, and the answers to the self-assessments and practice cases are collected in an appendix.
+:::
+
+::: {.content-visible unless-format="html"}
+The answers to the self-assessments and practice cases are collected in the Answers appendix at the back of the book.
+:::
+
+![Map of the book.](../assets/svg/ch00-book-map.svg){#fig-ch00-book-map fig-alt="Flowchart. Chapter 0 leads to chapters 1 to 9, grouped as DNA and genes (1 to 2), inheritance (3 to 4), variation (5 to 7) and genetics in society (8 to 9). These lead to chapter 10, the integrative case study, which leads to the optional advanced track, chapters A1 and A2."}
+
+::: {.content-visible when-format="html"}
+## Interactive model
+:::
+
+::: {.content-visible unless-format="html"}
+## The model in pictures
+:::
+
+::::: {.content-visible when-format="html"}
+::: {.callout-tip title="Try it yourself: How similar are we?"}
+Guess how much of your DNA you share with a stranger. Then reveal the answer and see what the difference means in letters.
+:::
+:::::
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {howSimilar} from "../components/how-similar.js"
+howSimilar()
+```
+:::
+
+::: {.content-visible unless-format="html"}
+![On a scale from 0 to 100 percent, about 99.9% of DNA is shared counting single-letter differences only and about 99.6% counting larger variants; that is about 3 million to 12 million differing letters.](../assets/fallback/how-similar.svg)
+:::
+
+## Self-assessment
+
+::: {.quiz #q0-1}
+Two people differ at about 0.4% of the letters in a genome of about 3 billion letters. Roughly how many letters is that?
+
+- [ ] About 12 thousand
+  : Too small by a factor of 1,000. Check the calculation: 0.4% is 0.004, and 0.004 × 3,000,000,000 is 12,000,000.
+- [x] About 12 million
+  : Correct. A small percentage of a very large number is still a large number.
+- [ ] About 1.2 billion
+  : That would be 40%, not 0.4%. Check where the decimal point goes.
+:::
+
+::: {.quiz #q0-2}
+Which of these traits is shaped mainly by a single gene?
+
+- [x] β-thalassemia
+  : Correct. β-thalassemia develops when both copies of the *HBB* gene are faulty.
+- [ ] Adult height
+  : Height is influenced by a very large number of genes, each with a small effect, and by nutrition and health in childhood.
+- [ ] The first language a person speaks
+  : This depends on where and by whom a person was raised, not on their genes.
+:::
+
+::: {.quiz #q0-3}
+A trait is common in one family across three generations. What can you conclude?
+
+- [ ] The trait must be genetic, because it runs in the family
+  : Not necessarily. Family members also share environments, such as diet, habits and language.
+- [x] The trait could be genetic, environmental or both; family resemblance alone cannot tell them apart
+  : Correct. Families share both genes and environments. Separating the two needs further evidence, which later chapters introduce.
+- [ ] The trait must be environmental, because genetic traits skip generations
+  : Some genetic traits appear in every generation, and some skip generations. The pattern alone does not rule genetics in or out.
+:::
+
+## Common misconception
+
+::: {.callout-warning title="Common misconception: “Genes are destiny”"}
+Headlines often announce “a gene for” intelligence, obesity or happiness. The phrase suggests that genes fix the outcome, which for most traits and common diseases is wrong. Many genes each shift the probability slightly, and the environment shifts it further. Even for conditions caused mainly by one gene, treatment and care can change the course of a person's life. A genetic influence is better understood as a change in probability than as a fixed destiny.
+:::
+
+## In depth
+
+::: {.callout-note title="In depth: what the 99.6% figure counts" collapse="true"}
+The 99.9% estimate counts only **single-nucleotide variants** (SNVs; a nucleotide is one letter of DNA): positions where one letter is replaced by another. The 99.6% estimate also counts small insertions and deletions, and **structural variants**: stretches of 50 letters or more that are inserted, deleted, duplicated, inverted or moved [@chaisson2019]. Compared with the reference sequence, a typical person has about 5 million SNVs [@nhgri_variation] but only about 25,000 to 30,000 structural variants [@chaisson2019]. Each structural variant spans many letters, though, so together they cover more than 20 million letters [@nhgri_variation]. These counts add up both copies of the genome, about 6 billion letters in all, compared with the reference. So 5 million SNVs is about 0.1% of 6 billion letters, and adding 20 million more letters brings the total to about 0.4%. That is why including structural variants lowers the estimate from about 99.9% to about 99.6%.
+
+These figures are averages. Each person also carries two copies of the genome, one from each parent, and the two copies differ from each other at many positions, a theme of Chapter 3. Estimates also depend on the reference sequence, the sequencing method and how inserted or deleted stretches are counted, which is why simply adding up the letters above does not give exactly 99.6%. The first complete, gap-free sequence of a human genome was published only in 2022 [@nurk2022].
+:::
+
+## Practice cases
+
+::: {.practice-case #pc0-1 tag="Real"}
+Large studies of human genomes show that two people are about 99.9% identical when only single-letter differences are counted, and about 99.6% identical when larger variants are included [@nhgri_variation]. One copy of the genome is about 3 billion letters long.
+
+1. How many letters differ between two people under each estimate?
+2. Express each estimate as “1 letter in every … letters”.
+
+::: answer
+1. 0.1% of 3 billion is about 3 million letters; 0.4% is about 12 million letters.
+2. 0.1% is 1 letter in every 1,000; 0.4% is 1 letter in every 250.
+:::
+:::
+
+::: {.practice-case #pc0-2 tag="Hypothetical"}
+Two brothers grew up in the same home. As adults, one is 15 cm taller than the other.
+
+1. Give one genetic explanation for the difference.
+2. Give one environmental explanation.
+3. Why can “same home” not be taken to mean “same environment”?
+
+::: answer
+1. Each brother inherited a different combination of the many variants that influence height.
+2. Differences in nutrition or illness during childhood can affect adult height.
+3. Siblings in one home can still differ in diet, illnesses, activities and chance events during development, and they grow up at different times.
+:::
+:::
+
+## Summary
+
+- **Genetics** studies heredity and variation. Its instructions are written in DNA, and the full set is the **genome**, about 3 billion letters per copy.
+- Any two people are about 99.6–99.9% identical, yet the small fraction that differs amounts to millions of letters.
+- Siblings differ because each child inherits a different combination of each parent's variants, and because their environments differ.
+- Traits range from mostly genetic (β-thalassemia) through many genes plus environment (height) to mostly environmental (first language). Genes change probabilities; they rarely fix outcomes.
+
+## Next: DNA, chromosomes and the genome
+
+Most of your cells hold about 2 meters of DNA, yet the nucleus that contains it is too small to see without a microscope. Chapter 1 shows how that is possible.

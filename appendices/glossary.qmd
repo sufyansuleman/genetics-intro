@@ -4,17 +4,17 @@
 
 Terms in **bold** in the chapters link here the first time they appear in each chapter.
 
-## 3 {.unnumbered}
+## 3 {.unnumbered .unlisted}
 
 [3′ end]{#gl-three-prime-end}
 : The end of a DNA strand opposite the 5′ end. Both names come from the numbered carbon atoms in the sugar. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
-## 5 {.unnumbered}
+## 5 {.unnumbered .unlisted}
 
 [5′ end]{#gl-five-prime-end}
 : One end of a DNA strand, named after numbered carbon atoms in the sugar. The two ends are the 5′ end and the 3′ end. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
-## A {.unnumbered}
+## A {.unnumbered .unlisted}
 
 [allele]{#gl-allele}
 : One version of a gene. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -38,7 +38,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : Running in opposite directions, as the two strands of a double helix do. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
 [autosomal dominant]{#gl-autosomal-dominant}
-: The pattern of a condition caused by a dominant allele on an autosome. It appears in every generation, and each child of an affected parent has a 1 in 2 chance of inheriting it. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
+: The pattern of a condition caused by a dominant allele on an autosome. It usually appears in every generation (unless penetrance is reduced), and each child of an affected parent has a 1 in 2 chance of inheriting it. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
 [autosomal recessive]{#gl-autosomal-recessive}
 : The pattern of a condition caused by a recessive allele on one of the 22 autosomes. Unaffected parents can have an affected child, and males and females are affected equally often. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
@@ -46,7 +46,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [autosome]{#gl-autosome}
 : Any of the chromosomes in pairs 1 to 22, numbered roughly from largest to smallest. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
-## B {.unnumbered}
+## B {.unnumbered .unlisted}
 
 [backbone]{#gl-backbone}
 : The chain formed when sugars and phosphates link up. The bases project from it like the teeth of a comb. Introduced in [Chapter 1](../chapters/01-dna.qmd).
@@ -69,7 +69,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [blood transfusion]{#gl-blood-transfusion}
 : A treatment that brings in blood from a donor. People with transfusion-dependent β-thalassemia need regular transfusions all their lives. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
-## C {.unnumbered}
+## C {.unnumbered .unlisted}
 
 [carrier]{#gl-carrier}
 : A person with one working and one non-working copy of a gene. For example, a carrier of β-thalassemia has one working and one non-working copy of *HBB*. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -84,7 +84,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : Offering testing to the relatives of someone with a known variant. Introduced in [Chapter 10](../chapters/10-case-study.qmd).
 
 [cell]{#gl-cell}
-: The smallest unit that can live on its own. Each organ is made of cells. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+: The basic unit of life. Each organ is made of cells. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
 [Chargaff's rules]{#gl-chargaffs-rules}
 : Erwin Chargaff's finding that DNA contains roughly equal amounts of A and T, and roughly equal amounts of G and C. Introduced in [Chapter 1](../chapters/01-dna.qmd).
@@ -123,7 +123,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : When the same advantage appears independently in different populations. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
 [copy-number variant]{#gl-copy-number-variant}
-: A stretch of thousands to millions of letters that is deleted or duplicated. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
+: A stretch of DNA, typically thousands of letters or more, that is deleted or duplicated. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
 [CRISPR]{#gl-crispr}
 : A gene-editing tool that began as a defense system in bacteria, which use it to cut up the DNA of viruses that attack them. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
@@ -131,7 +131,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [crossing over]{#gl-crossing-over}
 : The swapping of matching pieces between the two chromosomes of a pair before they separate, so each chromosome in a gamete is a new mixture. Also called recombination. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
-## D {.unnumbered}
+## D {.unnumbered .unlisted}
 
 [de novo]{#gl-de-novo}
 : A variant that is new in a person, not present in either parent. The term is Latin for "anew". Introduced in [Chapter 5](../chapters/05-variants.qmd).
@@ -146,7 +146,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : A genetic test that anyone can buy. What it tests varies: ancestry, traits or some health risks. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [DNA]{#gl-dna}
-: A long molecule found in almost every cell of your body. It stores the instructions behind your traits. Introduced in [Chapter 0](../index.qmd).
+: A long molecule found in almost every cell of your body. It stores the instructions behind your traits. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 [DNA replication]{#gl-dna-replication}
 : The process of copying DNA. Each strand serves as a template for a new partner, so each new molecule keeps one original strand. Introduced in [Chapter 1](../chapters/01-dna.qmd).
@@ -163,7 +163,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [double helix]{#gl-double-helix}
 : The shape of DNA: two strands twisted around each other, like a twisted ladder. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
-## E {.unnumbered}
+## E {.unnumbered .unlisted}
 
 [enzyme]{#gl-enzyme}
 : A protein that speeds up chemical reactions, such as the digestion of food. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
@@ -180,7 +180,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [expressivity]{#gl-expressivity}
 : How strongly a condition shows in people who do have it, such as how severe it is or how early it starts. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
-## F {.unnumbered}
+## F {.unnumbered .unlisted}
 
 [fertilization]{#gl-fertilization}
 : The joining of an egg and a sperm. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -200,7 +200,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [frameshift]{#gl-frameshift}
 : An insertion or deletion that shifts the way the codons are read. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
-## G {.unnumbered}
+## G {.unnumbered .unlisted}
 
 [gain of function]{#gl-gain-of-function}
 : An effect in which the altered protein does too much, or does something new. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
@@ -209,7 +209,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : An egg or a sperm. Gametes carry 23 chromosomes, one from each pair. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
 [gene]{#gl-gene}
-: A stretch of DNA that carries the instructions for making a particular product, usually a protein. Introduced in [Chapter 0](../index.qmd).
+: A stretch of DNA that carries the instructions for making a particular product, usually a protein. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 [gene expression]{#gl-gene-expression}
 : Using a gene: the cell copies the gene into RNA and, for most genes, uses the RNA to make a protein. A gene that is being used is said to be expressed, or switched on. Introduced in [Chapter 1](../chapters/01-dna.qmd).
@@ -239,10 +239,10 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : The habit of overrating genetic explanations even when the evidence is weak. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
 [genetics]{#gl-genetics}
-: The study of heredity and variation. Introduced in [Chapter 0](../index.qmd).
+: The study of heredity and variation. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 [genome]{#gl-genome}
-: The complete set of DNA in a cell, about 3 billion letters long in humans. Introduced in [Chapter 0](../index.qmd).
+: One complete copy of the DNA, about 3 billion letters long in humans. A typical cell holds two copies. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 [genome-wide association study]{#gl-gwas}
 : A method that scientists use to find variants that each change a trait slightly. At each SNP, it asks whether one allele is more common in people with a higher value of the trait. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
@@ -265,19 +265,19 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [guide RNA]{#gl-guide-rna}
 : A short piece of RNA whose bases match the target DNA sequence. It leads Cas9 to the place to cut. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
 
-## H {.unnumbered}
+## H {.unnumbered .unlisted}
 
 [haploinsufficiency]{#gl-haploinsufficiency}
 : A situation in which a protein is needed in large amounts and one working copy of the gene cannot make enough. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
 [Hardy-Weinberg principle]{#gl-hardy-weinberg-principle}
-: A rule for working out how common each genotype is from allele frequencies, assuming people choose partners without regard to the gene. For example, it lets you estimate how many people are carriers from how often a recessive condition occurs. Introduced in [Chapter 7](../chapters/07-populations.qmd).
+: A rule for working out how common each genotype is from allele frequencies, assuming a large population, no migration, no new variants, no natural selection on the gene, and that people choose partners without regard to the gene. For example, it lets you estimate how many people are carriers from how often a recessive condition occurs. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
 [hemoglobin]{#gl-hemoglobin}
 : The protein in red blood cells that carries oxygen. In adults it is built mainly from two α-globin and two β-globin chains; before birth, fetal hemoglobin uses γ-globin instead of β-globin. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [heredity]{#gl-heredity}
-: The passing of traits from parents to children. Introduced in [Chapter 0](../index.qmd).
+: The passing of traits from parents to children. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 [heritability]{#gl-heritability}
 : The share of the differences between people in a group that comes from genetic differences between them, from 0 to 1. It describes a group, not one person. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
@@ -292,7 +292,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : Having two different alleles for a gene (*Aa*). Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
 [HGVS]{#gl-hgvs}
-: Today's standard way of writing variant names, set by the Human Genome Variation Society. Positions are counted from the start codon. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+: Today's standard way of writing variant names, set by the Human Genome Variation Society. In coding-DNA names, positions are counted from the start codon. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [histone]{#gl-histone}
 : A protein that DNA is wrapped around, like thread on spools, so that it fits into the nucleus. Introduced in [Chapter 1](../chapters/01-dna.qmd).
@@ -300,7 +300,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [homozygous]{#gl-homozygous}
 : Having two identical alleles for a gene (*AA* or *aa*). Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
-## I {.unnumbered}
+## I {.unnumbered .unlisted}
 
 [identical twins]{#gl-identical-twins}
 : Twins who come from one fertilized egg and share nearly all their DNA. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
@@ -323,15 +323,15 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [iron chelation]{#gl-iron-chelation}
 : Treatment with medicines that bind extra iron so the body can remove it. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
-## K {.unnumbered}
+## K {.unnumbered .unlisted}
 
 [karyotype]{#gl-karyotype}
 : An image of all the chromosomes of a cell, sorted into pairs. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
-## L {.unnumbered}
+## L {.unnumbered .unlisted}
 
 [lactase persistence]{#gl-lactase-persistence}
-: Being able to digest milk as an adult. Introduced in [Chapter 7](../chapters/07-populations.qmd).
+: Being able to digest lactose, the sugar in milk, as an adult. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
 [law of segregation]{#gl-law-of-segregation}
 : Mendel's rule that the two alleles separate when gametes form. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -343,12 +343,12 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : A classification meaning the variant probably causes disease. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [loss of function]{#gl-loss-of-function}
-: An effect in which the altered copy of a gene makes no working protein. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
+: An effect in which the altered copy of a gene makes little or no working protein. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
 [low-frequency variant]{#gl-low-frequency-variant}
 : A variant that falls between rare and common and has an intermediate effect. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
 
-## M {.unnumbered}
+## M {.unnumbered .unlisted}
 
 [malaria]{#gl-malaria}
 : A disease caused by a tiny parasite that mosquitoes carry from person to person. Introduced in [Chapter 7](../chapters/07-populations.qmd).
@@ -372,7 +372,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : The small energy-producing compartments of the cell. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [mitochondrial inheritance]{#gl-mitochondrial-inheritance}
-: Inheritance of a variant in the small genome of the mitochondria. A child gets mitochondria from the egg, so the variant passes from a mother to all her children, but never from a father. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
+: Inheritance of a variant in the small genome of the mitochondria. A child gets mitochondria from the egg, so the variant can pass from a mother to all her children. Fathers almost never pass it on. The share of copies with the variant can differ between children. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
 [mitosis]{#gl-mitosis}
 : Ordinary cell division, in which a cell copies all 46 chromosomes and divides into two identical cells. It is how the body grows and replaces cells. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -390,9 +390,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : Describes a trait shaped by many genes together with the environment. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
 [mutation]{#gl-mutation}
-: A word geneticists use for a change in DNA. In everyday speech it suggests something harmful, so this book uses *variant* as the neutral term. Introduced in [Chapter 0](../index.qmd).
+: A word geneticists use for the event that changes DNA. In everyday speech it suggests something harmful, so this book uses *variant* as the neutral term. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
-## N {.unnumbered}
+## N {.unnumbered .unlisted}
 
 [natural frequencies]{#gl-natural-frequencies}
 : A way to express risk as counts, such as about 16 in 1,000 pregnancies, instead of percentages. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
@@ -401,7 +401,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : Change in allele frequencies that happens when an allele helps or harms people's chances of surviving and having children. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
 [negative result]{#gl-negative-result}
-: A test result showing that no such variant was found. It does not always mean no risk. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+: A test result showing that no disease-causing variant was found. It does not always mean no risk. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [newborn screening]{#gl-newborn-screening}
 : Testing every newborn baby to find those who could have a treatable condition. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
@@ -421,7 +421,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [nucleus]{#gl-nucleus}
 : A compartment enclosed by a membrane, found in most human cells. It holds the cell's DNA. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
-## P {.unnumbered}
+## P {.unnumbered .unlisted}
 
 [pathogenic]{#gl-pathogenic}
 : A classification meaning the variant can cause disease. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
@@ -474,7 +474,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [Punnett square]{#gl-punnett-square}
 : A grid for working out the possible children of a couple. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
-## R {.unnumbered}
+## R {.unnumbered .unlisted}
 
 [rare variant]{#gl-rare-variant}
 : A variant that is uncommon in the population and can have a large effect. Rare large-effect variants cause single-gene (Mendelian) conditions. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
@@ -506,7 +506,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [RNA polymerase]{#gl-rna-polymerase}
 : An enzyme that opens a short stretch of the double helix and builds an RNA strand by base pairing, using one DNA strand as a template. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
-## S {.unnumbered}
+## S {.unnumbered .unlisted}
 
 [screening test]{#gl-screening-test}
 : A test that checks many people who have no symptoms, to find the few who need a closer look. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
@@ -533,7 +533,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : A single-letter change in which the new codon codes for the same amino acid. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [single-nucleotide variant]{#gl-single-nucleotide-variant}
-: A position in the DNA where one letter is replaced by another. Introduced in [Chapter 0](../index.qmd).
+: A position in the DNA where one letter is replaced by another. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 [SNP]{#gl-snp}
 : A single-letter variant that is common in the population. The name is short for single-nucleotide polymorphism and is pronounced "snip". Introduced in [Chapter 5](../chapters/05-variants.qmd).
@@ -569,15 +569,15 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : One of three codons, UAA, UAG or UGA, where translation ends. They do not code for any amino acid. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [structural variant]{#gl-structural-variant}
-: A stretch of 50 or more DNA letters that is inserted, deleted, duplicated, inverted or moved. Introduced in [Chapter 0](../index.qmd).
+: A stretch of 50 or more DNA letters that is inserted, deleted, duplicated, inverted or moved. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
-## T {.unnumbered}
+## T {.unnumbered .unlisted}
 
 [template]{#gl-template}
 : A separated DNA strand that is used as the pattern for building a new partner strand. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
 [trait]{#gl-trait}
-: Any feature that can be observed or measured, such as eye color, height, blood group or the risk of developing a disease. Introduced in [Chapter 0](../index.qmd).
+: Any feature that can be observed or measured, such as eye color, height, blood group or the risk of developing a disease. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 [transcription]{#gl-transcription}
 : Copying a gene into RNA. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
@@ -600,23 +600,23 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [type 2 diabetes]{#gl-type-2-diabetes}
 : The most common form of diabetes, in which blood sugar rises because the body makes too little insulin or responds to it poorly. It is shaped by many common variants of small effect together with body weight, activity and age. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
 
-## U {.unnumbered}
+## U {.unnumbered .unlisted}
 
 [uracil]{#gl-uracil}
 : The base (U) that RNA uses in place of thymine (T). Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
-## V {.unnumbered}
+## V {.unnumbered .unlisted}
 
 [variant]{#gl-variant}
-: A place in the genome where people differ. Introduced in [Chapter 0](../index.qmd).
+: A place in the genome where people differ. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 [variant of uncertain significance]{#gl-variant-of-uncertain-significance}
 : A variant that was found, but there is not yet enough evidence to say whether it causes disease. It should not be treated as harmful. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [variation]{#gl-variation}
-: The differences between individuals. Introduced in [Chapter 0](../index.qmd).
+: The differences between individuals. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
-## X {.unnumbered}
+## X {.unnumbered .unlisted}
 
 [X-linked dominant]{#gl-x-linked-dominant}
 : The pattern of a condition in which one copy of an allele on the X chromosome is enough to cause it. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
@@ -624,10 +624,10 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [X-linked recessive]{#gl-x-linked-recessive}
 : The pattern of a condition caused by a recessive allele on the X chromosome. Mostly males are affected, it passes through unaffected carrier women, and it is never passed from father to son. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
-## Β {.unnumbered}
+## Β {.unnumbered .unlisted}
 
 [β-thalassemia]{#gl-beta-thalassemia}
-: An inherited blood disorder that develops when both copies of the *HBB* gene carry variants that reduce or stop the production of β-globin, one of the protein chains of hemoglobin. Introduced in [Chapter 0](../index.qmd).
+: An inherited blood disorder that develops when both copies of the *HBB* gene carry variants that reduce or stop the production of β-globin, one of the protein chains of hemoglobin. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 [β⁰]{#gl-beta-zero}
 : Said "beta-zero". The name for an *HBB* variant that stops the gene from making any working β-globin. Introduced in [Chapter 5](../chapters/05-variants.qmd).

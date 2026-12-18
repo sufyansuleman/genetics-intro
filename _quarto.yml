@@ -18,6 +18,7 @@ book:
   downloads: [pdf]
   chapters:
     - index.qmd
+    - chapters/00-introduction.qmd
     - chapters/01-dna.qmd
     - chapters/02-gene-to-protein.qmd
     - chapters/03-inheritance.qmd
@@ -28,13 +29,13 @@ book:
     - chapters/08-genetics-in-your-life.qmd
     - chapters/09-editing-life.qmd
     - chapters/10-case-study.qmd
-    - chapters/completion.qmd
     - chapters/where-next.qmd
     - part: "Advanced track (optional)"
       chapters:
         - advanced/a1-rare-monogenic.qmd
         - advanced/a2-rare-to-common.qmd
   appendices:
+    - appendices/abbreviations.qmd
     - appendices/glossary.qmd
     - appendices/answers.qmd
     - appendices/teacher-guide.qmd

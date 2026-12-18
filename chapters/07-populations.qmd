@@ -82,7 +82,7 @@ Chapter 5 showed that people who carry one copy of the sickle cell variant are s
 
 This explains why Lily's variant is common in Sardinia, which lies in the Mediterranean, a former malaria region. Carriers of thalassemia variants were more likely to survive malaria, so the variants became common. Today malaria is gone from Sardinia, but the variants remain.
 
-The malaria model in the Interactive model section shows how the balance works.
+[The malaria model in the Interactive model section shows how the balance works.]{.content-visible when-format="html"}[@fig-ch7-malaria shows how the balance works.]{.content-visible unless-format="html"}
 
 ## Chance: genetic drift and founder effects
 
@@ -92,7 +92,7 @@ Drift is strongest in small populations. Toss a coin 10 times and you may easily
 
 A special case of drift happens when a small group leaves a large population and starts a new one, for example in a new land. The few founders carry only a sample of the original gene pool. By chance, an allele that was rare in the original population may be carried by one of the founders. As the new population grows, that allele can end up much more common than it was in the original population. This is called the **founder effect**. Founder effects explain why some rare conditions are unusually common in particular communities.
 
-The drift simulator in the Interactive model section lets you watch this happen. The second practice case is a real example.
+[The drift simulator in the Interactive model section lets you watch this happen.]{.content-visible when-format="html"}[@fig-ch7-drift shows this happening.]{.content-visible unless-format="html"} The second practice case is a real example.
 
 ## Migration, ancestry and "race"
 
@@ -106,11 +106,19 @@ Geneticists therefore talk about **ancestry**: where a person's ancestors lived 
 
 Ancestry tests sold to the public compare your DNA with DNA from reference groups of people living today. They then estimate which groups your DNA most resembles. The results are estimates, not exact facts about your ancestors. They depend on which reference groups the company uses, and scientists have raised concerns about how well some of these estimates hold up [@royal2010].
 
+::: {.content-visible when-format="html"}
 ## Interactive model
+:::
 
+::: {.content-visible unless-format="html"}
+## The model in pictures
+:::
+
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Drift.** Each line follows one allele in a separate population over 100 generations. Start with 10 people, then try 500. In which populations does the allele disappear or take over?
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -120,14 +128,14 @@ driftSim()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: allele frequency over 100 generations in five populations of 10 people and five of 500 people.](../assets/fallback/drift-sim.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/07-populations.html>*
+![Allele frequency over 100 generations in five populations of 10 people and five of 500 people.](../assets/fallback/drift-sim.svg){#fig-ch7-drift}
 :::
 
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Malaria and hemoglobin.** This model follows the sickle cell allele over 100 generations. Switch malaria on and off. Where does the frequency settle?
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -137,9 +145,7 @@ malariaSim()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: frequency of the sickle cell allele over 100 generations, with and without malaria.](../assets/fallback/malaria-sim.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/07-populations.html>*
+![Frequency of the sickle cell allele over 100 generations, with and without malaria.](../assets/fallback/malaria-sim.svg){#fig-ch7-malaria}
 :::
 
 ## Activity
@@ -150,7 +156,7 @@ malariaSim()
 **Materials**
 
 - A paper bag per group
-- 25 beads or paper slips of one color and 25 of another color (10 of each are enough without the larger run in step 5)
+- 50 beads or paper slips of each color for the larger run in step 5 (10 of each for the small run)
 
 1. Put 5 beads of each color in the bag. This is a population of 5 people with 10 copies of a gene. The frequency of each allele is 0.5.
 2. Without looking, draw one bead, note its color and put it back. Do this 10 times. These 10 draws are the next generation.

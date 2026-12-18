@@ -72,7 +72,7 @@ If the number is not a multiple of three, every codon after the change is read i
 
 If the number is a multiple of three, the rest of the sequence is still read correctly. The protein gains or loses one or a few amino acids, but everything else is intact. This is an **in-frame** insertion or deletion. Removing the whole word ATE gives "THE CAT THE RAT": one word missing, the rest still readable.
 
-The most common variant behind cystic fibrosis is an in-frame deletion. It removes three letters from the *CFTR* gene, so the protein lacks a single amino acid, a phenylalanine, at position 508. Geneticists call it F508del. The protein is almost complete, yet that one missing amino acid stops it folding properly, and the cell destroys most of it [@cheng1990].
+The most common variant behind cystic fibrosis is an in-frame deletion. It removes three letters from the *CFTR* gene, so the protein lacks a single amino acid, a phenylalanine, at position 508. Geneticists call it F508del. The protein is almost complete, yet that one missing amino acid stops it folding properly, and most of it is broken down before it reaches the cell surface [@cheng1990].
 
 So the size of a change is a poor guide to its effect. Losing three letters can be less damaging than losing one, and a change in a single letter can be enough to stop a protein being made.
 
@@ -84,7 +84,7 @@ In **sickle cell anemia**, the missense change swaps one amino acid in β-globin
 
 In **β-thalassemia**, the problem is not the shape of β-globin but the amount. Many different variants in *HBB* reduce the amount of β-globin a cell makes, or stop it altogether. More than 200 such variants were known by 2010 [@cao2010]. Without enough β-globin, red blood cells cannot make enough hemoglobin.
 
-Lily's variant is one of the most common causes of β-thalassemia around the Mediterranean. It changes codon 39 of *HBB* from CAG to TAG, a stop codon [@trecartin1981]. No working β-globin is made from a gene with this variant, so geneticists call it a **β⁰** ("beta zero") variant. Thomas and Sarah each carry one copy, and their other copy works. Lily has two copies, so she cannot make the main adult form of hemoglobin, HbA, and needs regular blood transfusions.
+Lily's variant is one of the most common causes of β-thalassemia around the Mediterranean. It changes codon 39 of *HBB* from CAG to TAG, a stop codon [@trecartin1981]. (In the current numbering it is position 40; the In depth box explains why.) No working β-globin is made from a gene with this variant, so geneticists call it a **β⁰** ("beta zero") variant. Thomas and Sarah each carry one copy, and their other copy works. Lily has two copies, so she cannot make the main adult form of hemoglobin, HbA, and needs regular blood transfusions.
 
 ![Two kinds of *HBB* variant. The sickle cell variant changes the shape of β-globin; Lily's variant stops it being made.](../assets/svg/ch05-hbb-two-diseases.svg){#fig-ch5-hbb fig-alt="A table with three columns: typical β-globin, sickle cell variant, and β-zero thalassemia variant at codon 39. Rows: DNA change (none; GAG to GTG at codon 6, now numbered 7; CAG to TAG at codon 39, now numbered 40). Protein made: yes, yes, no. Protein shape: normal; altered, sticks together when oxygen is low; none. Result: healthy red cells; sickled red cells; too little hemoglobin."}
 
@@ -113,11 +113,19 @@ This explains a puzzle that genetic counselors meet often: a child with a geneti
 
 ![Where a variant arises decides who carries it and whether it can be passed on.](../assets/svg/ch05-origins.svg){#fig-ch5-origins fig-alt="A flowchart with three paths. A variant already in a parent's egg or sperm cells leads to an inherited variant: in every cell of the child, can be passed on. A new variant in one egg or sperm or the early embryo leads to a de novo variant: in every or most cells of the child, neither parent has it, can be passed on. A variant that arises in one body cell later in life leads to a somatic variant: only in that cell's descendants, such as a tumor, not passed on."}
 
+::: {.content-visible when-format="html"}
 ## Interactive model
+:::
 
+::: {.content-visible unless-format="html"}
+## The model in pictures
+:::
+
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Edit the gene.** These are the first 11 codons of the real *HBB* gene, with a stop codon added to end the excerpt. Change, add or delete letters and watch the protein change. Try the presets, including the sickle cell variant.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -127,9 +135,7 @@ editGene()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: the start of *HBB*, before and after the sickle cell change.](../assets/fallback/edit-gene.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/05-variants.html>*
+![The start of *HBB*, before and after the sickle cell change.](../assets/fallback/edit-gene.svg)
 :::
 
 ## Activity

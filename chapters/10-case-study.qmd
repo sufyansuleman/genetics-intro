@@ -4,7 +4,7 @@
 This is a hypothetical case constructed for teaching. Any resemblance to real persons is coincidental.
 :::
 
-You have met Lily's family throughout this book. In this chapter, they come to a genetics clinic together. You will work through their case the way a clinical team does: what brought them in, their family history, the test results, the questions they ask and a final summary. Each step uses tools from earlier chapters. Hints are there if you need them, and each step links back to the chapter it draws on.
+You have met Lily's family throughout this book. In this chapter, they come to a genetics clinic together. You will work through their case the way a clinical team does: what brought them in, their family history, the test results, the questions they ask and a final summary. Each step uses tools from earlier chapters. [Hints are there if you need them]{.content-visible when-format="html"}[Hints are given with the questions]{.content-visible unless-format="html"}, and each step links back to the chapter it draws on.
 
 ## Learning objectives
 
@@ -25,9 +25,11 @@ These signs are typical of severe β-thalassemia, which usually appears between 
 
 At the genetics clinic, a genetic counselor takes the family history and draws a family tree (Chapter 4). Build the tree with the counselor, one step at a time.
 
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Build the family tree.** Read each part of the family history and choose how to draw it. If a choice is wrong, the feedback explains why, and you can try again.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -37,9 +39,9 @@ casePedigree()
 :::
 
 ::: {.content-visible unless-format="html"}
-![The finished family tree: four generations, with Lily as the affected proband, her parents Thomas and Sarah as first cousins and carriers, and Chloe marked as a carrier after testing.](../assets/fallback/ch10-case-pedigree.svg){fig-alt="A four-generation pedigree. Generation I: a deceased couple. Generation II: their sons Peter and John with their wives Margaret and Anne. Generation III: Emma and Thomas, children of Peter and Margaret; Sarah, Mark and Helen, children of John and Anne; with partners Paul, Laura and David. Thomas and Sarah are joined by a double line and have carrier dots. Generation IV: Oliver and Grace; Jack and Lily, with Lily filled in as affected and marked with an arrow as the proband; Chloe, with a carrier dot, and Ben, labeled as tested with no variant, joined by a dashed line labeled engaged. Paul and Oliver are labeled early diabetes."}
+@fig-ch10-pedigree shows the finished tree.
 
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/10-case-study.html>*
+![The finished family tree: four generations, with Lily as the affected proband, her parents Thomas and Sarah as first cousins and carriers, and Chloe marked as a carrier after testing.](../assets/fallback/ch10-case-pedigree.svg){#fig-ch10-pedigree fig-alt="A four-generation pedigree. Generation I: a deceased couple. Generation II: their sons Peter and John with their wives Margaret and Anne. Generation III: Emma and Thomas, children of Peter and Margaret; Sarah, Mark and Helen, children of John and Anne; with partners Paul, Laura and David. Thomas and Sarah are joined by a double line and have carrier dots. Generation IV: Oliver and Grace; Jack and Lily, with Lily filled in as affected and marked with an arrow as the proband; Chloe, with a carrier dot, and Ben, labeled as tested with no variant, joined by a dashed line labeled engaged. Paul and Oliver are labeled early diabetes."}
 :::
 
 The counselor also notes some details that are not about thalassemia:
@@ -64,7 +66,7 @@ In babies with two copies of a β⁰ variant, one that allows no β-globin at al
 
 ## Guided questions
 
-The family has many questions. Work through them in order. Try each one before you open the hint or the answer.
+The family has many questions. Work through them in order. [Try each one before you open the hint or the answer.]{.content-visible when-format="html"}[Try each one before you read the hint or check the answer in the Answers appendix.]{.content-visible unless-format="html"}
 
 ::: {.practice-case #pc10-1 tag="Hypothetical"}
 **Step 1: How did Lily inherit thalassemia?** *(Chapter 3)*
@@ -157,7 +159,7 @@ Both answers involve natural selection, but in different ways.
 ::: {.practice-case #pc10-6 tag="Hypothetical"}
 **Step 6: Chloe and Ben** *(Chapter 8)*
 
-Chloe and Ben are first cousins and are planning to marry. Before testing, each had a 1 in 4 chance of being a carrier. Chloe's test shows that she is a carrier. Ben's test finds no disease-causing variant.
+Chloe and Ben are first cousins and are engaged. Before testing, each had a 1 in 4 chance of being a carrier. Chloe's test shows that she is a carrier. Ben's test finds no disease-causing variant.
 
 1. Before testing, what was the chance that a pregnancy of theirs would be affected by β-thalassemia? Give it as a natural frequency.
 2. What is their chance now?
@@ -294,7 +296,7 @@ In a family tree, a condition appears in every generation, affects both males an
 - [ ] Autosomal recessive
   : Recessive conditions often skip generations.
 - [x] Autosomal dominant
-  : Correct. One copy is enough, so the condition appears in each generation, and father-to-son passing rules out X-linked inheritance (Chapter 4).
+  : Correct. One copy is enough, so the condition appears in each generation, and father-to-son passing makes X-linked inheritance very unlikely (Chapter 4).
 - [ ] X-linked recessive
   : A father passes his Y, not his X, to his sons.
 :::
@@ -406,4 +408,4 @@ In the US, GINA protects against genetic discrimination in:
 
 ## Where to go from here
 
-You have completed the core chapters. Your [record of completion](completion.qmd) lets you print a personal record of your learning. [Further reading and next steps](where-next.qmd) suggests free resources, including the optional advanced chapters, which return to this family to look at rare and common diseases in more depth.
+You have completed the core chapters. [Further reading and next steps](where-next.qmd) suggests free resources, including the optional advanced chapters, which return to this family to look at rare and common diseases in more depth.

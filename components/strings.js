@@ -20,7 +20,7 @@ export const strings =
     "stop": "STOP",
     "none": "–",
     "incomplete": "Incomplete codon",
-    "key": "Orange box with a dark outline: differs from the reference. Dashed grey: not read, because it comes after the stop.",
+    "key": "Orange box with a dark outline: differs from the reference. Dashed gray: not read, because it comes after the stop.",
     "insertLetter": "Letter to add",
     "insertBtn": "Insert letter after",
     "deleteBtn": "Delete letter",
@@ -558,12 +558,12 @@ export const strings =
       {
         "id": "chloe",
         "label": "Chloe a carrier, Ben not",
-        "range": "0 in 100",
+        "range": "very unlikely",
         "total": 100,
         "base": 0,
         "extra": 0,
-        "sentence": "If Chloe is a carrier and Ben is not, no child would have β-thalassemia from this family variant. Each child has a 1 in 2 chance of being a carrier like Chloe, and carriers are usually healthy.",
-        "keyBase": "Shaded: child with β-thalassemia (none here)"
+        "sentence": "If Chloe is a carrier and Ben is not, a child with β-thalassemia from this family variant is very unlikely. Each child has a 1 in 2 chance of being a carrier like Chloe, and carriers are usually healthy. A very small chance remains that Ben carries a variant the test missed.",
+        "keyBase": "Shaded: child with β-thalassemia (almost none here)"
       }
     ]
   },
@@ -736,7 +736,7 @@ export const strings =
             ]
           }
         ],
-        "good": "In the US, the Genetic Information Nondiscrimination Act (GINA, 2008) protects people from genetic discrimination in health insurance and employment. It does not cover life, disability or long-term care insurance."
+        "good": "In the US, the Genetic Information Nondiscrimination Act (GINA, 2008) protects people from genetic discrimination in health insurance and employment. It does not cover life, disability or long-term care insurance. In most cases, a US employer may not even ask for a genetic test."
       }
     ]
   },
@@ -901,17 +901,6 @@ export const strings =
       }
     ]
   },
-  "completion": {
-    "title": "Course completion card",
-    "nameLabel": "Your name",
-    "privacy": "Your name stays in this browser. It is not sent or saved anywhere.",
-    "placeholderName": "Your name",
-    "has": "has completed",
-    "note": "This is a personal record of your learning. It is not a certificate or qualification.",
-    "print": "Print this page",
-    "nameAdded": "Name added to the card",
-    "cardLabel": "Completion card"
-  },
   "variantDetective": {
     "title": "Variant detective",
     "intro": "A DNA variant is a place where a person's DNA differs from the usual sequence. Most variants are harmless. When a lab finds one, it weighs several kinds of evidence and sorts the variant into one of five tiers. Work through five cases. Reveal the evidence one piece at a time, then choose a tier.",
@@ -1008,7 +997,7 @@ export const strings =
         "name": "Ahmed",
         "detail": "45, high cholesterol in his family",
         "evidence": [
-          "Found in about 8 in 100 people in a large population database.",
+          "Found in about 20 in 100 people in a large population database.",
           "Computer tools predict little effect on the protein.",
           "Found in both relatives with and without high cholesterol.",
           "No, inherited.",
@@ -1018,7 +1007,7 @@ export const strings =
         "carried": [
           0
         ],
-        "key": "Far too common: a variant carried by 8 in 100 people cannot cause a rare, serious dominant condition."
+        "key": "Far too common: a variant carried by 20 in 100 people cannot cause a rare, serious dominant condition."
       },
       {
         "id": "c3",

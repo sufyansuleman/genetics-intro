@@ -46,7 +46,7 @@
 - term: autosomal dominant
   slug: autosomal-dominant
   aliases: []
-  def: "The pattern of a condition caused by a dominant allele on an autosome. It appears in every generation, and each child of an affected parent has a 1 in 2 chance of inheriting it."
+  def: "The pattern of a condition caused by a dominant allele on an autosome. It usually appears in every generation (unless penetrance is reduced), and each child of an affected parent has a 1 in 2 chance of inheriting it."
   chapter: chapters/04-family-trees.qmd
 - term: autosomal recessive
   slug: autosomal-recessive
@@ -116,7 +116,7 @@
 - term: cell
   slug: cell
   aliases: [cells]
-  def: "The smallest unit that can live on its own. Each organ is made of cells."
+  def: "The basic unit of life. Each organ is made of cells."
   chapter: chapters/01-dna.qmd
 - term: "Chargaff's rules"
   slug: chargaffs-rules
@@ -181,7 +181,7 @@
 - term: copy-number variant
   slug: copy-number-variant
   aliases: [copy-number variants]
-  def: "A stretch of thousands to millions of letters that is deleted or duplicated."
+  def: "A stretch of DNA, typically thousands of letters or more, that is deleted or duplicated."
   chapter: advanced/a1-rare-monogenic.qmd
 - term: CRISPR
   slug: crispr
@@ -217,7 +217,7 @@
   slug: dna
   aliases: []
   def: "A long molecule found in almost every cell of your body. It stores the instructions behind your traits."
-  chapter: index.qmd
+  chapter: chapters/00-introduction.qmd
 - term: DNA replication
   slug: dna-replication
   aliases: [replication]
@@ -312,7 +312,7 @@
   slug: gene
   aliases: [genes]
   def: "A stretch of DNA that carries the instructions for making a particular product, usually a protein."
-  chapter: index.qmd
+  chapter: chapters/00-introduction.qmd
 - term: gene expression
   slug: gene-expression
   aliases: [expressed, expression, expressing]
@@ -362,12 +362,12 @@
   slug: genetics
   aliases: []
   def: "The study of heredity and variation."
-  chapter: index.qmd
+  chapter: chapters/00-introduction.qmd
 - term: genome
   slug: genome
   aliases: []
-  def: "The complete set of DNA in a cell, about 3 billion letters long in humans."
-  chapter: index.qmd
+  def: "One complete copy of the DNA, about 3 billion letters long in humans. A typical cell holds two copies."
+  chapter: chapters/00-introduction.qmd
 - term: genome-wide association study
   slug: gwas
   aliases: [gwas, genome-wide association study (gwas), genome-wide association studies]
@@ -411,7 +411,7 @@
 - term: Hardy-Weinberg principle
   slug: hardy-weinberg-principle
   aliases: [hardy–weinberg principle]
-  def: "A rule for working out how common each genotype is from allele frequencies, assuming people choose partners without regard to the gene. For example, it lets you estimate how many people are carriers from how often a recessive condition occurs."
+  def: "A rule for working out how common each genotype is from allele frequencies, assuming a large population, no migration, no new variants, no natural selection on the gene, and that people choose partners without regard to the gene. For example, it lets you estimate how many people are carriers from how often a recessive condition occurs."
   chapter: chapters/07-populations.qmd
 - term: hemoglobin
   slug: hemoglobin
@@ -422,7 +422,7 @@
   slug: heredity
   aliases: []
   def: "The passing of traits from parents to children."
-  chapter: index.qmd
+  chapter: chapters/00-introduction.qmd
 - term: heritability
   slug: heritability
   aliases: []
@@ -446,7 +446,7 @@
 - term: HGVS
   slug: hgvs
   aliases: []
-  def: "Today's standard way of writing variant names, set by the Human Genome Variation Society. Positions are counted from the start codon."
+  def: "Today's standard way of writing variant names, set by the Human Genome Variation Society. In coding-DNA names, positions are counted from the start codon."
   chapter: chapters/05-variants.qmd
 - term: histone
   slug: histone
@@ -501,7 +501,7 @@
 - term: lactase persistence
   slug: lactase-persistence
   aliases: []
-  def: "Being able to digest milk as an adult."
+  def: "Being able to digest lactose, the sugar in milk, as an adult."
   chapter: chapters/07-populations.qmd
 - term: law of segregation
   slug: law-of-segregation
@@ -521,7 +521,7 @@
 - term: loss of function
   slug: loss-of-function
   aliases: []
-  def: "An effect in which the altered copy of a gene makes no working protein."
+  def: "An effect in which the altered copy of a gene makes little or no working protein."
   chapter: advanced/a1-rare-monogenic.qmd
 - term: low-frequency variant
   slug: low-frequency-variant
@@ -566,7 +566,7 @@
 - term: mitochondrial inheritance
   slug: mitochondrial-inheritance
   aliases: [mitochondrial]
-  def: "Inheritance of a variant in the small genome of the mitochondria. A child gets mitochondria from the egg, so the variant passes from a mother to all her children, but never from a father."
+  def: "Inheritance of a variant in the small genome of the mitochondria. A child gets mitochondria from the egg, so the variant can pass from a mother to all her children. Fathers almost never pass it on. The share of copies with the variant can differ between children."
   chapter: chapters/04-family-trees.qmd
 - term: mitosis
   slug: mitosis
@@ -596,8 +596,8 @@
 - term: mutation
   slug: mutation
   aliases: [mutations]
-  def: "A word geneticists use for a change in DNA. In everyday speech it suggests something harmful, so this book uses *variant* as the neutral term."
-  chapter: index.qmd
+  def: "A word geneticists use for the event that changes DNA. In everyday speech it suggests something harmful, so this book uses *variant* as the neutral term."
+  chapter: chapters/00-introduction.qmd
 - term: natural frequencies
   slug: natural-frequencies
   aliases: []
@@ -611,7 +611,7 @@
 - term: negative result
   slug: negative-result
   aliases: [negative]
-  def: "A test result showing that no such variant was found. It does not always mean no risk."
+  def: "A test result showing that no disease-causing variant was found. It does not always mean no risk."
   chapter: chapters/08-genetics-in-your-life.qmd
 - term: newborn screening
   slug: newborn-screening
@@ -822,7 +822,7 @@
   slug: single-nucleotide-variant
   aliases: [single-nucleotide variants, snv, snvs]
   def: "A position in the DNA where one letter is replaced by another."
-  chapter: index.qmd
+  chapter: chapters/00-introduction.qmd
 - term: SNP
   slug: snp
   aliases: [snps, single-nucleotide polymorphism]
@@ -882,7 +882,7 @@
   slug: structural-variant
   aliases: [structural variants]
   def: "A stretch of 50 or more DNA letters that is inserted, deleted, duplicated, inverted or moved."
-  chapter: index.qmd
+  chapter: chapters/00-introduction.qmd
 - term: template
   slug: template
   aliases: []
@@ -892,7 +892,7 @@
   slug: trait
   aliases: [traits]
   def: "Any feature that can be observed or measured, such as eye color, height, blood group or the risk of developing a disease."
-  chapter: index.qmd
+  chapter: chapters/00-introduction.qmd
 - term: transcription
   slug: transcription
   aliases: []
@@ -937,7 +937,7 @@
   slug: variant
   aliases: [variants]
   def: "A place in the genome where people differ."
-  chapter: index.qmd
+  chapter: chapters/00-introduction.qmd
 - term: variant of uncertain significance
   slug: variant-of-uncertain-significance
   aliases: [vus, uncertain significance]
@@ -947,7 +947,7 @@
   slug: variation
   aliases: []
   def: "The differences between individuals."
-  chapter: index.qmd
+  chapter: chapters/00-introduction.qmd
 - term: X-linked dominant
   slug: x-linked-dominant
   aliases: []
@@ -962,7 +962,7 @@
   slug: beta-thalassemia
   aliases: [beta-thalassemia]
   def: "An inherited blood disorder that develops when both copies of the *HBB* gene carry variants that reduce or stop the production of β-globin, one of the protein chains of hemoglobin."
-  chapter: index.qmd
+  chapter: chapters/00-introduction.qmd
 - term: β⁰
   slug: beta-zero
   aliases: [beta zero, beta-zero]

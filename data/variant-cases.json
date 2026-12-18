@@ -43,7 +43,7 @@
       "name": "Ahmed",
       "detail": "45, high cholesterol in his family",
       "evidence": [
-        "Found in about 8 in 100 people in a large population database.",
+        "Found in about 20 in 100 people in a large population database.",
         "Computer tools predict little effect on the protein.",
         "Found in both relatives with and without high cholesterol.",
         "No, inherited.",
@@ -53,7 +53,7 @@
       "carried": [
         0
       ],
-      "key": "Far too common: a variant carried by 8 in 100 people cannot cause a rare, serious dominant condition."
+      "key": "Far too common: a variant carried by 20 in 100 people cannot cause a rare, serious dominant condition."
     },
     {
       "id": "c3",

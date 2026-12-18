@@ -1,8 +1,8 @@
 # About {.unnumbered}
 
-## Author
+## About the author
 
-Written by Sufyan Suleman.
+Sufyan Suleman is a human geneticist. Sufyan is a postdoctoral researcher in the Department of Biomedicine at Aarhus University, Denmark, and a visiting postdoctoral scholar at the Novo Nordisk Foundation Center for Genomic Mechanisms of Disease at the Broad Institute of MIT and Harvard, USA. Sufyan earned a PhD at the University of Copenhagen, studying the genetics of insulin sensitivity and its links to type 2 diabetes and obesity. Current research uses large population studies to examine how genetic variation shapes metabolic and psychiatric health, together with exome sequencing and variant interpretation in families with rare inherited disorders, including families in which the parents are related. At Aarhus University, Sufyan teaches medical students pedigree interpretation, genetic risk calculation and genomic imprinting, and designed and coordinates a PhD course on methods that follow genome-wide association studies.
 
 ## Not medical advice
 
@@ -12,9 +12,17 @@ Lily's family, the case study in Chapter 10 and every practice case marked *Hypo
 
 ## How the facts were checked
 
-Every number and factual claim in the book comes from a published source. You can find each source in the References. As each chapter was written, every claim was checked against its source, and the claim, the source and the date of the check were logged. Where the original paper could not be read, its abstract or an authoritative review was used, and details that could not be confirmed were left out.
+Every real-world number and factual claim in the book comes from a published source. You can find each source in the References. Numbers in fictional cases and simulations are made up for teaching. As each chapter was written, every claim was checked against its source, and the claim, the source and the date of the check were logged. Where the original paper could not be read, its abstract or an authoritative review was used, and details that could not be confirmed were left out.
 
-Science changes, and mistakes happen. If you find an error, use the **Report an issue** link in the sidebar to report it on GitHub.
+Science changes, and mistakes happen.
+
+::: {.content-visible when-format="html"}
+If you find an error, use the **Report an issue** link in the sidebar to report it on GitHub.
+:::
+
+::: {.content-visible unless-format="html"}
+If you find an error, please tell the author.
+:::
 
 ## Copyright
 

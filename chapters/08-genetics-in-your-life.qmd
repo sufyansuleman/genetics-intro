@@ -2,7 +2,7 @@
 
 ## Introduction
 
-In the 1970s, β-thalassemia was so common in Cyprus that about 1 in every 135 babies was expected to be born with the severe form. In 1973, the island started a prevention program: public education, carrier testing, genetic counseling and testing during pregnancy. In 1978, 23 babies with the condition were born, where 71 had been expected [@angastiniotis1981]. Today, fewer than five are born each year, compared with 30 to 50 expected [@kountouris2016]. Behind those numbers lie decisions made by individual couples. This chapter looks at both the tests and the choices they bring.
+In the 1970s, β-thalassemia was so common in Cyprus that about 1 in every 135 babies was expected to be born with the severe form. In 1973, the island started a prevention program: public education, carrier testing, genetic counseling and testing during pregnancy. In 1978, 23 babies with the condition were known to have been born, where 71 had been expected [@angastiniotis1981]. By 2016, fewer than five were born each year, compared with 30 to 50 expected [@kountouris2016]. The expected number was higher in the 1970s because carriers were then 15 to 18% of people, not about 12%. Behind those numbers lie decisions made by individual couples. This chapter looks at both the tests and the choices they bring.
 
 ## Recap
 
@@ -20,7 +20,7 @@ Chloe's father, Mark, has a 1 in 2 chance of being a carrier of the family's *HB
 ::: {.quiz #q8-2}
 Why are β-thalassemia variants so common in Cyprus?
 
-- [ ] People in Cyprus have more mutations than other people
+- [ ] People in Cyprus have more variants than other people
   : New mutations happen at about the same rate everywhere.
 - [x] Carriers were protected against malaria, which was once common there
   : Correct. Heterozygote advantage made the variants common (Chapter 7).
@@ -68,7 +68,7 @@ The result is often summed up in one of three ways:
 
 Uncertain variants are often settled later, as more evidence builds up. In a study of one large laboratory's hereditary cancer tests, 7.7% of the uncertain variants it had found were reclassified over about ten years. Of those, 91% turned out to be benign or likely benign [@mersch2018]. Advanced chapter A1 explains how laboratories weigh the evidence.
 
-Chloe has had a carrier test. The Interactive model section lets you read her report.
+Chloe has had a **carrier test**. [The Interactive model section lets you read her report.]{.content-visible when-format="html"}[@fig-ch8-report shows her report.]{.content-visible unless-format="html"}
 
 ## Genetic counseling
 
@@ -110,13 +110,21 @@ Lily has transfusion-dependent β-thalassemia. Her body cannot make enough worki
 
 ![Treatment for transfusion-dependent β-thalassemia: transfusions bring in iron, which chelation medicine removes. A transplant can cure the condition, and in trials gene therapy freed most patients from regular transfusions.](../assets/svg/ch08-thal-treatment.svg){#fig-ch8-treatment fig-alt="A flow of three boxes: regular blood transfusions, then iron builds up in the body, then iron chelation medicine removes iron. A separate box lists possible cures: stem cell transplant from a matched donor, and gene therapy using the person's own cells, see Chapter 9."}
 
-Two treatments can do more. A **stem cell transplant**, also called a bone marrow transplant, from a matched donor replaces the cells that make blood. It can cure thalassemia, but it needs a suitable donor and carries serious risks [@kattamis2022]. **Gene therapy** adds a working copy of the β-globin gene, or edits the person's own blood stem cells, and then returns the cells to the body. In trials, about 9 in 10 treated patients no longer needed regular transfusions [@locatelli2022; @locatelli2024]. Chapter 9 explains how these therapies work.
+Two treatments can do more. A **stem cell transplant**, also called a bone marrow transplant, from a matched donor replaces the cells that make blood. It can cure thalassemia, but it needs a suitable donor and carries serious risks [@kattamis2022]. **Gene therapy** adds a working copy of the β-globin gene, or edits the person's own blood stem cells, and then returns the cells to the body. In trials, about 9 in 10 of the patients followed long enough no longer needed regular transfusions [@locatelli2022; @locatelli2024]. Chapter 9 explains how one of them works.
 
+::: {.content-visible when-format="html"}
 ## Interactive model
+:::
 
+::: {.content-visible unless-format="html"}
+## The model in pictures
+:::
+
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Read the report.** This is Chloe's carrier test report. It is fictional, made for learning. Select each part to see what it means.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -126,14 +134,14 @@ readReport()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: Chloe's fictional carrier test report, with each part explained.](../assets/fallback/read-report.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/08-genetics-in-your-life.html>*
+![Chloe's fictional carrier test report, with each part explained.](../assets/fallback/read-report.svg){#fig-ch8-report}
 :::
 
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Risk in 100.** Each figure is one child. Compare the chances for different couples, shown as counts out of 100 or 1,000.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -143,9 +151,7 @@ riskIcons()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: out of 100 children, about 3 for any couple, about 5 for first cousins and 25 for two carriers of the same recessive condition.](../assets/fallback/risk-icons.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/08-genetics-in-your-life.html>*
+![Out of 100 children, about 3 for any couple, about 5 for first cousins and 25 for two carriers of the same recessive condition.](../assets/fallback/risk-icons.svg)
 :::
 
 ## Activity
@@ -237,7 +243,7 @@ This is why a positive screening result should always be followed by a diagnosti
 ## Practice cases
 
 ::: {.practice-case #pc8-1 tag="Real"}
-In Cyprus in the 1970s, about 1 in 135 births was expected to be a baby with severe β-thalassemia. A prevention program began in 1973: public education, carrier screening, genetic counseling and testing during pregnancy. In 1978, 23 affected babies were born compared with 71 expected; in 1979, 18 compared with 77 expected [@angastiniotis1981]. Today, fewer than five are born each year, from an expected 30 to 50 [@kountouris2016].
+In Cyprus in the 1970s, about 1 in 135 births was expected to be a baby with severe β-thalassemia. A prevention program began in 1973: public education, carrier screening, genetic counseling and testing during pregnancy. In 1978, 23 affected babies were known to have been born compared with 71 expected; in 1979, 18 compared with 77 expected [@angastiniotis1981]. By 2016, fewer than five were born each year, from an expected 30 to 50 [@kountouris2016].
 
 1. By what share did affected births fall in 1978 compared with the number expected?
 2. Did the program mainly change the number of carriers, or the number of affected births? (Think back to the Cyprus practice case in Chapter 7.)

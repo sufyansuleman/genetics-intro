@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-  <title id="t">Gene regulation: different genes on in different cells, and a switch at birth</title>
+  <title id="t">Gene regulation: different genes on in different cells, and a gradual switch around birth</title>
   <desc id="d">Left: three cells, a red blood cell precursor, a beta cell and a rod cell, each with the same strip of five genes HBB, INS, RHO, MYH7 and ACTB. A different gene is on in each, plus ACTB in all. On genes are filled with a thick outline and labeled on. Right: a timeline from before birth to birth to after birth. Fetal gamma-globin, a dashed line, declines while adult beta-globin, a solid line, rises. The lines cross around birth. No numeric axis values.</desc>
 <text x="20" y="34" font-size="22" font-weight="700">Same five genes, different genes in use</text>
 <ellipse cx="60" cy="100" rx="40" ry="32" fill="#fbe9dd" stroke="#000" stroke-width="2.5"/><ellipse cx="60" cy="100" rx="14" ry="10" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="130" y="74" font-size="20" font-weight="700">Red blood cell precursor</text>

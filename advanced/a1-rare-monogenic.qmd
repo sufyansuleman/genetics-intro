@@ -1,7 +1,7 @@
 # Rare monogenic disorders
 
 ::: {.callout-important title="Optional advanced chapter"}
-This chapter assumes you have read Chapters 3 to 6. It goes further than the core chapters, and the reading is a little harder. Every new term is still explained.
+This chapter assumes you have read Chapters 3 to 9. It goes further than the core chapters, and the reading is a little harder. Every new term is still explained.
 :::
 
 ## Introduction
@@ -97,11 +97,19 @@ So far, most variants in this book have changed one or a few letters. Some varia
 
 ![Variants range in size from a single letter to a whole chromosome.](../assets/svg/a1-variant-ladder.svg){#fig-a1-ladder fig-alt="A ladder with five rungs from smallest to largest: single-letter change, for example the sickle cell variant in HBB; small insertion or deletion, for example a frameshift; repeat expansion, for example the CAG repeat in HTT in Huntington disease; copy-number variant, a stretch of thousands to millions of letters deleted or duplicated, for example the 22q11.2 deletion; aneuploidy, a whole extra or missing chromosome, for example trisomy 21, which causes Down syndrome."}
 
+::: {.content-visible when-format="html"}
 ## Interactive model
+:::
 
+::: {.content-visible unless-format="html"}
+## The model in pictures
+:::
+
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Variant detective.** Five people, five variants. Reveal the evidence for each and decide where it belongs on the five-tier scale. Only Lily's variant is real; the other four are fictional, made for learning.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -111,14 +119,14 @@ variantDetective()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: five variants with their key evidence and classification.](../assets/fallback/a1-variant-detective.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a1-rare-monogenic.html>*
+![Five variants with their key evidence and classification.](../assets/fallback/a1-variant-detective.svg)
 :::
 
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Penetrance simulator.** Every person marked with a dot or filled in carries a dominant variant. Change the penetrance and see how many carriers develop the condition. Select "New family" to see how much chance matters.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -128,9 +136,7 @@ penetranceSim()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: a three-generation family at 50% penetrance, in which 4 of 7 carriers have the condition.](../assets/fallback/a1-penetrance.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a1-rare-monogenic.html>*
+![A three-generation family at 50% penetrance, in which 4 of 7 carriers have the condition.](../assets/fallback/a1-penetrance.svg)
 :::
 
 ## Activity
@@ -228,7 +234,7 @@ The guidelines of the American College of Medical Genetics and Genomics and the 
 | PVS1 | Very strong, pathogenic | A null variant (for example, nonsense or frameshift) in a gene where loss of function is a known cause of disease |
 | PS2 | Strong, pathogenic | De novo, with both parents confirmed as the biological parents, in a patient with the disease and no family history |
 | PS3 | Strong, pathogenic | Well-established lab studies show a damaging effect |
-| PM2 | Moderate, pathogenic | Absent from population databases (or extremely rare, for recessive conditions) |
+| PM2 | Moderate, pathogenic | Absent from population databases (or extremely rare, for recessive conditions). Moderate in the 2015 guidelines; many laboratories now count it as supporting evidence |
 | PP1 | Supporting, pathogenic | Travels with the disease in affected family members |
 | PP3 | Supporting, pathogenic | Several computer tools predict a damaging effect |
 | BA1 | Stand-alone, benign | Allele frequency above 5% in large population databases |
@@ -243,9 +249,9 @@ Two free public databases are central. **gnomAD** collects sequence data to show
 ::: {.callout-note title="In depth" collapse="true"}
 **When it matters which parent a gene came from, and mixtures of mitochondria**
 
-For a few genes, only one parent's copy is switched on. This is called **imprinting**. On chromosome 15, some genes are active only on the copy inherited from the father. If that part of the father's chromosome 15 is lost, the result is Prader-Willi syndrome [@cassidy2012]. Nearby, the gene *UBE3A* is active in the brain only on the copy inherited from the mother. If the mother's copy is lost or does not work, the result is Angelman syndrome [@buiting2016]. The same region of DNA can therefore lead to two different conditions, depending on which parent's copy is missing.
+For a few genes, only one parent's copy is switched on. This is called **imprinting**. On chromosome 15, some genes are active only on the copy inherited from the father. If that part of the father's chromosome 15 is lost (or both copies come from the mother), the result is Prader-Willi syndrome [@cassidy2012]. Nearby, the gene *UBE3A* is active in the brain only on the copy inherited from the mother. If the mother's copy is lost or does not work, the result is Angelman syndrome [@buiting2016]. The same region of DNA can therefore lead to two different conditions, depending on which parent's copy is missing.
 
-Each cell contains many mitochondria, each with its own small genome (Chapter 4). A cell can contain a mixture of normal mitochondrial DNA and copies with a variant, which is called **heteroplasmy**. A higher share of variant copies usually means more severe disease [@stewart2015].
+Each cell contains many mitochondria, each with its own small genome (Chapter 4). A cell can contain a mixture of normal mitochondrial DNA and copies with a variant, which is called **heteroplasmy**. Disease usually appears only when the share of variant copies passes a threshold, and a higher share usually means more severe disease [@stewart2015].
 :::
 
 ## Practice cases
@@ -258,7 +264,7 @@ Lily's gene panel found her *HBB* variant and three other rare variants. The oth
 | Variant | Evidence |
 |---|---|
 | *HBB* `c.118C>T p.(Gln40Ter)`, homozygous | Nonsense; no β-globin made; found in many people with β-thalassemia; both parents are carriers |
-| Variant A, heterozygous, in a gene linked to a dominant heart condition | Found in 12 in 100 people in a population database |
+| Variant A, heterozygous, in a gene linked to a dominant heart condition | Found in about 20 in 100 people in a population database |
 | Variant B, heterozygous, in a gene linked to a recessive condition | Very rare; computer tools disagree; no other information |
 | Variant C, heterozygous, in a gene linked to a recessive kidney condition | Rare; seen in several healthy adults who have two copies; computer tools predict little effect |
 
@@ -274,7 +280,7 @@ Lily's gene panel found her *HBB* variant and three other rare variants. The oth
 ::: {.practice-case #pca1-2 tag="Real"}
 **Reading a ClinVar record**
 
-Look up ClinVar record VCV000015333, the sickle cell variant, `NM_000518.5(HBB):c.20A>T (p.Glu7Val)`.
+Look up ClinVar record VCV000015333, the sickle cell variant, `NM_000518.5(HBB):c.20A>T (p.Glu7Val)` (as ClinVar displays it) [@landrum2014].
 
 1. What is its classification?
 2. Why does the record list several conditions, not just sickle cell disease?

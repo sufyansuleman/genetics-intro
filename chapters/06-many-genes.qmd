@@ -103,11 +103,19 @@ Some epigenetic marks change in response to the environment, such as diet, stres
 
 The evidence for that in humans is weak. Epigenetic marks are largely erased and rewritten when eggs and sperm are made, and again in the early embryo [@horsthemke2018]. Studies that seem to show effects across generations are hard to interpret, because families also share genes, homes, food and habits [@horsthemke2018]. Epigenetics is a real and important part of how genes are used. Whether it carries experiences from one generation to the next in humans is still an open question.
 
+::: {.content-visible when-format="html"}
 ## Interactive model
+:::
 
+::: {.content-visible unless-format="html"}
+## The model in pictures
+:::
+
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Build a height.** Each gene in this model has two copies, and each copy adds a little height or none. Start with one gene, then add more. Watch the shape of the bars. Then change the nutrition setting.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -117,9 +125,7 @@ heightSim({genes: 1})
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: heights of 1,000 simulated people when height depends on 1, 10 or 100 genes.](../assets/fallback/height-sim.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/chapters/06-many-genes.html>*
+![Heights of 1,000 simulated people when height depends on 1, 10 or 100 genes.](../assets/fallback/height-sim.svg)
 :::
 
 ## Activity

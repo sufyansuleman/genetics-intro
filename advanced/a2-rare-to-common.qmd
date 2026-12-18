@@ -1,7 +1,7 @@
 # The genetics of common complex disorders
 
 ::: {.callout-important title="Optional advanced chapter"}
-This chapter assumes you have read Chapters 3 to 6. Chapter A1 helps but is not required. The reading is a little harder than in the core chapters, and every new term is still explained.
+This chapter assumes you have read Chapters 3 to 9. Chapter A1 helps but is not required. The reading is a little harder than in the core chapters, and every new term is still explained.
 :::
 
 ## Introduction
@@ -50,7 +50,7 @@ A variant that causes a serious disease early in life lowers its carriers' chanc
 
 So the variants we find fall mostly along a diagonal. **Rare variants with large effects** cause single-gene (Mendelian) conditions, like Lily's thalassemia. **Common variants with small effects** together shape traits like height and conditions like type 2 diabetes. In between are **low-frequency variants with intermediate effects**.
 
-Two corners are nearly empty. Common variants with large effects are rare exceptions: they became common because selection *favored* them, like lactase persistence or the thalassemia and sickle cell variants where malaria was common (Chapter 7). Rare variants with small effects probably exist in large numbers, but studies are not yet large enough to detect them.
+Two corners are nearly empty. Common variants with large effects are rare exceptions: they became common because selection *favored* them, like lactase persistence or the thalassemia and sickle cell variants where malaria was common (Chapter 7). These two are rare worldwide but common where malaria was common. Rare variants with small effects probably exist in large numbers, but studies are not yet large enough to detect them.
 
 ![Variants arranged by how common they are and how large their effect is. Most known variants lie along the diagonal.](../assets/svg/a2-freq-effect-chart.svg){#fig-a2-chart fig-alt="A chart with how common a variant is on the horizontal axis, from rare to common, and the size of its effect on the vertical axis, from small to large. Regions: rare with large effect, labeled Mendelian, top left; low frequency with intermediate effect, middle; common with small effect, found by GWAS, bottom right; common with large effect, rare exceptions, top right. A note explains that the bottom-left corner, rare variants with small effects, is hard to study."}
 
@@ -78,7 +78,7 @@ A **polygenic score** adds up the small effects of many variants a person carrie
 
 **MODY** and **type 2 diabetes** both raise blood sugar, but their genetics differ.
 
-MODY is caused by one variant in one of several genes, and the two most common in the UK are *HNF1A* and *GCK* [@shields2010]. The diagnosis changes treatment. People with *HNF1A*-MODY respond very strongly to sulfonylureas, an inexpensive type of diabetes tablet: in one trial, their blood sugar fell about five times more with the sulfonylurea gliclazide than with metformin, the usual first tablet for type 2 diabetes [@pearson2003]. In another study, 34 of 43 people with *HNF1A*-MODY who had been using insulin were able to stop it after their genetic diagnosis [@shepherd2009]. People with *GCK*-MODY have mildly raised blood sugar from birth, and in 16 people who stopped taking medicine for it, long-term blood sugar levels did not change [@stride2014].
+MODY is caused by one variant in one of several genes, and the two most common in the UK are *HNF1A* and *GCK* [@shields2010]. The diagnosis changes treatment. People with *HNF1A*-MODY respond very strongly to sulfonylureas, an inexpensive type of diabetes tablet: in one trial, their blood sugar fell about five times more with the sulfonylurea gliclazide than with metformin, the usual first tablet for type 2 diabetes [@pearson2003]. In another study, 34 of 43 people with *HNF1A*-MODY who had been using insulin stopped it and switched to tablets after their genetic diagnosis, and 24 of them were still off insulin about three years later [@shepherd2009]. People with *GCK*-MODY have mildly raised blood sugar from birth, and in 16 people who stopped taking medicine for it, long-term blood sugar levels did not change [@stride2014].
 
 Type 2 diabetes, in contrast, is influenced by more than a thousand genetic signals, each with a small effect, together with body weight, activity and age [@suzuki2024].
 
@@ -92,11 +92,19 @@ At the other end, a GWAS of about 700,000 people found 941 variants linked to bo
 
 ![Rare MC4R variants and common polygenic obesity compared.](../assets/svg/a2-obesity-panel.svg){#fig-a2-obesity fig-alt="Two columns comparing MC4R variants and common polygenic obesity. Cause: rare variants in one gene, versus hundreds of common variants each with a tiny effect. Effect: strong, with intense hunger and severe obesity from early childhood, versus a slight shift in body weight per variant. Where they act: the brain's appetite control, versus many in the brain. Environment: food availability still matters, versus food availability, activity and sleep matter."}
 
+::: {.content-visible when-format="html"}
 ## Interactive model
+:::
 
+::: {.content-visible unless-format="html"}
+## The model in pictures
+:::
+
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Place it on the map.** Select a variant or condition, then select the region of the chart where you think it belongs.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -106,14 +114,14 @@ freqEffectMap()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: seven examples placed on the frequency–effect chart.](../assets/fallback/a2-freq-effect-map.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a2-rare-to-common.html>*
+![Seven examples placed on the frequency–effect chart.](../assets/fallback/a2-freq-effect-map.svg)
 :::
 
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Monogenic or polygenic?** Four fictional patients. For each, decide whether a single-gene or a many-gene cause is more likely, and what should happen next.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -123,14 +131,14 @@ monoOrPoly()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: four fictional patient profiles with the likely cause and next step.](../assets/fallback/a2-mono-or-poly.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a2-rare-to-common.html>*
+![Four fictional patient profiles with the likely cause and next step.](../assets/fallback/a2-mono-or-poly.svg)
 :::
 
+::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Polygenic score explorer.** A simulated population of 10,000 people. Choose how large the "high score" group is and see who develops the condition.
 :::
+:::::
 
 ::: {.content-visible when-format="html"}
 ```{ojs}
@@ -140,9 +148,7 @@ prsExplorer()
 :::
 
 ::: {.content-visible unless-format="html"}
-![Static version of the interactive model: score distribution in a simulated population, with the top 5% shaded.](../assets/fallback/a2-prs-explorer.svg)
-
-*Try the interactive version online: <https://sufyansuleman.github.io/genetics-intro/advanced/a2-rare-to-common.html>*
+![Score distribution in a simulated population, with the top 5% shaded.](../assets/fallback/a2-prs-explorer.svg)
 :::
 
 ## Activity
@@ -155,10 +161,10 @@ prsExplorer()
 - A large sheet of paper with the frequency–effect chart drawn on it (rare to common across, small to large effect upward)
 - Cards: *HBB* thalassemia variant, Huntington disease, *HNF1A*-MODY, *MC4R* variant, a type 2 diabetes GWAS variant, a BMI GWAS variant, lactase persistence, the sickle cell variant, achondroplasia (*FGFR3*), a height GWAS variant
 
-1. In groups, place each card on the chart.
+1. In groups, place each card on the chart. The thalassemia and sickle cell variants are rare worldwide but common where malaria was common, so either placement is defensible if the group explains it.
 2. For each card, write one sentence explaining its position.
 3. Which cards were hardest to place? Why?
-4. Compare your chart with the interactive version.
+4. [Compare your chart with the interactive version.]{.content-visible when-format="html"}[Compare your chart with the figure in this chapter.]{.content-visible unless-format="html"}
 :::
 
 ## Self-assessment

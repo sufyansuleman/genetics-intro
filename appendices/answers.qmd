@@ -7,6 +7,26 @@ In the online version, each quiz question gives instant feedback on every option
 :::
 
 ::: {.content-visible unless-format="html"}
+## Introduction: similar yet different {.unnumbered}
+
+**Question 0.1.** Correct answer: B.
+
+- A. About 12 thousand — Too small by a factor of 1,000. Check the calculation: 0.4% is 0.004, and 0.004 × 3,000,000,000 is 12,000,000.
+- B. About 12 million — Correct. A small percentage of a very large number is still a large number.
+- C. About 1.2 billion — That would be 40%, not 0.4%. Check where the decimal point goes.
+
+**Question 0.2.** Correct answer: A.
+
+- A. β-thalassemia — Correct. β-thalassemia develops when both copies of the *HBB* gene are faulty.
+- B. Adult height — Height is influenced by a very large number of genes, each with a small effect, and by nutrition and health in childhood.
+- C. The first language a person speaks — This depends on where and by whom a person was raised, not on their genes.
+
+**Question 0.3.** Correct answer: B.
+
+- A. The trait must be genetic, because it runs in the family — Not necessarily. Family members also share environments, such as diet, habits and language.
+- B. The trait could be genetic, environmental or both; family resemblance alone cannot tell them apart — Correct. Families share both genes and environments. Separating the two needs further evidence, which later chapters introduce.
+- C. The trait must be environmental, because genetic traits skip generations — Some genetic traits appear in every generation, and some skip generations. The pattern alone does not rule genetics in or out.
+
 ## DNA, chromosomes and the genome {.unnumbered}
 
 **Question 1.1.** Correct answer: A.
@@ -105,7 +125,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 3.6.** Correct answer: B.
 
-- A. Each sibling gets new mutations, and that is the only reason — New variants do arise, but they are few. Most differences come from how meiosis shuffles the parents' chromosomes.
+- A. Each sibling gets new variants, and that is the only reason — New variants do arise, but they are few. Most differences come from how meiosis shuffles the parents' chromosomes.
 - B. Independent assortment and crossing over give each egg and sperm a different mix — Correct. Each child receives a different combination of each parent's DNA.
 - C. The older sibling receives more of the father's DNA — Every child receives one set of chromosomes from each parent, whatever their birth order.
 
@@ -131,9 +151,9 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 4.4.** Correct answer: A.
 
-- A. Autosomal dominant — Correct. It appears in every generation, and father-to-son transmission rules out X-linked inheritance.
+- A. Autosomal dominant — Correct. It appears in every generation, and father-to-son transmission makes X-linked inheritance very unlikely: a father passes his X only to daughters, so the son's allele would have to come from a carrier mother.
 - B. Autosomal recessive — A recessive condition usually skips generations, because carriers are unaffected.
-- C. X-linked recessive — A father passes his Y chromosome, not his X, to his son. An X-linked condition cannot pass from father to son.
+- C. X-linked recessive — A father passes his Y chromosome, not his X, to his son. Father-to-son transmission makes X-linked inheritance very unlikely.
 
 **Question 4.5.** Correct answer: B.
 
@@ -268,7 +288,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 8.2.** Correct answer: B.
 
-- A. People in Cyprus have more mutations than other people — New mutations happen at about the same rate everywhere.
+- A. People in Cyprus have more variants than other people — New mutations happen at about the same rate everywhere.
 - B. Carriers were protected against malaria, which was once common there — Correct. Heterozygote advantage made the variants common (Chapter 7).
 - C. Thalassemia is caused by the Mediterranean climate — Thalassemia is genetic. The climate mattered only because it allowed malaria.
 
@@ -368,7 +388,7 @@ In the online version, each quiz question gives instant feedback on every option
 **Question 10.6.** Correct answer: B.
 
 - A. Autosomal recessive — Recessive conditions often skip generations.
-- B. Autosomal dominant — Correct. One copy is enough, so the condition appears in each generation, and father-to-son passing rules out X-linked inheritance (Chapter 4).
+- B. Autosomal dominant — Correct. One copy is enough, so the condition appears in each generation, and father-to-son passing makes X-linked inheritance very unlikely (Chapter 4).
 - C. X-linked recessive — A father passes his Y, not his X, to his sons.
 
 **Question 10.7.** Correct answer: B.
@@ -427,37 +447,37 @@ In the online version, each quiz question gives instant feedback on every option
 
 ## Rare monogenic disorders {.unnumbered}
 
-**Question qa1-1.** Correct answer: B.
+**Question A1.1.** Correct answer: B.
 
 - A. 1 in 4 — 1 in 4 is the chance for a child of two carriers of a recessive condition.
 - B. 1 in 2 — Correct. The parent has one variant copy and one typical copy, and passes on one of the two (Chapter 4).
 - C. Every child — Only a parent with two variant copies would pass the variant to every child.
 
-**Question qa1-2.** Correct answer: B.
+**Question A1.2.** Correct answer: B.
 
 - A. A variant inherited from both parents — A de novo variant is not inherited from either parent.
 - B. A new variant that is not present in either parent — Correct. It arose in an egg or sperm, or very early in development (Chapter 5).
 - C. A variant that appears only in cancer cells — That describes a somatic variant in a tumor.
 
-**Question qa1-3.** Correct answer: B.
+**Question A1.3.** Correct answer: B.
 
 - A. Yes, if computer tools predict damage — Computer predictions are weak evidence. Frequency is much stronger here.
 - B. No, it is far too common — Correct. If 1 in 10 people carried a cause of a rare, serious dominant condition, the condition could not be rare.
 - C. Only if it is de novo — A variant carried by 1 in 10 people is inherited in almost everyone who has it.
 
-**Question qa1-4.** Correct answer: B.
+**Question A1.4.** Correct answer: B.
 
 - A. One working copy makes too little protein — That is haploinsufficiency.
 - B. The faulty protein interferes with the normal protein — Correct. Like a faulty part jamming a machine built from several parts.
 - C. The protein is stuck "on" — That is a gain of function.
 
-**Question qa1-5.** Correct answer: B.
+**Question A1.5.** Correct answer: B.
 
 - A. Reduced penetrance — Both developed the disease, so penetrance is not the difference here.
 - B. Variable expressivity — Correct. The variant shows differently, here in age of onset, influenced by other genes and the environment.
 - C. Germline mosaicism — Mosaicism describes a variant present in only some cells.
 
-**Question qa1-6.** Correct answer: A.
+**Question A1.6.** Correct answer: A.
 
 - A. One parent may have the variant in some of their eggs or sperm — Correct. This is germline mosaicism. The chance is low, but higher than for other families.
 - B. De novo variants always run in families — A de novo variant is new, but germline mosaicism can make it appear twice.
@@ -465,37 +485,37 @@ In the online version, each quiz question gives instant feedback on every option
 
 ## The genetics of common complex disorders {.unnumbered}
 
-**Question qa2-1.** Correct answer: B.
+**Question A2.1.** Correct answer: B.
 
 - A. Because one gene has many alleles — One gene with a few alleles gives a few separate groups, not a smooth curve.
 - B. Because each person inherits a different mix of many small effects, and most mixes land near the middle — Correct. Extreme mixes are rare, so most people are near the average (Chapter 6).
 - C. Because the environment is the same for everyone — The environment differs between people and adds to the spread.
 
-**Question qa2-2.** Correct answer: B.
+**Question A2.2.** Correct answer: B.
 
 - A. The number of genes a person has — Everyone has the same genes. The score is about variants.
 - B. The small effects of many variants that a person carries — Correct. Each variant adds or subtracts a little (Chapter 6).
 - C. The number of relatives with a condition — That is family history, which is different from a polygenic score.
 
-**Question qa2-3.** Correct answer: A.
+**Question A2.3.** Correct answer: A.
 
 - A. Natural selection keeps them from becoming common — Correct. Carriers of a variant that causes serious early disease have fewer children on average, so the variant stays rare.
 - B. They arise less often than other variants — New variants arise at similar rates whatever their effect. Selection is what differs.
 - C. They are found only in small populations — Rare large-effect variants occur in every population.
 
-**Question qa2-4.** Correct answer: B.
+**Question A2.4.** Correct answer: B.
 
 - A. That gene causes the trait — The peak marks a region. The causal gene may be nearby, as with *FTO* and *IRX3*/*IRX5*.
 - B. Variants in that region are linked to the trait; the causal gene still has to be found — Correct. Follow-up studies are needed to find which variant and gene matter.
 - C. Everyone with the variant will have the trait — GWAS variants usually have tiny effects.
 
-**Question qa2-5.** Correct answer: B.
+**Question A2.5.** Correct answer: B.
 
 - A. Sam will develop heart disease — Many people with a high score do not develop the condition. In one analysis, about 7 in 8 people aged 50 in the top 2.5% for coronary artery disease would not be expected to develop it within 10 years.
 - B. Sam's chance is higher than average, but not certain, and lifestyle can still lower it — Correct. A score describes risk, not destiny.
 - C. Sam's genes are faulty — A high score reflects many common variants, each with a tiny effect, that everyone carries in some mix.
 
-**Question qa2-6.** Correct answer: B.
+**Question A2.6.** Correct answer: B.
 
 - A. Diagnosis at age 60 with high body weight — This fits type 2 diabetes.
 - B. Diagnosis at age 20, with a parent and grandparent diagnosed young — Correct. Young onset and diabetes in every generation suggest a dominant single-gene cause.
@@ -503,59 +523,72 @@ In the online version, each quiz question gives instant feedback on every option
 
 ## Practice case answers {.unnumbered}
 
+### Introduction: similar yet different {.unnumbered}
+
+**Practice case 0.1** (Large studies of human genomes show that two people are about 99.9%...)
+
+1. 0.1% of 3 billion is about 3 million letters; 0.4% is about 12 million letters.
+2. 0.1% is 1 letter in every 1,000; 0.4% is 1 letter in every 250.
+
+**Practice case 0.2** (Two brothers grew up in the same home. As adults, one is 15 cm tall...)
+
+1. Each brother inherited a different combination of the many variants that influence height.
+2. Differences in nutrition or illness during childhood can affect adult height.
+3. Siblings in one home can still differ in diet, illnesses, activities and chance events during development, and they grow up at different times.
+
 ### DNA, chromosomes and the genome {.unnumbered}
 
-**Practice case 1** (Erwin Chargaff found that DNA contains roughly equal amounts of A a...)
+**Practice case 1.1** (Erwin Chargaff found that DNA contains roughly equal amounts of A a...)
 
 1. 30%, because every A is paired with a T.
 2. A and T together make up 60%, leaving 40% for G and C. Because G pairs with C, each is 20%.
 3. In double-stranded DNA, every A is matched by a T and every G by a C, so the amounts must be equal in pairs.
 
-**Practice case 2** (A student is asked to write the partner strand of **ATGCGTACCTAG**....)
+**Practice case 1.2** (A student is asked to write the partner strand of **ATGCGTACCTAG**....)
 
 1. No. The first eleven letters are correct. The error is at position 12: the template has G, so the partner should have C, not G.
 2. TACGCATGGATC.
 
-**Practice case 3** (Mature red blood cells lose their nucleus as they develop, yet gene...)
+**Practice case 1.3** (Mature red blood cells lose their nucleus as they develop, yet gene...)
 
 1. From white blood cells, which keep their nucleus.
 2. “Nearly every cell” allows for exceptions. Red blood cells lost their DNA during development; the white blood cells in the same sample still carry the complete genome.
 
 ### From gene to protein {.unnumbered}
 
-**Practice case 1** (Adult hemoglobin is made of four protein chains: two α-globin chain...)
+**Practice case 2.1** (Adult hemoglobin is made of four protein chains: two α-globin chain...)
 
 1. Three: *HBA1*, *HBA2* and *HBB*.
 2. Yes. Skin cells carry the full genome, including *HBB*, but the gene is not switched on in skin cells.
 3. It is transcribed in the nucleus, and the mRNA is translated on ribosomes outside the nucleus.
 
-**Practice case 2** (The coding strand of a short gene reads **ATG AAA TGG TAG**.)
+**Practice case 2.2** (The coding strand of a short gene reads **ATG AAA TGG TAG**.)
 
 1. AUG AAA UGG UAG.
 2. Met–Lys–Trp, then stop.
 3. AUG starts translation; UAG is a stop codon and ends it.
 
-**Practice case 3** (The first human insulin made in bacteria came from chemically synth...)
+**Practice case 2.3** (The first human insulin made in bacteria came from chemically synth...)
 
 1. Bacteria and humans use the same genetic code, so the same codons specify the same amino acids.
 2. The introns would remain in the mRNA and be translated as if they were coding sequence. The protein would contain extra amino acids or stop early, and would almost certainly not work.
 
 ### Principles of inheritance {.unnumbered}
 
-**Practice case 1** (In his seed-shape experiment, Mendel grew 253 first-generation plan...)
+**Practice case 3.1** (In his seed-shape experiment, Mendel grew 253 first-generation plan...)
 
 1. 5,474 ÷ 1,850 ≈ 2.96, so about 2.96 round seeds for every wrinkled seed.
 2. 3:1. One in four seeds is *rr* (wrinkled); the other three (*RR*, *Rr*, *Rr*) are round.
 3. Each seed receives its alleles by chance, like a coin toss. Real counts scatter around the expected ratio, and the scatter becomes smaller, relative to the total, as the number of seeds grows.
 
-**Practice case 2** (Mendel also followed two traits at once: seed shape (round *R* is d...)
+**Practice case 3.2** (Mendel also followed two traits at once: seed shape (round *R* is d...)
 
 1. Round: 315 + 108 = 423. Wrinkled: 101 + 32 = 133. 423 ÷ 133 ≈ 3.2, close to 3:1.
 2. Yellow: 315 + 101 = 416. Green: 108 + 32 = 140. 416 ÷ 140 ≈ 3.0.
 3. Round and yellow: 9/16. Round and green: 3/4 × 1/4 = 3/16. Wrinkled and yellow: 3/16. Wrinkled and green: 1/4 × 1/4 = 1/16. This is the 9:3:3:1 ratio. For 556 seeds, it predicts about 313, 104, 104 and 35.
 4. The observed counts are close to 9:3:3:1, so the shape a seed inherits does not affect the color it inherits. The two genes assort independently. (Genes that sit close together on the same chromosome are an exception: they tend to be inherited together.)
 
-**Practice case 3** (Thomas and Sarah are both healthy. Their baby daughter, Lily, has j...)
+**Practice case 3.3** (Thomas and Sarah are both healthy. Their baby daughter, Lily, has j...)
 
 1. Both must be *Bb*. Lily is *bb*, so she received one *b* from each parent. Since neither parent has the condition, each must also carry a *B*.
 2. 1 in 4, as for every pregnancy of two carriers. Lily's diagnosis does not change it.
@@ -563,19 +596,19 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### Family trees and patterns of inheritance {.unnumbered}
 
-**Practice case 1** (Look at the simplified royal pedigree (@fig-ch4-victoria). Queen Vi...)
+**Practice case 4.1** (Look at the simplified royal pedigree (@fig-ch4-victoria). Queen Vi...)
 
 1. Each had an affected son, and each had a daughter whose son was affected. An unaffected woman with an affected son must have passed him an X carrying the variant.
 2. Not to a son, who receives his father's Y chromosome. Every daughter receives his X, so every daughter is a carrier. His daughter Alice was a carrier, and her son Rupert was affected.
 3. 1 in 2 for each son. Alix was a carrier, so each son had an equal chance of receiving her X with the variant or her X without it. Her only son, Alexei, was affected. DNA from the family's remains later confirmed the pattern: Alexandra (Alix) carried one copy of the *F9* variant, and Alexei carried only the variant copy [@rogaev2009].
 
-**Practice case 2** (Huntington disease is a dominant condition that affects nerve cells...)
+**Practice case 4.2** (Huntington disease is a dominant condition that affects nerve cells...)
 
 1. 1 in 2. His father is almost certainly heterozygous, so he passed on the allele with a 1 in 2 chance.
 2. Very unlikely. A dominant allele usually shows itself, and his mother does not have the condition. (Because symptoms begin in adulthood, a young mother's status can be uncertain.)
 3. Each affected and unaffected relative is a test: does the candidate stretch of DNA travel with the disease or not? The more relatives, the more tests, and the stronger the evidence that the gene lies nearby.
 
-**Practice case 3** (Look at Lily's extended family tree (@fig-ch4-case). Assume that th...)
+**Practice case 4.3** (Look at Lily's extended family tree (@fig-ch4-case). Assume that th...)
 
 1. From her father, John. We assume that Anne, who married into the family, is not a carrier, so the allele must have come from John. He in turn most likely inherited it from his parents, who are also Peter's parents (Lily's great-grandparents), just as Thomas's side did.
 2. 1 in 2. John is a carrier (*Bb*) and Anne is not (*BB*), so each of their children had a 1 in 2 chance of receiving the *b* allele.
@@ -583,19 +616,19 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### Genetic variants and their effects {.unnumbered}
 
-**Practice case 1** (In the typical *HBB* gene, the codon for amino acid 6 of β-globin (...)
+**Practice case 5.1** (In the typical *HBB* gene, the codon for amino acid 6 of β-globin (...)
 
 1. GAG codes for glutamate (Glu). GTG codes for valine (Val).
 2. A missense variant: one letter changes, and one amino acid is replaced by another.
 3. Glutamate and valine behave very differently. Glutamate carries an electric charge and mixes easily with water; valine does not. On the surface of hemoglobin, the valine makes the molecules stick to each other when oxygen is low. They form long fibers that bend red blood cells into sickle shapes.
 
-**Practice case 2** (On the Italian island of Sardinia, β-thalassemia has long been comm...)
+**Practice case 5.2** (On the Italian island of Sardinia, β-thalassemia has long been comm...)
 
 1. TAG is a stop codon. This is a nonsense variant.
 2. Translation would stop at codon 39, long before the end of the 146-amino-acid chain. In addition, most of the mRNA with the early stop is destroyed (see the In depth box), so hardly any protein is made. With two copies, there is no working *HBB* gene left.
 3. One likely reason: a population that grew from a limited number of ancestors can end up with one variant at high frequency, because many people inherit it from the same distant ancestor. Chapter 7 calls this a founder effect.
 
-**Practice case 3** (Achondroplasia is a condition that causes short stature, with short...)
+**Practice case 5.3** (Achondroplasia is a condition that causes short stature, with short...)
 
 1. De novo. It arose in the egg or sperm that formed the child, so it is in every cell of the child's body, but not in the parents.
 2. Sperm-producing cells keep dividing throughout a man's life. The older the father, the more divisions, and the more chances for a new variant to arise. For *FGFR3* there is a second reason: sperm-producing cells that carry the variant multiply slightly faster than their neighbors, so their share grows as a man ages [@goriely2012].
@@ -603,19 +636,19 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### Complex traits: genes and environment {.unnumbered}
 
-**Practice case 1** (A study pooled 30,111 pairs of twins from eight wealthy countries [...)
+**Practice case 6.1** (A study pooled 30,111 pairs of twins from eight wealthy countries [...)
 
 1. Within each of these countries, most of the differences in height between men come from differences in their genes. It does not mean that 90% of one man's height is genetic.
 2. Any reasonable answer, for example how well children are fed, how often they are ill, or family income.
 3. No. Heritability describes differences *within* a group. It says nothing about the cause of differences *between* groups, which could come from genes, the environment or both. The Dutch rise over 150 years shows how much the environment can change average height.
 
-**Practice case 2** (Phenylketonuria (PKU) is caused by variants in both copies of the *...)
+**Practice case 6.2** (Phenylketonuria (PKU) is caused by variants in both copies of the *...)
 
 1. Recessive: a person needs variants in both copies of *PAH* to have the condition.
 2. The brain damage builds up after birth as phenylalanine from food accumulates. Finding the condition in the first days of life means the diet can start before damage is done.
 3. A genetic cause does not mean a fixed outcome. In PKU, a change in the environment (the diet) prevents most of the harm.
 
-**Practice case 3** (Thomas and Sarah both have brown eyes. Their son Jack has blue eyes...)
+**Practice case 6.3** (Thomas and Sarah both have brown eyes. Their son Jack has blue eyes...)
 
 1. Both are Bb. Jack has blue eyes, so he is bb, and he got one b from each parent. Both parents have brown eyes, so each also has a B.
 2. 1 in 4, as in any cross between two *Bb* parents (Chapter 3).
@@ -623,19 +656,19 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### Population genetics and human ancestry {.unnumbered}
 
-**Practice case 1** (About 12% of people in Cyprus carry a β-thalassemia variant, one of...)
+**Practice case 7.1** (About 12% of people in Cyprus carry a β-thalassemia variant, one of...)
 
 1. Cyprus lies in the Mediterranean, a former malaria region. Carriers were protected against malaria, so the variants were favored by selection (heterozygote advantage).
 2. Without malaria, carriers no longer have an advantage, but they also have no disadvantage. The variants will become rarer only very slowly, over many generations.
 3. Testing mostly reduces the number of affected births, because couples who are both carriers can make informed choices (Chapter 8). It changes the carrier rate much less, because carriers still have children. The fall in the estimate may also reflect better measurement and migration.
 
-**Practice case 2** (Variegate porphyria is a rare inherited condition that can cause sk...)
+**Practice case 7.2** (Variegate porphyria is a rare inherited condition that can cause sk...)
 
 1. Drift, in the form of a **founder effect**. The founder arrived by migration, but it was chance that one founder carried the variant and that their descendants became a large part of the population.
 2. In the large Dutch population, one person's variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
 3. They are distant relatives who all inherited the variant from the same ancestor, rather than each family having a different new variant.
 
-**Practice case 3** (Peter carries the lactase persistence variant −13910T and can diges...)
+**Practice case 7.3** (Peter carries the lactase persistence variant −13910T and can diges...)
 
 1. CC. Persistence is dominant, so anyone with a T could digest milk.
 2. CT. He can digest milk, so he has at least one T. Margaret could only pass on C, so his T came from Peter.
@@ -643,19 +676,19 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### Genetic testing and counseling {.unnumbered}
 
-**Practice case 1** (In Cyprus in the 1970s, about 1 in 135 births was expected to be a ...)
+**Practice case 8.1** (In Cyprus in the 1970s, about 1 in 135 births was expected to be a ...)
 
 1. 23 instead of 71: about one-third of the expected number, a fall of about two-thirds.
 2. Mainly the number of affected births. Carriers still have children, so the carrier rate changes only slowly.
 3. Decisions about having children are personal, and people's values and beliefs differ. A program that pressured people would harm trust and could be discriminatory. Good programs give information and choices, not instructions.
 
-**Practice case 2** (Before testing, Chloe and Ben each had a 1 in 4 chance of being a c...)
+**Practice case 8.2** (Before testing, Chloe and Ben each had a 1 in 4 chance of being a c...)
 
 1. 1/4 × 1/4 × 1/4 = 1/64: about 16 in 1,000 pregnancies of couples like them.
 2. Chloe is certainly a carrier, so the chance is 1 (Chloe) × 1/4 (Ben) × 1/4 (child) = 1/16: about 6 in 100.
 3. For example: "Ben's test shows he is almost certainly not a carrier, so your children are very unlikely to have β-thalassemia from the family variant. Each child has a 1 in 2 chance of being a carrier like Chloe, which does not affect their health. Like every couple, you still have a small background chance of other conditions."
 
-**Practice case 3** (Abacavir is a medicine for HIV. In a trial, 1,956 patients in 19 co...)
+**Practice case 8.3** (Abacavir is a medicine for HIV. In a trial, 1,956 patients in 19 co...)
 
 1. No. It tests for an allele that changes how the immune system reacts to one medicine. This is pharmacogenetics.
 2. Confirmed reactions happen almost only in people who carry the allele. Not giving abacavir to carriers removed nearly all of the people at risk.
@@ -663,19 +696,19 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### Genome editing, privacy and ethics {.unnumbered}
 
-**Practice case 1** (**Exa-cel: somatic or germline?**)
+**Practice case 9.1** (**Exa-cel: somatic or germline?**)
 
 1. Somatic. Only blood stem cells are edited, not eggs, sperm or embryos.
 2. The edit cannot be inherited. Each child of a patient with thalassemia still inherits one of the patient's two *HBB* copies, with the original variant.
 3. A stem cell (bone marrow) transplant from a matched donor (Chapter 8).
 
-**Practice case 2** (**The Golden State Killer**)
+**Practice case 9.2** (**The Golden State Killer**)
 
 1. Relatives share DNA. Matches to distant cousins, combined with family trees, narrowed the search to him.
 2. The relatives who uploaded their DNA, and other relatives whose DNA they partly share, none of whom agreed to a criminal search.
 3. For: it can solve serious crimes and free wrongly suspected people. Against: people did not agree to this use of their data, and it affects relatives who never took a test.
 
-**Practice case 3** (**Thomas and Sarah's next child**)
+**Practice case 9.3** (**Thomas and Sarah's next child**)
 
 1. 1 in 4 (Chapter 3).
 2. For example: embryo testing with IVF (costly, may not work, and some people object to unused embryos); testing during pregnancy (a small risk of miscarriage, and a hard decision if the baby is affected); accepting the chance (a 1 in 4 risk of another child with thalassemia, though treatments keep improving). Other options are donor eggs or sperm, adoption, and not having more children.
@@ -683,57 +716,57 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### Case study: one family at the genetics clinic {.unnumbered}
 
-**Practice case 1** (**Step 1: How did Lily inherit thalassemia?** *(Chapter 3)*)
+**Practice case 10.1** (**Step 1: How did Lily inherit thalassemia?** *(Chapter 3)*)
 
 1. Lily is bb. Thomas and Sarah are both Bb.
 2. For each pregnancy: 1 in 4 affected (bb), 1 in 2 a carrier (Bb) and 1 in 4 not a carrier (BB). Each pregnancy has the same chances, whatever happened before.
 
-**Practice case 2** (**Step 2: Is Jack a carrier?** *(Chapter 4)*)
+**Practice case 10.2** (**Step 2: Is Jack a carrier?** *(Chapter 4)*)
 
 1. 2 in 3.
 2. Jack is healthy, so he cannot be bb. That leaves three equally likely boxes: BB, Bb and bB. Two of the three are carriers. Knowing he is unaffected changes the chance, which is why it is called a conditional chance.
 
-**Practice case 3** (**Step 3: What does Lily's variant do?** *(Chapters 2 and 5)*)
+**Practice case 10.3** (**Step 3: What does Lily's variant do?** *(Chapters 2 and 5)*)
 
 1. *HBB* is the gene. `c.118C>T` means that position 118 of the coding DNA has a T where the reference sequence has a C. `p.(Gln40Ter)` means that, in the protein, amino acid 40 (glutamine) is replaced by a stop signal.
 2. The codon CAG becomes TAG, a stop codon. Translation stops early, and the faulty mRNA is mostly destroyed by nonsense-mediated decay, so no working β-globin is made. This makes it a β⁰ variant.
 
-**Practice case 4** (**Step 4: Eyes and height** *(Chapter 6)*)
+**Practice case 10.4** (**Step 4: Eyes and height** *(Chapter 6)*)
 
 1. In the simple model, Thomas and Sarah each carry one brown-associated and one blue-associated allele, and have brown eyes. Jack inherited the blue-associated allele from both of them.
 2. Height is affected by thousands of variants. Each child inherits a different random mix of their parents' variants, so one child can get more "taller" variants and another more "shorter" ones. Food and health during childhood also matter.
 3. No. Eye color is mostly explained by one region (*HERC2*/*OCA2*), although other genes have small effects. Height depends on very many genes plus the environment.
 
-**Practice case 5** (**Step 5: Milk and malaria** *(Chapter 7)*)
+**Practice case 10.5** (**Step 5: Milk and malaria** *(Chapter 7)*)
 
 1. In populations that kept dairy animals, adults who could digest milk had an extra source of food and drink, so the variant was favored by natural selection and became common.
 2. Carriers of β-thalassemia are thought to be partly protected against malaria. This heterozygote advantage kept the variant common, even though people with two copies were severely ill.
 
-**Practice case 6** (**Step 6: Chloe and Ben** *(Chapter 8)*)
+**Practice case 10.6** (**Step 6: Chloe and Ben** *(Chapter 8)*)
 
 1. 1/4 × 1/4 × 1/4 = 1/64, or about 16 in 1,000 pregnancies.
 2. Ben is almost certainly not a carrier, so their children are very unlikely to have β-thalassemia. Each child has a 1 in 2 chance of being a carrier like Chloe.
 3. Like every couple, they have a background chance of about 3 to 4 in 100 that a baby has a serious birth defect or genetic condition. As first cousins, they also have a small extra chance from other recessive variants they might share. And no test can find every possible variant.
 
-**Practice case 7** (**Step 7: Choices** *(Chapters 8 and 9)*)
+**Practice case 10.7** (**Step 7: Choices** *(Chapters 8 and 9)*)
 
 1. Accepting the 1 in 4 chance; testing during pregnancy; IVF with embryo testing; donor eggs or sperm; adoption; or not having more children. Each raises different medical, practical, ethical and religious considerations, and the choice is theirs.
 2. No. Exa-cel edits blood stem cells, which is somatic editing. Lily's eggs would not be changed. Each of her children would inherit one of her two *HBB* copies, both of which carry the family variant, so every child would be at least a carrier. (When exa-cel was first approved, it was for people aged 12 and over.)
 
 ### Rare monogenic disorders {.unnumbered}
 
-**Practice case 1** (**Lily's sequencing panel**)
+**Practice case A1.1** (**Lily's sequencing panel**)
 
 1. *HBB*: pathogenic. Variant A: benign (far too common). Variant B: uncertain significance (not enough evidence). Variant C: likely benign (healthy adults with two copies, supported by the computer predictions).
 2. The *HBB* variant explains her condition. Variant B is uncertain and should not be used for medical decisions; it may be reclassified later. Variants A and C need no action.
 
-**Practice case 2** (**Reading a ClinVar record**)
+**Practice case A1.2** (**Reading a ClinVar record**)
 
 1. Pathogenic.
 2. Laboratories submit the variant for different related conditions, and one variant can be linked to more than one condition or trait.
 3. Agreement between independent laboratories makes a classification more reliable, and disagreements are visible.
 
-**Practice case 3** (**When the database is not diverse**)
+**Practice case A1.3** (**When the database is not diverse**)
 
 1. Population frequency. The reference groups included few people of African ancestry, so variants that are common and harmless in that population looked rare and suspicious.
 2. Patients may have been told they had a serious inherited heart condition, had unnecessary tests or treatment, and relatives may have been tested and given wrong answers.
@@ -741,19 +774,19 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### The genetics of common complex disorders {.unnumbered}
 
-**Practice case 1** (**Oliver's high blood sugar**)
+**Practice case A2.1** (**Oliver's high blood sugar**)
 
 1. Young onset, diabetes in three generations (a dominant pattern) and a healthy weight.
 2. People with *HNF1A*-MODY are very sensitive to sulfonylurea tablets, and many can stop insulin after a genetic diagnosis [@shepherd2009]. Paul's doctor may try a switch.
 3. 1 in 2, because Paul has one copy. Testing could tell her for certain, and she can choose when to be tested.
 
-**Practice case 2** (**MC4R and severe childhood obesity**)
+**Practice case A2.2** (**MC4R and severe childhood obesity**)
 
 1. Intense hunger, and more severe obesity in those with two altered copies.
 2. The study chose people with severe obesity from childhood. Among them, only about 1 in 17 had an *MC4R* variant, and most obesity in the population is polygenic.
 3. The variant increases hunger, but how much a person gains also depends on the food available to them.
 
-**Practice case 3** (**MODY across the UK**)
+**Practice case A2.3** (**MODY across the UK**)
 
 1. Unlikely. The difference probably reflects how often doctors think of MODY and send samples for testing, rather than how often the variants occur.
 2. Raising awareness among doctors, and using clues such as young onset, family history and negative type 1 antibody tests to decide whom to test.

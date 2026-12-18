@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
   <title id="t">Shared and different DNA between two people</title>
-  <desc id="d">A long bar labelled shared, about 99.6 to 99.9 percent, with a thin slice at the right end labelled different. A magnified view of the slice reads about 3 to 12 million letters.</desc>
+  <desc id="d">A long bar labeled shared, about 99.6 to 99.9 percent, with a thin slice at the right end labeled different. A magnified view of the slice reads about 3 to 12 million letters.</desc>
   <g id="full-bar">
     <rect x="40" y="40" width="636" height="36" fill="#56B4E9"/>
     <rect x="676" y="40" width="4" height="36" fill="#D55E00"/>
