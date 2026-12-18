@@ -16,6 +16,6 @@ Every number and factual claim in the book comes from a published source. You ca
 
 Science changes, and mistakes happen. If you find an error, use the **Report an issue** link in the sidebar to report it on GitHub.
 
-## License
+## Copyright
 
-The text, diagrams and other content are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them if you give credit. The code, including the interactive widgets, is under the [MIT License](https://opensource.org/license/mit).
+© 2026 Sufyan Suleman. All rights reserved. No part of this book may be copied, shared or adapted without the written permission of the author.

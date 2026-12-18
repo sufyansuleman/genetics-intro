@@ -10,6 +10,6 @@ A free introduction to human genetics, from DNA to families, populations and soc
 
 **Build it yourself:** install [Quarto](https://quarto.org), then run `quarto preview` in this folder.
 
-**License:** text and figures [CC BY 4.0](LICENSE-content); code [MIT](LICENSE).
+**Copyright:** © 2026 Sufyan Suleman. All rights reserved. See [LICENSE](LICENSE).
 
 Written by Sufyan Suleman.

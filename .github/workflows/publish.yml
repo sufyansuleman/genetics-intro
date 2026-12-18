@@ -1,8 +1,7 @@
 name: Render and publish
 
 on:
-  push:
-    branches: [main]
+  # Manual only: publish from the Actions tab when the book is ready to go online.
   workflow_dispatch:
 
 permissions:
