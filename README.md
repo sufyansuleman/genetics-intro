@@ -1,6 +1,6 @@
 # Similar Yet Different
 
-*A Plain-Language Introduction to Human Genetics*
+*An Introduction to Human Genetics*
 
 A free introduction to human genetics, from DNA to families, populations and society. Written for readers with no background in biology.
 

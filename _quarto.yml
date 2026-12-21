@@ -10,7 +10,7 @@ from: markdown-implicit_header_references
 
 book:
   title: "Similar Yet Different"
-  subtitle: "A Plain-Language Introduction to Human Genetics"
+  subtitle: "An Introduction to Human Genetics"
   author: "Sufyan Suleman"
   site-url: https://sufyansuleman.github.io/genetics-intro
   repo-url: https://github.com/sufyansuleman/genetics-intro-feedback

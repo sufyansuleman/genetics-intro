@@ -2,7 +2,7 @@
 
 ## The starting question
 
-Compare your DNA, the chemical instructions inside your cells, with that of a stranger sitting next to you on a bus. DNA is written in a four-letter chemical code, and letter for letter, the two of you are about 99.9% identical. Count larger differences as well, such as stretches of DNA that are missing or repeated, and the figure is still about 99.6% [@nhgri_variation]. Yet nobody on that bus looks exactly like you, and even two siblings with the same parents can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another?
+Look at the stranger sitting next to you on a bus. You probably differ in height, face, hair and voice. Now imagine comparing something you cannot see: your DNA. DNA is the set of instructions, stored inside your cells, that helps build your body and keep it working. It is written as a very long string of just four chemical "letters". Compare your string with the stranger's, letter by letter, and about 99.9% of it is the same [@nhgri_variation]. Even brothers and sisters, who get their DNA from the same two parents, can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another?
 
 ## Learning objectives
 
@@ -17,7 +17,7 @@ After this chapter, you should be able to:
 
 **Genetics** is the study of **heredity**, the passing of traits from parents to children, and of **variation**, the differences between individuals. A **trait** is any feature that can be observed or measured: eye color, height, blood group, or the risk of developing a disease.
 
-The instructions behind these traits are stored in **DNA**, a long molecule (a chemical structure made of many atoms joined together) found in almost every cell of your body. DNA is written with only four chemical letters, abbreviated A, C, G and T. The order of the letters carries the information, just as the order of letters in a sentence carries its meaning.
+The instructions behind these traits are stored in **DNA**, a long molecule (a chemical structure made of many atoms joined together) found in almost every cell of your body. DNA is written with only four chemical letters, abbreviated A, C, G and T. A single letter means little on its own; the information lies in the order. Written language works the same way. The letters A, C and T can spell CAT or ACT: the same letters, in a different order, give a different meaning. Words, in turn, make sense only when they are arranged into a sentence. In DNA, too, it is the pattern of letters that forms an instruction a cell can read.
 
 The complete set of DNA instructions is called the **genome**. One copy of the human genome is about 3 billion letters long [@nurk2022]. Most of your cells carry two copies: one inherited from your mother and one from your father.
 
@@ -29,7 +29,7 @@ The genome is often compared to an instruction book. The comparison is useful up
 
 ## Similarity and difference between people
 
-If two people are 99.6% identical, the remaining 0.4% may seem trivial. Because the genome is so long, however, 0.4% of about 3 billion letters is about 12 million letters. Even the narrower figure of 0.1% amounts to about 3 million.
+The figure of 99.9% counts only places where one letter is replaced by another. Some differences are larger: whole stretches of DNA can be missing or repeated. When these are counted as well, two people are still about 99.6% identical [@nhgri_variation]. The remaining 0.4% may seem trivial. Because the genome is so long, however, 0.4% of about 3 billion letters is about 12 million letters. Even the narrower figure of 0.1% amounts to about 3 million.
 
 A place in the genome where people differ is called a **variant**. You will also meet the word **mutation**. Geneticists use it for a change in DNA, but in everyday speech it suggests something harmful, so this book uses *variant* as the neutral term. Most variants have no noticeable effect. Some shape harmless traits such as eye color, and a small number change how the body works and can contribute to disease.
 
