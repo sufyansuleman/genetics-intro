@@ -76,10 +76,6 @@ There are a few exceptions to “the same genome everywhere”. Mature red blood
 ## Interactive model
 :::
 
-::: {.content-visible unless-format="html"}
-## The model in pictures
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself: Zoom into you"}
 Move the slider from the whole body down to a single base pair. At each level, note the size and how it compares with the level above.

@@ -35,7 +35,7 @@ Lesson counts assume 45-minute lessons and are suggestions. Shorten them by sett
 1. Define genetics, heredity, variation and the genome.
 2. Explain why a difference of less than half a percent still adds up to millions of DNA letters.
 3. Distinguish traits shaped mostly by one gene, by many genes together with the environment, and mostly by the environment.
-4. Describe how this book is organized and how to use it.
+4. Give examples of how genetics helps to develop medicines and to use them safely.
 
 ### Timing
 
@@ -46,7 +46,7 @@ Lesson counts assume 45-minute lessons and are suggestions. Shorten them by sett
 
 ### Activity
 
-This chapter has no activity. Use the interactive model "How similar are we?" instead: ask learners to guess how much of their DNA they share with a stranger, then reveal the answer and see what the difference means in letters. Materials: a screen, or the PDF fallback figure. Safety: none needed.
+This chapter has no activity. Use the interactive model "How similar are we?" instead: ask learners to guess how much of their DNA they share with a stranger, then reveal the answer and see what the difference means in letters. Materials: a screen, or the figure of shared and different DNA in the chapter. Safety: none needed.
 
 ### Discussion questions
 

@@ -11,21 +11,27 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 0.1.** Correct answer: B.
 
-- A. About 12 thousand — Too small by a factor of 1,000. Check the calculation: 0.4% is 0.004, and 0.004 × 3,000,000,000 is 12,000,000.
+- A. About 12 thousand — Too small by a factor of 1,000. As a decimal, 0.4% is 0.004, and 0.004 × 3,000,000,000 is 12,000,000.
 - B. About 12 million — Correct. A small percentage of a very large number is still a large number.
 - C. About 1.2 billion — That would be 40%, not 0.4%. Check where the decimal point goes.
 
 **Question 0.2.** Correct answer: A.
 
-- A. β-thalassemia — Correct. β-thalassemia develops when both copies of the *HBB* gene are faulty.
+- A. β-thalassemia — Correct. β-thalassemia develops when both copies of the *HBB* gene carry a disease-causing variant.
 - B. Adult height — Height is influenced by a very large number of genes, each with a small effect, and by nutrition and health in childhood.
 - C. The first language a person speaks — This depends on where and by whom a person was raised, not on their genes.
 
 **Question 0.3.** Correct answer: B.
 
 - A. The trait must be genetic, because it runs in the family — Not necessarily. Family members also share environments, such as diet, habits and language.
-- B. The trait could be genetic, environmental or both; family resemblance alone cannot tell them apart — Correct. Families share both genes and environments. Separating the two needs further evidence, which later chapters introduce.
+- B. The trait could be genetic, environmental or both, because family resemblance alone cannot tell them apart — Correct. Families share both genes and environments. Separating the two needs further evidence, which later chapters introduce.
 - C. The trait must be environmental, because genetic traits skip generations — Some genetic traits appear in every generation, and some skip generations. The pattern alone does not rule genetics in or out.
+
+**Question 0.4.** Correct answer: B.
+
+- A. It showed that these people need a drug to replace the missing protein — These people had lower LDL cholesterol and less coronary heart disease. The missing protein did not need replacing.
+- B. It suggested that blocking the PCSK9 protein could lower the risk of heart disease in other people — Correct. The variants showed what happens when the protein is absent, before any drug had been made.
+- C. It showed that coronary heart disease is caused by a single gene — One gene can point to a useful drug target even when many genes and the environment contribute to the disease.
 
 ## DNA, chromosomes and the genome {.unnumbered}
 
@@ -527,8 +533,8 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Practice case 0.1** (Large studies of human genomes show that two people are about 99.9%...)
 
-1. 0.1% of 3 billion is about 3 million letters; 0.4% is about 12 million letters.
-2. 0.1% is 1 letter in every 1,000; 0.4% is 1 letter in every 250.
+1. A difference of 0.1% is 1 letter in every 1,000. A difference of 0.4% is 1 letter in every 250.
+2. They count different things. The first counts only single-letter differences, whereas the second also counts stretches of DNA that are missing, added or repeated.
 
 **Practice case 0.2** (Two brothers grew up in the same home. As adults, one is 15 cm tall...)
 

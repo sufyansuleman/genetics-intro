@@ -107,10 +107,6 @@ A Punnett square gives expected proportions, not a forecast for a particular fam
 ## Interactive model
 :::
 
-::: {.content-visible unless-format="html"}
-## The model in pictures
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Punnett square builder.** Choose a genotype for each parent and see the possible children and their proportions.
@@ -143,6 +139,10 @@ babySim()
 
 ::: {.content-visible unless-format="html"}
 ![100 simulated children of two Aa parents, compared with the expected 25 AA, 50 Aa and 25 aa.](../assets/fallback/baby-sim.svg)
+
+::: {.qr-model model="baby-sim" title="Make 100 babies"}
+Choose the parents’ genotypes, then see how chance changes the result each time.
+:::
 :::
 
 ## Activity

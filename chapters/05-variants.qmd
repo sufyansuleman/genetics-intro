@@ -117,10 +117,6 @@ This explains a puzzle that genetic counselors meet often: a child with a geneti
 ## Interactive model
 :::
 
-::: {.content-visible unless-format="html"}
-## The model in pictures
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Edit the gene.** These are the first 11 codons of the real *HBB* gene, with a stop codon added to end the excerpt. Change, add or delete letters and watch the protein change. Try the presets, including the sickle cell variant.
@@ -136,6 +132,10 @@ editGene()
 
 ::: {.content-visible unless-format="html"}
 ![The start of *HBB*, before and after the sickle cell change.](../assets/fallback/edit-gene.svg)
+
+::: {.qr-model model="edit-gene" title="Edit the gene"}
+Change the DNA letters of *HBB* and see what happens to the protein.
+:::
 :::
 
 ## Activity

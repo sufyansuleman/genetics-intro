@@ -1,28 +1,23 @@
 # Preface {.unnumbered}
 
-I wrote this book to help people understand the genetic basis of inherited diseases.
+Every human being begins as a single cell. That cell contains about two meters of DNA, half of it from each parent. From it develops a body of trillions of cells that can breathe, think and fight infection. How can one molecule carry the information for all of this? Why does the same process make every person different? And why does a change of a single letter in that molecule sometimes cause a disease, and far more often do nothing at all?
 
-Reading DNA, called sequencing, has become faster and cheaper every year. Genetic tests that were once rare are now becoming part of ordinary medical care, and more families than ever receive a genetic diagnosis. Many of these families live with single-gene (monogenic) conditions that are passed down through the generations. In many communities in the Middle East, South Asia and elsewhere, marriage between relatives is common. This raises the chance that a child inherits the same gene with a rare or a common genetic variant from parents (Chapter 4). Yet many people who receive a genetic diagnosis find it hard to understand what it means for them and their family. Clinical geneticists and genetic counselors work hard to explain it, but an appointment is short and the ideas are new to most people.
+These are the questions of human genetics. I am a geneticist, and I am still struck by how few people have had the chance to understand them. Genetics is often seen as a specialist subject, concerned mainly with rare diseases and laboratory methods. In fact, it is one of the foundations of human biology, and much of modern medicine depends on it.
 
-My second reason is that genetics now reaches into everyday life. Companies now offer a wide range of genetic tests, many with personalized advice on diet, exercise or health. In the clinic, we have reached the point where doctors can choose some treatments and medicines based on the genetic variants a person carries (Chapter 8). It is hard to judge any of this without the basic understanding of genetics. A reader who understands genes, genetic variants and inheritance can make sense of these tests and recommendations, and can also see what they cannot tell you.
+The development of a medicine shows how far this reaches. Genetic studies can point to the proteins that are worth targeting with a drug. Genetic differences between patients help to explain why the same dose is effective in one person, has no effect in another and is toxic in a third. In epidemiology, genetics helps to explain why some people and some populations have a higher risk of a disease than others. Precision medicine, which aims to match treatment to the individual patient, relies on all of this knowledge.
 
-One fictional family runs through the book (no names are real or  intentional), so that each new idea answers a question a real family might ask.
+Students in medicine and the health sciences therefore meet genetics throughout their degree, in physiology, pharmacology, pathology and public health. Textbooks in these subjects often assume that the reader already knows the basic principles. For many students that is not the case, and the subject then seems harder than it is.
 
-The facts in this book were checked in December 2026. Genetics moves quickly, and some details, such as which treatments are approved, will change.
+This book was written to provide that foundation. It explains what DNA is, how cells use it, and how genetic variants arise and pass from one generation to the next. It shows how genes and environment together shape human traits and disease. It then considers how this knowledge is used in medicine, and the ethical questions that follow. It assumes no previous course in genetics, and it can be read before other textbooks or alongside them. The aim is not to cover everything, but to explain the principles well enough that the rest of the subject becomes accessible.
 
+The title describes the idea that connects these topics. Any two people share more than 99% of their DNA, yet no two people are the same. The processes that make us alike and those that make us different are the same processes, and they also explain much of human disease. To understand them is to understand something fundamental about medicine, and about ourselves.
+
+::: {.content-visible unless-format="typst"}
 Sufyan Suleman  
 December 2026
-
-::: {.callout-note title="Who this book is for"}
-This book is for anyone who is curious about human genetics. You do not need any background in biology or genetics: it starts from the beginning and builds up step by step, through real stories and everyday examples.
-
-It is especially useful for five groups of readers:
-
-- **University students** starting out in genetics, medicine or the life sciences.
-- **Doctors and other health professionals** who meet genetic tests and results in their work and want a clear foundation.
-- **Researchers in other fields**, such as epidemiology, psychology or data science, who need to read and discuss genetic studies.
-- **Patients and families** who want to understand a genetic diagnosis, a test result or a condition that runs in their family.
-- **Teachers** who want ready-made activities, worksheets and answers (see the [teacher guide](appendices/teacher-guide.qmd)).
-
-Each idea is explained in plain words, and each technical term is defined when it first appears. The book uses the standard terms of the field, so that you can move on to textbooks, clinical guidelines and research papers. Optional *In depth* boxes and an advanced track add detail for readers who want more. The book is for education only and is not medical advice.
 :::
+
+```{=typst}
+#block(above: 1.5em)[#set par(first-line-indent: 0pt)
+Sufyan Suleman \ December 2026]
+```

@@ -107,10 +107,6 @@ The evidence for that in humans is weak. Epigenetic marks are largely erased and
 ## Interactive model
 :::
 
-::: {.content-visible unless-format="html"}
-## The model in pictures
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Build a height.** Each gene in this model has two copies, and each copy adds a little height or none. Start with one gene, then add more. Watch the shape of the bars. Then change the nutrition setting.
@@ -126,6 +122,10 @@ heightSim({genes: 1})
 
 ::: {.content-visible unless-format="html"}
 ![Heights of 1,000 simulated people when height depends on 1, 10 or 100 genes.](../assets/fallback/height-sim.svg)
+
+::: {.qr-model model="height-sim" title="Build a height"}
+Change the number of genes and watch the spread of heights take shape.
+:::
 :::
 
 ## Activity

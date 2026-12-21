@@ -1,0 +1,43 @@
+# About this book {.unnumbered}
+
+## Who this book is for
+
+This book is written for university students in medicine, nursing, public health and the biomedical sciences. It assumes no previous course in genetics. School biology is helpful, but the necessary ideas are explained when they are first used. Most calculations need only fractions and percentages.
+
+It also suits health professionals and researchers from other fields who need an introduction.
+
+By the end of the book, you should be able to:
+
+- explain how DNA stores information and how cells use it
+- predict how a single-gene condition can pass through a family
+- describe how genetic variants arise, and why their effects differ
+- explain how genes and environment together shape common traits and diseases
+- discuss how genetics is used in medicine, including its limits and the ethical questions it raises
+
+## How the book is organized
+
+The chapters build on one another and are best read in order.
+
+- **Chapter 0** introduces the central question of how people can be so similar and yet so different.
+- **Chapters 1 and 2** explain the structure of DNA and how genes are used to make proteins.
+- **Chapters 3 and 4** cover the principles of inheritance and the patterns seen in families.
+- **Chapters 5 to 7** deal with genetic variation, from single variants to whole populations.
+- **Chapters 8 and 9** turn to genetic testing, counseling, genome editing and ethics.
+- **Chapter 10** brings these topics together in one clinical case.
+- **Chapters A1 and A2** are optional and treat rare and common diseases in more depth. Read Chapters 3 to 9 first.
+
+## How to study a chapter
+
+Most chapters open with a question from research, medicine or history, followed by a short recap and the learning objectives. The main text can be read on its own. The other parts support your learning in different ways:
+
+- **In depth** sections add methods, exceptions and naming rules, and can be left for a second reading.
+- [**Interactive models** let you change a condition and observe the result.]{.content-visible when-format="html"}[**QR codes** beside some figures open an interactive version that you can change and explore.]{.content-visible unless-format="html"}
+- **Activities** use simple materials and can be done alone or in class.
+- **Self-assessment** questions test your understanding of the main ideas.
+- **Practice cases** ask you to apply those ideas. A case marked *Real* describes published work and gives its source. A case marked *Hypothetical* was written for teaching.
+
+[Try each question before you open its answer.]{.content-visible when-format="html"}[Try each question before you turn to the answers at the back of the book.]{.content-visible unless-format="html"} Important terms are printed in **bold** when they are introduced and are collected in the glossary. Instructors will find lesson plans and worksheets in the [teacher guide](../appendices/teacher-guide.qmd).
+
+## Sources and limits
+
+The facts in this book were checked in December 2026 against the published sources listed at the end. Genetics develops quickly, so some details, such as which treatments are approved, will change. The family that appears in several chapters is fictional, and any resemblance to real people is coincidental. The book is intended for education and does not replace medical advice.

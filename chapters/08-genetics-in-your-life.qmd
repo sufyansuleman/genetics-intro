@@ -116,10 +116,6 @@ Two treatments can do more. A **stem cell transplant**, also called a bone marro
 ## Interactive model
 :::
 
-::: {.content-visible unless-format="html"}
-## The model in pictures
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Read the report.** This is Chloe's carrier test report. It is fictional, made for learning. Select each part to see what it means.

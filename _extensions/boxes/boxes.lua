@@ -30,7 +30,14 @@ local function is_typst() return quarto.doc.is_format("typst") end
 local function typst_open(color)
   return pandoc.RawBlock("typst",
     '#block(width: 100%, inset: 10pt, radius: 2pt, stroke: (left: 3pt + rgb("' .. color
-    .. '"), rest: 0.5pt + luma(150)), above: 1.2em, below: 1.2em)[')
+    .. '"), rest: 0.5pt + luma(150)), above: 1.2em, below: 1.2em)[#set par(first-line-indent: 0pt, spacing: 0.8em)')
+end
+
+-- Box title. In print it stays on the same page as the first lines of the box.
+local function title_blocks(text)
+  local title = pandoc.Para({ pandoc.Strong({ pandoc.Str(text) }) })
+  if not is_typst() then return { title } end
+  return { pandoc.RawBlock("typst", "#block(sticky: true, above: 0pt)["), title, pandoc.RawBlock("typst", "]") }
 end
 
 local function hands_on(el)
@@ -52,7 +59,7 @@ local function hands_on(el)
     return el
   end
   if is_typst() then out:insert(typst_open("#009E73")) end
-  out:insert(pandoc.Para({ pandoc.Strong({ pandoc.Str(S.activity) }) }))
+  out:extend(title_blocks(S.activity))
   out:extend(el.content)
   if safety_line then out:insert(safety_line) end
   if is_typst() then out:insert(pandoc.RawBlock("typst", "]")) end
@@ -114,7 +121,7 @@ local function practice_case(el)
     return el
   end
   if is_typst() then out:insert(typst_open("#0072B2")) end
-  out:insert(pandoc.Para({ pandoc.Strong({ pandoc.Str(case_title .. " [" .. tag_label .. "]") }) }))
+  out:extend(title_blocks(case_title .. " [" .. tag_label .. "]"))
   out:extend(body)
   -- Print formats: answers are collected in appendices/answers.qmd (scripts/build-answers.ts).
   if is_typst() then out:insert(pandoc.RawBlock("typst", "]")) end

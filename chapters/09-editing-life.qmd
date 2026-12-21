@@ -125,10 +125,6 @@ Notice that the views above agree more than you might expect: most accept somati
 ## Interactive model
 :::
 
-::: {.content-visible unless-format="html"}
-## The model in pictures
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **You decide.** Four real-life situations. Pick a choice in each and see the arguments people make for it and the concerns they raise. There are no right or wrong answers, and nothing is scored.

@@ -96,10 +96,6 @@ At the other end, a GWAS of about 700,000 people found 941 variants linked to bo
 ## Interactive model
 :::
 
-::: {.content-visible unless-format="html"}
-## The model in pictures
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Place it on the map.** Select a variant or condition, then select the region of the chart where you think it belongs.
@@ -149,6 +145,10 @@ prsExplorer()
 
 ::: {.content-visible unless-format="html"}
 ![Score distribution in a simulated population, with the top 5% shaded.](../assets/fallback/a2-prs-explorer.svg)
+
+::: {.qr-model model="prs-explorer" title="Polygenic score explorer"}
+Choose how large the high-score group is and see who develops the condition.
+:::
 :::
 
 ## Activity

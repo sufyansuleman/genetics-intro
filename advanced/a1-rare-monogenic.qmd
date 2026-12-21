@@ -101,10 +101,6 @@ So far, most variants in this book have changed one or a few letters. Some varia
 ## Interactive model
 :::
 
-::: {.content-visible unless-format="html"}
-## The model in pictures
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Variant detective.** Five people, five variants. Reveal the evidence for each and decide where it belongs on the five-tier scale. Only Lily's variant is real; the other four are fictional, made for learning.
@@ -120,6 +116,10 @@ variantDetective()
 
 ::: {.content-visible unless-format="html"}
 ![Five variants with their key evidence and classification.](../assets/fallback/a1-variant-detective.svg)
+
+::: {.qr-model model="variant-detective" title="Variant detective"}
+Reveal the evidence for five variants and classify each one.
+:::
 :::
 
 ::::: {.content-visible when-format="html"}
@@ -137,6 +137,10 @@ penetranceSim()
 
 ::: {.content-visible unless-format="html"}
 ![A three-generation family at 50% penetrance, in which 4 of 7 carriers have the condition.](../assets/fallback/a1-penetrance.svg)
+
+::: {.qr-model model="penetrance-sim" title="Penetrance simulator"}
+Change the penetrance and see who in the family develops the condition.
+:::
 :::
 
 ## Activity

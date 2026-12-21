@@ -17,3 +17,6 @@ _freeze/
 /chapters/*.html
 /appendices/*.html
 _review/
+
+# Copyrighted papers, for reading only
+works/shared/papers/

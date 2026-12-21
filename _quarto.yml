@@ -18,6 +18,7 @@ book:
   downloads: [pdf]
   chapters:
     - index.qmd
+    - front/about-this-book.qmd
     - chapters/00-introduction.qmd
     - chapters/01-dna.qmd
     - chapters/02-gene-to-protein.qmd
@@ -56,8 +57,15 @@ format:
     number-sections: false
   typst:
     toc: true
+    bibliographystyle: chicago-author-date
+    include-in-header:
+      text: |
+        #show outline: none
+    include-before-body: assets/typst/layout.typ
 
 filters:
   - quiz
   - boxes
+  - filters/qr.lua
+  - filters/print.lua
   - filters/glossary-links.lua

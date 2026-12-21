@@ -110,10 +110,6 @@ Ancestry tests sold to the public compare your DNA with DNA from reference group
 ## Interactive model
 :::
 
-::: {.content-visible unless-format="html"}
-## The model in pictures
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Drift.** Each line follows one allele in a separate population over 100 generations. Start with 10 people, then try 500. In which populations does the allele disappear or take over?
@@ -129,6 +125,10 @@ driftSim()
 
 ::: {.content-visible unless-format="html"}
 ![Allele frequency over 100 generations in five populations of 10 people and five of 500 people.](../assets/fallback/drift-sim.svg){#fig-ch7-drift}
+
+::: {.qr-model model="drift-sim" title="Drift"}
+Change the population size and see how much chance matters.
+:::
 :::
 
 ::::: {.content-visible when-format="html"}
@@ -146,6 +146,10 @@ malariaSim()
 
 ::: {.content-visible unless-format="html"}
 ![Frequency of the sickle cell allele over 100 generations, with and without malaria.](../assets/fallback/malaria-sim.svg){#fig-ch7-malaria}
+
+::: {.qr-model model="malaria-sim" title="Malaria and hemoglobin"}
+Add or remove malaria and follow the sickle cell allele over time.
+:::
 :::
 
 ## Activity

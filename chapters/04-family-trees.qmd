@@ -134,10 +134,6 @@ The full family tree shows the loop: two lines of descent leave the same pair of
 ## Interactive model
 :::
 
-::: {.content-visible unless-format="html"}
-## The model in pictures
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Pedigree detective.** Five family trees, from easy to hard. For each, decide which pattern of inheritance fits and see which clue settles it.
@@ -153,6 +149,10 @@ pedigreeDetective()
 
 ::: {.content-visible unless-format="html"}
 ![The first of five pedigree puzzles.](../assets/fallback/pedigree-detective.svg)
+
+::: {.qr-model model="pedigree-detective" title="Pedigree detective"}
+Work out the pattern of inheritance in five family trees.
+:::
 :::
 
 ::::: {.content-visible when-format="html"}
@@ -166,10 +166,6 @@ pedigreeDetective()
 import {siblingChance} from "../components/sibling-chance.js"
 siblingChance()
 ```
-:::
-
-::: {.content-visible unless-format="html"}
-@fig-ch4-sibling shows the reasoning behind Jack's 2 in 3 chance of being a carrier.
 :::
 
 ## Activity

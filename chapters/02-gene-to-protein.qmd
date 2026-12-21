@@ -100,10 +100,6 @@ Regulation also changes over a lifetime. **Hemoglobin** is built from four prote
 ## Interactive model
 :::
 
-::: {.content-visible unless-format="html"}
-## The model in pictures
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself: Secret message decoder"}
 Transcribe a short gene into mRNA, then translate it codon by codon with the codon table. The one-letter codes of the amino acids spell a hidden word.
@@ -119,6 +115,10 @@ decoder()
 
 ::: {.content-visible unless-format="html"}
 ![The DNA sequence ATG GGT GAA AAC GAA ACT ATT TGT TCT TAA is transcribed into mRNA and translated into the amino acids M G E N E T I C S, followed by a stop codon.](../assets/fallback/decoder.svg)
+
+::: {.qr-model model="decoder" title="Secret message decoder"}
+Turn a short gene into a protein, one codon at a time, and find the hidden word.
+:::
 :::
 
 ::::: {.content-visible when-format="html"}
