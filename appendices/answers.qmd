@@ -219,16 +219,17 @@ In the online version, each quiz question gives instant feedback on every option
 
 ## Complex traits: genes and environment {.unnumbered}
 
-**Question 6.1.** Correct answer: C.
+**Question 6.1.** Correct answer: B.
 
-- A. 1 in 4 — 1 in 4 is the chance that a child *will* have the condition.
-- B. 1 in 2 — 1 in 2 is the chance that a child will be a carrier. Carriers do not have the condition, but they are not the only children without it.
-- C. 3 in 4 — Correct. Three of the four boxes in the Punnett square hold at least one working allele.
+- A. People with β-thalassemia — The condition needs two non-working copies.
+- B. Healthy carriers — Correct. For a condition like this, the genotype places each person in a clear group.
+- C. It depends mostly on diet and exercise — The genotype at this one gene decides the group. This chapter is about traits that work differently.
 
-**Question 6.2.** Correct answer: B.
+**Question 6.2.** Correct answer: C.
 
-- A. True — Most variants lie outside genes or do not change what a gene does.
-- B. False — Correct. Of the millions of variants in each genome, only a small number matter for health.
+- A. They cause disease — Only a small number of variants do.
+- B. They protect against disease — Some do, but only a few.
+- C. They have little or no effect — Correct. Most lie outside genes or do not change what a gene does.
 
 **Question 6.3.** Correct answer: C.
 
@@ -650,21 +651,21 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Practice case 6.1** (A study pooled 30,111 pairs of twins from eight wealthy countries [...)
 
-1. Within each of these countries, most of the differences in height between men come from differences in their genes. It does not mean that 90% of one man's height is genetic.
-2. Any reasonable answer, for example how well children are fed, how often they are ill, or family income.
+1. Any reasonable answer, for example how well children are fed, how often they are ill, or family income.
+2. No. The same trait had a different heritability in men and in women, and in women it also differed more between countries. Heritability depends on the group and its environment.
 3. No. Heritability describes differences *within* a group. It says nothing about the cause of differences *between* groups, which could come from genes, the environment or both. The Dutch rise over 150 years shows how much the environment can change average height.
 
-**Practice case 6.2** (Phenylketonuria (PKU) is caused by variants in both copies of the *...)
+**Practice case 6.2** (A 45-year-old man has a mother and a brother with type 2 diabetes. ...)
 
-1. Recessive: a person needs variants in both copies of *PAH* to have the condition.
-2. The brain damage builds up after birth as phenylalanine from food accumulates. Finding the condition in the first days of life means the diet can start before damage is done.
-3. A genetic cause does not mean a fixed outcome. In PKU, a change in the environment (the diet) prevents most of the harm.
+1. His chance is higher than that of a man without affected relatives. It does not tell him that he will develop diabetes, or whether the cause lies in shared genes, shared habits or both.
+2. No. Many variants contribute to type 2 diabetes, each with a small effect. Rare forms of diabetes caused by a single gene do exist, and Advanced chapter A2 describes them.
+3. People like him, with raised blood sugar, developed diabetes less than half as often each year when they changed their diet and activity. What he does makes a difference, although it does not remove the risk.
 
-**Practice case 6.3** (Thomas and Sarah both have brown eyes. Their son Jack has blue eyes...)
+**Practice case 6.3** (Two parents with brown eyes have a son with blue eyes. Use the simp...)
 
-1. Both are Bb. Jack has blue eyes, so he is bb, and he got one b from each parent. Both parents have brown eyes, so each also has a B.
+1. Both are *Bb*. The son has blue eyes, so he is *bb*, and he got one *b* from each parent. Both parents have brown eyes, so each also has a *B*.
 2. 1 in 4, as in any cross between two *Bb* parents (Chapter 3).
-3. The *HERC2* variant explains only part of the variation in eye color (about two-thirds in one study). Other genes also affect how much pigment the iris makes, giving greens, hazels and shades, and occasionally an eye color the simple model does not predict.
+3. This variant explains only part of the variation in eye color. Other genes also affect how much pigment the iris makes, so some people have an eye color that the simple model does not predict.
 
 ### Population genetics and human ancestry {.unnumbered}
 

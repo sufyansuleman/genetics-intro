@@ -345,8 +345,9 @@ Learners write a sentence of five three-letter words, such as THE DOG SAW THE CA
 2. Explain why many genes of small effect produce a smooth, bell-shaped spread of values.
 3. Give examples of the environment changing a trait, including a trait controlled by one gene.
 4. Say what heritability measures, and what it does not.
-5. Explain why eye color and earlobe shape are not simple one-gene traits.
-6. Describe what epigenetic marks are, without overstating what they do.
+5. Explain what a family history of a common disease means for a person's own risk.
+6. Explain why eye color and earlobe shape are not simple one-gene traits.
+7. Describe what epigenetic marks are, without overstating what they do.
 
 ### Timing
 
@@ -376,6 +377,7 @@ Learners roll one die 20 times and tally the results, then roll five dice togeth
 3. What does a baby with PKU eat to prevent most of the brain damage? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 4. Heritability of adult height in men is about 0.9. Does this mean 90% of one man's height comes from his genes? Explain. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 5. What do epigenetic marks change: the DNA letters or which genes a cell uses? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+6. A man's mother has type 2 diabetes. Does this mean that he will develop it? Explain. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ### Worksheet answers
 
@@ -385,6 +387,7 @@ Learners roll one die 20 times and tally the results, then roll five dice togeth
 3. A special low-phenylalanine diet, started soon after birth.
 4. No. Heritability describes the share of differences between people in a group, in one place and time. It is not about one person.
 5. Which genes a cell uses. The marks do not change the DNA letters.
+6. No. His chance is higher than average, but it is not certain. Many genes and his way of living both play a part, and lifestyle changes can lower the chance.
 :::
 
 ## Chapter 7: Population genetics and human ancestry {.unnumbered}

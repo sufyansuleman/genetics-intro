@@ -7,23 +7,25 @@ Records from the Netherlands show that the average height of Dutch people has be
 ## Recap
 
 ::: {.quiz #q6-1}
-Thomas and Sarah are both carriers of β-thalassemia, and their daughter Lily has the condition. What is the chance that their next child will *not* have it?
+A person has one working and one non-working copy of *HBB*. Which group does the person belong to?
 
-- [ ] 1 in 4
-  : 1 in 4 is the chance that a child *will* have the condition.
-- [ ] 1 in 2
-  : 1 in 2 is the chance that a child will be a carrier. Carriers do not have the condition, but they are not the only children without it.
-- [x] 3 in 4
-  : Correct. Three of the four boxes in the Punnett square hold at least one working allele.
+- [ ] People with β-thalassemia
+  : The condition needs two non-working copies.
+- [x] Healthy carriers
+  : Correct. For a condition like this, the genotype places each person in a clear group.
+- [ ] It depends mostly on diet and exercise
+  : The genotype at this one gene decides the group. This chapter is about traits that work differently.
 :::
 
 ::: {.quiz #q6-2}
-True or false: most of the variants in a person's genome harm their health.
+How do most of the variants in a person's genome affect health?
 
-- [ ] True
-  : Most variants lie outside genes or do not change what a gene does.
-- [x] False
-  : Correct. Of the millions of variants in each genome, only a small number matter for health.
+- [ ] They cause disease
+  : Only a small number of variants do.
+- [ ] They protect against disease
+  : Some do, but only a few.
+- [x] They have little or no effect
+  : Correct. Most lie outside genes or do not change what a gene does.
 :::
 
 ## Learning objectives
@@ -34,30 +36,29 @@ After this chapter, you should be able to:
 2. Explain why many genes of small effect produce a smooth, bell-shaped spread of values.
 3. Give examples of the environment changing a trait, including a trait controlled by one gene.
 4. Say what heritability measures, and what it does not.
-5. Explain why eye color and earlobe shape are not simple one-gene traits.
-6. Describe what epigenetic marks are, without overstating what they do.
+5. Explain what a family history of a common disease means for a person's own risk.
+6. Explain why eye color and earlobe shape are not simple one-gene traits.
+7. Describe what epigenetic marks are, without overstating what they do.
 
 ## One gene or many?
 
-Lily's condition depends on one gene. With two working copies of *HBB*, a person does not have β-thalassemia. With one, they are a carrier. With none, they have the condition. People fall into clear groups, and Punnett squares predict the chances well. Traits like this are called **single-gene** or **monogenic** traits.
+β-thalassemia depends on one gene. With two working copies of *HBB*, a person does not have it. With one, they are a carrier. With none, they have the condition. People fall into clear groups, and Punnett squares predict the chances well. Traits like this are called **single-gene** or **monogenic** traits.
 
-Most human traits are not like this. Height, weight, blood pressure and the risk of common diseases such as type 2 diabetes do not come in a few neat groups but are shaped by many genes, each with a small effect. A trait like this is called **polygenic** ("many genes"). Most polygenic traits are also affected by the environment: food, illness, exercise, smoking and much more. A trait shaped by many genes together with the environment is called **multifactorial**.
+Most human traits are not like this. Height, weight, blood pressure and the risk of common diseases do not come in a few neat groups. Many genes shape them, each with a small effect. A trait like this is called **polygenic** ("many genes"). Most polygenic traits are also affected by the environment, such as food, illness, exercise and smoking. A trait shaped by many genes together with the environment is called **multifactorial**.
 
-It helps to picture a spectrum. At one end are traits that depend almost entirely on one gene, such as β-thalassemia and Huntington disease. In the middle are traits shaped by many genes and the environment together, such as height and type 2 diabetes. At the other end are traits that depend almost entirely on the environment, such as the language you speak. Your genes let you learn a language, but which one you learn depends on where you grow up.
-
-![Traits range from mostly one gene, through many genes plus the environment, to mostly the environment.](../assets/svg/ch06-spectrum.svg){#fig-ch6-spectrum fig-alt="A horizontal bar labeled from left to right: mostly one gene, many genes plus environment, mostly environment. Under the left end: β-thalassemia and Huntington disease. Under the middle: height and type 2 diabetes. Under the right end: the language you speak."}
+The spectrum in Chapter 0 (@fig-ch06-spectrum) places these traits side by side. β-thalassemia lies near one end, and the language you speak lies at the other. This chapter is about the wide middle.
 
 ## Why many genes make a bell curve
 
-Suppose height depended on one gene with two alleles, one "tall" and one "short". Chapter 3 showed that a gene like this gives three possible genotypes: two tall alleles, one of each, or two short alleles. If each "tall" allele adds the same amount of height, everyone would fall into one of three height groups.
+Suppose height depended on one gene with two alleles, one "tall" and one "short". Chapter 3 showed that a gene like this gives three possible genotypes. A person has two tall alleles, one of each, or two short alleles. If each "tall" allele adds the same amount of height, everyone would fall into one of three height groups.
 
-Now add a second gene. Each person has four alleles that affect height, and anywhere from none to all four can be "tall" alleles. That gives five groups. With ten genes there are 21 groups, and with a hundred genes there are so many that the groups blur into a smooth range. This is called **continuous variation**: the values run smoothly from low to high, with no clear gaps.
+Now add a second gene. Each person has four alleles that affect height, and anywhere from none to all four can be "tall" alleles. That gives five groups. With ten genes there are 21 groups, and with a hundred genes there are so many that the groups blur into a smooth range (@fig-ch6-bell). This is called **continuous variation**. The values run from low to high with no clear gaps.
 
-As genes are added, something else happens: extreme values become rare. To be very tall in this model, a person would need "tall" alleles at almost every gene, which is unlikely, just as rolling five dice rarely gives five sixes. Most people get a mix and land near the middle. The result is a **bell curve**, or **normal distribution**: many people near the average and fewer and fewer toward each end. The heights of adult men, or of adult women, follow this shape closely.
+As genes are added, something else happens. Extreme values become rare. To be very tall in this model, a person would need "tall" alleles at almost every gene, which is unlikely, just as rolling five dice rarely gives five sixes. Most people get a mix and land near the middle. The result is a **bell curve**, or **normal distribution**, with many people near the average and fewer and fewer toward each end. The heights of adult men, or of adult women, follow this shape closely.
 
 ![The more genes add to a trait, the more groups there are and the smoother the curve.](../assets/svg/ch06-bell-curves.svg){#fig-ch6-bell fig-alt="Three bar charts. With 1 gene there are 3 bars, the middle one twice as tall as the others. With 2 genes there are 5 bars. With 10 genes there are many narrow bars forming a smooth bell shape."}
 
-The shuffle of Chapter 3 also explains why brothers and sisters can differ so much. Oliver is 17 and tall, his sister Grace is 14 and short for her age, and their parents, Emma and Paul, are of average height. Each parent passes on a different random half of their alleles to each child. Part of the reason for the difference is probably that Oliver happened to get more "tall" alleles from both parents, and Grace fewer. Children of the same parents can land at quite different places on the curve.
+The shuffle of Chapter 3 also explains why brothers and sisters can differ so much. Imagine two parents of average height with a tall son and a short daughter. Each parent passes on a different random half of their alleles to each child. The son probably happened to receive more "tall" alleles from both parents, and the daughter fewer. Children of the same parents can land at quite different places on the curve.
 
 ## The role of the environment
 
@@ -69,37 +70,46 @@ Many countries now test newborn babies for PKU with a drop of blood from the hee
 
 So "Is it genes or environment?" is usually the wrong question. For most traits, the answer is both, working together.
 
+## Common diseases: many genes and the environment
+
+Type 2 diabetes shows how this works in medicine. In this condition, blood sugar stays too high because the body makes too little insulin or responds to it poorly. A study of more than 2.5 million people found about 1,300 genetic signals for it, typically with very small effects [@suzuki2024]. No single one of them decides who becomes ill.
+
+Type 2 diabetes often runs in families. In a large European study, people with an affected parent, brother or sister were almost three times as likely to develop it as people without one [@interact2012]. A **family history** like this means a raised chance, not a certainty. Relatives share genes, but they also share homes, food and habits. The study could explain only a small part of the raised chance by body weight, habits and the gene variants known at the time.
+
+The chance can also be lowered. In a trial of 3,234 adults with raised blood sugar, one group was helped to lose some weight and to be active for at least 150 minutes a week. Over about three years, this group had 58% fewer new cases of diabetes than a group given a placebo [@knowler2002]. The benefit became smaller over the next 20 years, and many people still developed diabetes. But those in the lifestyle group typically had about three and a half more years without it [@dpp2025]. A family history is therefore a reason to act early.
+
 ## What heritability means
 
 How much do genes matter for a trait like height? Scientists answer with a number called **heritability**. It is the share of the *differences* between people in a group that comes from genetic differences between them. It runs from 0 (none of the differences are genetic) to 1 (all of them are).
 
-One way to estimate heritability is to study twins. **Identical twins** come from one fertilized egg and share nearly all their DNA. **Non-identical twins** come from two eggs. Like any brothers and sisters, they share about half of the DNA that varies between people. Both kinds of twins usually grow up together. If identical twins are more alike in a trait than non-identical twins, this suggests that genes matter for that trait.
+One way to estimate heritability is to study twins. **Identical twins** come from one fertilized egg and share nearly all their DNA. **Non-identical twins** come from two eggs. Like any brothers and sisters, they share about half of the DNA that varies between people. Both kinds of twins usually grow up together. If identical twins are more alike in a trait than non-identical twins, this suggests that genes matter for that trait (@fig-ch6-twins).
 
-![Twin studies compare how alike identical and non-identical twins are.](../assets/svg/ch06-twins.svg){#fig-ch6-twins fig-alt="Two pairs of simple figures. The identical twins share nearly all their DNA, shown as a nearly full bar. The non-identical twins share about half, shown as a half-full bar. Both pairs grow up together. A note says that if identical twins are more alike than non-identical twins, genes matter for that trait."}
+![Twin studies compare how alike identical and non-identical twins are.](../assets/svg/ch06-twins.svg){#fig-ch6-twins fig-alt="Two pairs of simple figures. The identical twins share nearly all their DNA, shown as a nearly full bar. The non-identical twins share about half, shown as a half-full bar. Both pairs grow up together. A note says that if identical twins are more alike in a trait than non-identical twins, this suggests that genes matter for it."}
 
 A study of more than 30,000 twin pairs in eight wealthy countries estimated the heritability of adult height at 0.87 to 0.93 in men [@silventoinen2003]. In other words, in those countries, most of the differences in height between men came from differences in their genes.
 
-Heritability is easy to misread. It describes differences within a group, in one place and time, and does not say that 90% of *your* height comes from your genes. Nor does a high heritability mean that a trait cannot change. Height is highly heritable, yet the average Dutch height rose by many centimeters in 150 years. Heritability describes who is taller than whom, not how tall everyone can become.
+Heritability is easy to misread in two ways.
+
+- **It is not about one person.** It does not say that 90% of *your* height comes from your genes. It describes the differences within a group, in one place and at one time.
+- **It does not mean that a trait cannot change.** Height is highly heritable, yet the average Dutch height rose by many centimeters in 150 years. Better living conditions made the whole population taller, while genes still explained most of who was taller than whom.
 
 ## Eye color, earlobes and other "one-gene" traits
 
-Many school books describe eye color as a single-gene trait: brown is dominant and blue is recessive. The real picture is more complicated.
+Many school books describe eye color as a single-gene trait in which brown is dominant and blue is recessive. The real picture is more complicated.
 
-Much of the difference between blue and brown eyes comes from one variant, but it is not in the gene that makes pigment. It sits inside a gene called *HERC2*, in a stretch of DNA that works as a switch for the neighboring gene *OCA2* [@eiberg2008; @visser2012]. The OCA2 protein helps cells in the iris make the brown pigment melanin. With the brown-associated allele, the switch works well: plenty of OCA2 protein, plenty of pigment, brown eyes. With the blue-associated allele, the switch is weaker: less OCA2 protein, little pigment, blue eyes. This is an example of one gene controlling another.
+Much of the difference between blue and brown eyes comes from one variant. It lies inside a gene called *HERC2*, but it does not act through that gene. It sits in an enhancer, a stretch of regulatory DNA (Chapter 2) that controls the neighboring gene *OCA2* [@eiberg2008; @visser2012]. The OCA2 protein helps cells in the iris make the brown pigment melanin. With the brown-associated allele, the enhancer works well, and the iris makes plenty of OCA2 protein and pigment. With the blue-associated allele, the enhancer is weaker, and the iris makes little of either (@fig-ch6-herc2).
 
-![A switch inside *HERC2* controls how much OCA2 protein is made, which sets how much pigment the iris makes.](../assets/svg/ch06-herc2-oca2.svg){#fig-ch6-herc2 fig-alt="A stretch of DNA with HERC2 on the left and OCA2 on the right. A switch region inside HERC2, labeled rs12913832, has an arrow to OCA2. Below, two rows. Brown-associated allele: switch on, much OCA2 protein, much pigment, brown. Blue-associated allele: switch weaker, little OCA2 protein, little pigment, blue. A note says other genes add greens, hazels and shades."}
+![An enhancer inside *HERC2* controls how much OCA2 protein is made, and so how much pigment the iris makes.](../assets/svg/ch06-herc2-oca2.svg){#fig-ch6-herc2 fig-alt="A stretch of DNA with HERC2 on the left and OCA2 on the right. An enhancer inside HERC2, the site of the variant rs12913832, has an arrow to OCA2. Below, two rows. Brown-associated allele: strong enhancer, much OCA2 protein, much pigment, brown. Blue-associated allele: weak enhancer, little OCA2 protein, little pigment, blue. A note says other genes add greens, hazels and shades."}
 
-Jack has blue eyes. He inherited one blue-associated allele from his father Thomas, who got it from his mother Margaret. He inherited another from his mother Sarah, who got it from her mother Anne. Thomas and Sarah each have one copy, and both have brown eyes.
+This one variant predicts eye color well, but not perfectly. In a study of people of mainly northern European ancestry, it explained about two-thirds of the variation in eye color [@sturm2008]. Other genes add greens, hazels and shades. Eye color is really a polygenic trait with one variant of large effect.
 
-This one variant predicts eye color well, but not perfectly. In one large study of people of European ancestry, it explained about two-thirds of the variation in eye color [@sturm2008]. Other genes add greens, hazels and shades, so eye color is really a polygenic trait with one gene of large effect.
-
-Other "classic" single-gene traits fare worse. A study of nearly 75,000 people found 49 regions of the genome linked to whether earlobes are attached [@shaffer2017]. And a 1975 study found no evidence for a genetic basis of tongue rolling at all [@martin1975].
+Other "classic" single-gene traits fare worse. A study of nearly 75,000 people found 49 regions of the genome linked to whether earlobes are attached [@shaffer2017]. A 1975 study found no evidence for a genetic basis of tongue rolling [@martin1975].
 
 ## Epigenetics: chemical marks that switch genes on and off
 
 Almost every cell in your body has the same DNA. Yet a liver cell and a skin cell use very different sets of genes (Chapter 2). Part of what keeps each cell type using the right genes is a set of chemical marks attached to the DNA and to the proteins it is wrapped around. These marks are called **epigenetic** marks ("epi" means "on top of"). They do not change the letters of the DNA, only which genes a cell uses.
 
-Some epigenetic marks change in response to the environment, such as diet, stress or smoking. This has led to headlines claiming that people pass the effects of their life experiences to their children and grandchildren through these marks.
+Some epigenetic marks change in response to the environment. Smoking, for example, changes many marks in blood cells, and most of these return toward normal within about five years of quitting [@joehanes2016]. Findings like this have led to headlines claiming that people pass the effects of their life experiences to their children and grandchildren through these marks.
 
 The evidence for that in humans is weak. Epigenetic marks are largely erased and rewritten when eggs and sperm are made, and again in the early embryo [@horsthemke2018]. Studies that seem to show effects across generations are hard to interpret, because families also share genes, homes, food and habits [@horsthemke2018]. Epigenetics is a real and important part of how genes are used. Whether it carries experiences from one generation to the next in humans is still an open question.
 
@@ -120,23 +130,12 @@ heightSim({genes: 1})
 ```
 :::
 
-::: {.content-visible unless-format="html"}
-![Heights of 1,000 simulated people when height depends on 1, 10 or 100 genes.](../assets/fallback/height-sim.svg)
-
-::: {.qr-model model="height-sim" title="Build a height"}
-Change the number of genes and watch the spread of heights take shape.
-:::
-:::
-
 ## Activity
 
 ::: {.activity safety="No hazards."}
 **Dice heights**
 
-**Materials**
-
-- Five ordinary dice per group
-- Paper and a pen
+**Materials:** five ordinary dice per group, paper and a pen.
 
 1. Roll one die 20 times. Make a tally of how often each number (1 to 6) comes up.
 2. Now roll all five dice together 20 times. Each time, add up the five numbers and tally the total (it will be between 5 and 30).
@@ -198,7 +197,7 @@ Headlines often announce "the gene for" height, intelligence or a common disease
 
 "Gene for" thinking also makes traits seem fixed and set at birth. Psychologists call this **genetic essentialism**, and it leads people to overrate genetic explanations even when the evidence is weak [@darnimrod2011].
 
-When you read "scientists find the gene for X", it usually means "scientists find a variant linked to a small change in the chance of X". A gene of large effect, like *HBB* for β-thalassemia, or a single strong switch, like the one in *HERC2* for eye color, is the exception, not the rule.
+When you read "scientists find the gene for X", it usually means "scientists find a variant linked to a small change in the chance of X". A gene of large effect, like *HBB* for β-thalassemia, is the exception, not the rule.
 :::
 
 ## In depth
@@ -206,7 +205,7 @@ When you read "scientists find the gene for X", it usually means "scientists fin
 ::: {.callout-note title="In depth" collapse="true"}
 **Finding many small effects: GWAS**
 
-How do scientists find thousands of variants that each change height by only a tiny amount? They use a **genome-wide association study (GWAS)**, which reads the DNA of many people at hundreds of thousands to millions of SNPs (Chapter 5) and asks, at each one, whether one allele is more common in taller people. Results are shown in a **Manhattan plot**, with one dot per SNP. Tall peaks mark regions linked to the trait.
+How do scientists find thousands of variants that each change height by only a tiny amount? They use a **genome-wide association study (GWAS)**. It reads the DNA of many people at hundreds of thousands to millions of SNPs (Chapter 5). At each one, it asks whether one allele is more common in taller people. Results are shown in a **Manhattan plot**, with one dot per SNP (@fig-ch6-gwas). Tall peaks mark regions linked to the trait.
 
 ![A schematic Manhattan plot. Each dot is one SNP. Peaks above the dashed line mark regions linked to the trait.](../assets/svg/ch06-gwas.svg){#fig-ch6-gwas fig-alt="A schematic plot with chromosomes 1 to 22 along the bottom and strength of evidence up the side. Dots form low bands, with several tall peaks above a dashed significance line, labeled regions linked to height. Not real data."}
 
@@ -214,11 +213,7 @@ The largest height GWAS so far studied 5.4 million people and found 12,111 indep
 
 **Polygenic scores and their limits**
 
-Adding up a person's many small-effect alleles gives a **polygenic score**. The height variants together accounted for about 40% of the differences in height in people of European ancestry, but only about 10 to 20% in people of other ancestries [@yengo2022]. One reason is that most GWAS have studied people of European ancestry. Across 17 traits, polygenic scores built this way were 2.5 times less accurate in people of East Asian ancestry and 4.9 times less accurate in people of African ancestry [@martin2019]. Polygenic scores also predict averages for groups much better than they predict one person's trait.
-
-**Heritability belongs to a population**
-
-In the same twin study, heritability of height in women was lower than in men and varied more between countries (0.68 to 0.84). The main reason was that the shared family environment mattered more for women [@silventoinen2003]. Heritability is not a fixed property of a trait: it can differ between countries, between groups and over time.
+Adding up a person's many small-effect alleles gives a **polygenic score**. The height variants together accounted for about 40% of the differences in height in people of European ancestry, but only about 10 to 20% in people of other ancestries [@yengo2022]. One reason is that most GWAS have studied people of European ancestry. One analysis tested scores built from European data on 17 traits. On average they were 2.5 times less accurate in people of East Asian ancestry and 4.9 times less accurate in people of African ancestry [@martin2019]. Polygenic scores also predict averages for groups much better than they predict one person's trait.
 
 **Can the same disease come from one gene in one family and many genes in another?** Advanced chapter A2 explains how.
 :::
@@ -228,54 +223,55 @@ In the same twin study, heritability of height in women was lower than in men an
 ::: {.practice-case #pc6-1 tag="Real"}
 A study pooled 30,111 pairs of twins from eight wealthy countries [@silventoinen2003]. Average height was greatest in the Netherlands (184 cm in men, 171 cm in women) and least in Italy (177 cm in men, 163 cm in women). The heritability of height was 0.87 to 0.93 in men and 0.68 to 0.84 in women.
 
-1. In your own words, what does a heritability of about 0.9 mean for men in these countries?
-2. Heritability was lower in women, because the shared family environment mattered more for them. Suggest one part of a family's environment that could affect a girl's height.
-3. Dutch men are on average 7 cm taller than Italian men. Does the high heritability show that this difference is genetic?
+1. Heritability was lower in women, because the shared family environment mattered more for them. Suggest one part of a family's environment that could affect a girl's height.
+2. Does this result show that heritability is a fixed property of a trait?
+3. Dutch men were on average 7 cm taller than Italian men. Does the high heritability show that this difference is genetic?
 
 ::: answer
-1. Within each of these countries, most of the differences in height between men come from differences in their genes. It does not mean that 90% of one man's height is genetic.
-2. Any reasonable answer, for example how well children are fed, how often they are ill, or family income.
+1. Any reasonable answer, for example how well children are fed, how often they are ill, or family income.
+2. No. The same trait had a different heritability in men and in women, and in women it also differed more between countries. Heritability depends on the group and its environment.
 3. No. Heritability describes differences *within* a group. It says nothing about the cause of differences *between* groups, which could come from genes, the environment or both. The Dutch rise over 150 years shows how much the environment can change average height.
 :::
 :::
 
-::: {.practice-case #pc6-2 tag="Real"}
-Phenylketonuria (PKU) is caused by variants in both copies of the *PAH* gene. Without treatment it causes severe intellectual disability. With a low-phenylalanine diet started soon after birth, children who stay on the diet usually develop intelligence in the normal range [@blau2010; @vanspronsen2021].
+::: {.practice-case #pc6-2 tag="Hypothetical"}
+A 45-year-old man has a mother and a brother with type 2 diabetes. A blood test shows that his own blood sugar is raised, but he does not have diabetes. He says, "It is in my genes, so I will get it whatever I do."
 
-1. Is PKU inherited as a dominant or a recessive condition? How do you know?
-2. Why does testing newborn babies make such a difference for this condition?
-3. Someone says: "PKU is genetic, so nothing can be done about it." How would you answer?
+1. What does his family history tell him, and what does it not tell him?
+2. Would testing one "diabetes gene" show whether he will develop type 2 diabetes?
+3. In the trial described in this chapter, about 11 in 100 people developed diabetes each year in the placebo group, and about 5 in 100 in the lifestyle group [@knowler2002]. How would you use these numbers to answer him?
 
 ::: answer
-1. Recessive: a person needs variants in both copies of *PAH* to have the condition.
-2. The brain damage builds up after birth as phenylalanine from food accumulates. Finding the condition in the first days of life means the diet can start before damage is done.
-3. A genetic cause does not mean a fixed outcome. In PKU, a change in the environment (the diet) prevents most of the harm.
+1. His chance is higher than that of a man without affected relatives. It does not tell him that he will develop diabetes, or whether the cause lies in shared genes, shared habits or both.
+2. No. Many variants contribute to type 2 diabetes, each with a small effect. Rare forms of diabetes caused by a single gene do exist, and Advanced chapter A2 describes them.
+3. People like him, with raised blood sugar, developed diabetes less than half as often each year when they changed their diet and activity. What he does makes a difference, although it does not remove the risk.
 :::
 :::
 
 ::: {.practice-case #pc6-3 tag="Hypothetical"}
-Thomas and Sarah both have brown eyes. Their son Jack has blue eyes. Use the simple model in which one *HERC2* allele is brown-associated (B) and one is blue-associated (b), and B is dominant.
+Two parents with brown eyes have a son with blue eyes. Use the simple model in which one allele is brown-associated (*B*), the other is blue-associated (*b*), and *B* is dominant.
 
-1. What must Thomas's and Sarah's genotypes be?
+1. What must the parents' genotypes be?
 2. What is the chance that their next child will have blue eyes?
 3. In real families, this model gives the wrong answer now and then. Why?
 
 ::: answer
-1. Both are Bb. Jack has blue eyes, so he is bb, and he got one b from each parent. Both parents have brown eyes, so each also has a B.
+1. Both are *Bb*. The son has blue eyes, so he is *bb*, and he got one *b* from each parent. Both parents have brown eyes, so each also has a *B*.
 2. 1 in 4, as in any cross between two *Bb* parents (Chapter 3).
-3. The *HERC2* variant explains only part of the variation in eye color (about two-thirds in one study). Other genes also affect how much pigment the iris makes, giving greens, hazels and shades, and occasionally an eye color the simple model does not predict.
+3. This variant explains only part of the variation in eye color. Other genes also affect how much pigment the iris makes, so some people have an eye color that the simple model does not predict.
 :::
 :::
 
 ## Summary
 
-- **Single-gene** traits fall into clear groups. Most traits are **polygenic**: shaped by many genes of small effect, usually together with the environment.
+- **Single-gene** traits fall into clear groups. Most traits are **polygenic**. They are shaped by many genes of small effect, usually together with the environment.
 - Many genes of small effect produce **continuous variation** and a bell-shaped curve.
-- The environment changes traits: the Dutch grew much taller in 150 years, and a diet prevents most of the harm of PKU.
+- The environment changes traits. The Dutch grew much taller in 150 years, and a diet prevents most of the harm of PKU.
+- A **family history** of a common disease means a raised chance, not a certainty. For type 2 diabetes, changes in lifestyle lower the chance.
 - **Heritability** describes the share of differences in a group that comes from genetic differences. It is not about one person, and it does not mean a trait cannot change.
-- Eye color, earlobes and tongue rolling are not simple single-gene traits. In eye color, a switch in *HERC2* controls the gene *OCA2*.
+- Eye color, earlobes and tongue rolling are not simple single-gene traits. In eye color, an enhancer that lies inside *HERC2* controls the gene *OCA2*.
 - **Epigenetic** marks change which genes a cell uses, not the DNA letters. Evidence that they carry experiences across generations in humans is weak.
 
 ## Next: Population genetics and human ancestry
 
-Jack's grandfather Peter is 80 and drinks milk every day without trouble. Many adults around the world cannot digest milk sugar well. Why does this differ so much between parts of the world? Chapter 7 looks at how genetic variation is shared among human populations, and why "race" is a poor guide to it.
+Some adults drink milk every day without trouble. Many others cannot digest milk sugar well. Why does this differ so much between parts of the world? Chapter 7 looks at how genetic variation is shared among human populations, and why "race" is a poor guide to it.

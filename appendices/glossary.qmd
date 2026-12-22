@@ -203,6 +203,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 
 ## F {.unnumbered .unlisted}
 
+[family history]{#gl-family-history}
+: Information about which relatives have had a condition. For a common disease it points to a raised chance, not a certainty, because relatives share both genes and environment. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
+
 [fertilization]{#gl-fertilization}
 : The joining of an egg and a sperm. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
 <title id="t">Identical and non-identical twins grow up together</title>
-<desc id="d">Two panels. Left: identical twins, drawn as two matching figures, share nearly all their DNA, shown as two nearly full bars. Right: non-identical twins, drawn as two different figures, share about half their DNA, like any siblings, shown as two half-filled bars. Both pairs grow up together in the same home. Bottom note: if identical twins are more alike than non-identical twins, genes matter for that trait.</desc>
+<desc id="d">Two panels. Left: identical twins, drawn as two matching figures, share nearly all their DNA, shown as two nearly full bars. Right: non-identical twins, drawn as two different figures, share about half their DNA, like any siblings, shown as two half-filled bars. Both pairs grow up together in the same home. Bottom note: if identical twins are more alike in a trait than non-identical twins, this suggests that genes matter for it.</desc>
 <defs>
 <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D55E00" stroke-width="3"/></pattern>
 <g id="person"><circle cx="0" cy="-70" r="20"/><path d="M-30 0 V-34 Q-30 -48 -16 -48 H16 Q30 -48 30 -34 V0 Z"/></g>
@@ -28,6 +28,6 @@
 <text x="570" y="290" font-size="16" text-anchor="middle">like any siblings</text>
 </g>
 <rect x="10" y="324" width="740" height="76" fill="#e6f1f8" stroke="#0072B2" stroke-width="4"/>
-<text x="380" y="356" font-size="18" text-anchor="middle">If identical twins are more alike than non-identical twins,</text>
-<text x="380" y="382" font-size="18" font-weight="700" text-anchor="middle">genes matter for that trait.</text>
+<text x="380" y="356" font-size="18" text-anchor="middle">If identical twins are more alike in a trait than non-identical twins,</text>
+<text x="380" y="382" font-size="18" font-weight="700" text-anchor="middle">this suggests that genes matter for it.</text>
 </svg>

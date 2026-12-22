@@ -303,6 +303,11 @@
   aliases: []
   def: "How strongly a condition shows in people who do have it, such as how severe it is or how early it starts."
   chapter: advanced/a1-rare-monogenic.qmd
+- term: family history
+  slug: family-history
+  aliases: []
+  def: "Information about which relatives have had a condition. For a common disease it points to a raised chance, not a certainty, because relatives share both genes and environment."
+  chapter: chapters/06-many-genes.qmd
 - term: fertilization
   slug: fertilization
   aliases: []

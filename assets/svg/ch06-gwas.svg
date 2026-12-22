@@ -777,7 +777,7 @@
 <circle cx="743.3" cy="252.3" r="3" fill="#adb5bd"/>
 </g>
 <line x1="70" y1="183.9" x2="744" y2="183.9" stroke="#000" stroke-width="2" stroke-dasharray="8 5"/>
-<text x="740" y="175.9" font-size="16" text-anchor="end">significance line</text>
+<text x="740" y="158" font-size="16" text-anchor="end">significance line</text>
 <text x="58" y="40" font-size="16" text-anchor="end">strong</text>
 <text x="58" y="270" font-size="16" text-anchor="end">weak</text>
 <text x="18" y="152" font-size="16" text-anchor="middle" transform="rotate(-90 18 152)">strength of evidence</text>
