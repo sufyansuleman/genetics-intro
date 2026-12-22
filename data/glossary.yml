@@ -163,6 +163,11 @@
   aliases: []
   def: "The DNA strand opposite the template strand. The RNA has the same sequence as this strand, with U wherever the DNA has T."
   chapter: chapters/02-gene-to-protein.qmd
+- term: codominant
+  slug: codominant
+  aliases: []
+  def: "Describes alleles that both show their effect in the same person, such as the blood group alleles *A* and *B*."
+  chapter: chapters/03-inheritance.qmd
 - term: codon
   slug: codon
   aliases: [codons]
@@ -668,6 +673,11 @@
   aliases: [non-identical twin]
   def: "Twins who come from two eggs. Like any brothers and sisters, they share about half of the DNA that varies between people."
   chapter: chapters/06-many-genes.qmd
+- term: nondisjunction
+  slug: nondisjunction
+  aliases: []
+  def: "An error in meiosis in which chromosomes fail to separate, so an egg or sperm can receive one chromosome too many or too few."
+  chapter: chapters/03-inheritance.qmd
 - term: nonsense
   slug: nonsense-variant
   aliases: [nonsense variant]

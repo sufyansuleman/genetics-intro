@@ -2,7 +2,7 @@
 
 ## Introduction
 
-In February and March 1865, a monk named Gregor Mendel read a paper to the Natural History Society of Brno, in what is now the Czech Republic [@mendel1866]. He described experiments on pea plants that, in his own words, had taken eight years. He had crossed plants and counted their offspring by the thousand: one experiment alone produced 7,324 seeds. The counts fell into simple ratios that repeated from trait to trait. Nobody in the room knew about DNA, chromosomes or genes. How could counting peas reveal rules that still predict the chances for a human family today?
+In February and March 1865, a monk named Gregor Mendel read a paper to the Natural History Society of Brno, in what is now the Czech Republic [@mendel1866]. He described experiments on pea plants that, in his own words, had taken eight years. He had crossed plants and counted their offspring by the thousand, and one experiment alone produced 7,324 seeds. The counts fell into simple ratios that repeated from trait to trait. Nobody in the room knew about DNA, chromosomes or genes. How could counting peas reveal rules that still predict the chances for a human family today?
 
 ## Recap
 
@@ -33,73 +33,81 @@ Two versions of a gene differ by a single DNA letter. What can that change?
 After this chapter, you should be able to:
 
 1. Use the terms allele, genotype, phenotype, homozygous and heterozygous correctly.
-2. Explain dominant and recessive alleles using Mendel's pea crosses.
-3. Describe how meiosis gives each egg or sperm one copy of each chromosome.
+2. Explain dominant and recessive alleles using Mendel's pea crosses, and codominant alleles using blood groups.
+3. Describe how meiosis gives each egg or sperm one copy of each chromosome, and what can happen when it goes wrong.
 4. Explain why siblings differ, using independent assortment and crossing over.
 5. Use a Punnett square and simple probability to predict the children of a couple, and explain why each pregnancy is independent.
 
 ## Genes come in pairs: alleles
 
-Chapter 1 showed that a body cell has 46 chromosomes in 23 pairs, one of each pair from your mother and one from your father. Because the two chromosomes of a pair carry the same genes in the same order, you have two copies of almost every gene.^[Genes on the X and Y chromosomes are an exception in males, who have one X and one Y. Chapter 4 returns to them.]
+Your blood group is A, B, AB or O. Which one you have depends on a single gene, called *ABO*, and on the versions of it that you received from your mother and your father.
 
-The two copies are not always identical, because their DNA sequences can differ by one letter or more. Each version of a gene is called an **allele**. Geneticists often write alleles as letters, such as *A* and *a*.
+You have two copies of this gene, as of almost every gene, because your chromosomes come in pairs. The two chromosomes of a pair carry the same genes at the same positions (@fig-ch3-alleles).^[Genes on the X and Y chromosomes are an exception in males, who have one X and one Y. Chapter 4 returns to them.] The two copies are not always identical, because their DNA sequences can differ by one letter or more. Each version of a gene is called an **allele**. The *ABO* gene has three main alleles, *A*, *B* and *O*. In general examples, two alleles are written as a capital and a small letter, such as *A* and *a* (not blood groups).
 
 The pair of alleles a person carries for a gene is their **genotype**. If both alleles are the same (*AA* or *aa*), the person is **homozygous** for that gene. If they differ (*Aa*), the person is **heterozygous**.
 
-The trait that we can see or measure is the **phenotype**. A phenotype can be the shape of a seed, a blood group, or whether a person has a particular condition. The genotype is the instruction; the phenotype is the result.
+The trait that we can see or measure is the **phenotype**. Examples are the shape of a seed and a medical condition. Some phenotypes, such as blood group, follow directly from the genotype at one gene. Others, such as height, depend on many genes and on the environment, as Chapter 6 explains.
 
-![A pair of chromosomes, one from each parent. The same gene sits at the same position on both, but the two copies can be different alleles.](../assets/svg/ch03-alleles.svg){#fig-ch3-alleles fig-alt="Two matching chromosomes labeled from mother and from father, with a gene marked at the same position. One copy is allele A and the other allele a, giving genotype Aa, heterozygous. Below, three examples: AA homozygous, Aa heterozygous, aa homozygous."}
+![A pair of chromosomes, one from each parent. The same gene sits at the same position on both, but the two copies can be different alleles.](../assets/svg/ch03-alleles.svg){#fig-ch3-alleles fig-alt="Two matching chromosomes, one from the mother with allele A and one from the father with allele a at the same position. Below, three genotypes: AA homozygous, Aa heterozygous, aa homozygous."}
 
 ## Mendel's peas: dominant and recessive alleles
 
-Mendel began with pea plants that were **true-breeding**: plants with round seeds produced only round seeds, generation after generation, and plants with wrinkled seeds produced only wrinkled seeds.
+Mendel began with pea plants that were **true-breeding**. Plants with round seeds produced only round seeds, and plants with wrinkled seeds produced only wrinkled seeds.
 
-He then crossed a round plant with a wrinkled plant. Every plant in the first generation of offspring had round seeds, and the wrinkled trait seemed to have disappeared. But when he let these plants pollinate themselves, wrinkled seeds came back in the second generation, in about one seed out of four.
+He then crossed the two kinds (@fig-ch03-mendel-cross). The seeds that formed on the crossed plants were the first generation of offspring, and all of them were round. Mendel grew these seeds into plants and let the plants pollinate themselves. In the second generation, wrinkled seeds came back, in about one seed out of four.
 
-Mendel explained this with a simple idea. Each plant carries two "factors" for seed shape and passes one of them to each offspring. Today we call these factors alleles. Write the round allele as *R* and the wrinkled allele as *r*. The first-generation plants were all *Rr*, and they had round seeds because one *R* allele is enough to make a seed round.
+Mendel explained this with a simple idea. Each plant carries two "factors" for seed shape and passes one of them to each offspring. Today we call these factors alleles. Write the round allele as *R* and the wrinkled allele as *r*. The first-generation seeds were all *Rr*, and they were round because one *R* allele is enough.
 
 An allele that shows its effect with only one copy is **dominant**. An allele that shows its effect only with two copies is **recessive**. A recessive allele is often a version of a gene that does not work. One working copy usually makes enough protein, so the faulty copy stays hidden.
 
-The same logic applies to people. A person with one working and one non-working copy of *HBB*, the β-globin gene, is a **carrier** of β-thalassemia. Carriers usually have no symptoms or only mild anemia, a shortage of healthy red blood cells. A child who inherits two non-working copies cannot make enough β-globin and has β-thalassemia.
+The same logic applies to people. A person with one working and one non-working copy of *HBB*, the β-globin gene, is a **carrier** of β-thalassemia. Carriers usually have no symptoms or only mild anemia, a shortage of healthy red blood cells [@galanello2010]. A child who inherits two non-working copies cannot make enough β-globin and has β-thalassemia.
 
-![Mendel's seed-shape crosses. The wrinkled trait disappears in the first generation and returns in about a quarter of the second.](../assets/svg/ch03-mendel-cross.svg){#fig-ch03-mendel-cross fig-alt="Three boxes top to bottom: parents, round RR crossed with wrinkled rr; first generation, all round, Rr; after self-pollination, second generation, about 3 round to 1 wrinkled."}
+Not all alleles are simply dominant or recessive. When both alleles show their effect in the same person, they are called **codominant**. The blood group alleles *A* and *B* are an example. Each leads to its own marker, called an antigen, on the surface of red blood cells. A person with one *A* and one *B* allele has both antigens, and so has blood group AB [@dean2005]. The *O* allele gives neither antigen and is recessive to both. A person with blood group A can therefore have the genotype *AA* or *AO*.
+
+![Mendel's seed-shape crosses. The wrinkled trait disappears in the first generation and returns in about a quarter of the second.](../assets/svg/ch03-mendel-cross.svg){#fig-ch03-mendel-cross fig-alt="Three rows of drawn seeds. Parents: round RR and wrinkled rr. First generation: all round, Rr. Second generation, after self-pollination: three round seeds, RR, Rr and Rr, to one wrinkled, rr."}
 
 ## Making eggs and sperm: meiosis
 
-If an egg and a sperm each carried 46 chromosomes, a child would have 92. Instead, eggs and sperm, together called **gametes**, carry 23 chromosomes: one from each pair.
+If an egg and a sperm each carried 46 chromosomes, a child would have 92. Instead, eggs and sperm, together called **gametes**, carry 23 chromosomes, one from each pair. They are made by a special kind of cell division called **meiosis**. It has three steps (@fig-ch3-meiosis):
 
-They are made by a special kind of cell division called **meiosis**. The cell first copies its DNA, as in Chapter 1, and then divides twice. The first division separates the two chromosomes of each pair. The second division separates the two copies of each chromosome that were made when the DNA was copied. The result is four cells, each with one chromosome from every pair. In males all four become sperm, whereas in females only one becomes an egg.
+1. **The DNA is copied.** Each chromosome now consists of two copies, joined together.
+2. **The pairs separate.** In the first division, the two chromosomes of each pair move into different cells.
+3. **The copies separate.** In the second division, the two joined copies of each chromosome come apart.
 
-Because each gamete receives one chromosome of each pair, it carries only one allele of each gene. A parent with genotype *Aa* makes gametes of which half carry *A* and half carry *a*. This is Mendel's **law of segregation**: the two alleles separate when gametes form.
+The result is four cells, each with one chromosome from every pair. In males all four become sperm. In females only one becomes an egg.
 
-At **fertilization**, an egg and a sperm join. The fertilized egg again has 46 chromosomes in 23 pairs, one of each pair from each parent. It then divides by ordinary cell division, called **mitosis**, which copies all 46 chromosomes into every new cell.
+Because each gamete receives one chromosome of each pair, it carries only one allele of each gene. A parent with genotype *Aa* makes gametes of which half carry *A* and half carry *a*. This separation of the two alleles is Mendel's **law of segregation**.
 
-![Meiosis, simplified to one chromosome pair. The two chromosomes of the pair are separated so that each egg or sperm carries one. Fertilization restores the pair.](../assets/svg/ch03-meiosis.svg){#fig-ch3-meiosis fig-alt="Top to bottom: a body cell with two copies of one chromosome; the DNA is copied; division 1 separates the pair; division 2 separates the copies; four cells each carry one copy; an egg and a sperm, each with one copy, join at fertilization to give a cell with two copies."}
+At **fertilization**, an egg and a sperm join. The fertilized egg again has 46 chromosomes in 23 pairs. It then divides by ordinary cell division, called **mitosis**, which copies all 46 chromosomes into every new cell.
+
+Meiosis sometimes goes wrong. If chromosomes fail to separate, an error called **nondisjunction**, an egg or sperm can receive one chromosome too many or too few. Most people with Down syndrome have an extra copy of chromosome 21, usually because of such an error when the egg was formed. The chance rises with the mother's age [@antonarakis2020].
+
+![Meiosis, simplified to one chromosome pair. The two chromosomes of the pair are separated so that each egg or sperm carries one. Fertilization restores the pair.](../assets/svg/ch03-meiosis.svg){#fig-ch3-meiosis fig-alt="A cell with one chromosome pair goes through three numbered steps: the DNA is copied, the pair separates, the copies separate. Four cells result, each with one chromosome. An egg and a sperm then join to give a cell with a pair."}
 
 ## Why siblings differ: shuffling and crossing over
 
 Brothers and sisters have the same parents, yet apart from identical twins they are genetically different. Two steps of meiosis explain why.
 
-The first is **independent assortment**. When the chromosome pairs separate, each pair separates on its own. Whether a gamete receives the mother's or the father's copy of chromosome 1 says nothing about which copy of chromosome 2 it receives. It is like tossing a coin once for each of the 23 pairs, which gives 2^23^, or about 8.4 million, possible combinations from each parent. Mendel saw the same effect in peas: seed shape and seed color were inherited independently of each other.
+The first is **independent assortment**. When the chromosome pairs separate, each pair does so on its own. Whether a gamete receives the mother's or the father's copy of chromosome 1 says nothing about which copy of chromosome 2 it receives. With 23 pairs, this gives 2^23^, or about 8.4 million, possible combinations from each parent. Mendel saw the same effect in peas, where seed shape and seed color were inherited independently of each other.
 
-The second is **crossing over**, also called **recombination**. Before the pairs separate, the two chromosomes of each pair line up side by side and swap matching pieces. Each chromosome that goes into a gamete is therefore a new mixture of the two copies the parent carried. The egg you came from carried chromosomes stitched together from pieces of your two maternal grandparents' chromosomes.
+The second is **crossing over**, also called **recombination** (@fig-ch3-crossing-over). Before the pairs separate, the two chromosomes of each pair line up side by side and swap matching pieces. A chromosome that goes into a gamete is therefore usually a new mixture of the two that the parent carried. The egg you came from carried pieces of the chromosomes of both your maternal grandparents.
 
-Together, these two processes mean that practically every egg and sperm is unique. On average, two siblings inherit the same copy of any given stretch of DNA from a parent about half the time, but which stretches they share differs from one pair of siblings to another.
+Together, these two processes make practically every egg and sperm unique. For any stretch of DNA, two siblings may or may not have received the same copy from a parent. On average, they received the same copy about half of the time. In a study of 4,401 pairs of siblings, this share ranged from about 37% to 62% [@visscher2006]. It does not mean that siblings differ in the other half of their DNA, because most of the sequence is the same in all people.
 
-![Crossing over. The two chromosomes of a pair swap matching pieces, so each carries a new combination of the parent's two copies.](../assets/svg/ch03-crossing-over.svg){#fig-ch3-crossing-over fig-alt="Before: one blue and one orange chromosome side by side. Crossing over: they touch and exchange pieces. After: two chromosomes, each made of blue and orange segments."}
+![Crossing over in one person. The chromosomes that came from this person's mother and father swap matching pieces, which gives new combinations to pass on.](../assets/svg/ch03-crossing-over.svg){#fig-ch3-crossing-over fig-alt="Before: two chromosomes side by side, one plain blue from the person's mother and one hatched yellow from the person's father. After crossing over, each is part blue and part yellow."}
 
 ## Predicting chances: Punnett squares
 
-A **Punnett square** is a grid for working out the possible children of a couple. It is named after the British geneticist Reginald Punnett.
+A **Punnett square** is a grid for working out the possible children of a couple.
 
-Take two carriers, both *Aa*. Each makes gametes carrying *A* or *a*, half of each. Write one parent's gametes across the top and the other's down the side, so that each box shows one combination. The four boxes give one *AA*, two *Aa* and one *aa*. So each child has a 1 in 4 chance of being *aa*, a 1 in 2 chance of being a carrier like the parents, and a 1 in 4 chance of being *AA*.
+Take two carriers, both *Aa* (@fig-ch3-punnett). Each makes gametes carrying *A* or *a*, half of each. Write one parent's gametes across the top and the other's down the side, so that each box shows one combination. The four boxes give one *AA*, two *Aa* and one *aa*. Each child therefore has a 1 in 4 chance of being *aa* and a 1 in 4 chance of being *AA*. The chance of being *Aa*, a carrier like the parents, is 1 in 2.
 
-Two rules of probability matter here.
+Two rules matter here.
 
 - **The chance applies to each pregnancy separately.** Like a coin, meiosis has no memory. If the first child is *aa*, the second child still has a 1 in 4 chance.
 - **Chances of independent events multiply.** The chance that two children are both *aa* is 1/4 × 1/4 = 1/16.
 
-A Punnett square gives expected proportions, not a forecast for a particular family. In a family with three or four children, the actual numbers often differ from 1:2:1, just as four coin tosses rarely give exactly two heads.
+A Punnett square gives expected proportions, not a forecast for a particular family. With only three or four children, the actual numbers often differ from 1:2:1.
 
 ![A Punnett square for two carriers (*Aa* × *Aa*). One box in four is *aa*.](../assets/svg/ch03-punnett.svg){#fig-ch3-punnett fig-alt="A two-by-two grid. Gametes A and a from one parent along the top, A and a from the other down the side. Boxes: AA, Aa, Aa, aa; the aa box is hatched. Below: 1 AA to 2 Aa to 1 aa, giving 3 with the dominant trait to 1 with the recessive trait."}
 
@@ -120,10 +128,6 @@ punnett()
 ```
 :::
 
-::: {.content-visible unless-format="html"}
-![A Punnett square for two Aa parents.](../assets/fallback/punnett.svg)
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
 **Make 100 babies.** Choose the parents' genotypes and how many children to simulate. With 10 children the counts jump around. With 1,000 they settle close to the Punnett square's prediction.
@@ -135,14 +139,6 @@ punnett()
 import {babySim} from "../components/baby-sim.js"
 babySim()
 ```
-:::
-
-::: {.content-visible unless-format="html"}
-![100 simulated children of two Aa parents, compared with the expected 25 AA, 50 Aa and 25 aa.](../assets/fallback/baby-sim.svg)
-
-::: {.qr-model model="baby-sim" title="Make 100 babies"}
-Choose the parents’ genotypes, then see how chance changes the result each time.
-:::
 :::
 
 ## Activity
@@ -166,14 +162,14 @@ Both parents are carriers (*Aa*). For each parent, heads means the gamete carrie
 ## Self-assessment
 
 ::: {.quiz #q3-3}
-A person's genotype for a gene is *Bb*. Which description is correct?
+A person has one *A* allele and one *B* allele of the *ABO* gene, and has blood group AB. What does this show about the two alleles?
 
-- [ ] Homozygous
-  : Homozygous means two identical alleles, such as *BB* or *bb*.
-- [x] Heterozygous
-  : Correct. The two alleles are different.
-- [ ] Recessive
-  : Recessive describes an allele, not a genotype.
+- [ ] *A* is dominant and *B* is recessive
+  : If that were so, only the effect of *A* would show, and the person would have blood group A.
+- [x] They are codominant
+  : Correct. Both alleles show their effect in the same person.
+- [ ] They are both recessive
+  : A recessive allele stays hidden when another allele is present. Here, both can be detected.
 :::
 
 ::: {.quiz #q3-4}
@@ -216,41 +212,35 @@ Dominance describes how two alleles of one gene act together in one person. It s
 
 Huntington disease is caused by a dominant allele, yet it affects only about 6 in every 100,000 people in Europe, North America and Australia [@pringsheim2012]. The O allele of the ABO blood group gene is recessive, yet blood group O is the most common group in most populations [@dean2005].
 
-This misconception is widespread. In a survey of about 1,000 Japanese junior high school students who had already studied Mendel's laws, about 90% thought that the most common traits in a population come from dominant alleles [@yamanoi2020].
+About 1,000 Japanese junior high school students were surveyed after they had studied Mendel's laws. About 90% thought that the most common traits in a population come from dominant alleles [@yamanoi2020].
 :::
 
 ## In depth
 
-::: {.callout-note title="In depth" collapse="true"}
-**Mendel's wrinkled pea, explained 125 years later**
+::: {.callout-note title="In depth: Mendel's wrinkled pea, and how close is close enough" collapse="true"}
+**Mendel's wrinkled pea, explained.** In 1990, a team in England identified the gene behind his round and wrinkled seeds [@bhattacharyya1990]. The gene encodes an enzyme that helps the developing seed build starch. In the wrinkled allele, the gene is interrupted by a piece of DNA that resembles a **transposon**, a stretch of DNA that can move within the genome. No working enzyme is made. The seed then makes less starch and keeps more sugar, which draws in extra water. When the seed dries, it loses that water and its skin wrinkles. A seed with one working allele (*Rr*) makes enough enzyme to stay round.
 
-Mendel never knew what his "factors" were made of. In 1990, a team in England identified the gene behind his round and wrinkled seeds [@bhattacharyya1990]. The gene encodes an enzyme, starch-branching enzyme I (SBEI), which helps the developing seed build starch. In the wrinkled allele, a piece of mobile DNA called a **transposon** has inserted itself into the gene, so no working enzyme is made.
-
-Without the enzyme, the seed makes less starch and keeps more sugar. The sugar draws in extra water as the seed grows. When the seed dries, it loses that water and shrinks unevenly, so its skin wrinkles. A seed with one working allele (*Rr*) makes enough enzyme to stay round. This is the pattern from Chapter 2 seen from the other side: a gene makes a protein, and a broken gene makes none.
-
-**How close is close enough?** Mendel's 5,474 round and 1,850 wrinkled seeds give a ratio of 2.96 to 1, not exactly 3 to 1. With 7,324 seeds, a perfect 3:1 ratio would give 5,493 round and 1,831 wrinkled. Each count is off by 19. Is that a real difference, or just chance?
-
-A **chi-square test** answers this. For each group, it squares the difference between the observed and expected counts and divides by the expected count, then adds the results: 19²/5,493 + 19²/1,831 ≈ 0.26. Statistical tables show that a value this large or larger would arise by chance alone in about 6 out of 10 experiments, so Mendel's counts fit a 3:1 ratio well. The same test lets you check the results of the "Make 100 babies" simulation.
+**How close is close enough?** Mendel counted 5,474 round and 1,850 wrinkled seeds. With 7,324 seeds, a perfect 3:1 ratio would give 5,493 round and 1,831 wrinkled. Each count is off by 19. Is that a real difference, or just chance? A **chi-square test** answers this. It squares each difference from the expected count, divides by the expected count and adds the results (19²/5,493 + 19²/1,831 ≈ 0.26). A value this large or larger would arise by chance alone in about 6 out of 10 such experiments. Mendel's counts therefore fit a 3:1 ratio well.
 :::
 
 ## Practice cases
 
 ::: {.practice-case #pc3-1 tag="Real"}
-In his seed-shape experiment, Mendel grew 253 first-generation plants and let them pollinate themselves. From them he collected 5,474 round seeds and 1,850 wrinkled seeds [@mendel1866].
+In his seed-color experiment, Mendel grew 258 first-generation plants and let them pollinate themselves. From them he collected 6,022 yellow seeds and 2,001 green seeds [@mendel1866].
 
-1. What is the ratio of round to wrinkled seeds?
-2. What ratio would you expect if both alleles are passed on as in a Punnett square for *Rr* × *Rr*?
+1. What is the ratio of yellow to green seeds?
+2. What ratio would you expect if both alleles are passed on as in a Punnett square for *Yy* × *Yy*?
 3. Why is Mendel's ratio not exactly the expected one?
 
 ::: answer
-1. 5,474 ÷ 1,850 ≈ 2.96, so about 2.96 round seeds for every wrinkled seed.
-2. 3:1. One in four seeds is *rr* (wrinkled); the other three (*RR*, *Rr*, *Rr*) are round.
-3. Each seed receives its alleles by chance, like a coin toss. Real counts scatter around the expected ratio, and the scatter becomes smaller, relative to the total, as the number of seeds grows.
+1. 6,022 ÷ 2,001 ≈ 3.01, so about 3.01 to 1.
+2. 3:1. One in four seeds is *yy* (green). The other three (*YY*, *Yy*, *Yy*) are yellow.
+3. Each seed receives its alleles by chance, like a coin toss. Real counts scatter around the expected ratio, and relatively less so as the number of seeds grows.
 :::
 :::
 
 ::: {.practice-case #pc3-2 tag="Real"}
-Mendel also followed two traits at once: seed shape (round *R* is dominant to wrinkled *r*) and seed color (yellow *Y* is dominant to green *y*). He let plants that were heterozygous for both (*RrYy*) pollinate themselves and counted 556 seeds from 15 plants [@mendel1866]:
+Mendel also followed seed shape and seed color at once. Round (*R*) is dominant to wrinkled (*r*), and yellow (*Y*) is dominant to green (*y*). He let plants that were heterozygous for both (*RrYy*) pollinate themselves and counted 556 seeds from 15 plants [@mendel1866]:
 
 | Round, yellow | Round, green | Wrinkled, yellow | Wrinkled, green |
 |---|---|---|---|
@@ -265,32 +255,32 @@ Mendel also followed two traits at once: seed shape (round *R* is dominant to wr
 1. Round: 315 + 108 = 423. Wrinkled: 101 + 32 = 133. 423 ÷ 133 ≈ 3.2, close to 3:1.
 2. Yellow: 315 + 101 = 416. Green: 108 + 32 = 140. 416 ÷ 140 ≈ 3.0.
 3. Round and yellow: 9/16. Round and green: 3/4 × 1/4 = 3/16. Wrinkled and yellow: 3/16. Wrinkled and green: 1/4 × 1/4 = 1/16. This is the 9:3:3:1 ratio. For 556 seeds, it predicts about 313, 104, 104 and 35.
-4. The observed counts are close to 9:3:3:1, so the shape a seed inherits does not affect the color it inherits. The two genes assort independently. (Genes that sit close together on the same chromosome are an exception: they tend to be inherited together.)
+4. The observed counts are close to 9:3:3:1, so the shape a seed inherits does not affect the color it inherits. The two genes assort independently. (Genes that sit close together on the same chromosome are an exception, because they tend to be inherited together.)
 :::
 :::
 
 ::: {.practice-case #pc3-3 tag="Hypothetical"}
-Thomas and Sarah are both healthy. Their baby daughter, Lily, has just been diagnosed with transfusion-dependent β-thalassemia, a recessive condition. She cannot make enough β-globin and will need regular blood transfusions. Their son, Jack, is six and healthy. You will meet this family again in later chapters, up to the case study in Chapter 10.
+Two healthy parents have a baby with transfusion-dependent β-thalassemia, a recessive condition.
 
-1. What are Thomas's and Sarah's genotypes for *HBB*? Use *B* for the working allele and *b* for the non-working allele.
-2. What is the chance that their next child will have β-thalassemia?
-3. Lily's diagnosis came as a surprise. Why might neither parent have known they were carriers?
+1. What are the parents' genotypes for *HBB*? Use *B* for the working allele and *b* for the non-working allele.
+2. The mother's sister is also a carrier. Her partner is not. Could they have a child with β-thalassemia, and what is the chance that a child of theirs is a carrier?
+3. The diagnosis came as a surprise. Why might neither parent have known that they were carriers?
 
 ::: answer
-1. Both must be *Bb*. Lily is *bb*, so she received one *b* from each parent. Since neither parent has the condition, each must also carry a *B*.
-2. 1 in 4, as for every pregnancy of two carriers. Lily's diagnosis does not change it.
-3. A recessive allele is hidden when a working copy is present. Carriers usually have no symptoms or only mild anemia, so the allele can pass silently through several generations. Only a test would reveal it: carriers of β-thalassemia usually have unusually small red blood cells on a routine blood count, and a DNA test can confirm the variant [@galanello2010].
+1. Both must be *Bb*. The child is *bb* and so received one *b* from each parent. Since neither parent has the condition, each must also carry a *B*.
+2. The sister is *Bb* and her partner is *BB*. The partner always passes on *B*, so a child of theirs would not be *bb*, except through a very rare new variant. The chance of a carrier (*Bb*) is 1 in 2.
+3. A recessive allele is hidden when a working copy is present. Carriers usually have no symptoms or only mild anemia, so the allele can pass silently through several generations. Only a test would reveal it. Carriers typically have small red blood cells on a routine blood count, and a DNA test can confirm the variant [@galanello2010].
 :::
 :::
 
 ## Summary
 
-- Most genes come in two copies, one from each parent. The versions of a gene are **alleles**; the pair a person carries is their **genotype**.
-- A **dominant** allele shows its effect with one copy; a **recessive** allele needs two.
+- Most genes come in two copies, one from each parent. The versions of a gene are **alleles**, and the pair a person carries is their **genotype**.
+- A **dominant** allele shows its effect with one copy, whereas a **recessive** allele needs two. **Codominant** alleles both show their effect.
 - **Meiosis** gives each egg or sperm one chromosome from each pair, and so one allele of each gene. **Fertilization** restores the pairs.
 - **Independent assortment** and **crossing over** give every egg and sperm a different mix, which is why siblings differ.
 - A **Punnett square** gives the chance of each genotype. The chance applies to each pregnancy separately.
 
 ## Next: Family trees and patterns of inheritance
 
-Lily's diagnosis raises a question for the whole family: who else carries the allele? Chapter 4 shows how geneticists read the answer from family trees, beginning with a royal family whose sons kept bleeding.
+When a child is diagnosed with a recessive condition, who else in the family may carry the allele? Chapter 4 shows how geneticists read the answer from family trees, beginning with a royal family whose sons kept bleeding.

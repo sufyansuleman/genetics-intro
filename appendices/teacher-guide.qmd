@@ -182,8 +182,8 @@ Learners write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of t
 ### Objectives
 
 1. Use the terms allele, genotype, phenotype, homozygous and heterozygous correctly.
-2. Explain dominant and recessive alleles using Mendel's pea crosses.
-3. Describe how meiosis gives each egg or sperm one copy of each chromosome.
+2. Explain dominant and recessive alleles using Mendel's pea crosses, and codominant alleles using blood groups.
+3. Describe how meiosis gives each egg or sperm one copy of each chromosome, and what can happen when it goes wrong.
 4. Explain why siblings differ, using independent assortment and crossing over.
 5. Use a Punnett square and simple probability to predict the children of a couple, and explain why each pregnancy is independent.
 
@@ -217,6 +217,7 @@ Both parents are carriers (*Aa*); heads means the gamete carries *A* and tails m
 3. Draw a Punnett square for two carriers (*Aa* × *Aa*): write one parent's gametes across the top and the other's down the side, fill in the four boxes, and give the chance of *aa*. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 4. Name the two steps of meiosis that make siblings genetically different. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 5. Two carriers have a child with genotype *aa*. What is the chance that their next child is *aa*? What is the chance that two children are both *aa*? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+6. A person has one *A* allele and one *B* allele of the *ABO* gene. What is their blood group, and why are these two alleles called codominant? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ### Worksheet answers
 
@@ -226,6 +227,7 @@ Both parents are carriers (*Aa*); heads means the gamete carries *A* and tails m
 3. The boxes are *AA*, *Aa*, *Aa* and *aa*. The chance of *aa* is 1 in 4.
 4. Independent assortment and crossing over.
 5. 1 in 4, because the chance applies to each pregnancy separately. Both children: 1/4 × 1/4 = 1/16.
+6. Blood group AB. Both alleles show their effect in the same person, who has both the A and the B antigen on the red blood cells.
 :::
 
 ## Chapter 4: Family trees and patterns of inheritance {.unnumbered}

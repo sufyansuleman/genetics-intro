@@ -1,18 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="314" viewBox="0 0 760 314" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
-<title id="t">Mendel&#x27;s seed-shape crosses</title>
-<desc id="d">Three boxes top to bottom: parents, round RR crossed with wrinkled rr; first generation, all round, Rr; after self-pollination, second generation, about 3 round to 1 wrinkled.</desc>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#343a40"/></marker></defs>
-<rect x="150" y="12" width="460" height="66" rx="10" fill="#f8f9fa" stroke="#6c757d" stroke-width="2.5"/>
-<text x="380" y="39" font-size="16" font-weight="700" text-anchor="middle">Parents</text>
-<text x="380" y="61" font-size="16" text-anchor="middle">round RR × wrinkled rr</text>
-<rect x="150" y="124" width="460" height="66" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
-<text x="380" y="151" font-size="16" font-weight="700" text-anchor="middle">First generation</text>
-<text x="380" y="173" font-size="16" text-anchor="middle">all round (Rr)</text>
-<line x1="380" y1="80" x2="380" y2="121" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
-<rect x="150" y="236" width="460" height="66" rx="10" fill="#e0f4ee" stroke="#009E73" stroke-width="2.5"/>
-<text x="380" y="263" font-size="16" font-weight="700" text-anchor="middle">Second generation</text>
-<text x="380" y="285" font-size="16" text-anchor="middle">about 3 round : 1 wrinkled</text>
-<line x1="380" y1="192" x2="380" y2="233" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
-<text x="388" y="218" font-size="14" font-style="italic" fill="#343a40" stroke="#fff" stroke-width="5" paint-order="stroke">self-pollinated</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Mendel's seed-shape crosses</title>
+<desc id="d">Three rows of seeds. Parents: a round seed RR crossed with a wrinkled seed rr. First generation: all seeds round, Rr. The plants pollinate themselves. Second generation: three round seeds, RR, Rr and Rr, and one wrinkled seed, rr, about 3 round to 1 wrinkled.</desc>
+<defs>
+<g id="round"><circle r="32" fill="#DDDDDD" stroke="#222" stroke-width="2.5"/></g>
+<g id="wrinkled">
+<path d="M-9 -30 C0 -20 8 -38 20 -29 C28 -22 18 -13 32 -8 C40 0 23 7 30 19 C31 32 14 21 8 31 C0 40 -7 21 -19 29 C-33 33 -24 14 -34 7 C-40 -3 -21 -7 -31 -19 C-32 -33 -17 -21 -9 -30 Z" fill="#DDDDDD" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M-10 -26 q8 10 2 22 q-4 8 2 16 M20 -26 q-10 8 -6 18 q4 8 -2 16 M-30 -16 q10 4 12 14 M30 -6 q-8 4 -6 14 M-30 8 q10 0 14 10 M8 28 q-4 -8 2 -12" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round"/>
+</g>
+</defs>
+<g id="row-labels" font-size="21" font-weight="700" fill="#111">
+<text x="10" y="56">Parents</text>
+<text x="10" y="222">First generation</text>
+<text x="10" y="407">Second generation</text>
+</g>
+<g id="parents">
+<use href="#round" x="390" y="48"/>
+<use href="#wrinkled" x="610" y="48"/>
+<text x="500" y="59" font-size="32" text-anchor="middle" fill="#111">×</text>
+<g font-size="21" text-anchor="middle" fill="#111"><text x="390" y="108">round <tspan font-style="italic">RR</tspan></text><text x="610" y="108">wrinkled <tspan font-style="italic">rr</tspan></text></g>
+</g>
+<line x1="500" y1="96" x2="500" y2="160" stroke="#333" stroke-width="2.5"/>
+<path d="M500 170 L493 157 L507 157 Z" fill="#333"/>
+<g id="first-generation">
+<use href="#round" x="350" y="214"/><use href="#round" x="450" y="214"/><use href="#round" x="550" y="214"/><use href="#round" x="650" y="214"/>
+<text x="500" y="276" font-size="21" text-anchor="middle" fill="#111">all round, <tspan font-style="italic">Rr</tspan></text>
+</g>
+<line x1="500" y1="290" x2="500" y2="347" stroke="#333" stroke-width="2.5"/>
+<path d="M500 357 L493 344 L507 344 Z" fill="#333"/>
+<text x="518" y="326" font-size="20" font-style="italic" fill="#111">plants pollinate themselves</text>
+<g id="second-generation">
+<use href="#round" x="340" y="400"/><use href="#round" x="440" y="400"/><use href="#round" x="540" y="400"/><use href="#wrinkled" x="680" y="400"/>
+<g font-size="21" font-style="italic" text-anchor="middle" fill="#111"><text x="340" y="460">RR</text><text x="440" y="460">Rr</text><text x="540" y="460">Rr</text><text x="680" y="460">rr</text></g>
+<text x="500" y="496" font-size="22" font-weight="700" text-anchor="middle" fill="#111">about 3 round : 1 wrinkled</text>
+</g>
 </svg>

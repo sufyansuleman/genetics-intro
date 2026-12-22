@@ -113,6 +113,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [coding strand]{#gl-coding-strand}
 : The DNA strand opposite the template strand. The RNA has the same sequence as this strand, with U wherever the DNA has T. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
+[codominant]{#gl-codominant}
+: Describes alleles that both show their effect in the same person, such as the blood group alleles *A* and *B*. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
+
 [codon]{#gl-codon}
 : A group of three bases. Each codon specifies one amino acid or a signal to stop. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
@@ -435,6 +438,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 
 [non-identical twins]{#gl-non-identical-twins}
 : Twins who come from two eggs. Like any brothers and sisters, they share about half of the DNA that varies between people. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
+
+[nondisjunction]{#gl-nondisjunction}
+: An error in meiosis in which chromosomes fail to separate, so an egg or sperm can receive one chromosome too many or too few. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
 [nonsense]{#gl-nonsense-variant}
 : A single-letter change in which the new codon is a stop codon, so the protein ends early. Introduced in [Chapter 5](../chapters/05-variants.qmd).

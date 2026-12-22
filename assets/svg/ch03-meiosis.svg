@@ -1,36 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 860" width="700" height="860" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
-  <title id="t">Meiosis and fertilization: 2 copies to 1 copy and back to 2</title>
-  <desc id="d">A body cell has one chromosome pair, one copy in blue and one in orange. The DNA is copied, so each chromosome has two sister chromatids. Division 1 separates the pair into two cells. Division 2 separates the copies, giving four cells with one chromosome each (in males all four become sperm; in females one becomes an egg). At fertilization an egg with one copy and a sperm with one copy make a fertilized egg with two copies. In humans: 46, then 23, then 46.</desc>
-  <defs>
-    <pattern id="hatchO" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <rect width="8" height="8" fill="#E69F00"/>
-      <rect width="2.5" height="8" fill="#6b4a00"/>
-    </pattern>
-    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <rect width="8" height="8" fill="#ffffff"/>
-      <rect width="4" height="8" fill="#f4d3bd"/>
-    </pattern>
-    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#000"/></marker>
-  </defs>
-  <g id="step1"><text x="20" y="86" font-size="19" font-weight="700">Body cell: 2 copies</text><ellipse cx="480" cy="80" rx="85" ry="45" fill="#f8f9fa" stroke="#000" stroke-width="2"/><rect x="450" y="58" width="10" height="44" rx="5" fill="#0072B2" stroke="#000" stroke-width="1.5"/><rect x="500" y="58" width="10" height="44" rx="5" fill="url(#hatchO)" stroke="#000" stroke-width="1.5"/></g>
-  <line x1="480" y1="130" x2="480" y2="156" stroke="#000" stroke-width="2.5" marker-end="url(#arr)"/>
-  <g id="step2"><text x="20" y="216" font-size="19" font-weight="700">DNA copied</text><ellipse cx="480" cy="210" rx="85" ry="45" fill="#f8f9fa" stroke="#000" stroke-width="2"/><rect x="444" y="188" width="10" height="44" rx="5" fill="#0072B2" stroke="#000" stroke-width="1.5"/><rect x="456" y="188" width="10" height="44" rx="5" fill="#0072B2" stroke="#000" stroke-width="1.5"/><circle cx="455" cy="210" r="3.5" fill="#000"/><rect x="494" y="188" width="10" height="44" rx="5" fill="url(#hatchO)" stroke="#000" stroke-width="1.5"/><rect x="506" y="188" width="10" height="44" rx="5" fill="url(#hatchO)" stroke="#000" stroke-width="1.5"/><circle cx="505" cy="210" r="3.5" fill="#000"/></g>
-  <line x1="480" y1="260" x2="480" y2="286" stroke="#000" stroke-width="2.5" marker-end="url(#arr)"/>
-  <g id="step3"><text x="20" y="346" font-size="19" font-weight="700">Division 1: pair separates</text><ellipse cx="405" cy="340" rx="65" ry="45" fill="#f8f9fa" stroke="#000" stroke-width="2"/><ellipse cx="555" cy="340" rx="65" ry="45" fill="#f8f9fa" stroke="#000" stroke-width="2"/><rect x="394" y="318" width="10" height="44" rx="5" fill="#0072B2" stroke="#000" stroke-width="1.5"/><rect x="406" y="318" width="10" height="44" rx="5" fill="#0072B2" stroke="#000" stroke-width="1.5"/><circle cx="405" cy="340" r="3.5" fill="#000"/><rect x="544" y="318" width="10" height="44" rx="5" fill="url(#hatchO)" stroke="#000" stroke-width="1.5"/><rect x="556" y="318" width="10" height="44" rx="5" fill="url(#hatchO)" stroke="#000" stroke-width="1.5"/><circle cx="555" cy="340" r="3.5" fill="#000"/></g>
-  <line x1="480" y1="390" x2="480" y2="416" stroke="#000" stroke-width="2.5" marker-end="url(#arr)"/>
-  <g id="step4"><text x="20" y="476" font-size="19" font-weight="700">Division 2: copies separate</text><ellipse cx="405" cy="470" rx="65" ry="45" fill="#f8f9fa" stroke="#000" stroke-width="2"/><ellipse cx="555" cy="470" rx="65" ry="45" fill="#f8f9fa" stroke="#000" stroke-width="2"/><rect x="380" y="448" width="10" height="44" rx="5" fill="#0072B2" stroke="#000" stroke-width="1.5"/><rect x="420" y="448" width="10" height="44" rx="5" fill="#0072B2" stroke="#000" stroke-width="1.5"/><rect x="530" y="448" width="10" height="44" rx="5" fill="url(#hatchO)" stroke="#000" stroke-width="1.5"/><rect x="570" y="448" width="10" height="44" rx="5" fill="url(#hatchO)" stroke="#000" stroke-width="1.5"/><line x1="405" y1="430" x2="405" y2="510" stroke="#000" stroke-width="2" stroke-dasharray="5 4"/><line x1="555" y1="430" x2="555" y2="510" stroke="#000" stroke-width="2" stroke-dasharray="5 4"/></g>
-  <line x1="480" y1="520" x2="480" y2="546" stroke="#000" stroke-width="2.5" marker-end="url(#arr)"/>
-  <g id="step5"><text x="20" y="606" font-size="19" font-weight="700">4 cells: 1 copy each</text><circle cx="370" cy="600" r="32" fill="#f8f9fa" stroke="#000" stroke-width="2"/><rect x="365" y="580" width="10" height="40" rx="5" fill="#0072B2" stroke="#000" stroke-width="1.5"/><circle cx="450" cy="600" r="32" fill="#f8f9fa" stroke="#000" stroke-width="2"/><rect x="445" y="580" width="10" height="40" rx="5" fill="#0072B2" stroke="#000" stroke-width="1.5"/><circle cx="530" cy="600" r="32" fill="#f8f9fa" stroke="#000" stroke-width="2"/><rect x="525" y="580" width="10" height="40" rx="5" fill="url(#hatchO)" stroke="#000" stroke-width="1.5"/><circle cx="610" cy="600" r="32" fill="#f8f9fa" stroke="#000" stroke-width="2"/><rect x="605" y="580" width="10" height="40" rx="5" fill="url(#hatchO)" stroke="#000" stroke-width="1.5"/></g>
-  <text x="20" y="662" font-size="16">(in males all 4 become sperm; in females 1 becomes an egg)</text>
-  <g id="step6"><text x="20" y="731" font-size="19" font-weight="700">Fertilization:</text><text x="20" y="755" font-size="19" font-weight="700">back to 2 copies</text>
-    <circle cx="370" cy="745" r="30" fill="#f8f9fa" stroke="#000" stroke-width="2"/><rect x="365" y="726" width="10" height="38" rx="5" fill="#0072B2" stroke="#000" stroke-width="1.5"/>
-    <text x="370" y="801" font-size="16" text-anchor="middle">egg (1)</text>
-    <text x="428" y="753" font-size="26" font-weight="700" text-anchor="middle">+</text>
-    <circle cx="486" cy="745" r="30" fill="#f8f9fa" stroke="#000" stroke-width="2"/><rect x="481" y="726" width="10" height="38" rx="5" fill="url(#hatchO)" stroke="#000" stroke-width="1.5"/>
-    <text x="486" y="801" font-size="16" text-anchor="middle">sperm (1)</text>
-    <line x1="525" y1="745" x2="565" y2="745" stroke="#000" stroke-width="2.5" marker-end="url(#arr)"/>
-    <circle cx="625" cy="745" r="42" fill="#f8f9fa" stroke="#000" stroke-width="2"/><rect x="605" y="723" width="10" height="44" rx="5" fill="#0072B2" stroke="#000" stroke-width="1.5"/><rect x="635" y="723" width="10" height="44" rx="5" fill="url(#hatchO)" stroke="#000" stroke-width="1.5"/>
-    <text x="625" y="811" font-size="16" text-anchor="middle">fertilized egg (2)</text></g>
-  <text x="20" y="811" font-size="18">Humans: 46 → 23 → 46</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="575" viewBox="0 0 900 575" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Meiosis and fertilization: from a pair to one chromosome and back to a pair</title>
+<desc id="d">Left to right. A cell has one chromosome pair, one plain blue and one hatched yellow. 1: the DNA is copied, so each chromosome has two joined copies. 2: in the first division the pair separates into two cells. 3: in the second division the copies separate, giving four cells with one chromosome each. In males all four become sperm; in females one becomes an egg. Separately, fertilization: an egg from the mother and a sperm from the father join to give a fertilized egg with a pair. In humans: 46, then 23, then 46.</desc>
+<defs><pattern id="hatchO" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#E69F00"/><rect width="2.5" height="8" fill="#6b4a00"/></pattern></defs>
+<g id="step-labels" font-size="20" fill="#111" text-anchor="middle">
+<g font-weight="700"><text x="80" y="26">Start</text><text x="300" y="26">1. DNA is copied</text><text x="540" y="26">2. Pairs separate</text><text x="790" y="26">3. Copies separate</text></g>
+<text x="80" y="51">one pair</text><text x="540" y="51">(first division)</text><text x="790" y="51">(second division)</text>
+</g>
+<g id="arrows" stroke="#333" stroke-width="2.5" fill="#333">
+<path d="M152 230 L208 230 M370 205 L456 165 M370 255 L456 295 M607 126 L717 108 M607 154 L717 180 M607 306 L717 280 M607 334 L717 354" fill="none"/>
+<g stroke="none"><path d="M222 230 L209 223 L209 237 Z"/><path d="M468 159 L459 171 L453 158 Z"/><path d="M468 301 L453 302 L459 289 Z"/><path d="M730 106 L718 115 L716 101 Z"/><path d="M730 185 L716 187 L720 173 Z"/><path d="M730 278 L720 287 L716 273 Z"/><path d="M730 359 L716 361 L720 347 Z"/></g>
+</g>
+<g id="cells" fill="#F7F7F7" stroke="#222" stroke-width="2">
+<circle cx="80" cy="230" r="62"/>
+<circle cx="300" cy="230" r="62"/>
+<circle cx="540" cy="140" r="58"/><circle cx="540" cy="320" r="58"/>
+<circle cx="790" cy="100" r="36"/><circle cx="790" cy="184" r="36"/><circle cx="790" cy="276" r="36"/><circle cx="790" cy="360" r="36"/>
+</g>
+<g id="blue-chromosomes" fill="#0072B2" stroke="#111" stroke-width="1.5">
+<rect x="56" y="200" width="14" height="60" rx="7"/>
+<rect x="263" y="200" width="14" height="60" rx="7"/><rect x="279" y="200" width="14" height="60" rx="7"/>
+<rect x="525" y="110" width="14" height="60" rx="7"/><rect x="541" y="110" width="14" height="60" rx="7"/>
+<rect x="783" y="76" width="14" height="48" rx="7"/><rect x="783" y="160" width="14" height="48" rx="7"/>
+</g>
+<g id="yellow-chromosomes" fill="url(#hatchO)" stroke="#111" stroke-width="1.5">
+<rect x="90" y="200" width="14" height="60" rx="7"/>
+<rect x="307" y="200" width="14" height="60" rx="7"/><rect x="323" y="200" width="14" height="60" rx="7"/>
+<rect x="525" y="290" width="14" height="60" rx="7"/><rect x="541" y="290" width="14" height="60" rx="7"/>
+<rect x="783" y="252" width="14" height="48" rx="7"/><rect x="783" y="336" width="14" height="48" rx="7"/>
+</g>
+<g id="centromeres" fill="#111"><circle cx="278" cy="230" r="5"/><circle cx="322" cy="230" r="5"/><circle cx="540" cy="140" r="5"/><circle cx="540" cy="320" r="5"/></g>
+<g font-size="20" fill="#111" text-anchor="end">
+<text x="890" y="421">males: all 4 become sperm; females: 1 becomes an egg</text>
+</g>
+<line x1="10" y1="438" x2="890" y2="438" stroke="#999" stroke-width="1.5"/>
+<g id="fertilization" fill="#111" font-size="20">
+<text x="10" y="472" font-size="21" font-weight="700">Fertilization</text>
+<text x="10" y="528">Humans: 46 → 23 → 46</text>
+<g fill="#F7F7F7" stroke="#222" stroke-width="2"><circle cx="330" cy="496" r="38"/><ellipse cx="520" cy="496" rx="24" ry="30"/><circle cx="775" cy="496" r="44"/></g>
+<path d="M544 496 q12 -14 24 0 t24 0 t24 0" fill="none" stroke="#222" stroke-width="2.5"/>
+<g stroke="#111" stroke-width="1.5"><rect x="323" y="472" width="14" height="48" rx="7" fill="#0072B2"/><rect x="513" y="474" width="14" height="44" rx="7" fill="#E69F00" stroke="none"/><rect x="513" y="474" width="14" height="44" rx="7" fill="url(#hatchO)"/><rect x="756" y="472" width="14" height="48" rx="7" fill="#0072B2"/><rect x="780" y="472" width="14" height="48" rx="7" fill="#E69F00" stroke="none"/><rect x="780" y="472" width="14" height="48" rx="7" fill="url(#hatchO)"/></g>
+<text x="425" y="507" font-size="32" text-anchor="middle">+</text>
+<line x1="640" y1="496" x2="703" y2="496" stroke="#333" stroke-width="2.5"/>
+<path d="M717 496 L704 489 L704 503 Z" fill="#333"/>
+<g text-anchor="middle"><text x="330" y="562">egg, from the mother</text><text x="540" y="562">sperm, from the father</text><text x="775" y="562">fertilized egg</text></g>
+</g>
 </svg>

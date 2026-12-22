@@ -119,9 +119,9 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 3.3.** Correct answer: B.
 
-- A. Homozygous — Homozygous means two identical alleles, such as *BB* or *bb*.
-- B. Heterozygous — Correct. The two alleles are different.
-- C. Recessive — Recessive describes an allele, not a genotype.
+- A. *A* is dominant and *B* is recessive — If that were so, only the effect of *A* would show, and the person would have blood group A.
+- B. They are codominant — Correct. Both alleles show their effect in the same person.
+- C. They are both recessive — A recessive allele stays hidden when another allele is present. Here, both can be detected.
 
 **Question 3.4.** Correct answer: B.
 
@@ -587,24 +587,24 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### Principles of inheritance {.unnumbered}
 
-**Practice case 3.1** (In his seed-shape experiment, Mendel grew 253 first-generation plan...)
+**Practice case 3.1** (In his seed-color experiment, Mendel grew 258 first-generation plan...)
 
-1. 5,474 ÷ 1,850 ≈ 2.96, so about 2.96 round seeds for every wrinkled seed.
-2. 3:1. One in four seeds is *rr* (wrinkled); the other three (*RR*, *Rr*, *Rr*) are round.
-3. Each seed receives its alleles by chance, like a coin toss. Real counts scatter around the expected ratio, and the scatter becomes smaller, relative to the total, as the number of seeds grows.
+1. 6,022 ÷ 2,001 ≈ 3.01, so about 3.01 to 1.
+2. 3:1. One in four seeds is *yy* (green). The other three (*YY*, *Yy*, *Yy*) are yellow.
+3. Each seed receives its alleles by chance, like a coin toss. Real counts scatter around the expected ratio, and relatively less so as the number of seeds grows.
 
-**Practice case 3.2** (Mendel also followed two traits at once: seed shape (round *R* is d...)
+**Practice case 3.2** (Mendel also followed seed shape and seed color at once. Round (*R*)...)
 
 1. Round: 315 + 108 = 423. Wrinkled: 101 + 32 = 133. 423 ÷ 133 ≈ 3.2, close to 3:1.
 2. Yellow: 315 + 101 = 416. Green: 108 + 32 = 140. 416 ÷ 140 ≈ 3.0.
 3. Round and yellow: 9/16. Round and green: 3/4 × 1/4 = 3/16. Wrinkled and yellow: 3/16. Wrinkled and green: 1/4 × 1/4 = 1/16. This is the 9:3:3:1 ratio. For 556 seeds, it predicts about 313, 104, 104 and 35.
-4. The observed counts are close to 9:3:3:1, so the shape a seed inherits does not affect the color it inherits. The two genes assort independently. (Genes that sit close together on the same chromosome are an exception: they tend to be inherited together.)
+4. The observed counts are close to 9:3:3:1, so the shape a seed inherits does not affect the color it inherits. The two genes assort independently. (Genes that sit close together on the same chromosome are an exception, because they tend to be inherited together.)
 
-**Practice case 3.3** (Thomas and Sarah are both healthy. Their baby daughter, Lily, has j...)
+**Practice case 3.3** (Two healthy parents have a baby with transfusion-dependent β-thalas...)
 
-1. Both must be *Bb*. Lily is *bb*, so she received one *b* from each parent. Since neither parent has the condition, each must also carry a *B*.
-2. 1 in 4, as for every pregnancy of two carriers. Lily's diagnosis does not change it.
-3. A recessive allele is hidden when a working copy is present. Carriers usually have no symptoms or only mild anemia, so the allele can pass silently through several generations. Only a test would reveal it: carriers of β-thalassemia usually have unusually small red blood cells on a routine blood count, and a DNA test can confirm the variant [@galanello2010].
+1. Both must be *Bb*. The child is *bb* and so received one *b* from each parent. Since neither parent has the condition, each must also carry a *B*.
+2. The sister is *Bb* and her partner is *BB*. The partner always passes on *B*, so a child of theirs would not be *bb*, except through a very rare new variant. The chance of a carrier (*Bb*) is 1 in 2.
+3. A recessive allele is hidden when a working copy is present. Carriers usually have no symptoms or only mild anemia, so the allele can pass silently through several generations. Only a test would reveal it. Carriers typically have small red blood cells on a routine blood count, and a DNA test can confirm the variant [@galanello2010].
 
 ### Family trees and patterns of inheritance {.unnumbered}
 
