@@ -144,9 +144,9 @@
     } else if is-divider(it) {
       label-line(it.body)
     } else if it.level == 1 {
-      block(above: 1.05em, below: 0.55em, sticky: chapter-id(it) != none, row(chapter-id(it), it, true))
+      block(above: 0.92em, below: 0.48em, sticky: chapter-id(it) != none, row(chapter-id(it), it, true))
     } else if it.level == 2 and section-id(it) != none {
-      block(above: 0.5em, below: 0.5em, row(section-id(it), it, false))
+      block(above: 0.44em, below: 0.44em, row(section-id(it), it, false))
     }
   }
 }
