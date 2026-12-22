@@ -28,6 +28,11 @@
   aliases: [amino acids]
   def: "One of 20 kinds of small building blocks that link in a chain to make a protein."
   chapter: chapters/02-gene-to-protein.qmd
+- term: amniocentesis
+  slug: amniocentesis
+  aliases: []
+  def: "A diagnostic test in pregnancy, usually done between weeks 15 and 20. It examines cells from the fluid around the baby."
+  chapter: chapters/08-genetics-in-your-life.qmd
 - term: ancestry
   slug: ancestry
   aliases: []
@@ -128,6 +133,11 @@
   aliases: [cells]
   def: "The basic unit of life. Each organ is made of cells."
   chapter: chapters/01-dna.qmd
+- term: cell-free DNA
+  slug: cell-free-dna
+  aliases: []
+  def: "Small pieces of DNA that float in the blood outside cells. In pregnancy, some of it comes from the placenta, so a sample of the mother's blood can be used to screen for some chromosome conditions."
+  chapter: chapters/08-genetics-in-your-life.qmd
 - term: "Chargaff's rules"
   slug: chargaffs-rules
   aliases: []
@@ -138,6 +148,11 @@
   aliases: []
   def: "A statistical test that checks whether observed counts fit the counts you expect, such as a 3:1 ratio."
   chapter: chapters/03-inheritance.qmd
+- term: chorionic villus sampling
+  slug: chorionic-villus-sampling
+  aliases: []
+  def: "A diagnostic test in pregnancy, usually done between weeks 11 and 14. It examines cells from the placenta."
+  chapter: chapters/08-genetics-in-your-life.qmd
 - term: chromatin
   slug: chromatin
   aliases: []
@@ -661,7 +676,7 @@
 - term: natural frequencies
   slug: natural-frequencies
   aliases: []
-  def: "A way to express risk as counts, such as about 16 in 1,000 pregnancies, instead of percentages."
+  def: "A way to express risk as counts, such as about 20 in 1,000 pregnancies, instead of percentages."
   chapter: chapters/08-genetics-in-your-life.qmd
 - term: natural selection
   slug: natural-selection

@@ -28,6 +28,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [amino acid]{#gl-amino-acid}
 : One of 20 kinds of small building blocks that link in a chain to make a protein. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
+[amniocentesis]{#gl-amniocentesis}
+: A diagnostic test in pregnancy, usually done between weeks 15 and 20. It examines cells from the fluid around the baby. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
 [ancestry]{#gl-ancestry}
 : Where a person's ancestors lived and which populations they came from. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
@@ -92,11 +95,17 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [cell]{#gl-cell}
 : The basic unit of life. Each organ is made of cells. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
+[cell-free DNA]{#gl-cell-free-dna}
+: Small pieces of DNA that float in the blood outside cells. In pregnancy, some of it comes from the placenta, so a sample of the mother's blood can be used to screen for some chromosome conditions. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
 [Chargaff's rules]{#gl-chargaffs-rules}
 : Erwin Chargaff's finding that DNA contains roughly equal amounts of A and T, and roughly equal amounts of G and C. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
 [chi-square test]{#gl-chi-square-test}
 : A statistical test that checks whether observed counts fit the counts you expect, such as a 3:1 ratio. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
+
+[chorionic villus sampling]{#gl-chorionic-villus-sampling}
+: A diagnostic test in pregnancy, usually done between weeks 11 and 14. It examines cells from the placenta. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [chromatin]{#gl-chromatin}
 : DNA together with the proteins it is wrapped around, packed so it fits inside the nucleus. Introduced in [Chapter 1](../chapters/01-dna.qmd).
@@ -431,7 +440,7 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 ## N {.unnumbered .unlisted}
 
 [natural frequencies]{#gl-natural-frequencies}
-: A way to express risk as counts, such as about 16 in 1,000 pregnancies, instead of percentages. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+: A way to express risk as counts, such as about 20 in 1,000 pregnancies, instead of percentages. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [natural selection]{#gl-natural-selection}
 : Change in allele frequencies that happens when an allele helps or harms people's chances of surviving and having children. Introduced in [Chapter 7](../chapters/07-populations.qmd).

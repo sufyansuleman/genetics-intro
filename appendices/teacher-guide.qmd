@@ -446,15 +446,16 @@ Each group starts with 5 beads of each color (frequency 0.5 for each allele), dr
 ### Objectives
 
 1. Name the main kinds of genetic test and say what each is for.
-2. Interpret a result as positive, negative or a variant of uncertain significance.
-3. Describe what genetic counselors do.
-4. Calculate a related couple's chance of an affected child before and after carrier testing, and explain it using natural frequencies.
-5. Describe the main treatments for transfusion-dependent β-thalassemia.
+2. Explain the difference between a screening test and a diagnostic test, for example in pregnancy.
+3. Interpret a result as positive, negative or a variant of uncertain significance.
+4. Describe what genetic counselors do.
+5. Calculate a couple's chance of an affected child before and after carrier testing, and explain it using natural frequencies.
+6. Describe the main treatments for transfusion-dependent β-thalassemia.
 
 ### Timing
 
 - Reading: 20 minutes
-- Interactive models ("Read the report", "Risk in 100"): 10 minutes
+- Interactive models ("Read the report", "Risk in numbers"): 10 minutes
 - Activity: 15 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -464,7 +465,7 @@ Each group starts with 5 beads of each color (frequency 0.5 for each allele), dr
 
 Safety: No hazards. Use the cards provided, not your own family's health information.
 
-Learners shade one grid per card, write each number as a percentage and a fraction, and in pairs decide which form (grid, percentage or fraction) makes each chance easiest to understand. They then write two honest sentences that answer a friend who asks "Is 5 in 100 a big risk?" without frightening or falsely reassuring. There is no single correct answer to this last step. The matching figures in the chapter's interactive model are about 3 in 100 for any couple, about 5 in 100 for first cousins and 25 in 100 for two carriers of the same recessive condition.
+Learners shade one grid per card, write each number as a percentage and a fraction, and in pairs decide which form (grid, percentage or fraction) makes each chance easiest to understand. They then write two honest sentences that answer a friend who asks "Is 5 in 100 a big risk?" without frightening or falsely reassuring. There is no single correct answer to this last step. The numbers are close to three figures from the book. About 3 to 4 in 100 babies of any couple have a major birth defect, and for first cousins it is about 2 to 3 more (Chapter 4). For two carriers of the same recessive condition, 25 in 100 children are affected.
 
 ### Discussion questions
 
@@ -472,15 +473,16 @@ Learners shade one grid per card, write each number as a percentage and a fracti
 2. Genetic counselors do not tell people what to decide. Why might this matter for couples who are both carriers?
 3. The Cyprus program changed how many babies were born with β-thalassemia. What choices did it give families, and what questions might it raise?
 
-**Running this discussion.** Learners may have personal or family stakes in this topic, such as a relative with a genetic condition, a family member who has been tested, or a disability. Set ground rules before you begin: listen respectfully, and speak about the case family rather than about anyone in the room. No one has to share personal or family health information. The chapter says there is no "right" choice for carrier couples, because values, religious beliefs and cultures differ. Avoid ranking choices or groups of people as better or worse.
+**Running this discussion.** Learners may have personal or family stakes in this topic, such as a relative with a genetic condition, a family member who has been tested, or a disability. Set ground rules before you begin: listen respectfully, and speak about the couple in the chapter rather than about anyone in the room. No one has to share personal or family health information. The chapter says there is no "right" choice for carrier couples, because values, religious beliefs and cultures differ. Avoid ranking choices or groups of people as better or worse.
 
 ### Worksheet
 
 1. Which kind of genetic test checks a healthy person for one copy of a recessive variant? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 2. What are the three ways a test result is often summed up? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 3. Name two things a genetic counselor does. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-4. Before testing, what was the chance that a pregnancy of Chloe and Ben would have β-thalassemia? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. In the chapter's worked example, what was the chance before testing that a pregnancy would be affected by β-thalassemia? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 5. Why do people with transfusion-dependent β-thalassemia take iron chelation medicines? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+6. A blood test in pregnancy suggests an extra chromosome 21. Why is another test needed? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ### Worksheet answers
 
@@ -488,8 +490,9 @@ Learners shade one grid per card, write each number as a percentage and a fracti
 1. A carrier test.
 2. Positive, negative, or variant of uncertain significance (VUS).
 3. Any two of: take a family and medical history (often drawing a pedigree); explain how the condition is inherited, which tests exist and what can be done; help people make informed choices and adjust to what they have learned.
-4. 1 in 64 (1/4 × 1/4 for both being carriers, then × 1/4). In natural frequencies, about 16 in 1,000 pregnancies of couples like them.
+4. 0.02 (2/3 for the woman, × 0.12 for her partner, × 1/4). In natural frequencies, about 20 in 1,000 pregnancies of couples like them.
 5. Transfusions bring in iron, which the body cannot get rid of. Chelation medicines bind the extra iron so the body can remove it.
+6. The blood test is a screening test, and some positive results are false alarms. A diagnostic test, chorionic villus sampling or amniocentesis, can show whether the extra chromosome is really there.
 :::
 
 ## Chapter 9: Genome editing, privacy and ethics {.unnumbered}
