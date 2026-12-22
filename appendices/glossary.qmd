@@ -128,6 +128,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [conditional probability]{#gl-conditional-probability}
 : The chance of something, given what we already know. It explains why an unaffected sibling of a child with a recessive condition has a 2 in 3 chance of being a carrier, not 1 in 2. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
+[consanguinity]{#gl-consanguinity}
+: A relationship by blood between partners, for example between first cousins. Their children have a higher chance of a recessive condition, because related parents are more likely to carry the same rare recessive allele. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
+
 [continuous variation]{#gl-continuous-variation}
 : Variation in which the values run smoothly from low to high, with no clear gaps. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 

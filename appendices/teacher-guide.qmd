@@ -18,7 +18,7 @@ Lesson counts assume 45-minute lessons and are suggestions. Shorten them by sett
 | 1 | DNA, chromosomes and the genome | 2 | Extract DNA from strawberries |
 | 2 | From gene to protein | 2 | Translate on paper |
 | 3 | Principles of inheritance | 2 | Coin babies |
-| 4 | Family trees and patterns of inheritance | 2 | Draw Lily's family tree |
+| 4 | Family trees and patterns of inheritance | 2 | Draw a family tree |
 | 5 | Genetic variants and their effects | 2 | Mutate a message |
 | 6 | Complex traits: genes and environment | 2 | Dice heights |
 | 7 | Population genetics and human ancestry | 2 | Bag of alleles |
@@ -235,7 +235,7 @@ Both parents are carriers (*Aa*); heads means the gamete carries *A* and tails m
 ### Objectives
 
 1. Read and draw a pedigree using the standard symbols.
-2. Recognize autosomal recessive, autosomal dominant and X-linked recessive patterns of inheritance.
+2. Recognize autosomal recessive, autosomal dominant, X-linked recessive and mitochondrial patterns of inheritance.
 3. Explain why X-linked recessive conditions mostly affect males and are never passed from father to son.
 4. Calculate the chance that an unaffected brother or sister of an affected child is a carrier.
 5. Explain why children of related parents have a higher chance of a recessive condition.
@@ -249,18 +249,18 @@ Both parents are carriers (*Aa*); heads means the gamete carries *A* and tails m
 
 ### Activity
 
-**Draw Lily's family tree**
+**Draw a family tree**
 
 Materials: paper, a pencil and a ruler.
 
-Safety: No hazards. Use the fictional family below rather than your own: family trees can reveal private information, such as adoption or unknown relatives.
+Safety: No hazards. Use the hypothetical family in the chapter rather than your own, because family trees can reveal private information, such as adoption or unknown relatives.
 
-Learners use the standard symbols to draw the family described in the chapter, starting with the oldest generation at the top. They mark Lily as the proband, add a dot to the people who must be carriers, write "2/3" next to Jack, and say which other people might be carriers. They then compare their drawing with the full family tree in the "When parents are related: consanguinity" section. The chapter marks Thomas and Sarah as carriers, joined by a double line because they are first cousins.
+Learners read the description that the mother of the affected girl gives at the clinic. They draw the family with the standard symbols, starting with the oldest generation at the top. They number the generations and the people, mark the proband and add a dot to the people who must be carriers. They write "2/3" next to the brother of the affected girl and say which other people might be carriers. They then compare their drawing with the full family tree in the "When parents are related: consanguinity" section. Only the girl's two parents must be carriers. The parents' brothers and sisters, and their children, might also be carriers.
 
 ### Discussion questions
 
 1. Why can a recessive condition seem to come from nowhere in a family?
-2. Why does knowing that Jack is unaffected change his chance of being a carrier from 1/2 to 2/3?
+2. Why does knowing that the brother of the affected girl is unaffected change his chance of being a carrier from 1/2 to 2/3?
 3. Queen Victoria's family is sometimes given as an example of the harm of cousin marriage. What does the chapter say about that, and why?
 
 ### Worksheet
@@ -270,6 +270,7 @@ Learners use the standard symbols to draw the family described in the chapter, s
 3. Sketch a three-generation pedigree for an autosomal dominant condition in which every affected person has an affected parent. Describe in words how the condition appears across the generations. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 4. A man has an X-linked recessive condition. Which of his children could inherit his X chromosome, and what happens to his sons? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 5. Two carriers of an autosomal recessive condition have an unaffected child. Explain why this child's chance of being a carrier is 2/3. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+6. In mitochondrial inheritance, who can pass a variant to their children, and who can be affected? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ### Worksheet answers
 
@@ -279,6 +280,7 @@ Learners use the standard symbols to draw the family described in the chapter, s
 3. The condition usually appears in every generation (unless penetrance is reduced) and does not skip. Each affected person has an affected parent, and unaffected people do not pass it on.
 4. All his daughters get his X and are carriers. His sons get his Y, so the condition is never passed from father to son.
 5. The child of two carriers is 1/4 *BB*, 1/2 *Bb* and 1/4 *bb*. Being unaffected rules out *bb*, leaving three equally likely boxes, two of which are carriers: 2/3.
+6. A mother can pass the variant to any of her children, and fathers almost never pass it on. Both sons and daughters can be affected.
 :::
 
 ## Chapter 5: Genetic variants and their effects {.unnumbered}

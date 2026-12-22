@@ -58,6 +58,8 @@
   "common variants with small effects": "common-variant",
   "complementary base pairing": "complementary-base-pairing",
   "conditional probability": "conditional-probability",
+  "consanguinity": "consanguinity",
+  "consanguineous": "consanguinity",
   "continuous variation": "continuous-variation",
   "convergent evolution": "convergent-evolution",
   "copy-number variant": "copy-number-variant",

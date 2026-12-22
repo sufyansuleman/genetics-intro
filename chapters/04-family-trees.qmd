@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Queen Victoria's youngest son, Leopold, had hemophilia, a condition in which blood does not clot properly. Victoria herself was healthy, and so were her daughters. Yet over the next two generations, hemophilia appeared among her grandsons and great-grandsons in the royal families of Germany, Spain and Russia [@retief2013]. The best known was Alexei, heir to the Russian throne. In 2009, DNA from the remains of the Russian royal family revealed the cause: a variant in *F9*, the gene for a clotting protein called factor IX [@rogaev2009]. Long before DNA testing, the pattern was already visible in the royal family tree.
+Queen Victoria's youngest son, Leopold, had hemophilia, a condition in which blood does not clot properly. Victoria herself was healthy, and so were her daughters. Yet over the next two generations, hemophilia appeared among her grandsons and great-grandsons in the royal families of Germany, Spain and Russia [@retief2013]. The best known was Alexei, heir to the Russian throne. In 2009, DNA from the remains of the Russian royal family revealed the cause, a variant in *F9*, the gene for a clotting protein called factor IX [@rogaev2009]. Long before DNA testing, the pattern was already visible in the royal family tree. What can a family tree tell us about how a condition is inherited, and about who else may carry it?
 
 ## Recap
 
@@ -33,56 +33,56 @@ Which statement describes a dominant allele?
 After this chapter, you should be able to:
 
 1. Read and draw a pedigree using the standard symbols.
-2. Recognize autosomal recessive, autosomal dominant and X-linked recessive patterns of inheritance.
+2. Recognize autosomal recessive, autosomal dominant, X-linked recessive and mitochondrial patterns of inheritance.
 3. Explain why X-linked recessive conditions mostly affect males and are never passed from father to son.
 4. Calculate the chance that an unaffected brother or sister of an affected child is a carrier.
 5. Explain why children of related parents have a higher chance of a recessive condition.
 
 ## Drawing a family tree
 
-When a family comes to a genetics clinic, one of the first things the genetic counselor does is draw a family tree, which geneticists call a **pedigree**. It records who is related to whom and who has the condition being studied. Clinics around the world use the same symbols, so that any geneticist can read any pedigree [@bennett2008; @bennett2022].
+When a family comes to a genetics clinic, one of the first things the genetic counselor does is draw a family tree, which geneticists call a **pedigree**. It records who is related to whom and who has the condition being studied. Clinics around the world use the same symbols, so that any geneticist can read any pedigree (@fig-ch4-symbols) [@bennett2008; @bennett2022].
 
 - A **square** is a male and a **circle** is a female.
 - A **filled** symbol means the person is affected. An unfilled symbol means unaffected.
-- A dot in the middle marks a **carrier**: a person who has one copy of a recessive allele but not the condition. Many textbooks shade half the symbol instead.
+- A dot in the middle marks a **carrier**: a person who has one copy of a recessive allele but not the condition.
 - A horizontal line joins two partners. A **double line** means the partners are related to each other by blood.
 - A vertical line leads down from the partners to their children, who are listed from oldest on the left to youngest on the right.
 - A diagonal line through a symbol means the person has died.
 - Each generation gets a Roman numeral (I, II, III). Each person in it gets a number, counted from the left. So II-3 is the third person in the second generation.
 - An arrow points to the **proband**: the person whose diagnosis brought the family to the clinic.
 
-A pedigree is a kind of evidence. Different patterns of inheritance leave different traces in it, and the next three sections show how to recognize them.
+Different patterns of inheritance leave different traces in a pedigree. The next four sections show how to recognize them.
 
 ![Standard pedigree symbols.](../assets/svg/ch04-symbols.svg){#fig-ch4-symbols fig-alt="A legend of pedigree symbols: square for male, circle for female, filled symbols for affected people, symbols with a central dot for carriers, a diagonal line for a person who has died, a single line between partners, a double line between related partners, a sibship line with children below, an arrow with P marking the proband, and Roman numerals for generations."}
 
 ## Autosomal recessive inheritance
 
-A condition caused by a recessive allele on one of the 22 autosomes (the numbered chromosomes, not X or Y) follows an **autosomal recessive** pattern. You met it in Chapter 3: an affected child has inherited one non-working copy from each parent.
+A condition caused by a recessive allele on one of the 22 autosomes (the numbered chromosomes, not X or Y) follows an **autosomal recessive** pattern. As Chapter 3 showed, an affected child has inherited one non-working copy from each parent.
 
-Lily's family shows the typical signs. Her parents, Thomas and Sarah, are unaffected, and so are her brother Jack and all four of her grandparents. Lily is the only affected person in the family. When a pedigree shows these features, an autosomal recessive condition is a likely explanation:
+The hypothetical family in @fig-ch4-recessive shows the typical signs. We will follow this family through the chapter and meet it again in Chapter 10. A baby girl (IV-4) has β-thalassemia. Her parents (III-5 and III-6) are unaffected, and so are her brother (IV-3) and all four of her grandparents. She is the only affected person in the family. When a pedigree shows these features, an autosomal recessive condition is a likely explanation:
 
 - **Unaffected parents have an affected child.** Both parents must be carriers.
-- **The condition often appears in only one set of brothers and sisters.** It may seem to come from nowhere, because carriers in earlier generations had no symptoms.
+- **The condition often appears in only one set of brothers and sisters.** Carriers in earlier generations had no symptoms.
 - **Males and females are affected equally often,** because the gene is on an autosome, and both sexes have two copies of every autosome.
 
-Each child of two carriers has a 1 in 4 chance of being affected. In a small family, this means that most children of carrier couples are unaffected, and a family can carry an allele for generations without anyone knowing.
+Because each child of two carriers has only a 1 in 4 chance of being affected, a family can carry an allele for generations without anyone knowing.
 
-![Lily's immediate family (simplified to three generations). Her grandfathers, Peter and John, are brothers (their parents are not shown). Her parents are carriers; Lily is the proband.](../assets/svg/ch04-recessive.svg){#fig-ch4-recessive fig-alt="A three-generation pedigree. Generation I: Peter and Margaret, and John and Anne. Generation II: Thomas, son of Peter and Margaret, and Sarah, daughter of John and Anne, joined by a double line; both have a carrier dot. Generation III: Jack, unaffected, and Lily, affected, marked as proband."}
+![Part of a family in which a girl (IV-4) has β-thalassemia. Both parents are carriers, and the double line shows that they are related. The numbers are those of the full family tree later in the chapter.](../assets/svg/ch04-recessive.svg){#fig-ch4-recessive fig-alt="Three generations, numbered II to IV. The mother, III-5, is the daughter of II-1 and II-2. The father, III-6, is the son of II-3 and II-4. Both have a carrier dot and are joined by a double line. Their son, IV-3, is unaffected, and their daughter, IV-4, is affected and marked as proband."}
 
 ## Autosomal dominant inheritance
 
 A condition caused by a dominant allele on an autosome follows an **autosomal dominant** pattern, in which one copy of the allele is enough to cause it. An affected person is usually heterozygous (*Aa*), and their partner is usually unaffected (*aa*). A Punnett square for *Aa* × *aa* gives two boxes of *Aa* and two of *aa*, so **each child has a 1 in 2 chance** of inheriting the condition.
 
-The pedigree looks very different from a recessive one:
+The pedigree looks very different from a recessive one (@fig-ch4-dominant):
 
-- **The condition appears in every generation.** It does not skip.
+- **The condition usually appears in every generation.**
 - **An affected person usually has an affected parent.**
 - **Males and females are affected equally often,** and either parent can pass it to a son or a daughter, including from father to son.
-- **Unaffected people do not pass it on,** because they do not carry the allele.
+- **Unaffected people usually do not pass it on,** because they do not carry the allele.
 
 Huntington disease, which you met in Chapter 3, follows this pattern. Some dominant conditions break these rules. A new variant can appear for the first time in a child, so neither parent is affected. And in some conditions, not everyone who carries the allele shows signs of it, which geneticists call reduced **penetrance**. The advanced chapter A1 returns to it.
 
-![A family with an autosomal dominant condition. Every affected person has an affected parent.](../assets/svg/ch04-dominant.svg){#fig-ch4-dominant fig-alt="A three-generation pedigree. Generation I: an affected father and unaffected mother. Generation II: an affected daughter married to an unaffected man, and an unaffected son. Generation III: the daughter's children, an affected son, an affected daughter and an unaffected daughter."}
+![A family with an autosomal dominant condition. Every affected child has an affected parent.](../assets/svg/ch04-dominant.svg){#fig-ch4-dominant fig-alt="A three-generation pedigree. Generation I: an affected father and unaffected mother. Generation II: an affected daughter married to an unaffected man, and an unaffected son. Generation III: the daughter's children, an affected son, an affected daughter and an unaffected daughter."}
 
 ## X-linked recessive inheritance
 
@@ -91,44 +91,44 @@ Some genes lie on the X chromosome. Females have two X chromosomes, but males ha
 A female with one non-working copy usually has a working copy on her other X, so she is a carrier. A male has no second X, so if his only X carries the non-working allele, he is affected. Such conditions are called **X-linked recessive**. Their pedigrees show three clues:
 
 - **Mostly males are affected.**
-- **The condition passes through unaffected carrier women.** Each son of a carrier mother has a 1 in 2 chance of being affected, and each daughter has a 1 in 2 chance of being a carrier.
+- **The condition passes through unaffected carrier women.** Each son of a carrier mother has a 1 in 2 chance of being affected. Each daughter has a 1 in 2 chance of being a carrier.
 - **It is never passed from father to son.** A father gives his son a Y chromosome, not his X. He gives his X to every daughter, so all daughters of an affected man are carriers.
 
-Hemophilia is the classic example. Blood clotting depends on a set of proteins called clotting factors. The genes for two of them, factor VIII (*F8*) and factor IX (*F9*), are on the X chromosome. Queen Victoria's family shows how a variant in one of them passed silently through carrier daughters.
+Hemophilia is the classic example. Blood clotting depends on a set of proteins called clotting factors. The genes for two of them, factor VIII (*F8*) and factor IX (*F9*), are on the X chromosome. Queen Victoria's family shows how a variant in one of them passed silently through carrier daughters (@fig-ch4-victoria).
 
 ![Hemophilia in Queen Victoria's descendants (simplified; only some family members are shown).](../assets/svg/ch04-victoria.svg){#fig-ch4-victoria fig-alt="A simplified pedigree. Generation I: Queen Victoria, a carrier, and Prince Albert. Generation II: Alice, a carrier; Leopold, affected; Beatrice, a carrier. Generation III: Alice's son Friedrich, affected, and daughter Alix, a carrier; Leopold's daughter Alice of Albany, a carrier; Beatrice's son Leopold, affected, and daughter Victoria Eugenie, a carrier. Generation IV: Alix's son Alexei, affected; Alice of Albany's son Rupert, affected; Victoria Eugenie's son Alfonso, affected."}
 
-Leopold's own family shows the father-to-daughter rule. He passed his X to his daughter, Alice, so she was a carrier, and her son Rupert had hemophilia.
+## Inheritance through the mother: mitochondrial DNA
+
+The small genome in the mitochondria, described in Chapter 1, follows a pattern of its own. A child's mitochondria come from the egg. A mother can therefore pass a variant in this genome to any of her children, sons and daughters alike, whereas fathers almost never pass one on [@giles1980; @bernardinogomes2021]. In a pedigree, both sexes can be affected, but the condition passes only through women.
+
+A cell holds many copies of the mitochondrial genome, and a variant may be present in only some of them. The share can differ between brothers and sisters, and so can the severity of the illness [@bernardinogomes2021]. Leber hereditary optic neuropathy is an example of a mitochondrial condition. It causes loss of vision, often in young adults and more often in men, but many people with the variant never lose their sight [@lopezsanchez2021].
 
 ## Could a healthy sibling be a carrier?
 
-Lily's brother Jack is six and healthy. Is he a carrier?
+The brother of the affected girl (IV-3) is six and healthy. Is he a carrier?
 
-Before anyone knew about Lily, Jack's chances were those of any child of two carriers: 1/4 *BB*, 1/2 *Bb* and 1/4 *bb*. But we know something more: Jack is unaffected, so he cannot be *bb*. That rules out one of the four boxes in the Punnett square.
+Before the diagnosis, his chances were those of any child of two carriers. They were 1/4 for *BB*, 1/2 for *Bb* and 1/4 for *bb*. But we know something more. He is unaffected, so he cannot be *bb*. That rules out one of the four boxes in the Punnett square (@fig-ch4-sibling).
 
-Three boxes remain, one *BB* and two *Bb*, and since each was equally likely to begin with, they are still equally likely. Two of the three are carriers, so **Jack's chance of being a carrier is 2/3**, not 1/2.
+Three boxes remain, one *BB* and two *Bb*. Each was equally likely to begin with, and they are still equally likely. Two of the three are carriers, so **his chance of being a carrier is 2/3**, not 1/2.
 
-This kind of reasoning is called **conditional probability**: the chance of something, given what we already know. Each new piece of information can rule out possibilities and change the answer. If Jack later had a carrier test, the uncertainty would disappear: he would know for certain whether he is a carrier.
+This kind of reasoning is called **conditional probability**, the chance of something given what we already know. It applies to every unaffected brother or sister of a child with an autosomal recessive condition. If the boy one day wants a clear answer, he can have a carrier test.
 
-The same reasoning applies to every unaffected brother or sister of a child with an autosomal recessive condition. It matters in practice: Jack may one day want to know whether his own children could be affected.
-
-![Jack's chances. Once the *bb* box is ruled out, two of the three remaining boxes are carriers.](../assets/fallback/sibling-chance.svg){#fig-ch4-sibling fig-alt="A Punnett square for two Bb parents with the bb box crossed out. The two Bb boxes are highlighted, showing a 2 in 3 chance that an unaffected sibling is a carrier."}
+![The brother's chances. Once the *bb* box is ruled out, two of the three remaining boxes are carriers.](../assets/fallback/sibling-chance.svg){#fig-ch4-sibling fig-alt="A Punnett square for two Bb parents with the bb box crossed out. The two Bb boxes are highlighted, showing a 2 in 3 chance that an unaffected sibling is a carrier."}
 
 ## When parents are related: consanguinity
 
-Thomas and Sarah are first cousins: their fathers, Peter and John, are brothers. Cousin marriage is common in many communities. In one large study in Bradford, England, 18% of babies had parents who were first cousins [@sheridan2013]. Cousin marriage also changes the genetics of a family in one specific way.
+The parents of the affected girl are first cousins, because their fathers (II-2 and II-3) are brothers (@fig-ch4-case). A relationship by blood between partners is called **consanguinity**. Marriage between cousins is common in many communities. In one large study in Bradford, England, 18% of babies had parents who were first cousins [@sheridan2013]. Laws differ between countries. Norway banned marriage between cousins in 2025, with exceptions, and Sweden did so in 2026 [@lovdata_marriage; @riksdag2026].
 
-Peter and John share the same parents. If one of those grandparents carried a rare recessive allele, it could have passed down to Peter and on to Thomas, and also down to John and on to Sarah. Two unrelated people are unlikely to carry the same rare allele, but two cousins are more likely to, because they share ancestors. On average, first cousins share about one-eighth of their DNA through their common grandparents.
+Genetically, what matters is that cousins share ancestors. The two brothers have the same parents (I-1 and I-2). If one of those two carried a rare recessive allele, it could have passed through one brother to the girl's mother and through the other to her father. Two unrelated people are unlikely to carry the same rare allele, but two cousins are more likely to. On average, first cousins share one-eighth of their DNA through their common grandparents [@bennett2002]. Where cousins have married for many generations, relatives are linked through more than one line and can share more than this [@bennett2002; @woods2006].
 
-The double line in a pedigree flags this situation and reminds the geneticist to think about recessive conditions.
+How large is the effect? Among 100 babies of any couple, about 3 to 4 have a major birth defect in the first year of life, according to figures from the United States. Among 100 babies of first cousins, an estimated 2 to 3 more do [@bennett2002]. About 93 to 95 of the 100 do not. In the Bradford study, which followed more than 11,000 babies, the risk was about twice as high when the parents were first cousins [@sheridan2013; @small2024outcomes].
 
-Queen Victoria's family, in which several cousins married, is sometimes given as an example of the harm of cousin marriage, but it is a poor example. Hemophilia is X-linked recessive, and it would have spread in the same way without any cousin marriages [@bennett2002].
+These numbers are averages. The chance for a particular couple depends on their family history. When a recessive condition is known in the family, as it now is here, a carrier test can give a much clearer answer (Chapter 8).
 
-How large is the effect? Every couple has a small chance of having a child with a major birth defect: in the United States, about 3 to 4% of babies have one in their first year of life. For first cousins, the chance is about 2 to 3 percentage points higher [@bennett2002]. The Bradford study mentioned above, which followed more than 11,000 babies, found that the risk of a birth defect was about twice as high when the parents were related [@sheridan2013]. Twice a small chance is still a small chance: most children of cousins are healthy. For a couple who know of a recessive condition in their family, as Lily's relatives now do, a carrier test can give a much clearer answer (Chapter 8).
+Queen Victoria's family, in which several cousins married, is a poor example of the effect of cousin marriage. Hemophilia is X-linked recessive and would have spread in the same way without it [@bennett2002].
 
-The full family tree shows the loop: two lines of descent leave the same pair of great-grandparents and meet again in Lily.
-
-![Lily's extended family over four generations. The shaded lines trace how one variant from the shared great-grandparents could reach both Thomas and Sarah. Sarah is drawn next to Thomas, out of birth order: she is the youngest of her siblings.](../assets/svg/ch04-case-pedigree.svg){#fig-ch4-case fig-alt="A four-generation pedigree. Generation I: deceased great-grandparents. Generation II: their sons Peter and John with their wives Margaret and Anne. Generation III: Emma and Thomas, children of Peter; Helen, Mark and Sarah, children of John; with their partners. Thomas and Sarah are joined by a double line and marked as carriers. Generation IV: Oliver and Grace; Jack and Lily, with Lily affected and marked as proband; Chloe and Ben, joined by a dashed line labeled engaged. The lines from the great-grandparents through Peter to Thomas and through John to Sarah are highlighted."}
+![The same family over four generations. The shaded lines show how one variant could have passed from the shared great-grandparents (I-1 and I-2) to both parents (III-5 and III-6) and from them to the affected girl (IV-4).](../assets/svg/ch04-case-pedigree.svg){#fig-ch4-case fig-alt="Four generations. I-1 and I-2, both dead, have two sons, II-2 and II-3. II-2 has three children, III-2, III-3 and III-5. II-3 has two, III-6 and III-7. III-5 and III-6, both carriers, are joined by a double line and have a son, IV-3, and the affected daughter, IV-4. IV-1, son of III-2, and IV-2, daughter of III-3, are engaged. IV-5 and IV-6 are children of III-7."}
 
 ::: {.content-visible when-format="html"}
 ## Interactive model
@@ -147,17 +147,9 @@ pedigreeDetective()
 ```
 :::
 
-::: {.content-visible unless-format="html"}
-![The first of five pedigree puzzles.](../assets/fallback/pedigree-detective.svg)
-
-::: {.qr-model model="pedigree-detective" title="Pedigree detective"}
-Work out the pattern of inheritance in five family trees.
-:::
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
-**The healthy sibling's chances.** Step through the reasoning behind Jack's 2 in 3 chance of being a carrier.
+**The healthy sibling's chances.** Step through the reasoning behind the brother's 2 in 3 chance of being a carrier.
 :::
 :::::
 
@@ -170,31 +162,20 @@ siblingChance()
 
 ## Activity
 
-::: {.activity safety="No hazards. Use the fictional family below rather than your own: family trees can reveal private information, such as adoption or unknown relatives."}
-**Draw Lily's family tree**
+::: {.activity safety="No hazards. Use the hypothetical family in this activity rather than your own, because family trees can reveal private information, such as adoption or unknown relatives."}
+**Draw a family tree**
 
-**Materials**
+**Materials:** paper, a pencil and a ruler.
 
-- Paper, a pencil and a ruler
+The mother of the affected girl describes her family at the clinic. Draw it with the standard symbols, starting with the oldest generation at the top.
 
-Use the standard symbols to draw this family. Start with the oldest generation at the top.
+> "I am 31 and my husband is 40. We have a boy of 6 and a baby girl of 8 months, who has β-thalassemia. My husband and I are first cousins, because our fathers are brothers. My father is 80 and his brother is 76. Their parents have both died. Our mothers are alive and well. I have a sister of 47 and a brother of 45. My sister is married and has a son. My brother is married and has a daughter, and she is engaged to my sister's son. My husband has a sister of 38. She is married and has a son of 17 and a daughter of 14. Nobody else in the family is affected."
 
-- Peter and John are brothers. Their parents have both died.
-- Peter is married to Margaret. Their children are Emma (38) and Thomas (34).
-- John is married to Anne. Their children are Helen (47), Mark (45) and Sarah (31).
-- Thomas and Sarah are married. Their children are Jack (6) and Lily (8 months).
-- Emma is married to Paul. Their children are Oliver and Grace.
-- Mark is married to Laura. Their daughter is Chloe.
-- Helen is married to David. Their son is Ben.
-- Lily has β-thalassemia. Nobody else in the family is affected.
-
-Then:
-
-1. Mark Lily as the proband.
+1. Number the generations and the people, and mark the proband.
 2. Which people **must** be carriers? Add a dot to their symbols.
-3. Write "2/3" next to Jack. Which other people **might** be carriers?
+3. Write "2/3" next to the brother of the affected girl. Which other people **might** be carriers?
 
-Compare your drawing with the full family tree in the "When parents are related: consanguinity" section.
+**Answer:** compare your drawing with @fig-ch4-case. Only the girl's two parents must be carriers. Each of them received the allele from a parent, most likely from the two brothers, who could have inherited it from the same ancestor. The parents' brothers and sisters, and their children, might also be carriers.
 :::
 
 ## Self-assessment
@@ -214,7 +195,7 @@ In a pedigree, what does a circle with a dot in the middle mean?
 A condition appears in every generation of a family, and an affected father has an affected son. Which pattern fits best?
 
 - [x] Autosomal dominant
-  : Correct. It appears in every generation, and father-to-son transmission makes X-linked inheritance very unlikely: a father passes his X only to daughters, so the son's allele would have to come from a carrier mother.
+  : Correct. It appears in every generation, and father-to-son transmission makes X-linked inheritance very unlikely. A father passes his X only to daughters, so the son's allele would have to come from a carrier mother.
 - [ ] Autosomal recessive
   : A recessive condition usually skips generations, because carriers are unaffected.
 - [ ] X-linked recessive
@@ -233,12 +214,12 @@ Why are boys affected by hemophilia much more often than girls?
 :::
 
 ::: {.quiz #q4-6}
-Jack is the unaffected brother of Lily, who has β-thalassemia. Both parents are carriers. What is the chance that Jack is a carrier?
+A healthy woman has a brother with cystic fibrosis, an autosomal recessive condition. Both parents are carriers. What is the chance that she is a carrier?
 
 - [ ] 1 in 2
-  : 1 in 2 is the chance for any child of two carriers. But we know Jack is unaffected, which rules out the *bb* box.
+  : 1 in 2 is the chance for any child of two carriers. But she is unaffected, which rules out one box.
 - [x] 2 in 3
-  : Correct. Of the three remaining boxes (*BB*, *Bb*, *Bb*), two are carriers.
+  : Correct. Of the three remaining boxes (*AA*, *Aa*, *Aa*), two are carriers.
 - [ ] 1 in 4
   : 1 in 4 is the chance of being affected, not of being a carrier.
 :::
@@ -246,19 +227,17 @@ Jack is the unaffected brother of Lily, who has β-thalassemia. Both parents are
 ## Common misconception
 
 ::: {.callout-warning title="Common misconception: “If mostly boys are affected, it must be X-linked”"}
-In a small family, more affected boys than girls can happen by chance, just as four coin tosses can give three heads. Some autosomal conditions also show up more often, or more strongly, in one sex. A sex imbalance is a hint, not proof.
+In a small family, more affected boys than girls can happen by chance. Some autosomal conditions also show up more often, or more strongly, in one sex. A sex imbalance is a hint, not proof.
 
 The decisive clue is **father-to-son transmission**. A father passes his Y chromosome, not his X, to his son. If an affected father has an affected son, the son cannot have inherited an X-linked condition from his father. He could only have inherited it from a carrier mother.
 
-Students learning genetics often make this mistake. In a study of 89 secondary school students in Germany solving pedigree problems, some argued for sex-linked inheritance because almost only one sex was affected. Beginners relied on surface features of the pedigree more often than advanced students did [@timm2022].
+In a study of 89 secondary school students in Germany, some made exactly this mistake when they solved pedigree problems [@timm2022].
 :::
 
 ## In depth
 
-::: {.callout-note title="In depth" collapse="true"}
-**Conditional probability, written out**
-
-The reasoning for Jack can be written as a short calculation. Before we know anything about Jack, the chances are:
+::: {.callout-note title="In depth: conditional probability written out, and X-linked dominant inheritance" collapse="true"}
+**Conditional probability, written out.** The reasoning for the unaffected brother can be written as a short calculation. Before we know anything about him, the chances are:
 
 | Genotype | *BB* | *Bb* | *bb* |
 |---|---|---|---|
@@ -267,16 +246,11 @@ The reasoning for Jack can be written as a short calculation. Before we know any
 
 Keep only the outcomes that fit what we know, and divide each by their total (1/4 + 1/2 = 3/4):
 
-Chance Jack is *Bb*, given that he is unaffected = (1/2) ÷ (3/4) = **2/3**.
+Chance that he is *Bb*, given that he is unaffected = (1/2) ÷ (3/4) = **2/3**.
 
-This method is a simple form of **Bayes' theorem**, named after the 18th-century mathematician Thomas Bayes. Genetic counselors use the same reasoning with more information, such as a carrier test result or the number of unaffected children in a family.
+This method is a simple form of **Bayes' theorem**, named after the 18th-century mathematician Thomas Bayes. Genetic counselors use it with more information, such as a test result.
 
-**Two more patterns**
-
-Two less common patterns complete the picture.
-
-- **X-linked dominant.** One copy of an allele on the X is enough to cause the condition. An affected father passes it to all his daughters and none of his sons. Each child of an affected mother, son or daughter, has a 1 in 2 chance of inheriting it. X-linked hypophosphatemia, a condition affecting the bones, follows this pattern.
-- **Mitochondrial.** Mitochondria have their own small genome (Chapter 2 mentioned its slightly different genetic code). A child inherits mitochondria from the egg, not the sperm, so a mitochondrial variant can pass from a mother to all her children. Fathers almost never pass it on. The share of copies with the variant can differ from child to child. Leber hereditary optic neuropathy, which causes loss of vision, is an example.
+**X-linked dominant inheritance.** In this less common pattern, one copy of an allele on the X is enough to cause the condition. An affected father passes it to all his daughters and none of his sons. Each child of an affected mother, son or daughter, has a 1 in 2 chance of inheriting it. X-linked hypophosphatemia, which weakens the bones, follows this pattern [@haffner2019].
 :::
 
 ## Practice cases
@@ -305,33 +279,34 @@ Huntington disease is a dominant condition that affects nerve cells in the brain
 ::: answer
 1. 1 in 2. His father is almost certainly heterozygous, so he passed on the allele with a 1 in 2 chance.
 2. Very unlikely. A dominant allele usually shows itself, and his mother does not have the condition. (Because symptoms begin in adulthood, a young mother's status can be uncertain.)
-3. Each affected and unaffected relative is a test: does the candidate stretch of DNA travel with the disease or not? The more relatives, the more tests, and the stronger the evidence that the gene lies nearby.
+3. Each relative, affected or not, is a test of whether the candidate stretch of DNA travels with the disease. The more relatives, the more tests, and the stronger the evidence that the gene lies nearby.
 :::
 :::
 
 ::: {.practice-case #pc4-3 tag="Hypothetical"}
-Look at Lily's extended family tree (@fig-ch4-case). Assume that the partners who married into the family (Margaret, Anne, Paul, Laura and David) are not carriers.
+Look at the four-generation family tree (@fig-ch4-case). Assume that the partners who married into the family (II-1, II-4, III-1, III-4 and III-8) are not carriers.
 
-1. Sarah is a carrier. From which of her parents did she inherit the allele, and why?
-2. What is the chance that Sarah's sister Helen is a carrier?
-3. Chloe and Ben are engaged. They are also first cousins: Chloe is Mark's daughter, and Ben is Helen's son. What is the chance that Chloe is a carrier?
+1. The girl's mother (III-5) is a carrier. From which of her parents did she inherit the allele, and why?
+2. What is the chance that the mother's sister (III-2) is a carrier?
+3. The cousins IV-1 and IV-2 are engaged. What is the chance that IV-2 is a carrier?
 
 ::: answer
-1. From her father, John. We assume that Anne, who married into the family, is not a carrier, so the allele must have come from John. He in turn most likely inherited it from his parents, who are also Peter's parents (Lily's great-grandparents), just as Thomas's side did.
-2. 1 in 2. John is a carrier (*Bb*) and Anne is not (*BB*), so each of their children had a 1 in 2 chance of receiving the *b* allele.
-3. 1 in 4. Her father Mark has a 1 in 2 chance of being a carrier. If he is, he passes the allele to Chloe with a 1 in 2 chance. 1/2 × 1/2 = 1/4. Ben's chance is also 1/4, through his mother Helen. Chapter 8 returns to Chloe and Ben.
+1. From her father (II-2). Her mother (II-1) is assumed not to be a carrier. He most likely inherited it from his parents (I-1 and I-2). They are also the parents of II-3, through whom the allele reached the girl's father.
+2. 1 in 2. II-2 is a carrier (*Bb*) and II-1 is not (*BB*), so each of their children had a 1 in 2 chance of receiving the *b* allele.
+3. 1 in 4. Her father (III-3) has a 1 in 2 chance of being a carrier. If he is, he passes the allele on with a 1 in 2 chance, and 1/2 × 1/2 = 1/4. The chance for IV-1 is also 1/4, through his mother (III-2). Chapter 10 returns to this couple.
 :::
 :::
 
 ## Summary
 
 - A **pedigree** uses standard symbols to record a family's relationships and who is affected.
-- **Autosomal recessive:** unaffected parents can have an affected child; males and females are affected equally.
-- **Autosomal dominant:** appears in every generation; each child of an affected parent has a 1 in 2 chance.
-- **X-linked recessive:** mostly males are affected; it passes through carrier women and never from father to son.
+- **Autosomal recessive:** unaffected parents can have an affected child. Males and females are affected equally.
+- **Autosomal dominant:** usually appears in every generation. Each child of an affected parent has a 1 in 2 chance.
+- **X-linked recessive:** mostly males are affected. It passes through carrier women and never from father to son.
+- **Mitochondrial:** passes from a mother to her children, and almost never from a father.
 - An unaffected brother or sister of a child with a recessive condition has a **2 in 3** chance of being a carrier.
 - Related parents are more likely to carry the same rare recessive allele.
 
 ## Next: Genetic variants and their effects
 
-Lily's condition comes down to a change in a single gene, *HBB*. Chapter 5 asks what kinds of changes happen in DNA, starting with the first disease traced to a single change in a protein: sickle cell anemia.
+The β-thalassemia in this chapter comes down to a change in a single gene, *HBB*. Chapter 5 asks what kinds of changes happen in DNA. It starts with sickle cell anemia, the first disease traced to a single change in a protein.

@@ -378,10 +378,10 @@ export const strings =
     "tagOpen": "Possible",
     "steps": [
       "Both parents are carriers (Bb). Each child: 1/4 BB, 1/2 Bb, 1/4 bb.",
-      "Jack is unaffected, so he cannot be bb. The bb box is crossed out.",
-      "Of the 3 possibilities left, 2 are carriers: Jack's chance of being a carrier is 2/3, not 1/2."
+      "The brother is unaffected, so he cannot be bb. The bb box is crossed out.",
+      "Of the 3 possibilities left, 2 are carriers: his chance of being a carrier is 2/3, not 1/2."
     ],
-    "answer": "Jack's chance of being a carrier: 2/3"
+    "answer": "The brother's chance of being a carrier: 2/3"
   },
   "pedigreeDetective": {
     "title": "Pedigree detective",

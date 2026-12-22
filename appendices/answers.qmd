@@ -163,7 +163,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 4.4.** Correct answer: A.
 
-- A. Autosomal dominant — Correct. It appears in every generation, and father-to-son transmission makes X-linked inheritance very unlikely: a father passes his X only to daughters, so the son's allele would have to come from a carrier mother.
+- A. Autosomal dominant — Correct. It appears in every generation, and father-to-son transmission makes X-linked inheritance very unlikely. A father passes his X only to daughters, so the son's allele would have to come from a carrier mother.
 - B. Autosomal recessive — A recessive condition usually skips generations, because carriers are unaffected.
 - C. X-linked recessive — A father passes his Y chromosome, not his X, to his son. Father-to-son transmission makes X-linked inheritance very unlikely.
 
@@ -175,8 +175,8 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 4.6.** Correct answer: B.
 
-- A. 1 in 2 — 1 in 2 is the chance for any child of two carriers. But we know Jack is unaffected, which rules out the *bb* box.
-- B. 2 in 3 — Correct. Of the three remaining boxes (*BB*, *Bb*, *Bb*), two are carriers.
+- A. 1 in 2 — 1 in 2 is the chance for any child of two carriers. But she is unaffected, which rules out one box.
+- B. 2 in 3 — Correct. Of the three remaining boxes (*AA*, *Aa*, *Aa*), two are carriers.
 - C. 1 in 4 — 1 in 4 is the chance of being affected, not of being a carrier.
 
 ## Genetic variants and their effects {.unnumbered}
@@ -618,13 +618,13 @@ In the online version, each quiz question gives instant feedback on every option
 
 1. 1 in 2. His father is almost certainly heterozygous, so he passed on the allele with a 1 in 2 chance.
 2. Very unlikely. A dominant allele usually shows itself, and his mother does not have the condition. (Because symptoms begin in adulthood, a young mother's status can be uncertain.)
-3. Each affected and unaffected relative is a test: does the candidate stretch of DNA travel with the disease or not? The more relatives, the more tests, and the stronger the evidence that the gene lies nearby.
+3. Each relative, affected or not, is a test of whether the candidate stretch of DNA travels with the disease. The more relatives, the more tests, and the stronger the evidence that the gene lies nearby.
 
-**Practice case 4.3** (Look at Lily's extended family tree (@fig-ch4-case). Assume that th...)
+**Practice case 4.3** (Look at the four-generation family tree (@fig-ch4-case). Assume tha...)
 
-1. From her father, John. We assume that Anne, who married into the family, is not a carrier, so the allele must have come from John. He in turn most likely inherited it from his parents, who are also Peter's parents (Lily's great-grandparents), just as Thomas's side did.
-2. 1 in 2. John is a carrier (*Bb*) and Anne is not (*BB*), so each of their children had a 1 in 2 chance of receiving the *b* allele.
-3. 1 in 4. Her father Mark has a 1 in 2 chance of being a carrier. If he is, he passes the allele to Chloe with a 1 in 2 chance. 1/2 × 1/2 = 1/4. Ben's chance is also 1/4, through his mother Helen. Chapter 8 returns to Chloe and Ben.
+1. From her father (II-2). Her mother (II-1) is assumed not to be a carrier. He most likely inherited it from his parents (I-1 and I-2). They are also the parents of II-3, through whom the allele reached the girl's father.
+2. 1 in 2. II-2 is a carrier (*Bb*) and II-1 is not (*BB*), so each of their children had a 1 in 2 chance of receiving the *b* allele.
+3. 1 in 4. Her father (III-3) has a 1 in 2 chance of being a carrier. If he is, he passes the allele on with a 1 in 2 chance, and 1/2 × 1/2 = 1/4. The chance for IV-1 is also 1/4, through his mother (III-2). Chapter 10 returns to this couple.
 
 ### Genetic variants and their effects {.unnumbered}
 

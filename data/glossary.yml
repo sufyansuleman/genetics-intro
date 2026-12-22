@@ -188,6 +188,11 @@
   aliases: []
   def: "The chance of something, given what we already know. It explains why an unaffected sibling of a child with a recessive condition has a 2 in 3 chance of being a carrier, not 1 in 2."
   chapter: chapters/04-family-trees.qmd
+- term: consanguinity
+  slug: consanguinity
+  aliases: [consanguineous]
+  def: "A relationship by blood between partners, for example between first cousins. Their children have a higher chance of a recessive condition, because related parents are more likely to carry the same rare recessive allele."
+  chapter: chapters/04-family-trees.qmd
 - term: continuous variation
   slug: continuous-variation
   aliases: []
