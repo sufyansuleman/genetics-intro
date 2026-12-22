@@ -1,37 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-  <title id="t">Gene regulation: different genes on in different cells, and a gradual switch around birth</title>
-  <desc id="d">Left: three cells, a red blood cell precursor, a beta cell and a rod cell, each with the same strip of five genes HBB, INS, RHO, MYH7 and ACTB. A different gene is on in each, plus ACTB in all. On genes are filled with a thick outline and labeled on. Right: a timeline from before birth to birth to after birth. Fetal gamma-globin, a dashed line, declines while adult beta-globin, a solid line, rises. The lines cross around birth. No numeric axis values.</desc>
-<text x="20" y="34" font-size="22" font-weight="700">Same five genes, different genes in use</text>
-<ellipse cx="60" cy="100" rx="40" ry="32" fill="#fbe9dd" stroke="#000" stroke-width="2.5"/><ellipse cx="60" cy="100" rx="14" ry="10" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="130" y="74" font-size="20" font-weight="700">Red blood cell precursor</text>
-<rect x="120" y="88" width="66" height="40" rx="5" fill="#0072B2" stroke="#000" stroke-width="4"/><text x="153" y="114" font-size="18" font-weight="700" font-style="italic" text-anchor="middle" fill="#fff">HBB</text><text x="153" y="152" font-size="18" font-weight="700" text-anchor="middle">on</text>
-<rect x="192" y="88" width="66" height="40" rx="5" fill="#fff" stroke="#495057" stroke-width="1.5"/><text x="225" y="114" font-size="18" font-style="italic" text-anchor="middle">INS</text><text x="225" y="152" font-size="18" text-anchor="middle">off</text>
-<rect x="264" y="88" width="66" height="40" rx="5" fill="#fff" stroke="#495057" stroke-width="1.5"/><text x="297" y="114" font-size="18" font-style="italic" text-anchor="middle">RHO</text><text x="297" y="152" font-size="18" text-anchor="middle">off</text>
-<rect x="336" y="88" width="66" height="40" rx="5" fill="#fff" stroke="#495057" stroke-width="1.5"/><text x="369" y="114" font-size="18" font-style="italic" text-anchor="middle">MYH7</text><text x="369" y="152" font-size="18" text-anchor="middle">off</text>
-<rect x="408" y="88" width="66" height="40" rx="5" fill="#0072B2" stroke="#000" stroke-width="4"/><text x="441" y="114" font-size="18" font-weight="700" font-style="italic" text-anchor="middle" fill="#fff">ACTB</text><text x="441" y="152" font-size="18" font-weight="700" text-anchor="middle">on</text>
-<path d="M20 250 l 20 -34 h 40 l 20 34 l -20 34 h -40 z" fill="#e6f1f8" stroke="#000" stroke-width="2.5"/><circle cx="60" cy="250" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="130" y="224" font-size="20" font-weight="700">Beta cell</text>
-<rect x="120" y="238" width="66" height="40" rx="5" fill="#fff" stroke="#495057" stroke-width="1.5"/><text x="153" y="264" font-size="18" font-style="italic" text-anchor="middle">HBB</text><text x="153" y="302" font-size="18" text-anchor="middle">off</text>
-<rect x="192" y="238" width="66" height="40" rx="5" fill="#0072B2" stroke="#000" stroke-width="4"/><text x="225" y="264" font-size="18" font-weight="700" font-style="italic" text-anchor="middle" fill="#fff">INS</text><text x="225" y="302" font-size="18" font-weight="700" text-anchor="middle">on</text>
-<rect x="264" y="238" width="66" height="40" rx="5" fill="#fff" stroke="#495057" stroke-width="1.5"/><text x="297" y="264" font-size="18" font-style="italic" text-anchor="middle">RHO</text><text x="297" y="302" font-size="18" text-anchor="middle">off</text>
-<rect x="336" y="238" width="66" height="40" rx="5" fill="#fff" stroke="#495057" stroke-width="1.5"/><text x="369" y="264" font-size="18" font-style="italic" text-anchor="middle">MYH7</text><text x="369" y="302" font-size="18" text-anchor="middle">off</text>
-<rect x="408" y="238" width="66" height="40" rx="5" fill="#0072B2" stroke="#000" stroke-width="4"/><text x="441" y="264" font-size="18" font-weight="700" font-style="italic" text-anchor="middle" fill="#fff">ACTB</text><text x="441" y="302" font-size="18" font-weight="700" text-anchor="middle">on</text>
-<rect x="38" y="360" width="44" height="80" rx="20" fill="#e0f4ee" stroke="#000" stroke-width="2.5"/><circle cx="60" cy="400" r="10" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="130" y="374" font-size="20" font-weight="700">Rod cell</text>
-<rect x="120" y="388" width="66" height="40" rx="5" fill="#fff" stroke="#495057" stroke-width="1.5"/><text x="153" y="414" font-size="18" font-style="italic" text-anchor="middle">HBB</text><text x="153" y="452" font-size="18" text-anchor="middle">off</text>
-<rect x="192" y="388" width="66" height="40" rx="5" fill="#fff" stroke="#495057" stroke-width="1.5"/><text x="225" y="414" font-size="18" font-style="italic" text-anchor="middle">INS</text><text x="225" y="452" font-size="18" text-anchor="middle">off</text>
-<rect x="264" y="388" width="66" height="40" rx="5" fill="#0072B2" stroke="#000" stroke-width="4"/><text x="297" y="414" font-size="18" font-weight="700" font-style="italic" text-anchor="middle" fill="#fff">RHO</text><text x="297" y="452" font-size="18" font-weight="700" text-anchor="middle">on</text>
-<rect x="336" y="388" width="66" height="40" rx="5" fill="#fff" stroke="#495057" stroke-width="1.5"/><text x="369" y="414" font-size="18" font-style="italic" text-anchor="middle">MYH7</text><text x="369" y="452" font-size="18" text-anchor="middle">off</text>
-<rect x="408" y="388" width="66" height="40" rx="5" fill="#0072B2" stroke="#000" stroke-width="4"/><text x="441" y="414" font-size="18" font-weight="700" font-style="italic" text-anchor="middle" fill="#fff">ACTB</text><text x="441" y="452" font-size="18" font-weight="700" text-anchor="middle">on</text>
-<line x1="500" y1="50" x2="500" y2="490" stroke="#adb5bd" stroke-width="2"/>
-<text x="560" y="34" font-size="22" font-weight="700">Switching globin genes around birth</text>
-<path d="M560 420 V 120" stroke="#000" stroke-width="2.5" fill="none"/><path d="M560 420 H 960" stroke="#000" stroke-width="2.5" fill="none"/>
-<path d="M554 132 L560 120 L566 132 Z M948 414 L960 420 L948 426 Z" fill="#000"/>
-<text transform="rotate(-90 546 270)" x="546" y="276" font-size="18" text-anchor="middle">more globin made</text>
-<line x1="760" y1="140" x2="760" y2="420" stroke="#6c757d" stroke-width="2" stroke-dasharray="3 5"/>
-<text x="620" y="450" font-size="18" text-anchor="middle">before birth</text><text x="760" y="450" font-size="18" font-weight="700" text-anchor="middle">birth</text><text x="910" y="450" font-size="18" text-anchor="middle">after birth</text>
-<path id="gamma" d="M570 170 C710 180 740 270 940 402" fill="none" stroke="#D55E00" stroke-width="5" stroke-dasharray="14 7"/>
-<path id="beta" d="M570 402 C710 395 780 270 940 170" fill="none" stroke="#0072B2" stroke-width="5"/>
-<text x="574" y="158" font-size="18" font-weight="700" fill="#a34100">γ-globin (fetal), dashed</text>
-<text x="950" y="158" font-size="18" font-weight="700" text-anchor="end" fill="#0072B2">β-globin (adult), solid</text>
-<text x="560" y="482" font-size="18">Qualitative sketch: no numbers on the axes.</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Gene regulation: different genes on in different cells, and a gradual switch around birth</title>
+<desc id="d">Left: three cells, a red blood cell precursor, a beta cell and a rod cell, each with the same strip of five genes HBB, INS, RHO, MYH7 and ACTB. A different gene is on in each, plus ACTB in all. On genes have a thick outline and are labeled on. Right: a timeline from before birth to after birth. Fetal gamma-globin, a dashed line, declines while adult beta-globin, a solid line, rises. The lines cross shortly after birth. No numeric axis values.</desc>
+<g id="cells">
+<text x="10" y="28" font-size="20" text-anchor="start" fill="#111" font-weight="700">Same five genes, different genes in use</text>
+<ellipse cx="42" cy="108" rx="32" ry="26" fill="#EBEBEB" stroke="#000" stroke-width="2.5"/>
+<ellipse cx="42" cy="108" rx="11" ry="8" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="84" y="74" font-size="20" text-anchor="start" fill="#111" font-weight="700">Red blood cell precursor</text>
+<rect x="84" y="88" width="65" height="40" rx="5" fill="#D6E9F5" stroke="#0072B2" stroke-width="4.5"/>
+<text x="116.5" y="115" font-size="19" text-anchor="middle" fill="#111" font-weight="700" font-style="italic">HBB</text>
+<text x="116.5" y="153" font-size="19" text-anchor="middle" fill="#111" font-weight="700">on</text>
+<rect x="155" y="88" width="65" height="40" rx="5" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="187.5" y="115" font-size="19" text-anchor="middle" fill="#111" font-style="italic">INS</text>
+<text x="187.5" y="153" font-size="19" text-anchor="middle" fill="#111">off</text>
+<rect x="226" y="88" width="65" height="40" rx="5" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="258.5" y="115" font-size="19" text-anchor="middle" fill="#111" font-style="italic">RHO</text>
+<text x="258.5" y="153" font-size="19" text-anchor="middle" fill="#111">off</text>
+<rect x="297" y="88" width="65" height="40" rx="5" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="329.5" y="115" font-size="19" text-anchor="middle" fill="#111" font-style="italic">MYH7</text>
+<text x="329.5" y="153" font-size="19" text-anchor="middle" fill="#111">off</text>
+<rect x="368" y="88" width="65" height="40" rx="5" fill="#D6E9F5" stroke="#0072B2" stroke-width="4.5"/>
+<text x="400.5" y="115" font-size="19" text-anchor="middle" fill="#111" font-weight="700" font-style="italic">ACTB</text>
+<text x="400.5" y="153" font-size="19" text-anchor="middle" fill="#111" font-weight="700">on</text>
+<path d="M10 248 l16 -28 h32 l16 28 l-16 28 h-32 z" fill="#EBEBEB" stroke="#000" stroke-width="2.5"/>
+<circle cx="42" cy="248" r="10" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="84" y="214" font-size="20" text-anchor="start" fill="#111" font-weight="700">Beta cell</text>
+<rect x="84" y="228" width="65" height="40" rx="5" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="116.5" y="255" font-size="19" text-anchor="middle" fill="#111" font-style="italic">HBB</text>
+<text x="116.5" y="293" font-size="19" text-anchor="middle" fill="#111">off</text>
+<rect x="155" y="228" width="65" height="40" rx="5" fill="#D6E9F5" stroke="#0072B2" stroke-width="4.5"/>
+<text x="187.5" y="255" font-size="19" text-anchor="middle" fill="#111" font-weight="700" font-style="italic">INS</text>
+<text x="187.5" y="293" font-size="19" text-anchor="middle" fill="#111" font-weight="700">on</text>
+<rect x="226" y="228" width="65" height="40" rx="5" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="258.5" y="255" font-size="19" text-anchor="middle" fill="#111" font-style="italic">RHO</text>
+<text x="258.5" y="293" font-size="19" text-anchor="middle" fill="#111">off</text>
+<rect x="297" y="228" width="65" height="40" rx="5" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="329.5" y="255" font-size="19" text-anchor="middle" fill="#111" font-style="italic">MYH7</text>
+<text x="329.5" y="293" font-size="19" text-anchor="middle" fill="#111">off</text>
+<rect x="368" y="228" width="65" height="40" rx="5" fill="#D6E9F5" stroke="#0072B2" stroke-width="4.5"/>
+<text x="400.5" y="255" font-size="19" text-anchor="middle" fill="#111" font-weight="700" font-style="italic">ACTB</text>
+<text x="400.5" y="293" font-size="19" text-anchor="middle" fill="#111" font-weight="700">on</text>
+<rect x="25" y="354" width="34" height="68" rx="16" fill="#EBEBEB" stroke="#000" stroke-width="2.5"/>
+<circle cx="42" cy="388" r="8" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="84" y="354" font-size="20" text-anchor="start" fill="#111" font-weight="700">Rod cell</text>
+<rect x="84" y="368" width="65" height="40" rx="5" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="116.5" y="395" font-size="19" text-anchor="middle" fill="#111" font-style="italic">HBB</text>
+<text x="116.5" y="433" font-size="19" text-anchor="middle" fill="#111">off</text>
+<rect x="155" y="368" width="65" height="40" rx="5" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="187.5" y="395" font-size="19" text-anchor="middle" fill="#111" font-style="italic">INS</text>
+<text x="187.5" y="433" font-size="19" text-anchor="middle" fill="#111">off</text>
+<rect x="226" y="368" width="65" height="40" rx="5" fill="#D6E9F5" stroke="#0072B2" stroke-width="4.5"/>
+<text x="258.5" y="395" font-size="19" text-anchor="middle" fill="#111" font-weight="700" font-style="italic">RHO</text>
+<text x="258.5" y="433" font-size="19" text-anchor="middle" fill="#111" font-weight="700">on</text>
+<rect x="297" y="368" width="65" height="40" rx="5" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="329.5" y="395" font-size="19" text-anchor="middle" fill="#111" font-style="italic">MYH7</text>
+<text x="329.5" y="433" font-size="19" text-anchor="middle" fill="#111">off</text>
+<rect x="368" y="368" width="65" height="40" rx="5" fill="#D6E9F5" stroke="#0072B2" stroke-width="4.5"/>
+<text x="400.5" y="395" font-size="19" text-anchor="middle" fill="#111" font-weight="700" font-style="italic">ACTB</text>
+<text x="400.5" y="433" font-size="19" text-anchor="middle" fill="#111" font-weight="700">on</text>
+</g>
+<line x1="452" y1="45" x2="452" y2="465" stroke="#adb5bd" stroke-width="2"/>
+<g id="globin-switch">
+<text x="468" y="28" font-size="20" text-anchor="start" fill="#111" font-weight="700">Switching globin genes around birth</text>
+<line x1="494" y1="420" x2="494" y2="122" stroke="#333" stroke-width="2.5"/>
+<path d="M494 112 L487 125 L501 125 Z" fill="#333"/>
+<line x1="494" y1="420" x2="884" y2="420" stroke="#333" stroke-width="2.5"/>
+<path d="M894 420 L881 413 L881 427 Z" fill="#333"/>
+<text x="478" y="295" font-size="19" text-anchor="middle" fill="#111" transform="rotate(-90 478 295)">more globin made</text>
+<line x1="640" y1="196" x2="640" y2="420" stroke="#666" stroke-width="2" stroke-dasharray="3 5"/>
+<text x="560" y="450" font-size="19" text-anchor="middle" fill="#111">before birth</text>
+<text x="640" y="450" font-size="19" text-anchor="middle" fill="#111" font-weight="700">birth</text>
+<text x="800" y="450" font-size="19" text-anchor="middle" fill="#111">after birth</text>
+<path id="gamma" d="M502 204 C662 204 718 396 878 396" fill="none" stroke="#009E73" stroke-width="5" stroke-dasharray="13 8"/>
+<path id="beta" d="M502 396 C662 396 718 204 878 204" fill="none" stroke="#00543D" stroke-width="5"/>
+<text x="504" y="158" font-size="19" text-anchor="start" fill="#111" font-weight="700">γ-globin (fetal),</text>
+<text x="504" y="181" font-size="19" text-anchor="start" fill="#111" font-weight="700">dashed line</text>
+<text x="886" y="158" font-size="19" text-anchor="end" fill="#111" font-weight="700">β-globin (adult),</text>
+<text x="886" y="181" font-size="19" text-anchor="end" fill="#111" font-weight="700">solid line</text>
+<text x="468" y="488" font-size="19" text-anchor="start" fill="#111">Sketch: no numbers on the axes.</text>
+</g>
 </svg>

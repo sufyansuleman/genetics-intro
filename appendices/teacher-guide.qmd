@@ -79,8 +79,9 @@ This chapter has no activity. Use the interactive model "How similar are we?" in
 1. Trace the levels of organization from the body to cells, the nucleus, chromosomes, DNA and base pairs.
 2. Describe the structure of DNA: four bases, two strands, and the base-pairing rules.
 3. State that most human cells carry 46 chromosomes in 23 pairs, one set inherited from each parent.
-4. Explain how base pairing allows DNA to be copied.
-5. Explain why nearly every cell carries the same genome, and name the exceptions.
+4. Explain why the bases pair as they do, and how this allows DNA to be copied accurately.
+5. Describe how mitochondrial DNA differs from the DNA in the nucleus.
+6. Explain why nearly every cell carries the same genome, and name the exceptions.
 
 ### Timing
 
@@ -127,8 +128,8 @@ Learners should see white, cloudy strands form where the alcohol and the strawbe
 
 ### Objectives
 
-1. Define a gene and a protein, and explain how they are related.
-2. Describe transcription (DNA to RNA) and translation (RNA to protein).
+1. Define a gene and a protein, name the main parts of a gene, and explain how genes and proteins are related.
+2. Describe transcription (DNA to RNA), splicing, and translation (RNA to protein).
 3. Use a codon table to translate a short sequence.
 4. Explain why the genetic code is described as nearly universal.
 5. Explain how cells with the same genome become different by switching genes on and off.
@@ -144,7 +145,7 @@ Learners should see white, cloudy strands form where the alcohol and the strawbe
 
 **Translate on paper.** Work alone, or race in pairs.
 
-Materials: a printed copy of the codon table; paper and a pencil.
+Materials: a printed copy of the codon table, paper and a pencil.
 
 Safety: No hazards.
 
@@ -163,6 +164,7 @@ Learners write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of t
 3. The coding strand reads ATG GGT GAA. Write the mRNA, then the amino acids as one-letter codes, using the codon table. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 4. Why can a bacterium read a human insulin gene? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 5. How do developing red blood cells come to make hemoglobin while pancreatic beta cells make insulin? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+6. A gene has exons and introns. Which are kept in the mRNA, which are cut out, and what is this step called? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ### Worksheet answers
 
@@ -171,7 +173,8 @@ Learners write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of t
 2. Any one of: it is usually single-stranded; its sugar is ribose rather than deoxyribose; it uses uracil (U) in place of thymine (T).
 3. mRNA: AUG GGU GAA. Amino acids: M, G, E.
 4. The genetic code is nearly universal: bacteria, plants, fungi and animals all use the same code, with only minor exceptions.
-5. Gene regulation. Each cell type has its own combination of transcription factors, which bind regulatory DNA next to genes and switch on its own set of genes.
+5. Gene regulation. Each cell type has its own combination of transcription factors, which bind regulatory DNA and switch on its own set of genes.
+6. The exons are kept and joined together. The introns are cut out. This step is called splicing.
 :::
 
 ## Chapter 3: Principles of inheritance {.unnumbered}

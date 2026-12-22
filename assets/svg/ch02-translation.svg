@@ -1,27 +1,92 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-  <title id="t">Translation: a ribosome reads mRNA and builds a protein chain</title>
-  <desc id="d">A red mRNA strand reads AUG GGU GAA AAC, with each three-letter codon bracketed. A ribosome sits over the mRNA. Above it a growing chain of amino-acid beads reads Met, Gly, Glu, Asn, matching the four codons.</desc>
-<g id="ribosome"><path d="M230 270 Q230 150 510 150 Q790 150 790 270 Z" fill="#fdecc8" stroke="#000" stroke-width="3"/>
-  <path d="M260 350 Q260 395 510 395 Q760 395 760 350 Z" fill="#f8d98d" stroke="#000" stroke-width="3"/>
-  <text x="420" y="235" font-size="22" font-weight="700" text-anchor="middle">ribosome</text></g>
-<path id="mrna" d="M40 330 H860" stroke="#D55E00" stroke-width="6" fill="none"/>
-<text x="40" y="316" font-size="20" font-weight="700" fill="#a34100">mRNA</text>
-<g id="codon-1"><text x="303" y="320" font-size="24" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">AUG</text>
-  <path d="M254 348 v 10 H360 v -10" fill="none" stroke="#000" stroke-width="2"/></g>
-<g id="codon-2"><text x="433" y="320" font-size="24" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">GGU</text>
-  <path d="M384 348 v 10 H490 v -10" fill="none" stroke="#000" stroke-width="2"/></g>
-<g id="codon-3"><text x="563" y="320" font-size="24" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">GAA</text>
-  <path d="M514 348 v 10 H620 v -10" fill="none" stroke="#000" stroke-width="2"/></g>
-<g id="codon-4"><text x="693" y="320" font-size="24" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">AAC</text>
-  <path d="M644 348 v 10 H750 v -10" fill="none" stroke="#000" stroke-width="2"/></g>
-<text x="498" y="425" font-size="18" text-anchor="middle">each codon = three letters</text>
-<path d="M170 100 L255 62 L340 62 L628 215" fill="none" stroke="#000" stroke-width="4"/>
-<g id="bead-Met"><circle cx="170" cy="100" r="30" fill="#e0f4ee" stroke="#009E73" stroke-width="5"/><text x="170" y="106" font-size="18" font-weight="700" text-anchor="middle">Met</text></g>
-<g id="bead-Gly"><circle cx="255" cy="62" r="30" fill="#d6ebf8" stroke="#0072B2" stroke-width="3"/><text x="255" y="68" font-size="18" font-weight="700" text-anchor="middle">Gly</text></g>
-<g id="bead-Glu"><circle cx="340" cy="62" r="30" fill="#d6ebf8" stroke="#0072B2" stroke-width="3"/><text x="340" y="68" font-size="18" font-weight="700" text-anchor="middle">Glu</text></g>
-<g id="bead-Asn"><circle cx="628" cy="215" r="30" fill="#d6ebf8" stroke="#0072B2" stroke-width="3"/><text x="628" y="221" font-size="18" font-weight="700" text-anchor="middle">Asn</text></g>
-<text x="140" y="155" font-size="18">start: first amino acid</text>
-<text x="430" y="40" font-size="20" font-weight="700">growing chain: Met–Gly–Glu–Asn</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="538" viewBox="0 0 900 538" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Translation: a ribosome reading an mRNA</title>
+<desc id="d">An mRNA from 5′ to 3′ with the codons AUG, GGU, GAA and AAC. A ribosome, with its large subunit above and small subunit below the mRNA, covers GAA and AAC. A tRNA with anticodon CUU pairs with GAA and holds the growing chain Met, Gly, Glu, which leaves through the top of the ribosome with Met at the free end. A second tRNA with anticodon UUG pairs with AAC and carries Asn, not yet joined to the chain. The ribosome moves to the right.</desc>
+<g id="ribosome">
+<path d="M414 372 L414 240 C414 160 470 122 564 122 C658 122 714 165 714 240 L714 372 Z" fill="#EBEBEB" stroke="#444" stroke-width="3"/>
+<path d="M414 412 L714 412 L714 430 C714 458 690 472 654 472 L474 472 C438 472 414 458 414 430 Z" fill="#EBEBEB" stroke="#444" stroke-width="3"/>
+</g>
+<g id="mrna">
+<line x1="80" y1="392" x2="766" y2="392" stroke="#D55E00" stroke-width="4"/>
+<rect x="123" y="376" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="143" y="400" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">A</text>
+<rect x="169" y="376" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="189" y="400" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">U</text>
+<rect x="215" y="376" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="235" y="400" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">G</text>
+<rect x="273" y="376" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="293" y="400" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">G</text>
+<rect x="319" y="376" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="339" y="400" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">G</text>
+<rect x="365" y="376" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="385" y="400" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">U</text>
+<rect x="423" y="376" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="443" y="400" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">G</text>
+<rect x="469" y="376" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="489" y="400" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">A</text>
+<rect x="515" y="376" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="535" y="400" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">A</text>
+<rect x="573" y="376" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="593" y="400" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">A</text>
+<rect x="619" y="376" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="639" y="400" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">A</text>
+<rect x="665" y="376" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="685" y="400" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">C</text>
+<text x="66" y="399" font-size="20" text-anchor="end" fill="#111" font-weight="700">5′</text>
+<text x="780" y="399" font-size="20" text-anchor="start" fill="#111" font-weight="700">3′</text>
+<text x="189" y="358" font-size="20" text-anchor="middle" fill="#111" font-weight="700">mRNA</text>
+</g>
+<g id="trna-1">
+<line x1="443" y1="362" x2="443" y2="376" stroke="#444" stroke-width="3"/>
+<line x1="489" y1="362" x2="489" y2="376" stroke="#444" stroke-width="3"/>
+<line x1="535" y1="362" x2="535" y2="376" stroke="#444" stroke-width="3"/>
+<rect x="475" y="256" width="28" height="56" rx="6" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<rect x="420" y="304" width="138" height="28" rx="10" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<rect x="423" y="330" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="443" y="354" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">C</text>
+<rect x="469" y="330" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="489" y="354" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">U</text>
+<rect x="515" y="330" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="535" y="354" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">U</text>
+</g>
+<g id="trna-2">
+<line x1="593" y1="362" x2="593" y2="376" stroke="#444" stroke-width="3"/>
+<line x1="639" y1="362" x2="639" y2="376" stroke="#444" stroke-width="3"/>
+<line x1="685" y1="362" x2="685" y2="376" stroke="#444" stroke-width="3"/>
+<rect x="625" y="256" width="28" height="56" rx="6" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<rect x="570" y="304" width="138" height="28" rx="10" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<rect x="573" y="330" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="593" y="354" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">U</text>
+<rect x="619" y="330" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="639" y="354" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">U</text>
+<rect x="665" y="330" width="40" height="32" rx="5" fill="#FBE0CC" stroke="#D55E00" stroke-width="2.5"/>
+<text x="685" y="354" font-size="22" text-anchor="middle" fill="#111" font-weight="700" font-family="Consolas, Menlo, monospace">G</text>
+</g>
+<g id="amino-acids">
+<line x1="489" y1="232" x2="489" y2="180" stroke="#009E73" stroke-width="5"/>
+<line x1="489" y1="180" x2="452" y2="82" stroke="#009E73" stroke-width="5"/>
+<circle cx="452" cy="82" r="26" fill="#E0F4EE" stroke="#009E73" stroke-width="3"/>
+<text x="452" y="89" font-size="19" text-anchor="middle" fill="#111" font-weight="700">Met</text>
+<circle cx="489" cy="180" r="26" fill="#E0F4EE" stroke="#009E73" stroke-width="3"/>
+<text x="489" y="187" font-size="19" text-anchor="middle" fill="#111" font-weight="700">Gly</text>
+<circle cx="489" cy="232" r="26" fill="#E0F4EE" stroke="#009E73" stroke-width="3"/>
+<text x="489" y="239" font-size="19" text-anchor="middle" fill="#111" font-weight="700">Glu</text>
+<circle cx="639" cy="232" r="26" fill="#E0F4EE" stroke="#009E73" stroke-width="3"/>
+<text x="639" y="239" font-size="19" text-anchor="middle" fill="#111" font-weight="700">Asn</text>
+</g>
+<g id="labels">
+<text x="360" y="70" font-size="20" text-anchor="end" fill="#111">growing chain</text>
+<line x1="368" y1="66" x2="422" y2="76" stroke="#333" stroke-width="2"/>
+<text x="330" y="306" font-size="20" text-anchor="end" fill="#111">anticodon</text>
+<line x1="338" y1="306" x2="423" y2="344" stroke="#333" stroke-width="2"/>
+<text x="752" y="200" font-size="20" text-anchor="start" fill="#111">ribosome</text>
+<line x1="746" y1="196" x2="700" y2="210" stroke="#333" stroke-width="2"/>
+<text x="752" y="300" font-size="20" text-anchor="start" fill="#111">tRNA</text>
+<line x1="746" y1="298" x2="710" y2="316" stroke="#333" stroke-width="2"/>
+<path d="M270 418 L270 428 L408 428 L408 418" fill="none" stroke="#333" stroke-width="2"/>
+<text x="339" y="452" font-size="20" text-anchor="middle" fill="#111">codon</text>
+<line x1="464" y1="495" x2="654" y2="495" stroke="#333" stroke-width="2.5"/>
+<path d="M664 495 L651 488 L651 502 Z" fill="#333"/>
+<text x="564" y="526" font-size="20" text-anchor="middle" fill="#111">ribosome moves this way</text>
+</g>
 </svg>

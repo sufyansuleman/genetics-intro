@@ -43,21 +43,27 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 1.2.** Correct answer: B.
 
-- A. ATTGCA — The partner is not a copy of the same letters. Each base pairs with a different base: A with T, G with C.
+- A. ATTGCA — The partner is not a copy of the same letters. Each base pairs with a different base, A with T and G with C.
 - B. TAACGT — Correct. A pairs with T, T with A, G with C and C with G.
 - C. GCCATG — This swaps A with G and T with C. The rule is A with T, and G with C.
 
-**Question 1.3.** Correct answer: A.
+**Question 1.3.** Correct answer: B.
 
-- A. Yes; nearly every cell carries the whole genome, but heart cells do not use that gene — Correct. Cell types differ in which genes they use, not in which genes they carry.
-- B. No; each organ keeps only the genes it needs — This is a common misconception. Nearly every cell carries the same genome, copied from the fertilized egg.
-- C. Only if your eyes are brown — Everyone carries genes that influence eye color, whatever their eye color. The variants differ, not the presence of the gene.
+- A. No, because all human DNA is in the nucleus — Almost all of it is, but the mitochondria have a small genome of their own.
+- B. Yes, because the mitochondria carry their own small genome — Correct. Mitochondrial DNA lies outside the nucleus. It is 16,569 base pairs long and contains 37 genes.
+- C. Yes, because each chromosome extends into the rest of the cell — The chromosomes stay inside the nucleus. The DNA outside it belongs to the mitochondria.
 
 **Question 1.4.** Correct answer: B.
 
 - A. Two newly built strands — This would mean the original molecule is kept intact and a completely new one is built. Experiments showed this does not happen.
-- B. One original strand and one newly built strand — Correct. This is semiconservative replication: each original strand serves as a template for a new partner.
+- B. One original strand and one newly built strand — Correct. This is semiconservative replication, in which each original strand serves as a template for a new partner.
 - C. A random mixture of old and new pieces in both strands — Each strand is either entirely original or entirely new, because each original strand serves as a template as a whole.
+
+**Question 1.5.** Correct answer: B.
+
+- A. It breaks the original DNA strands into pieces — The template strands are not cut. The new strand simply cannot grow any further.
+- B. The virus cannot finish copying its DNA — Correct. New viruses need a complete copy of the viral DNA, and replication has stopped halfway.
+- C. It changes the base-pairing rules — The rules stay the same. The drug is accepted because it resembles a normal nucleotide.
 
 ## From gene to protein {.unnumbered}
 
@@ -67,11 +73,11 @@ In the online version, each quiz question gives instant feedback on every option
 - B. GGCAT — The partner is not a copy. Each base pairs with its complementary base.
 - C. TTACG — This pairs G with T, which does not happen. G pairs with C, and A pairs with T.
 
-**Question 2.2.** Correct answer: A.
+**Question 2.2.** Correct answer: B.
 
-- A. They carry the same genome but use different genes — Correct. Nearly every cell carries the same genome; cell types differ in which genes they use.
-- B. Each carries only the genes for its own job — This is the misconception from Chapter 1. Both cells carry the full genome.
-- C. They have different numbers of chromosomes — Both are body cells with 46 chromosomes. Only eggs and sperm carry 23.
+- A. It has been removed from the genome of this cell — Packing does not remove DNA. The gene is still there, with the same sequence.
+- B. It is probably inactive in this cell — Correct. The proteins that read a gene must first reach its DNA, and tight packing limits their access.
+- C. Its sequence has changed — Packing changes how easily the DNA can be reached, not the order of its letters.
 
 **Question 2.3.** Correct answer: B.
 
@@ -87,9 +93,9 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 2.5.** Correct answer: A.
 
-- A. Nothing; the same amino acid is added — Correct. Because the code is redundant, some changes in DNA do not change the protein. Chapter 5 calls these silent variants.
+- A. Nothing, because the same amino acid is added — Correct. Because the code is redundant, some changes in DNA do not change the protein. Chapter 5 calls these silent variants.
 - B. Translation stops at this codon — GAG is not a stop codon. The stop codons are UAA, UAG and UGA.
-- C. A different amino acid is added — Look up GAG in the codon table: it specifies glutamate, the same as GAA.
+- C. A different amino acid is added — Look up GAG in the codon table. It specifies glutamate, the same as GAA.
 
 **Question 2.6.** Correct answer: B.
 
@@ -552,31 +558,31 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Practice case 1.2** (A student is asked to write the partner strand of **ATGCGTACCTAG**....)
 
-1. No. The first eleven letters are correct. The error is at position 12: the template has G, so the partner should have C, not G.
+1. No. The first eleven letters are correct. The error is at position 12, where the template has G and the partner should have C.
 2. TACGCATGGATC.
 
 **Practice case 1.3** (Mature red blood cells lose their nucleus as they develop, yet gene...)
 
 1. From white blood cells, which keep their nucleus.
-2. “Nearly every cell” allows for exceptions. Red blood cells lost their DNA during development; the white blood cells in the same sample still carry the complete genome.
+2. “Nearly every cell” allows for exceptions. Red blood cells lost their nucleus during development, but the white blood cells in the same sample still carry the complete genome.
 
 ### From gene to protein {.unnumbered}
 
-**Practice case 2.1** (Adult hemoglobin is made of four protein chains: two α-globin chain...)
+**Practice case 2.1** (Adult hemoglobin is made of two α-globin chains and two β-globin ch...)
 
 1. Three: *HBA1*, *HBA2* and *HBB*.
-2. Yes. Skin cells carry the full genome, including *HBB*, but the gene is not switched on in skin cells.
+2. Before birth, their red blood cells mainly make fetal hemoglobin, which uses γ-globin instead of β-globin. The lack of β-globin shows only as the γ-globin genes are switched off over the first months of life.
 3. It is transcribed in the nucleus, and the mRNA is translated on ribosomes outside the nucleus.
 
 **Practice case 2.2** (The coding strand of a short gene reads **ATG AAA TGG TAG**.)
 
 1. AUG AAA UGG UAG.
 2. Met–Lys–Trp, then stop.
-3. AUG starts translation; UAG is a stop codon and ends it.
+3. AUG starts translation. UAG is a stop codon and ends it.
 
 **Practice case 2.3** (The first human insulin made in bacteria came from chemically synth...)
 
-1. Bacteria and humans use the same genetic code, so the same codons specify the same amino acids.
+1. The cell can use it, because mRNA is translated by ribosomes in the cytoplasm, outside the nucleus. The DNA does not change. The mRNA never reaches the chromosomes, and the cell breaks it down after use [@pardi2018; @cdc_mrna].
 2. The introns would remain in the mRNA and be translated as if they were coding sequence. The protein would contain extra amino acids or stop early, and would almost certainly not work.
 
 ### Principles of inheritance {.unnumbered}

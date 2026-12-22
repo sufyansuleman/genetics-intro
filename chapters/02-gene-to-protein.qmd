@@ -2,7 +2,7 @@
 
 ## Introduction
 
-In October 1982, the US Food and Drug Administration approved a new kind of medicine: human insulin made by bacteria [@johnson1983]. Scientists had given the bacterium *Escherichia coli* synthetic copies of the instructions for the two chains of human insulin. The bacteria made each chain, and the two chains were then joined to form human insulin [@goeddel1979]. Until then, people with diabetes had mostly injected insulin extracted from pigs and cattle. Bacteria and humans are about as distantly related as two living things can be. Yet a bacterium can read human instructions and build the correct protein chains.
+In October 1982, the US Food and Drug Administration approved a new kind of medicine, human insulin made by bacteria [@junod2007; @johnson1983]. Scientists had given the bacterium *Escherichia coli* synthetic copies of the instructions for the two chains of human insulin. The bacteria made each chain, and the two chains were then joined to form human insulin [@goeddel1979]. Until then, people with diabetes had mostly injected insulin extracted from pigs and cattle. Bacteria and humans are about as distantly related as two living things can be. Yet a bacterium can read human instructions and build the correct protein chains. How does a cell turn a sequence of letters into a working protein, and why can such different organisms read the same sequence?
 
 ## Recap
 
@@ -18,83 +18,110 @@ One DNA strand reads **GGCAT**. What does its partner strand read?
 :::
 
 ::: {.quiz #q2-2}
-A skin cell and a muscle cell come from the same person. How do their genomes compare?
+In a muscle cell, the DNA of a certain gene is tightly packed into chromatin. What does this suggest about the gene?
 
-- [x] They carry the same genome but use different genes
-  : Correct. Nearly every cell carries the same genome; cell types differ in which genes they use.
-- [ ] Each carries only the genes for its own job
-  : This is the misconception from Chapter 1. Both cells carry the full genome.
-- [ ] They have different numbers of chromosomes
-  : Both are body cells with 46 chromosomes. Only eggs and sperm carry 23.
+- [ ] It has been removed from the genome of this cell
+  : Packing does not remove DNA. The gene is still there, with the same sequence.
+- [x] It is probably inactive in this cell
+  : Correct. The proteins that read a gene must first reach its DNA, and tight packing limits their access.
+- [ ] Its sequence has changed
+  : Packing changes how easily the DNA can be reached, not the order of its letters.
 :::
 
 ## Learning objectives
 
 After this chapter, you should be able to:
 
-1. Define a gene and a protein, and explain how they are related.
-2. Describe transcription (DNA to RNA) and translation (RNA to protein).
+1. Define a gene and a protein, name the main parts of a gene, and explain how genes and proteins are related.
+2. Describe transcription (DNA to RNA), splicing, and translation (RNA to protein).
 3. Use a codon table to translate a short sequence.
 4. Explain why the genetic code is described as nearly universal.
 5. Explain how cells with the same genome become different by switching genes on and off.
 
 ## What a gene is
 
-The book's Introduction described a gene as a stretch of DNA that carries instructions. More precisely, a **gene** is a DNA sequence that a cell uses to make a functional product. For most genes, that product is a **protein**.
+Red blood cells are filled with hemoglobin, the protein that carries oxygen around the body. The instructions for hemoglobin lie in a few short stretches of DNA, and each of these stretches is a gene. More precisely, a **gene** is a DNA sequence that a cell uses to make a functional product. The product described in this chapter is a **protein**. Other genes make RNA molecules that do a job of their own.
 
-Proteins do most of the work in a cell. Some, called **enzymes**, speed up chemical reactions such as the digestion of food. Others give cells their shape, carry molecules from place to place, or pass signals between cells. Hemoglobin, which carries oxygen in red blood cells, and insulin, which helps control blood sugar, are both proteins.
+A protein is a chain of smaller units called **amino acids**. Twenty kinds of amino acid make up nearly all human proteins. The order of the amino acids determines how the chain folds, and the folded shape determines what the protein does. The shape of hemoglobin, for example, allows it to hold oxygen. Other proteins are **enzymes**, give cells their structure, or pass signals between cells.
 
-A protein is a chain of smaller units called **amino acids**. Twenty kinds of amino acid make up nearly all human proteins. The order of the amino acids determines how the chain folds, and the folded shape determines what the protein does.
+A cell does not build a protein directly from DNA. It first copies the gene into a related molecule, RNA, and then uses the RNA to build the protein. Biologists summarize this path as **DNA → RNA → protein** (@fig-ch02-dna-rna-protein).
 
-The human genome contains about 20,000 protein-coding genes [@amaral2023]. Yet the protein-coding parts of these genes make up only about 1% of the genome [@bamshad2011]. The rest includes DNA that controls when genes are used and genes for RNA molecules that never become protein. It also includes long stretches whose function, if any, is still debated.
+![The flow of genetic information. DNA is transcribed into mRNA, and mRNA is translated into protein.](../assets/svg/ch02-dna-rna-protein.svg){#fig-ch02-dna-rna-protein fig-alt="Three boxes left to right: DNA in the nucleus, an arrow labeled transcription, mRNA, an arrow labeled translation, protein."}
 
-This chapter follows the path from a gene's DNA sequence to a finished protein. Biologists summarize it as **DNA → RNA → protein**.
+A gene has several parts (@fig-ch2-gene-parts). The **promoter** is a stretch of DNA at the start of the gene, where copying into RNA begins. The rest of a typical human gene consists of two kinds of section that alternate. The **exons** are kept in the finished RNA, and the **introns** between them are cut out.
 
-![A stretch of DNA from one chromosome. Genes are separated by longer stretches of non-coding DNA.](../assets/svg/ch02-gene-map.svg){#fig-ch2-gene-map fig-alt="A horizontal DNA strand with three short boxes labeled gene, separated by longer stretches labeled non-coding DNA."}
+The human genome contains about 20,000 protein-coding genes [@amaral2023]. Yet the parts that code for protein make up only about 1% of the genome [@ihgsc2004]. The rest includes introns, DNA that controls when genes are used, and genes for RNA molecules that never become protein. The function of long stretches, if any, is still debated.
+
+![The parts of a gene, and how they are used. The whole gene after the promoter is copied into RNA. The introns are then cut out, and the exons are joined to form the mRNA.](../assets/svg/ch02-gene-parts.svg){#fig-ch2-gene-parts fig-alt="Three rows. Top: a gene in DNA, with a promoter, three exons and two introns between them. Middle: the first RNA copy, with exons and introns but no promoter. Bottom: the mRNA, with only the three exons, joined."}
 
 ## From DNA to RNA: transcription
 
-DNA stays inside the nucleus, but proteins are built outside it. The cell therefore makes a working copy of a gene in a related molecule, **RNA** (ribonucleic acid).
+The chromosomes stay inside the nucleus, but proteins are built outside it. The cell therefore makes a working copy of a gene that can leave the nucleus. The copy is made of **RNA** (ribonucleic acid).
 
-RNA differs from DNA in three ways. It is usually single-stranded. Its sugar is ribose rather than deoxyribose, which is where the names ribonucleic acid (RNA) and deoxyribonucleic acid (DNA) come from. And it uses the base **uracil (U)** in place of thymine (T). Uracil pairs with adenine, just as thymine does.
+RNA differs from DNA in three ways. It is usually single-stranded. Its sugar is ribose rather than deoxyribose, which explains the R and the D in the two names. It also uses the base **uracil (U)** in place of thymine (T). Uracil pairs with adenine, just as thymine does.
 
-Copying a gene into RNA is called **transcription**. An enzyme called **RNA polymerase** opens a short stretch of the double helix, uses one DNA strand as a template and builds an RNA strand by base pairing. The RNA that carries the instructions for a protein is called **messenger RNA (mRNA)**. Because it is built against the template strand, the mRNA has the same sequence as the other DNA strand, called the coding strand, except that it has U wherever the DNA has T.
+Copying a gene into RNA is called **transcription**. It can be described in four steps:
 
-In human cells, the first RNA copy is processed before it leaves the nucleus. Some sections that do not code for protein, called **introns**, are cut out, and the remaining sections, called **exons**, are joined together. This cutting and joining is called **splicing**. The finished mRNA then moves out of the nucleus to be translated.
+1. **The enzyme attaches.** An enzyme called **RNA polymerase** binds to the promoter, with the help of other proteins.
+2. **The strands separate.** RNA polymerase opens a short stretch of the double helix.
+3. **The RNA is built.** RNA polymerase moves along one DNA strand, the **template strand**, and adds one matching nucleotide at a time.
+4. **The RNA is released.** At the end of the gene, the RNA comes away and the double helix closes again.
 
-![The flow of genetic information: DNA is transcribed into mRNA, and mRNA is translated into protein.](../assets/svg/ch02-dna-rna-protein.svg){#fig-ch02-dna-rna-protein fig-alt="Three boxes left to right: DNA in the nucleus, an arrow labeled transcription, mRNA, an arrow labeled translation, protein."}
+Because the RNA is built against the template strand, its sequence matches the other DNA strand, called the **coding strand**. The only difference is that RNA has U wherever the DNA has T. If the coding strand reads ATGGGT, the RNA reads AUGGGU.
+
+In human cells, this first copy is processed before it leaves the nucleus. The introns are cut out, and the exons are joined together. This step is called **splicing**. The finished molecule is **messenger RNA (mRNA)**, which carries the instructions for a protein out of the nucleus.
+
+Splicing does not always give the same result. Most human genes with several exons can be spliced in more than one way, for example by leaving out an exon [@wang2008]. This is called **alternative splicing**. It produces different mRNAs from the same gene, so one gene can give more than one protein.
 
 ## From RNA to protein: translation
 
-Translation takes place on **ribosomes**, molecular machines made of RNA and protein. A ribosome attaches to the mRNA and reads it three bases at a time. Each group of three bases is a **codon**, and each codon specifies one amino acid or a signal to stop.
+Translation takes place on **ribosomes**, molecular machines made of RNA and protein. Ribosomes work in the cytoplasm, the part of the cell outside the nucleus. A ribosome reads the mRNA three bases at a time. Each group of three bases is a **codon**, and each codon specifies one amino acid or a signal to stop.
 
-Adapter molecules called **transfer RNAs (tRNAs)** bring amino acids to the ribosome. Each tRNA carries one kind of amino acid and has three bases that pair with a matching codon. As the ribosome moves along the mRNA, it links each new amino acid to the growing chain.
+Adapter molecules called **transfer RNAs (tRNAs)** bring the amino acids. One end of a tRNA carries an amino acid. The other end has three bases, the **anticodon**, that pair with the matching codon. Translation has three stages (@fig-ch2-translation):
 
-Translation begins at a **start codon**, AUG, which also specifies the amino acid methionine. It ends at one of three **stop codons**, UAA, UAG or UGA, which do not code for any amino acid. The finished chain is released, folds into its three-dimensional shape and begins its work.
+1. **Start.** The ribosome assembles at a **start codon**, AUG, which also specifies the amino acid methionine.
+2. **Extend.** A tRNA with the matching anticodon brings the next amino acid. The ribosome links it to the chain and moves on by one codon.
+3. **Stop.** The ribosome reaches one of three **stop codons**, UAA, UAG or UGA. These do not code for any amino acid, and the finished chain is released.
 
-Because codons are read in groups of three from a fixed starting point, that starting point matters. Reading the same mRNA from one letter later would produce an entirely different set of codons. Chapter 5 shows what happens when a variant shifts this **reading frame**.
+The chain then folds into its three-dimensional shape and begins its work.
 
-![Translation. A ribosome reads the mRNA one codon at a time and links the matching amino acids into a chain.](../assets/svg/ch02-translation.svg){#fig-ch2-translation fig-alt="An mRNA strand reading AUG GGU GAA AAC with codons bracketed in threes. A ribosome sits over the strand, and a chain of amino-acid beads labeled Met, Gly, Glu and Asn grows from it."}
+The starting point matters because it fixes how the bases are grouped into codons. This grouping is called the **reading frame**. Reading the same mRNA from one letter later would give an entirely different set of codons. Chapter 5 shows what happens when a variant shifts the reading frame.
+
+Translation is also a target for medicines. Some antibiotics, such as erythromycin, block the ribosomes of bacteria. They largely spare the ribosomes in the cytoplasm of human cells, because the two kinds differ in structure [@blaha2012]. Another group, the aminoglycosides, can also affect the separate ribosomes inside our mitochondria. This is one reason for their side effects [@blaha2012].
+
+![Translation. Each tRNA pairs with one codon and brings the matching amino acid, and the ribosome links the amino acids into a chain.](../assets/svg/ch02-translation.svg){#fig-ch2-translation fig-alt="An mRNA strand reading AUG GGU GAA AAC. A ribosome covers GAA and AAC. One tRNA pairs with GAA and holds the chain Met, Gly, Glu. A second tRNA pairs with AAC and brings Asn."}
 
 ## The genetic code
 
-The set of rules that links each codon to an amino acid is the **genetic code**. With four bases, there are 4 × 4 × 4 = 64 possible codons. Sixty-one specify amino acids and three are stop signals. Because only 20 amino acids are used, most amino acids are encoded by more than one codon. Glutamate, for example, is encoded by both GAA and GAG. This feature is called the **redundancy** of the code.
+The set of rules that links each codon to an amino acid is the **genetic code**. With four bases, there are 4 × 4 × 4 = 64 possible codons. Sixty-one specify amino acids and three are stop signals.
 
-Bacteria, plants, fungi and animals all use the same code, with only minor exceptions. One is found in **mitochondria**, the small energy-producing compartments of the cell: in the mitochondria of vertebrates (animals with a backbone), a handful of codons are read differently [@knight2001]. Because the code is so nearly universal, a bacterium reads a human insulin gene the same way a human cell does, which is what made bacterial insulin possible.
+The standard way to look up the code is a codon table (@fig-ch2-codon-table). Find the first base of the codon on the left, the second base along the top, and the third base within the box. As an example, take the mRNA AUG GGU GAA AAC UAA:
 
-The codon table below is the standard way to look up the code. Find the first base of the codon in the left column, the second base along the top, and the third base within the box.
+- **AUG** is in row A, column U. It is the start codon and specifies methionine (Met).
+- **GGU** is in row G, column G. It specifies glycine (Gly).
+- **GAA** is in row G, column A. It specifies glutamate (Glu).
+- **AAC** is in row A, column A. It specifies asparagine (Asn).
+- **UAA** is in row U, column A. It is a stop codon.
+
+The result is the chain Met–Gly–Glu–Asn, the one being built in @fig-ch2-translation.
 
 ![The standard genetic code. Each codon of three mRNA bases specifies one amino acid or a stop signal. AUG is also the start codon.](../assets/svg/ch02-codon-table.svg){#fig-ch2-codon-table fig-alt="A codon table with the first base (U, C, A, G) as rows, the second base as columns and the third base within each box, giving the amino acid for each of the 64 codons. Stop codons UAA, UAG and UGA and the start codon AUG are marked."}
 
+Most amino acids are encoded by more than one codon. Glutamate, for example, is encoded by both GAA and GAG. This feature is called the **redundancy** of the code. Codons for the same amino acid usually differ only in their third base, so a change in that position often leaves the protein unchanged.
+
+Bacteria, plants, fungi and animals all use the same code, with only minor exceptions [@knight2001]. One exception is found in the mitochondria. In those of vertebrates (animals with a backbone), four codons are read differently [@ncbi_geneticcodes]. Because the code is so nearly universal, a bacterium reads a human insulin gene the same way a human cell does.
+
 ## Switching genes on and off: gene regulation
 
-Every cell carries the same genome, yet different cells make different proteins. Developing red blood cells make hemoglobin, and the beta cells of the pancreas make insulin. The rod cells at the back of the eye, which sense dim light, make the light-sensitive protein rhodopsin. The difference lies in **gene regulation**: control over which genes are expressed, that is, copied into RNA and used to make protein, when, and how much.
+Nearly every cell in your body carries the insulin gene, but insulin is made by the beta cells of the pancreas. The difference lies in **gene regulation**, the control over which genes are expressed, when, and how much.
 
-Next to each gene lie stretches of regulatory DNA. Proteins called **transcription factors** bind to these stretches and either help or block RNA polymerase. Each cell type has its own combination of transcription factors, so each cell type switches on its own set of genes. Signals from outside the cell, such as hormones, can change which transcription factors are active. Gene regulation is therefore one of the ways in which the environment influences the body.
+The first control is access. A gene in tightly packed chromatin is hard to reach, whereas a gene in open chromatin can be used. The second control is a group of proteins called **transcription factors**. They bind to regulatory DNA and either help or block RNA polymerase. Some of this regulatory DNA lies in or near the promoter. Other stretches, called **enhancers**, can lie far from the gene. Transcription factors that bind to an enhancer increase the transcription of its gene.
 
-Regulation also changes over a lifetime. **Hemoglobin** is built from four protein chains, called globins. Adults mainly use two kinds, α-globin (alpha) and β-globin (beta). Before birth, developing red blood cells mainly use the γ-globin (gamma-globin) genes and produce **fetal hemoglobin**. Around birth and over the first months of life, they gradually switch to the β-globin gene, *HBB*, and produce adult hemoglobin [@thom2013]. In adults, more than 95% of hemoglobin is normally the adult form [@sankaran2013]. This switch matters in medicine: Chapter 9 describes a treatment for sickle cell disease and β-thalassemia that works by switching fetal hemoglobin back on.
+Each cell type has its own combination of transcription factors, so each switches on its own set of genes (@fig-ch2-regulation). Some genes are used in nearly every cell. One is *ACTB*, which encodes a protein of the cell's internal skeleton. Signals from outside the cell, such as hormones, can change which transcription factors are active. Gene regulation is therefore one of the ways in which the environment influences the body.
 
-![Gene regulation. Left: three cell types carry the same genes but switch on different ones. Right: around birth and over the first months of life, developing red blood cells gradually switch from fetal γ-globin to adult β-globin.](../assets/svg/ch02-regulation.svg){#fig-ch2-regulation fig-alt="Left: a red blood cell precursor, a pancreatic beta cell and a rod cell, each with the same strip of five genes, with a different gene lit in each. Right: a timeline from before birth to after birth in which a falling line for gamma-globin crosses a rising line for beta-globin around birth."}
+Regulation also changes over a lifetime. **Hemoglobin** is built from four protein chains, called globins. Adults mainly use two kinds, α-globin (alpha) and β-globin (beta). Before birth, developing red blood cells mainly use the γ-globin (gamma-globin) genes in place of the β-globin gene, *HBB*, and produce **fetal hemoglobin**. Around birth and over the first months of life, they gradually switch to *HBB* and produce adult hemoglobin [@thom2013]. In adults, more than 95% of hemoglobin is normally the adult form [@sankaran2013]. This switch matters in medicine. Chapter 9 describes a treatment for sickle cell disease and β-thalassemia that works by switching fetal hemoglobin back on.
+
+![Gene regulation. Left: three cell types carry the same genes but switch on different ones. Right: around birth and over the first months of life, developing red blood cells gradually switch from fetal γ-globin to adult β-globin.](../assets/svg/ch02-regulation.svg){#fig-ch2-regulation fig-alt="Left: a red blood cell precursor, a pancreatic beta cell and a rod cell, each with the same strip of five genes. ACTB is on in all three, and one other gene is on in each. Right: a timeline from before birth to after birth in which a falling dashed line for gamma-globin crosses a rising solid line for beta-globin soon after birth."}
 
 ::: {.content-visible when-format="html"}
 ## Interactive model
@@ -113,14 +140,6 @@ decoder()
 ```
 :::
 
-::: {.content-visible unless-format="html"}
-![The DNA sequence ATG GGT GAA AAC GAA ACT ATT TGT TCT TAA is transcribed into mRNA and translated into the amino acids M G E N E T I C S, followed by a stop codon.](../assets/fallback/decoder.svg)
-
-::: {.qr-model model="decoder" title="Secret message decoder"}
-Turn a short gene into a protein, one codon at a time, and find the hidden word.
-:::
-:::
-
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself: Switch genes on"}
 Choose a cell type and see which of five genes it uses. Every cell type carries all five.
@@ -134,16 +153,12 @@ switchGenes()
 ```
 :::
 
-::: {.content-visible unless-format="html"}
-![A grid of four cell types and five genes. Each cell type uses ACTB plus one specialized gene: HBB in developing red blood cells, INS in beta cells, RHO in rod cells and MYH7 in heart muscle cells.](../assets/fallback/switch-genes.svg)
-:::
-
 ## Activity
 
 ::: {.activity safety="No hazards."}
 **Translate on paper.** Work alone, or race in pairs.
 
-**Materials:** a printed copy of the codon table (@fig-ch2-codon-table); paper and a pencil.
+**Materials:** a printed copy of the codon table (@fig-ch2-codon-table), paper and a pencil.
 
 1. Write down this coding-strand DNA sequence, in groups of three: **ATG CAT GAA CTG CCT TAA**.
 2. Transcribe it into mRNA by replacing every T with U.
@@ -181,12 +196,12 @@ How many mRNA bases make up one codon?
 ::: {.quiz #q2-5}
 A variant changes the codon GAA to GAG. Both codons specify glutamate. What happens to the protein?
 
-- [x] Nothing; the same amino acid is added
+- [x] Nothing, because the same amino acid is added
   : Correct. Because the code is redundant, some changes in DNA do not change the protein. Chapter 5 calls these silent variants.
 - [ ] Translation stops at this codon
   : GAG is not a stop codon. The stop codons are UAA, UAG and UGA.
 - [ ] A different amino acid is added
-  : Look up GAG in the codon table: it specifies glutamate, the same as GAA.
+  : Look up GAG in the codon table. It specifies glutamate, the same as GAA.
 :::
 
 ::: {.quiz #q2-6}
@@ -208,24 +223,24 @@ News stories often mention genes only in connection with illness, and many genes
 
 ## In depth
 
-::: {.callout-note title="In depth: same function, different sequence" collapse="true"}
-**Proteins with the same job can differ in sequence.** Pig insulin and human insulin differ at a single position: the 30th amino acid of the B chain is alanine in pigs and threonine in humans [@morihara1979]. Despite this difference, pig insulin lowered blood sugar effectively in people with diabetes for decades. Across species, proteins that do the same job often differ at many positions, because only some positions are critical for the protein's shape and function, and changes elsewhere can be tolerated.
+::: {.callout-note title="In depth: reading the first codon, and proteins that differ but do the same job" collapse="true"}
+**The first word of the code.** In 1961, Marshall Nirenberg and Heinrich Matthaei prepared an extract of *E. coli* that contained no living cells but could still make protein. They added an artificial RNA made only of U. The extract produced a protein-like chain of a single amino acid, phenylalanine [@nirenberg1961]. A run of U's therefore stood for phenylalanine, which agrees with the entry UUU in @fig-ch2-codon-table. The experiment did not show how many bases form one word, and the authors said so. It did show a way to decipher the code, by supplying a known RNA and seeing which amino acids were used.
 
-**Redundancy of the code.** Most amino acids are encoded by two, four or six codons. These codons usually differ only in their third base: GGU, GGC, GGA and GGG all specify glycine. As a result, many single-letter changes in the third position of a codon leave the protein unchanged. This is one reason why many DNA variants have no effect, a theme of Chapter 5.
+**Proteins with the same job can differ in sequence.** Insulin consists of two chains, A and B. Pig insulin and human insulin differ at a single position. The 30th amino acid of the B chain is alanine in pigs and threonine in humans [@morihara1979]. Despite this difference, pig insulin lowered blood sugar effectively in people with diabetes for decades. Only some positions are critical for a protein's shape and function, and changes elsewhere can be tolerated.
 :::
 
 ## Practice cases
 
 ::: {.practice-case #pc2-1 tag="Real"}
-Adult hemoglobin is made of four protein chains: two α-globin chains and two β-globin chains. α-globin is encoded by two genes, *HBA1* and *HBA2*, on chromosome 16. β-globin is encoded by *HBB* on chromosome 11.
+Adult hemoglobin is made of two α-globin chains and two β-globin chains. Two genes on chromosome 16, *HBA1* and *HBA2*, encode α-globin. One gene on chromosome 11, *HBB*, encodes β-globin.
 
 1. How many different genes are needed to make adult hemoglobin?
-2. Developing red blood cells make large amounts of hemoglobin, but skin cells make none. Do skin cells carry *HBB*? Explain.
+2. Some children inherit two copies of *HBB* that do not work. Why are they healthy at birth and usually ill only from about 6 months of age [@galanello2010]?
 3. Where in the cell is *HBB* transcribed, and where is its mRNA translated?
 
 ::: answer
 1. Three: *HBA1*, *HBA2* and *HBB*.
-2. Yes. Skin cells carry the full genome, including *HBB*, but the gene is not switched on in skin cells.
+2. Before birth, their red blood cells mainly make fetal hemoglobin, which uses γ-globin instead of β-globin. The lack of β-globin shows only as the γ-globin genes are switched off over the first months of life.
 3. It is transcribed in the nucleus, and the mRNA is translated on ribosomes outside the nucleus.
 :::
 :::
@@ -240,29 +255,29 @@ The coding strand of a short gene reads **ATG AAA TGG TAG**.
 ::: answer
 1. AUG AAA UGG UAG.
 2. Met–Lys–Trp, then stop.
-3. AUG starts translation; UAG is a stop codon and ends it.
+3. AUG starts translation. UAG is a stop codon and ends it.
 :::
 :::
 
 ::: {.practice-case #pc2-3 tag="Real"}
-The first human insulin made in bacteria came from chemically synthesized genes for the two insulin chains, which were expressed in *Escherichia coli* [@goeddel1979].
+The first human insulin made in bacteria came from chemically synthesized genes for the two insulin chains [@goeddel1979]. Some vaccines against COVID-19 contain mRNA with the instructions for a protein of the virus. Human cells make this protein, and the immune system learns to recognize it [@cdc_mrna].
 
-1. Why can a bacterium translate instructions written for a human protein?
+1. The vaccine mRNA does not enter the nucleus. Can the cell still use it to make the protein, and does it change the cell's DNA? Explain.
 2. Human genes contain introns, and bacteria cannot remove them. What would go wrong if a human gene, copied directly from chromosomal DNA, were translated by a bacterium?
 
 ::: answer
-1. Bacteria and humans use the same genetic code, so the same codons specify the same amino acids.
+1. The cell can use it, because mRNA is translated by ribosomes in the cytoplasm, outside the nucleus. The DNA does not change. The mRNA never reaches the chromosomes, and the cell breaks it down after use [@pardi2018; @cdc_mrna].
 2. The introns would remain in the mRNA and be translated as if they were coding sequence. The protein would contain extra amino acids or stop early, and would almost certainly not work.
 :::
 :::
 
 ## Summary
 
-- A **gene** is a DNA sequence used to make a functional product, usually a **protein**. Proteins are chains of amino acids.
-- In **transcription**, a gene is copied into **mRNA**, which uses uracil (U) in place of thymine. In human cells, introns are removed before the mRNA leaves the nucleus.
-- In **translation**, ribosomes read mRNA three bases (one **codon**) at a time, from a start codon (AUG) to a stop codon.
-- The **genetic code** has 64 codons: 61 for the 20 amino acids and 3 stop signals. It is redundant and nearly universal across life.
-- **Gene regulation** decides which genes each cell uses, and when. It explains how cells with the same genome become different.
+- A **gene** is a DNA sequence used to make a functional product, often a **protein**. A typical human gene has a **promoter**, **exons** and **introns**. Proteins are chains of amino acids.
+- In **transcription**, a gene is copied into RNA, which uses uracil (U) in place of thymine. **Splicing** removes the introns and joins the exons to form **mRNA**.
+- In **translation**, ribosomes read mRNA one **codon** (three bases) at a time, from a start codon (AUG) to a stop codon. tRNAs bring the matching amino acids.
+- The **genetic code** has 64 codons, of which 61 specify the 20 amino acids and 3 are stop signals. It is redundant and nearly universal across life.
+- **Gene regulation** decides which genes each cell uses, and when. It depends on open chromatin and on transcription factors, which bind to promoters and enhancers.
 
 ## Next: Principles of inheritance
 

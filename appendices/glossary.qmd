@@ -22,6 +22,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [allele frequency]{#gl-allele-frequency}
 : The share of all copies of a gene in a population that are one particular allele. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
+[alternative splicing]{#gl-alternative-splicing}
+: Splicing the same gene's RNA in more than one way, for example by leaving out an exon. It produces different mRNAs, so one gene can give more than one protein. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+
 [amino acid]{#gl-amino-acid}
 : One of 20 kinds of small building blocks that link in a chain to make a protein. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
@@ -33,6 +36,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 
 [anticipation]{#gl-anticipation}
 : A pattern in which a condition starts earlier, or is more severe, in each new generation. It happens when a repeated stretch of DNA grows longer as it is passed on. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
+
+[anticodon]{#gl-anticodon}
+: Three bases on a tRNA that pair with the matching codon on the mRNA. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [antiparallel]{#gl-antiparallel}
 : Running in opposite directions, as the two strands of a double helix do. Introduced in [Chapter 1](../chapters/01-dna.qmd).
@@ -104,6 +110,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [ClinVar]{#gl-clinvar}
 : A public archive where laboratories share their classifications of variants and the evidence for them. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
+[coding strand]{#gl-coding-strand}
+: The DNA strand opposite the template strand. The RNA has the same sequence as this strand, with U wherever the DNA has T. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+
 [codon]{#gl-codon}
 : A group of three bases. Each codon specifies one amino acid or a signal to stop. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
@@ -148,6 +157,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [DNA]{#gl-dna}
 : A long molecule found in almost every cell of your body. It stores the instructions behind your traits. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
+[DNA polymerase]{#gl-dna-polymerase}
+: An enzyme that builds a new DNA strand by adding matching nucleotides to a template. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
 [DNA replication]{#gl-dna-replication}
 : The process of copying DNA. Each strand serves as a template for a new partner, so each new molecule keeps one original strand. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
@@ -164,6 +176,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : The shape of DNA: two strands twisted around each other, like a twisted ladder. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
 ## E {.unnumbered .unlisted}
+
+[enhancer]{#gl-enhancer}
+: A stretch of regulatory DNA that can lie far from its gene. Transcription factors that bind to it increase the transcription of the gene. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [enzyme]{#gl-enzyme}
 : A protein that speeds up chemical reactions, such as the digestion of food. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
@@ -209,16 +224,16 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : An egg or a sperm. Gametes carry 23 chromosomes, one from each pair. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
 [gene]{#gl-gene}
-: A stretch of DNA that carries the instructions for making a particular product, usually a protein. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
+: A stretch of DNA that carries the instructions for making a particular product, often a protein. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 [gene expression]{#gl-gene-expression}
-: Using a gene: the cell copies the gene into RNA and, for most genes, uses the RNA to make a protein. A gene that is being used is said to be expressed, or switched on. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+: Using a gene. The cell copies the gene into RNA and, if the gene codes for a protein, uses the RNA to make that protein. A gene that is being used is said to be expressed, or switched on. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
 [gene pool]{#gl-gene-pool}
 : All the alleles of all the people in a population, taken together. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
 [gene regulation]{#gl-gene-regulation}
-: Control over which genes are expressed (copied into RNA and used to make protein), when, and how much. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+: Control over which genes are expressed, when, and how much. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [gene therapy]{#gl-gene-therapy}
 : A treatment that changes a person's genes to treat a disease, for example by adding a working copy of a gene or editing a faulty one. For thalassemia, the person's own blood stem cells are changed in a laboratory and then returned to the body. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
@@ -300,6 +315,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [homozygous]{#gl-homozygous}
 : Having two identical alleles for a gene (*AA* or *aa*). Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
+[hydrogen bond]{#gl-hydrogen-bond}
+: A weak attraction between molecules or parts of molecules. Hydrogen bonds hold the two bases of a DNA base pair together. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
 ## I {.unnumbered .unlisted}
 
 [identical twins]{#gl-identical-twins}
@@ -333,8 +351,14 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [lactase persistence]{#gl-lactase-persistence}
 : Being able to digest lactose, the sugar in milk, as an adult. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
+[lagging strand]{#gl-lagging-strand}
+: The new DNA strand that is built in short pieces during replication, because its template runs in the opposite direction. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
 [law of segregation]{#gl-law-of-segregation}
 : Mendel's rule that the two alleles separate when gametes form. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
+
+[leading strand]{#gl-leading-strand}
+: The new DNA strand that is built without interruption during replication. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
 [likely benign]{#gl-likely-benign}
 : A classification meaning the variant probably does not cause disease. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
@@ -369,7 +393,10 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 : A single-letter change in which the new codon codes for a different amino acid. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [mitochondria]{#gl-mitochondria}
-: The small energy-producing compartments of the cell. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+: Compartments of the cell that release most of the energy it uses. They carry a small genome of their own. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
+[mitochondrial genome]{#gl-mitochondrial-genome}
+: The small, circular DNA molecule in the mitochondria, with 16,569 base pairs and 37 genes in humans. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
 [mitochondrial inheritance]{#gl-mitochondrial-inheritance}
 : Inheritance of a variant in the small genome of the mitochondria. A child gets mitochondria from the egg, so the variant can pass from a mother to all her children. Fathers almost never pass it on. The share of copies with the variant can differ between children. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
@@ -421,6 +448,11 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [nucleus]{#gl-nucleus}
 : A compartment enclosed by a membrane, found in most human cells. It holds the cell's DNA. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
+## O {.unnumbered .unlisted}
+
+[Okazaki fragment]{#gl-okazaki-fragment}
+: One of the short pieces in which the lagging strand is built. The pieces are later joined. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
 ## P {.unnumbered .unlisted}
 
 [pathogenic]{#gl-pathogenic}
@@ -468,8 +500,14 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 [proband]{#gl-proband}
 : The person whose diagnosis brought the family to the clinic. An arrow points to this person on a pedigree. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
+[promoter]{#gl-promoter}
+: A stretch of DNA at the start of a gene, where copying into RNA begins. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+
+[proofreading]{#gl-proofreading}
+: The checking of each newly added nucleotide by DNA polymerase, which removes it if it does not match the template. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
 [protein]{#gl-protein}
-: The product of most genes. A protein is a chain of smaller units called amino acids. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+: A chain of smaller units called amino acids. It is the product of many genes. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [Punnett square]{#gl-punnett-square}
 : A grid for working out the possible children of a couple. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -575,6 +613,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 
 [template]{#gl-template}
 : A separated DNA strand that is used as the pattern for building a new partner strand. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
+[template strand]{#gl-template-strand}
+: The DNA strand that RNA polymerase moves along during transcription, adding one matching RNA nucleotide at a time. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [trait]{#gl-trait}
 : Any feature that can be observed or measured, such as eye color, height, blood group or the risk of developing a disease. Introduced in [Chapter 0](../chapters/00-introduction.qmd).

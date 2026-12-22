@@ -18,6 +18,11 @@
   aliases: [allele frequencies]
   def: "The share of all copies of a gene in a population that are one particular allele."
   chapter: chapters/07-populations.qmd
+- term: alternative splicing
+  slug: alternative-splicing
+  aliases: [alternatively spliced]
+  def: "Splicing the same gene's RNA in more than one way, for example by leaving out an exon. It produces different mRNAs, so one gene can give more than one protein."
+  chapter: chapters/02-gene-to-protein.qmd
 - term: amino acid
   slug: amino-acid
   aliases: [amino acids]
@@ -38,6 +43,11 @@
   aliases: []
   def: "A pattern in which a condition starts earlier, or is more severe, in each new generation. It happens when a repeated stretch of DNA grows longer as it is passed on."
   chapter: advanced/a1-rare-monogenic.qmd
+- term: anticodon
+  slug: anticodon
+  aliases: [anticodons]
+  def: "Three bases on a tRNA that pair with the matching codon on the mRNA."
+  chapter: chapters/02-gene-to-protein.qmd
 - term: antiparallel
   slug: antiparallel
   aliases: []
@@ -148,6 +158,11 @@
   aliases: []
   def: "A public archive where laboratories share their classifications of variants and the evidence for them."
   chapter: advanced/a1-rare-monogenic.qmd
+- term: coding strand
+  slug: coding-strand
+  aliases: []
+  def: "The DNA strand opposite the template strand. The RNA has the same sequence as this strand, with U wherever the DNA has T."
+  chapter: chapters/02-gene-to-protein.qmd
 - term: codon
   slug: codon
   aliases: [codons]
@@ -218,6 +233,11 @@
   aliases: []
   def: "A long molecule found in almost every cell of your body. It stores the instructions behind your traits."
   chapter: chapters/00-introduction.qmd
+- term: DNA polymerase
+  slug: dna-polymerase
+  aliases: [DNA polymerases]
+  def: "An enzyme that builds a new DNA strand by adding matching nucleotides to a template."
+  chapter: chapters/01-dna.qmd
 - term: DNA replication
   slug: dna-replication
   aliases: [replication]
@@ -243,6 +263,11 @@
   aliases: []
   def: "The shape of DNA: two strands twisted around each other, like a twisted ladder."
   chapter: chapters/01-dna.qmd
+- term: enhancer
+  slug: enhancer
+  aliases: [enhancers]
+  def: "A stretch of regulatory DNA that can lie far from its gene. Transcription factors that bind to it increase the transcription of the gene."
+  chapter: chapters/02-gene-to-protein.qmd
 - term: enzyme
   slug: enzyme
   aliases: [enzymes]
@@ -311,12 +336,12 @@
 - term: gene
   slug: gene
   aliases: [genes]
-  def: "A stretch of DNA that carries the instructions for making a particular product, usually a protein."
+  def: "A stretch of DNA that carries the instructions for making a particular product, often a protein."
   chapter: chapters/00-introduction.qmd
 - term: gene expression
   slug: gene-expression
   aliases: [expressed, expression, expressing]
-  def: "Using a gene: the cell copies the gene into RNA and, for most genes, uses the RNA to make a protein. A gene that is being used is said to be expressed, or switched on."
+  def: "Using a gene. The cell copies the gene into RNA and, if the gene codes for a protein, uses the RNA to make that protein. A gene that is being used is said to be expressed, or switched on."
   chapter: chapters/01-dna.qmd
 - term: gene pool
   slug: gene-pool
@@ -326,7 +351,7 @@
 - term: gene regulation
   slug: gene-regulation
   aliases: []
-  def: "Control over which genes are expressed (copied into RNA and used to make protein), when, and how much."
+  def: "Control over which genes are expressed, when, and how much."
   chapter: chapters/02-gene-to-protein.qmd
 - term: gene therapy
   slug: gene-therapy
@@ -458,6 +483,11 @@
   aliases: []
   def: "Having two identical alleles for a gene (*AA* or *aa*)."
   chapter: chapters/03-inheritance.qmd
+- term: hydrogen bond
+  slug: hydrogen-bond
+  aliases: [hydrogen bonds]
+  def: "A weak attraction between molecules or parts of molecules. Hydrogen bonds hold the two bases of a DNA base pair together."
+  chapter: chapters/01-dna.qmd
 - term: identical twins
   slug: identical-twins
   aliases: [identical twin]
@@ -503,11 +533,21 @@
   aliases: []
   def: "Being able to digest lactose, the sugar in milk, as an adult."
   chapter: chapters/07-populations.qmd
+- term: lagging strand
+  slug: lagging-strand
+  aliases: []
+  def: "The new DNA strand that is built in short pieces during replication, because its template runs in the opposite direction."
+  chapter: chapters/01-dna.qmd
 - term: law of segregation
   slug: law-of-segregation
   aliases: []
   def: "Mendel's rule that the two alleles separate when gametes form."
   chapter: chapters/03-inheritance.qmd
+- term: leading strand
+  slug: leading-strand
+  aliases: []
+  def: "The new DNA strand that is built without interruption during replication."
+  chapter: chapters/01-dna.qmd
 - term: likely benign
   slug: likely-benign
   aliases: []
@@ -561,8 +601,13 @@
 - term: mitochondria
   slug: mitochondria
   aliases: [mitochondrion]
-  def: "The small energy-producing compartments of the cell."
-  chapter: chapters/02-gene-to-protein.qmd
+  def: "Compartments of the cell that release most of the energy it uses. They carry a small genome of their own."
+  chapter: chapters/01-dna.qmd
+- term: mitochondrial genome
+  slug: mitochondrial-genome
+  aliases: []
+  def: "The small, circular DNA molecule in the mitochondria, with 16,569 base pairs and 37 genes in humans."
+  chapter: chapters/01-dna.qmd
 - term: mitochondrial inheritance
   slug: mitochondrial-inheritance
   aliases: [mitochondrial]
@@ -643,6 +688,11 @@
   aliases: []
   def: "A compartment enclosed by a membrane, found in most human cells. It holds the cell's DNA."
   chapter: chapters/01-dna.qmd
+- term: Okazaki fragment
+  slug: okazaki-fragment
+  aliases: [Okazaki fragments]
+  def: "One of the short pieces in which the lagging strand is built. The pieces are later joined."
+  chapter: chapters/01-dna.qmd
 - term: pathogenic
   slug: pathogenic
   aliases: []
@@ -718,10 +768,20 @@
   aliases: [probands]
   def: "The person whose diagnosis brought the family to the clinic. An arrow points to this person on a pedigree."
   chapter: chapters/04-family-trees.qmd
+- term: promoter
+  slug: promoter
+  aliases: [promoters]
+  def: "A stretch of DNA at the start of a gene, where copying into RNA begins."
+  chapter: chapters/02-gene-to-protein.qmd
+- term: proofreading
+  slug: proofreading
+  aliases: []
+  def: "The checking of each newly added nucleotide by DNA polymerase, which removes it if it does not match the template."
+  chapter: chapters/01-dna.qmd
 - term: protein
   slug: protein
   aliases: [proteins]
-  def: "The product of most genes. A protein is a chain of smaller units called amino acids."
+  def: "A chain of smaller units called amino acids. It is the product of many genes."
   chapter: chapters/02-gene-to-protein.qmd
 - term: Punnett square
   slug: punnett-square
@@ -888,6 +948,11 @@
   aliases: []
   def: "A separated DNA strand that is used as the pattern for building a new partner strand."
   chapter: chapters/01-dna.qmd
+- term: template strand
+  slug: template-strand
+  aliases: []
+  def: "The DNA strand that RNA polymerase moves along during transcription, adding one matching RNA nucleotide at a time."
+  chapter: chapters/02-gene-to-protein.qmd
 - term: trait
   slug: trait
   aliases: [traits]

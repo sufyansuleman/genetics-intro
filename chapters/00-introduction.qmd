@@ -21,11 +21,11 @@ The information behind these traits is stored in **DNA**, a long molecule found 
 
 The complete set of DNA instructions is called the **genome**. One copy of the human genome is about 3 billion letters long [@nurk2022]. Most cells carry two copies, one inherited from the mother and one from the father.
 
-Within the genome are **genes**, stretches of DNA that carry the instructions for making a particular product, usually a **protein**. Proteins do most of the work in the body, from carrying oxygen in the blood to digesting food. Genes are not separate objects but sections of the same long DNA molecules. Between them lie stretches of DNA that do other jobs, or whose function is still unknown. Chapter 2 explains how a cell reads a gene.
+Within the genome are **genes**, stretches of DNA that carry the instructions for making a particular product, often a **protein**. Proteins do most of the work in the body, from carrying oxygen in the blood to digesting food. Genes are not separate objects but sections of the same long DNA molecules. Between them lie stretches of DNA that do other jobs, or whose function is still unknown. Chapter 2 explains how a cell reads a gene.
 
 The genome is often compared to an instruction book. The comparison is useful but limited. A book is read from beginning to end, whereas each cell reads only the parts it needs, when it needs them.
 
-![Genetics connects the traits we observe in a person to instructions written in DNA.](../assets/svg/ch00-traits-to-genes.svg){#fig-ch00-traits-to-genes fig-alt="A left-to-right chain of four boxes: a person with observable traits, a cell, the DNA inside the cell, and genes as short sections of that DNA."}
+![Genetics connects the traits we observe in a person to instructions written in DNA.](../assets/svg/ch00-traits-to-genes.svg){#fig-ch00-traits-to-genes fig-alt="Five drawings joined by arrows, from left to right: a person, a cell with a nucleus, a chromosome, a DNA double helix and a gene. The person shows traits we can observe or measure. The nucleus holds the DNA, which is packed into chromosomes. A gene is one highlighted section of the same DNA, with instructions for a product."}
 
 ## Similarity and difference between people
 
