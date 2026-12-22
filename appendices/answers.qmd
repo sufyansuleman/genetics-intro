@@ -183,21 +183,21 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 5.1.** Correct answer: A.
 
-- A. Nothing changes — Correct. The genetic code is redundant, so this change leaves the protein the same.
-- B. One amino acid changes — Both codons code for glutamate, so the amino acid stays the same.
-- C. The protein stops early — Neither GAA nor GAG is a stop codon. The stop codons are TAA, TAG and TGA.
+- A. The position of the start codon — Correct. The ribosome starts at AUG and reads three bases at a time from there. This grouping is the reading frame.
+- B. The length of the mRNA — The length does not matter. The grouping depends on where translation starts.
+- C. The amino acids that are available in the cell — The amino acids are brought to codons that are already set by the reading frame.
 
 **Question 5.2.** Correct answer: B.
 
-- A. 0, because they already have an affected child — Each pregnancy is independent. The chance does not change.
-- B. 1 in 4 — Correct. The chance is 1 in 4 for each pregnancy of two carriers.
-- C. 2 in 3 — 2 in 3 is the chance that an unaffected brother or sister, like Jack, is a carrier.
+- A. Both from her mother — A child normally receives one copy of each autosomal gene from each parent.
+- B. One from each parent, and both parents are carriers — Correct. Each parent has one working copy, which is enough to stay healthy.
+- C. From other children with the condition — Genetic conditions are inherited, not caught.
 
-**Question 5.3.** Correct answer: A.
+**Question 5.3.** Correct answer: C.
 
-- A. Silent — Correct. The amino acid is the same, so the protein is unchanged.
-- B. Missense — A missense variant changes the amino acid. Here it stays leucine.
-- C. Frameshift — A frameshift needs letters to be added or removed. Here one letter is replaced.
+- A. Silent — A silent variant leaves the amino acid the same. TGA does not code for an amino acid.
+- B. Missense — A missense variant puts a different amino acid in its place. TGA does not code for an amino acid.
+- C. Nonsense — Correct. TGA is a stop codon, so translation ends early.
 
 **Question 5.4.** Correct answer: B.
 
@@ -213,9 +213,9 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 5.6.** Correct answer: B.
 
-- A. Both parents are carriers — For a dominant condition, a parent with the variant would usually be affected. And here the parents do not carry it.
-- B. The variant is de novo — Correct. It arose in an egg, a sperm or the very early embryo.
-- C. The variant is somatic in the baby's skin — A somatic variant in one tissue would not usually cause a condition affecting the whole body from birth.
+- A. It has one wrong amino acid — The codons are unchanged, so the amino acids are too.
+- B. It is normal, but the cell makes less of it — Correct. Fewer RNA copies mean less protein.
+- C. It is cut short by an early stop codon — That is a nonsense variant, which changes a codon.
 
 ## Complex traits: genes and environment {.unnumbered}
 
@@ -628,22 +628,22 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### Genetic variants and their effects {.unnumbered}
 
-**Practice case 5.1** (In the typical *HBB* gene, the codon for amino acid 6 of β-globin (...)
+**Practice case 5.1** (Hemoglobin C is common in parts of West Africa. It is caused by a c...)
 
-1. GAG codes for glutamate (Glu). GTG codes for valine (Val).
-2. A missense variant: one letter changes, and one amino acid is replaced by another.
-3. Glutamate and valine behave very differently. Glutamate carries an electric charge and mixes easily with water; valine does not. On the surface of hemoglobin, the valine makes the molecules stick to each other when oxygen is low. They form long fibers that bend red blood cells into sickle shapes.
+1. Lysine (Lys). GAG codes for glutamate, and AAG codes for lysine.
+2. A missense variant. One amino acid is replaced by another.
+3. No. Neither copy of the gene makes typical β-globin. The child has a form of sickle cell disease, usually slightly milder than with two sickle cell alleles [@piel2013]. Each parent is healthy because the other copy of the gene is typical.
 
 **Practice case 5.2** (On the Italian island of Sardinia, β-thalassemia has long been comm...)
 
 1. TAG is a stop codon. This is a nonsense variant.
-2. Translation would stop at codon 39, long before the end of the 146-amino-acid chain. In addition, most of the mRNA with the early stop is destroyed (see the In depth box), so hardly any protein is made. With two copies, there is no working *HBB* gene left.
-3. One likely reason: a population that grew from a limited number of ancestors can end up with one variant at high frequency, because many people inherit it from the same distant ancestor. Chapter 7 calls this a founder effect.
+2. Translation stops long before the end of the 146-amino-acid chain, and most of the mRNA is destroyed (see the In depth box). With two copies, there is no working *HBB* gene left.
+3. The population probably grew from a limited number of ancestors. Many people then inherit the same variant from the same distant ancestor, and it becomes common. Chapter 7 calls this a founder effect.
 
 **Practice case 5.3** (Achondroplasia is a condition that causes short stature, with short...)
 
 1. De novo. It arose in the egg or sperm that formed the child, so it is in every cell of the child's body, but not in the parents.
-2. Sperm-producing cells keep dividing throughout a man's life. The older the father, the more divisions, and the more chances for a new variant to arise. For *FGFR3* there is a second reason: sperm-producing cells that carry the variant multiply slightly faster than their neighbors, so their share grows as a man ages [@goriely2012].
+2. Sperm-producing cells keep dividing throughout a man's life. The older the father, the more divisions, and the more chances for a new variant to arise. For *FGFR3* there is a second reason. Sperm-producing cells that carry the variant multiply slightly faster than their neighbors, so their share grows as a man ages [@goriely2012].
 3. 1 in 2. A de novo variant is in every cell of the child, including the cells that will make eggs or sperm. As with any dominant condition, each child of an affected parent has a 1 in 2 chance of inheriting it.
 
 ### Complex traits: genes and environment {.unnumbered}

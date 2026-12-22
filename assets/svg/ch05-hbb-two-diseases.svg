@@ -2,14 +2,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
 <title id="t">One gene, two diseases: HBB variants</title>
 <desc id="d">Three columns compare typical beta-globin, the sickle cell variant and the beta-zero thalassemia variant at codon 39. DNA change: none; GAG to GTG at codon 6, now numbered 7; CAG to TAG at codon 39, now numbered 40. Protein made: yes, yes, no. Protein shape: normal; altered, sticks together when oxygen is low; none. Result: healthy red cells with round discs; sickled red cells with crescent shapes; too little hemoglobin with small pale discs.</desc>
-<rect x="130" y="10" width="206" height="76" fill="#e0f4ee" stroke="#009E73" stroke-width="4"/>
+<rect x="130" y="10" width="206" height="76" fill="#fff" stroke="#000" stroke-width="2"/>
 <text x="233" y="40" font-size="18" font-weight="700" text-anchor="middle">Typical</text>
 <text x="233" y="64" font-size="18" font-weight="700" text-anchor="middle">β-globin</text>
-<rect x="342" y="10" width="206" height="76" fill="#fbe9dd" stroke="#D55E00" stroke-width="4"/>
+<rect x="342" y="10" width="206" height="76" fill="#f1f3f5" stroke="#000" stroke-width="2"/>
 <text x="445" y="40" font-size="18" font-weight="700" text-anchor="middle">Sickle cell</text>
 <text x="445" y="64" font-size="18" font-weight="700" text-anchor="middle">variant</text>
-<rect x="554" y="10" width="206" height="76" fill="#e6f1f8" stroke="#0072B2" stroke-width="4"/>
-<text x="657" y="40" font-size="18" font-weight="700" text-anchor="middle">Beta-zero thalassemia</text>
+<rect x="554" y="10" width="204" height="76" fill="#f1f3f5" stroke="#000" stroke-width="2"/>
+<text x="657" y="40" font-size="18" font-weight="700" text-anchor="middle">β⁰-thalassemia</text>
 <text x="657" y="64" font-size="18" font-weight="700" text-anchor="middle">variant (codon 39)</text>
 <line x1="10" y1="92" x2="750" y2="92" stroke="#6c757d" stroke-width="1"/>
 <text x="10" y="118" font-size="18" font-weight="700">DNA change</text>
@@ -31,7 +31,7 @@
 <text x="445" y="284" font-size="16" text-anchor="middle">Altered: sticks</text>
 <text x="445" y="305" font-size="16" text-anchor="middle">together when</text>
 <text x="445" y="326" font-size="16" text-anchor="middle">oxygen is low</text>
-<text x="657" y="284" font-size="16" text-anchor="middle">—</text>
+<text x="657" y="284" font-size="16" text-anchor="middle">No protein</text>
 <line x1="10" y1="364" x2="750" y2="364" stroke="#6c757d" stroke-width="1"/>
 <text x="10" y="390" font-size="18" font-weight="700">Result</text>
 <text x="233" y="464" font-size="18" font-weight="700" text-anchor="middle">Healthy red cells</text>

@@ -6,7 +6,7 @@ This guide is for teachers who use the book with a class. Each chapter section g
 
 The book has one core path, Chapters 0 to 10, which moves from DNA to disease and ends with an integrative case study. The two chapters of the advanced track (A1 and A2) are optional. They follow the case study and assume learners have finished Chapters 3 to 9. Every chapter has an interactive model, a hands-on activity, a short quiz and practice cases. Chapter 0 has no activity, so use its interactive model in that slot.
 
-A family thread runs through most chapters, with the main pedigree in Chapter 4 and the case study in Chapter 10. Lily's family also appears in the variants of Chapter 5. Each time the family returns, learners can apply what they have learned since. The answers to the quizzes and practice cases are collected in an appendix, and each chapter section below ends with worksheet answers. Keep these to yourself if learners are to work without them.
+One hypothetical family links two chapters. Its family tree is introduced in Chapter 4, and it returns in the case study in Chapter 10, where learners can apply what they have learned since. The answers to the quizzes and practice cases are collected in an appendix, and each chapter section below ends with worksheet answers. Keep these to yourself if learners are to work without them.
 
 ## Pacing {.unnumbered}
 
@@ -290,8 +290,9 @@ Learners read the description that the mother of the affected girl gives at the 
 1. Use the terms variant, mutation and SNP correctly, and explain why most variants are harmless.
 2. Classify a single-letter change as silent, missense or nonsense, and predict its effect on the protein.
 3. Explain why insertions and deletions can cause a frameshift, and why some do not.
-4. Describe how new variants arise and how cells repair damaged DNA.
-5. Distinguish inherited, de novo and somatic variants, and say which can be passed on to children.
+4. Explain how a variant outside the codons can change how much protein is made.
+5. Describe how new variants arise and how cells repair damaged DNA.
+6. Distinguish inherited, de novo and somatic variants, and say which can be passed on to children.
 
 ### Timing
 
@@ -319,19 +320,21 @@ Learners write a sentence of five three-letter words, such as THE DOG SAW THE CA
 ### Worksheet
 
 1. A change that swaps one amino acid for another is called ______; a change that creates a stop codon is called ______. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-2. In sickle cell anemia the codon GAG becomes GTG. In Lily's family the codon CAG becomes TAG. Name the kind of change in each case. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. In sickle cell anemia the codon GAG becomes GTG. In a common form of β-thalassemia the codon CAG becomes TAG. Name the kind of change in each case. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 3. Delete the C from THE CAT ATE THE RAT, then regroup the letters in threes. Write the result and name this kind of variant. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 4. Which kind of variant (inherited, de novo or somatic) cannot be passed on to children, and why? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 5. Why can deleting three letters be less damaging than deleting one? Give the example from the chapter. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+6. A variant in an intron of *HBB* does not change any codon. How can it still cause β-thalassemia? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ### Worksheet answers
 
 ::: {.callout-note collapse="true" title="Worksheet answers"}
 1. Missense; nonsense.
-2. Sickle cell: missense (glutamate becomes valine). Lily's family: nonsense (glutamine becomes a stop codon).
+2. Sickle cell: missense (glutamate becomes valine). β-thalassemia: nonsense (glutamine becomes a stop codon).
 3. THE ATA TET HER AT. This is a frameshift.
 4. A somatic variant. It arises in a body cell later in life and is not in the eggs or sperm.
 5. Deleting three letters keeps the rest of the sequence in frame, so only one amino acid is lost. For example, F508del in the *CFTR* gene removes one phenylalanine, whereas deleting one letter shifts the reading frame.
+6. It can create a false cutting site, so that most of the RNA is spliced wrongly. Too little normal β-globin is then made.
 :::
 
 ## Chapter 6: Complex traits: genes and environment {.unnumbered}
