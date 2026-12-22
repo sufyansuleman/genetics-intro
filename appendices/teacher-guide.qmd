@@ -395,7 +395,7 @@ Learners roll one die 20 times and tally the results, then roll five dice togeth
 ### Objectives
 
 1. Define allele frequency and calculate it from a simple count.
-2. Name four forces that change allele frequencies: mutation, natural selection, genetic drift and migration.
+2. Describe how mutation, natural selection, genetic drift and migration change allele frequencies.
 3. Explain lactase persistence and protection against malaria as examples of natural selection.
 4. Explain why chance changes allele frequencies faster in small populations, and what a founder effect is.
 5. Explain why most human genetic variation lies within populations, and what ancestry tests can and cannot tell you.

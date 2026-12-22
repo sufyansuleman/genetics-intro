@@ -250,7 +250,7 @@ On the Italian island of Sardinia, β-thalassemia has long been common. In 1981,
 ::: answer
 1. TAG is a stop codon. This is a nonsense variant.
 2. Translation stops long before the end of the 146-amino-acid chain, and most of the mRNA is destroyed (see the In depth box). With two copies, there is no working *HBB* gene left.
-3. The population probably grew from a limited number of ancestors. Many people then inherit the same variant from the same distant ancestor, and it becomes common. Chapter 7 calls this a founder effect.
+3. Shared ancestors may be the reason. When a population grows from a limited number of people, many of its members inherit the same variant from the same distant ancestor. Chapter 7 calls this a founder effect. It also explains how malaria made β-thalassemia common in the first place.
 :::
 :::
 

@@ -259,9 +259,9 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 7.1.** Correct answer: B.
 
-- A. Sickle cell anemia — Carriers do not have sickle cell anemia, but that is not protection: the condition needs two copies.
-- B. Severe malaria — Correct. Carriers have a much lower chance of severe malaria (Chapter 5).
-- C. β-thalassemia — The sickle cell variant does not protect against β-thalassemia.
+- A. All of the woman's children — Her other egg cells do not have the variant.
+- B. The child who develops from that egg, and later that child's children — Correct. This is a de novo variant. The child can pass it on, so a new allele has entered the population.
+- C. Nobody, because new variants cannot be inherited — This is true of somatic variants, but this one arose in an egg cell.
 
 **Question 7.2.** Correct answer: B.
 
@@ -288,8 +288,9 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 7.6.** Correct answer: B.
 
-- A. True — Studies find the opposite.
-- B. False — Correct. Most human genetic variation, about 93 to 95%, lies within populations.
+- A. Between continents — Only a small share of the variation lies between major groups.
+- B. Between people within the same population — Correct. This is one reason why race is a poor guide to a person's genes.
+- C. Between neighboring countries — Allele frequencies change gradually from place to place, without sharp borders.
 
 ## Genetic testing and counseling {.unnumbered}
 
@@ -639,7 +640,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 1. TAG is a stop codon. This is a nonsense variant.
 2. Translation stops long before the end of the 146-amino-acid chain, and most of the mRNA is destroyed (see the In depth box). With two copies, there is no working *HBB* gene left.
-3. The population probably grew from a limited number of ancestors. Many people then inherit the same variant from the same distant ancestor, and it becomes common. Chapter 7 calls this a founder effect.
+3. Shared ancestors may be the reason. When a population grows from a limited number of people, many of its members inherit the same variant from the same distant ancestor. Chapter 7 calls this a founder effect. It also explains how malaria made β-thalassemia common in the first place.
 
 **Practice case 5.3** (Achondroplasia is a condition that causes short stature, with short...)
 
@@ -672,7 +673,7 @@ In the online version, each quiz question gives instant feedback on every option
 **Practice case 7.1** (About 12% of people in Cyprus carry a β-thalassemia variant, one of...)
 
 1. Cyprus lies in the Mediterranean, a former malaria region. Carriers were protected against malaria, so the variants were favored by selection (heterozygote advantage).
-2. Without malaria, carriers no longer have an advantage, but they also have no disadvantage. The variants will become rarer only very slowly, over many generations.
+2. Without malaria, carriers no longer have an advantage. But the variants are lost mainly through people with two copies, who are ill, and these people are few. Most copies are in healthy carriers, who pass them on as before. The variants therefore become rarer only very slowly.
 3. Testing mostly reduces the number of affected births, because couples who are both carriers can make informed choices (Chapter 8). It changes the carrier rate much less, because carriers still have children. The fall in the estimate may also reflect better measurement and migration.
 
 **Practice case 7.2** (Variegate porphyria is a rare inherited condition that can cause sk...)
@@ -681,11 +682,11 @@ In the online version, each quiz question gives instant feedback on every option
 2. In the large Dutch population, one person's variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
 3. They are distant relatives who all inherited the variant from the same ancestor, rather than each family having a different new variant.
 
-**Practice case 7.3** (Peter carries the lactase persistence variant −13910T and can diges...)
+**Practice case 7.3** (A man carries the lactase persistence variant −13910T and can diges...)
 
-1. CC. Persistence is dominant, so anyone with a T could digest milk.
-2. CT. He can digest milk, so he has at least one T. Margaret could only pass on C, so his T came from Peter.
-3. 1 in 2. Thomas passes on either his T or his C. Sarah is CC, so each child who gets the T from Thomas will be able to digest milk as an adult.
+1. *CC*. Persistence is dominant, so anyone with a *T* could digest milk.
+2. *CT*. He can digest milk, so he has at least one *T*. His mother could only pass on *C*, so his *T* came from his father.
+3. 1 in 2. The son passes on either his *T* or his *C*. The woman is *CC*, so each child who inherits the *T* will be able to digest milk as an adult.
 
 ### Genetic testing and counseling {.unnumbered}
 
