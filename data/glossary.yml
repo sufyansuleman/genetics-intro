@@ -723,6 +723,11 @@
   aliases: []
   def: "A compartment enclosed by a membrane, found in most human cells. It holds the cell's DNA."
   chapter: chapters/01-dna.qmd
+- term: off-target change
+  slug: off-target-change
+  aliases: [off-target, off-target changes]
+  def: "A change made by gene editing at the wrong place in the DNA, usually a place that resembles the target."
+  chapter: chapters/09-editing-life.qmd
 - term: Okazaki fragment
   slug: okazaki-fragment
   aliases: [Okazaki fragments]

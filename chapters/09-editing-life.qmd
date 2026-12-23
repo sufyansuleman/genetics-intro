@@ -7,14 +7,14 @@ On 25 November 2018, the world learned that a researcher in China, He Jiankui, h
 ## Recap
 
 ::: {.quiz #q9-1}
-Lily has two copies of a nonsense variant in *HBB*. What happens to the β-globin protein made from these copies?
+Part of a DNA strand reads A T G C. Which RNA letters pair with it, in the same order?
 
-- [ ] It is made normally, just more slowly
-  : A nonsense variant does more than slow things down. Look back at Chapter 5.
-- [x] Little or no working β-globin is made
-  : Correct. A nonsense variant puts a "stop" signal too early, so no full-length protein is made (Chapter 5).
-- [ ] It is made with one different amino acid
-  : That describes a missense variant, such as the sickle cell variant.
+- [ ] A U G C
+  : This is the same sequence written as RNA. Pairing needs the partner of each letter.
+- [x] U A C G
+  : Correct. In RNA, U takes the place of T, so A pairs with U (Chapter 2).
+- [ ] T A C G
+  : These letters would pair with the strand in DNA. RNA uses U in place of T.
 :::
 
 ::: {.quiz #q9-2}
@@ -41,85 +41,96 @@ After this chapter, you should be able to:
 
 ## How CRISPR edits DNA
 
-**CRISPR** began as a defense system in bacteria, which use it to cut up the DNA of viruses that attack them. In 2012, Jennifer Doudna, Emmanuelle Charpentier and their colleagues showed that one part of this system could be programmed to cut almost any DNA sequence they chose [@jinek2012]. In 2020, Charpentier and Doudna won the Nobel Prize in Chemistry "for the development of a method for genome editing" [@nobel2020].
+**CRISPR** began as a defense system in bacteria, which use it to cut up the DNA of viruses that attack them. In 2012, Jennifer Doudna, Emmanuelle Charpentier and their colleagues showed that one part of this system could be programmed to cut almost any DNA sequence they chose [@jinek2012]. In 2020, Charpentier and Doudna won the Nobel Prize in Chemistry for this work [@nobel2020].
 
 The system has two parts:
 
-- A **guide RNA**: a short piece of RNA whose bases match the target DNA sequence. It pairs with the DNA by the same base-pairing rules you met in Chapter 1.
-- **Cas9**: a protein that acts like molecular scissors. The guide leads Cas9 to the matching sequence, and Cas9 cuts both strands of the DNA there.
+- A **guide RNA**: a short piece of RNA whose bases match the target DNA sequence. It pairs with the DNA by the usual base-pairing rules, with U in place of T (Chapter 2).
+- **Cas9**: a protein that acts like molecular scissors. The guide leads Cas9 to the matching sequence, and Cas9 cuts both strands of the DNA there (@fig-ch09-crispr-steps).
 
 A cut DNA molecule is dangerous for a cell, so the cell repairs it. A quick repair often adds or removes a few letters at the cut. This usually breaks the gene, so it no longer makes a working protein. If scientists also supply a piece of DNA with the sequence they want, the cell can sometimes copy it into the gap. In this way, a new sequence can be written in.
 
-![How CRISPR edits DNA: find, cut and repair.](../assets/svg/ch09-crispr-steps.svg){#fig-ch09-crispr-steps fig-alt="Guide RNA finds the matching DNA sequence; Cas9 cuts both DNA strands; the cell repairs the cut. Two outcomes: a quick repair adds or loses a few letters and usually switches the gene off, or repair using a supplied template writes in a new sequence."}
+CRISPR is not perfect. Cas9 can also cut at a place that only resembles the target. Changes at the wrong place are called **off-target** changes, and they could damage an important gene. In an early study of human cells, four of the six guides tested caused such changes [@fu2013]. The risk cannot be ruled out even for an approved treatment [@fda_casgevy_insert].
+
+![How CRISPR edits DNA. The drawing is simplified, because a real guide matches about 20 letters.](../assets/svg/ch09-crispr-steps.svg){#fig-ch09-crispr-steps fig-alt="Three steps shown on a DNA sequence. Find: Cas9 holds the DNA open, and the guide RNA pairs with one strand, with U in place of T. Cut: both strands are cut at the same place. Repair has two outcomes. In a quick repair, two letters are lost, and the gene usually stops working. In a repair with a supplied template, four new letters are written in."}
 
 ## Body cells or reproductive cells: somatic and germline editing
 
-Where an edit happens matters as much as what it changes.
-
 **Somatic editing** changes **somatic cells**, the body cells of one person, such as blood or liver cells. The change can treat that person, but it is not passed on, because their eggs or sperm are not changed.
 
-**Germline editing** changes an egg, a sperm or an early embryo. Every cell that grows from an edited embryo carries the change, including the egg or sperm cells, so the change can be passed to the person's children, and through them to later generations. None of those future people can agree to the change before it is made.
+**Germline editing** changes an egg, a sperm or an early embryo. Every cell that grows from an edited embryo can carry the change, including the cells that become eggs or sperm. The change can then be passed to the person's children, and through them to later generations (@fig-ch9-somatic-germline). None of those future people can agree to the change before it is made.
 
 ![Somatic editing changes one person and is not passed on. Germline editing can be passed on to future generations.](../assets/svg/ch09-somatic-germline.svg){#fig-ch9-somatic-germline fig-alt="Two family trees side by side. Left, somatic editing: one person in the middle generation is marked as edited, and their children are not edited. Right, germline editing: an edited embryo grows into a person, and the edit is passed to that person's children and to one of the two grandchildren."}
 
 ## Editing blood cells: the first approved CRISPR therapy
 
-Remember from Chapter 2 that a baby before birth makes **fetal hemoglobin**, which uses γ-globin instead of β-globin. After birth, a gene called *BCL11A* helps switch fetal hemoglobin off. People with sickle cell disease or β-thalassemia have problems only with β-globin, so if their red blood cells kept making fetal hemoglobin, the disease would be much milder.
+Before birth, a baby makes **fetal hemoglobin**, which uses γ-globin instead of β-globin (Chapter 2). After birth, a gene called *BCL11A* helps switch fetal hemoglobin off. People with sickle cell disease or β-thalassemia have problems only with β-globin, so if their red blood cells kept making fetal hemoglobin, the disease would be much milder.
 
-**Exa-cel** (exagamglogene autotemcel, brand name Casgevy) does exactly this. Blood stem cells are collected from the patient. In a lab, CRISPR cuts a small "switch" region inside *BCL11A* that works only in developing red blood cells, so *BCL11A* is turned down there [@frangoul2024]. The patient then has strong chemotherapy to clear out the old bone marrow, and the edited cells are put back.
+**Exa-cel** (exagamglogene autotemcel, brand name Casgevy) does exactly this. Blood stem cells are collected from the patient. In a lab, CRISPR cuts a small "switch" region inside *BCL11A* that works only in developing red blood cells, so *BCL11A* is turned down there [@frangoul2024]. The patient then has strong chemotherapy to clear out the old bone marrow, and the edited cells are put back (@fig-ch9-exacel). This is somatic editing. It treats one person, and the children cannot inherit the edit.
 
-In the main trial for sickle cell disease, 29 of the 30 patients followed long enough had no severe pain crises for at least 12 months in a row [@frangoul2024]. In the trial for transfusion-dependent β-thalassemia, 32 of 35 no longer needed regular transfusions [@locatelli2024]. The UK approved exa-cel in November 2023. The US approved it for severe sickle cell disease (with repeated pain crises) in December 2023 and for β-thalassemia in January 2024. Both first approved it for people aged 12 and over [@mhra2023; @fda2023casgevy; @fda2024casgevy]. It is also very expensive.
+In the main trial for sickle cell disease, 29 of the 30 patients followed long enough had no severe pain crises for at least 12 months in a row [@frangoul2024]. In the trial for transfusion-dependent β-thalassemia, 32 of 35 no longer needed regular transfusions [@locatelli2024]. 
 
-This is somatic editing: it treats one person, and their children cannot inherit the edit.
+The UK approved exa-cel in November 2023, and the US followed in December 2023 and January 2024. It was first approved for people aged 12 and over with severe sickle cell disease (with repeated pain crises) or transfusion-dependent β-thalassemia [@mhra2023; @fda2023casgevy; @fda2024casgevy]. In 2026, the US extended it to children from age 2 [@fda2026casgevy], and the UK to children from age 5 [@mhra2026]. The trials did not include children under 5. For them, the US decision relies on results from older patients.
 
-![How exa-cel works: the patient's own blood stem cells are edited outside the body and returned.](../assets/svg/ch09-exacel.svg){#fig-ch9-exacel fig-alt="A loop of five steps: collect blood stem cells from the patient; edit the cells in a lab so CRISPR switches off the BCL11A enhancer; chemotherapy clears the old bone marrow; the edited cells are put back; new red blood cells make fetal hemoglobin. A note says the cells are edited outside the body and the change is not passed to children."}
+Not everyone who could benefit can get the treatment. Its list price in the US is 2.2 million dollars [@exacelprice2025], and it needs a specialized hospital. In 2010, about three in four of all babies born with two copies of the sickle cell variant were born in sub-Saharan Africa [@piel2013hbs].
+
+![How exa-cel works: the patient's own blood stem cells are edited outside the body and returned.](../assets/svg/ch09-exacel.svg){#fig-ch9-exacel fig-alt="Five steps in a line. Blood stem cells are collected from the patient. In a laboratory, CRISPR cuts the switch region inside BCL11A. Chemotherapy clears the old bone marrow. The edited cells are put back. New red blood cells make fetal hemoglobin. Only body cells are changed, so the change is not passed on to children."}
 
 ## The 2018 gene-edited babies
 
-He Jiankui edited embryos so that they would lack working *CCR5*, a gene that HIV uses to enter cells. Some people naturally carry a 32-letter deletion in *CCR5* that protects them, but the edits in the twins were different from this natural deletion. The babies were also **mosaics**: some of their cells were edited and others were not [@greely2019]. A court later confirmed that a third edited child had been born [@cyranoski2020].
+He Jiankui edited embryos so that they would lack working *CCR5*, a gene that HIV uses to enter cells. Some people naturally carry a 32-letter deletion in *CCR5* that protects them, but the edits in the twins were different from this natural deletion. The babies were also **mosaics**, which means that some of their cells were edited and others were not [@greely2019]. According to news reports, the court also said that a third edited child had been born [@pbs2019].
 
-Scientists condemned the work for several reasons [@greely2019]:
+Scientists condemned the work for these reasons [@greely2019]:
 
 - **No medical need.** The father had HIV, but there were already safe ways to stop him passing it to his children.
 - **Unknown risks.** Nobody knew what these unusual edits would do, to the children or to their descendants.
 - **Consent and secrecy.** The consent process was flawed, it was unclear who had approved the work, and it was kept secret.
+- **Against the consensus.** International groups of experts had broadly agreed that it was too early to use edited embryos to start a pregnancy.
 
-In 2023, the international summit of scientists on genome editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. The World Health Organization has published recommendations on how genome editing should be governed [@who2021]. Many European countries have ratified (formally accepted) the Oviedo Convention, which allows changes to the human genome only for health purposes, and only if they do not aim "to introduce any modification in the genome of any descendants" [@oviedo1997].
+In 2023, the international summit of scientists on genome editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. Many European countries have ratified (formally accepted) the Oviedo Convention. It allows changes to the human genome only for health purposes, and only if they do not aim "to introduce any modification in the genome of any descendants" [@oviedo1997].
+
+The debate has not ended. In 2025, three professional groups for cell and gene therapy called for a ten-year global moratorium, or pause, on heritable genome editing [@arm2025]. In 2026, a research team tried a newer method, base editing, in human embryos in the laboratory. Under some conditions it changed every copy of a target gene. But it also caused unwanted changes, and the authors concluded that these rule out its use in reproduction for now [@jerabek2026].
 
 ## Who can see your DNA? Genetic privacy
 
-Millions of people have sent saliva to **direct-to-consumer** companies to learn about their ancestry (Chapter 8). Some then upload their results to genealogy websites to find relatives. But you share DNA with your relatives: about half with a parent or sibling, and smaller amounts with cousins. So when you share your DNA, you also share information about people who never agreed to it.
+Millions of people have sent saliva to **direct-to-consumer** companies to learn about their ancestry (Chapter 8). Some then upload their results to genealogy websites to find relatives. But you share DNA with your relatives. You share about half with a parent or a sibling, and less with cousins. So when you share your DNA, you also share information about people who never agreed to it.
 
-This became front-page news in April 2018, when police in California arrested a suspect in the "Golden State Killer" cases, crimes that had gone unsolved for decades. Investigators had uploaded crime-scene DNA to a free online genealogy database, found some of the suspect's distant relatives, and built family trees until they reached him [@guerrini2018]. This method is called **forensic genealogy**.
+In April 2018, police in California arrested a suspect in the "Golden State Killer" cases, crimes that had gone unsolved for decades. A free online genealogy database had led them to him, although he had never used it [@guerrini2018]. This is called **forensic genealogy** (see Practice case 9.2).
 
-How far can it reach? Researchers studied a database of 1.28 million people. They estimated that about 60% of searches for a person of European descent in the US would find a third cousin or closer [@erlich2018]. Since then, some genealogy sites have changed their rules, and some US states, such as Maryland, have passed laws that limit how police can search genealogy databases [@ram2021].
+In a database of 1.28 million people, about 60% of searches for a US person of European descent would find a third cousin or closer, according to one estimate [@erlich2018]. Since then, some genealogy sites have changed their rules, and some US states, such as Maryland, have passed laws that limit how police can search genealogy databases [@ram2021].
+
+A company that holds DNA data can also change hands. In March 2025, the testing company 23andMe, with about 13 million customers, filed for bankruptcy. In June, a court approved the sale of its assets, including the genetic data, to a nonprofit organization led by a founder of the company [@moeb2025]. Customers can still have their data deleted [@caag2026]. Data can also be stolen. In 2023, intruders had reached information about almost 7 million of the same company's customers [@opc2025].
 
 ## Genetic discrimination laws
 
-**Genetic discrimination** means treating someone unfairly because of their genetic information, such as refusing them a job or insurance. Many countries limit it, but the protection is not the same everywhere.
+**Genetic discrimination** means treating someone unfairly because of their genetic information, such as refusing them a job or insurance. Many countries limit it, but the protection is not the same everywhere. These are examples from late 2026:
 
-| Where | Law or agreement | What it covers | Gaps |
-|---|---|---|---|
-| United States (federal law) | Genetic Information Nondiscrimination Act (GINA), 2008 | Health insurance and employment (employers with 15 or more employees) | Not life, disability or long-term care insurance. Some US states add further protections [@gina2008; @hudson2008] |
-| United Kingdom | Code on Genetic Testing and Insurance, 2018 (voluntary, government and insurers) | Insurers do not ask for or use predictive test results | Except Huntington disease, for life insurance over £500,000 [@ukcode2018] |
-| Council of Europe | Oviedo Convention, 1997 | Bans discrimination "on grounds of ... genetic heritage" | Only in countries that have ratified it [@oviedo1997] |
-| European Union | Charter of Fundamental Rights, Article 21 | Bans discrimination based on "genetic features" | Applies to EU bodies, and to EU countries when they apply EU law [@eucharter2000] |
+| Where | Law or agreement | What it does | Gaps |
+|------------|----------------------------|----------------------------|--------------------------------|
+| United States | Genetic Information Nondiscrimination Act (GINA), 2008 | Protects people in health insurance and at work | Not life, disability or long-term care insurance, or employers with fewer than 15 employees |
+| United Kingdom | Code on Genetic Testing and Insurance, a voluntary agreement | Insurers do not ask for or use predictive test results | Except Huntington disease, for life insurance above £500,000 |
+| Australia | Act on genetic testing in life insurance, 2026 | Life insurers may not use genetic test results, from October 2026 | Only life insurance. A diagnosed disease can still count |
+| Europe | Oviedo Convention, 1997, and EU Charter of Fundamental Rights, 2000 | Both ban discrimination based on genetic features | The convention binds only countries that ratified it. The charter applies only where EU law does |
+
+The table is based on the texts of the laws and agreements [@gina2008; @ukcode2026; @au2026; @oviedo1997; @eucharter2000] and an official summary of GINA [@nhgri_gina].
 
 ## Different views on gene editing
 
-People reach different answers about gene editing because they start from different values. The views below, two quoted and two summarized, are examples of how some thinkers and traditions reason. They do not speak for everyone who shares a background, and you do not have to agree with any of them.
+People reach different answers about gene editing because they start from different values. The views below are examples of how some people and traditions reason. They do not speak for everyone who shares a background.
 
 ::: {.callout-note title="Perspectives"}
-**Secular bioethics.** The UK's Nuffield Council on Bioethics said that any heritable genome editing should "be intended to secure, and be consistent with, the welfare of a person who may be born", and "should not be expected to increase disadvantage, discrimination, or division in society" [@nuffield2018].
+**Secular bioethics.** The UK's Nuffield Council on Bioethics said that any heritable genome editing should "be intended to secure, and be consistent with, the welfare of a person who may be born". It also "should not be expected to increase disadvantage, discrimination, or division in society" [@nuffield2018].
 
-**Catholic teaching.** A 2008 Vatican document states that procedures on somatic cells "for strictly therapeutic purposes are in principle morally licit", but that "in its current state, germ line cell therapy in all its forms is morally illicit" [@dignitas2008].
+**Catholic teaching.** A 2008 Vatican document states that procedures on somatic cells "for strictly therapeutic purposes are in principle morally licit". But it adds that "in its current state, germ line cell therapy in all its forms is morally illicit" [@dignitas2008].
 
 **Islamic scholarship.** Many Muslim scholars see no objection in principle to treating disease with gene editing, including germline editing. But most prefer to wait until the technology is better understood [@ghaly2019].
 
 **Jewish law.** Healing is highly valued in Jewish law. Many new uses of CRISPR have no clear answer yet, and rabbinic scholars are still working them out [@loike2022].
+
+**People who live with a genetic condition or a disability.** The people most affected do not all agree either. In a Dutch study of people with a genetic condition and their relatives, one person called the chance to spare future generations "a winning lottery ticket". Another feared "a society that will judge you because you're different from others" [@arnold2025]. A US report on disability policy says that some people with sickle cell disease or β-thalassemia may want a cure. It also describes an organization of autistic people that opposes all germline editing [@ncd2024].
 :::
 
-Notice that the views above agree more than you might expect: most accept somatic treatment of disease and are cautious about heritable changes, at least for now. They differ on *why*, and on what might change their minds.
+These views overlap in part. Most of them accept the treatment of disease in body cells, and several are cautious about changes that can be inherited, at least for now. They differ on *why*, and on what might change their minds.
 
 ::: {.content-visible when-format="html"}
 ## Interactive model
@@ -138,19 +149,12 @@ youDecide()
 ```
 :::
 
-::: {.content-visible unless-format="html"}
-![Four situations (choosing embryos, editing blood cells, sharing your DNA and an employer asking for a test), each with arguments for one choice and concerns about it.](../assets/fallback/ch09-you-decide.svg)
-:::
-
 ## Activity
 
 ::: {.activity safety="No hazards. Nobody has to share personal or family information. Respect every view."}
 **Where do you stand?**
 
-**Materials**
-
-- A long open space, or a line of tape on the floor
-- Two signs: "Agree" at one end and "Disagree" at the other
+**Materials:** a line of tape on the floor, with the sign "Agree" at one end and "Disagree" at the other.
 
 1. Your teacher reads a statement, for example: "Parents should be allowed to edit embryos to prevent a serious disease," or "Police should be allowed to search genealogy databases."
 2. Stand at the point on the line that matches your view.
@@ -187,9 +191,9 @@ Exa-cel edits a patient's blood stem cells. Can the patient's future children in
 Which of these was **not** a reason scientists gave for condemning the 2018 embryo editing?
 
 - [ ] There were already safe ways to stop the father passing on HIV
-  : This was a reason: there was no medical need.
+  : This was a reason. There was no medical need.
 - [ ] The edits were unexpected, and the babies were mosaics
-  : This was a reason: the risks were unknown.
+  : This was a reason. The risks were unknown.
 - [x] CRISPR cannot cut human DNA
   : Correct, this was not a reason. CRISPR can cut human DNA, which is why the work was possible.
 :::
@@ -208,7 +212,7 @@ In the US, does GINA stop a life insurance company from using your genetic test 
 ## Common misconception
 
 ::: {.callout-warning title="Common misconception: “Gene editing can fix any genetic condition”"}
-CRISPR is a powerful tool, but it has limits. Many traits and diseases depend on thousands of variants plus the environment (Chapter 6), so there is no single gene to fix. The edit must also reach the right cells. Blood stem cells can be taken out and returned, but this is much harder for the brain or heart. And treatment can be demanding: exa-cel needs strong chemotherapy and is very expensive [@frangoul2024].
+CRISPR is a powerful tool, but it has limits. Many traits and diseases depend on thousands of variants plus the environment (Chapter 6), so there is no single gene to fix. The edit must also reach the right cells. Blood stem cells can be taken out and returned, but this is much harder for the brain or heart.
 :::
 
 ## In depth
@@ -218,35 +222,31 @@ CRISPR is a powerful tool, but it has limits. Many traits and diseases depend on
 
 Cutting both DNA strands can cause unwanted changes at the cut. **Base editors** are newer tools that change a single DNA letter, for example C to T, without cutting both strands.
 
-A baby boy was born with severe carbamoyl-phosphate synthetase 1 (CPS1) deficiency, a rare condition in which the body cannot clear ammonia, a toxic waste made when protein is broken down. About half of babies with the severe form die in early infancy. Doctors and scientists designed a base editor to correct his specific variant. The whole therapy was developed in about six months, while he was still a baby [@musunuru2025].
+A baby boy was born with severe carbamoyl-phosphate synthetase 1 (CPS1) deficiency. In this rare condition, the body cannot clear ammonia, a toxic waste made when protein is broken down. About half of babies with the severe form die in early infancy. Doctors and scientists designed a base editor to correct his specific variant. The whole therapy was developed in about six months, while he was still a baby [@musunuru2025].
 
-The editor was packed into tiny fat bubbles called lipid nanoparticles and given by infusion, so the editing happened inside his body, mainly in the liver. He received two doses, at about 7 and 8 months of age. In the 7 weeks after the first dose, he could eat more protein and needed only half his starting dose of medicine. No serious side effects occurred [@musunuru2025]. Whether the benefit lasts is not yet known.
+The editor was packed into tiny fat bubbles called lipid nanoparticles and given by infusion, so the editing happened inside his body, mainly in the liver. He received two doses, at about 7 and 8 months of age. In the 7 weeks after the first dose, he could eat more protein and needed only half his starting dose of medicine. No serious side effects occurred [@musunuru2025]. The hospital later reported a third dose, and a year after the first one the child was still improving [@chop2026]. These later results have not been published in a scientific journal.
 
-This was still somatic editing, but it points to a future in which a treatment could be designed for one person's own variant.
+This was somatic editing. It suggests that a treatment could one day be designed for one person's own variant.
 :::
 
 ## Practice cases
 
-::: {.practice-case #pc9-1 tag="Real"}
-**Exa-cel: somatic or germline?**
+::: {.practice-case #pc9-1 tag="Hypothetical"}
+A 3-year-old child has transfusion-dependent β-thalassemia. The parents have read about exa-cel and ask whether their child can have it.
 
-Exa-cel edits a patient's own blood stem cells outside the body and returns them [@frangoul2024].
-
-1. Is exa-cel somatic or germline editing? Explain.
-2. Why does this matter for the patient's future children?
-3. Lily is 8 months old. When exa-cel was first approved, it was for people aged 12 and over. What other cure did Chapter 8 describe for her?
+1. Is it approved for a child of this age in the US? In the UK?
+2. What might the parents want to know before they decide?
+3. Why might two children with the same condition have very different chances of getting this treatment?
 
 ::: answer
-1. Somatic. Only blood stem cells are edited, not eggs, sperm or embryos.
-2. The edit cannot be inherited. Each child of a patient with thalassemia still inherits one of the patient's two *HBB* copies, with the original variant.
-3. A stem cell (bone marrow) transplant from a matched donor (Chapter 8).
+1. In the US, yes, because it is approved from age 2. In the UK, not yet, because it is approved from age 5.
+2. For example, no child this young took part in the trials, so how well do the results apply? What are the risks of the chemotherapy? Is there a matched donor for a stem cell transplant (Chapter 8)?
+3. It depends on where they live. Countries differ in the ages they approve, in who pays and in how many hospitals can give the treatment.
 :::
 :::
 
 ::: {.practice-case #pc9-2 tag="Real"}
-**The Golden State Killer**
-
-In 2018, investigators identified a suspect in decades-old crimes by uploading crime-scene DNA to a free genealogy website and tracing his distant relatives [@guerrini2018].
+In the Golden State Killer cases, investigators uploaded DNA from the crime scenes to a free genealogy website. They found distant relatives of the unknown man, and then built family trees until they reached a suspect [@guerrini2018].
 
 1. The suspect never uploaded his own DNA. How could a database still lead to him?
 2. Whose privacy was involved, apart from the suspect's?
@@ -254,37 +254,35 @@ In 2018, investigators identified a suspect in decades-old crimes by uploading c
 
 ::: answer
 1. Relatives share DNA. Matches to distant cousins, combined with family trees, narrowed the search to him.
-2. The relatives who uploaded their DNA, and other relatives whose DNA they partly share, none of whom agreed to a criminal search.
-3. For: it can solve serious crimes and free wrongly suspected people. Against: people did not agree to this use of their data, and it affects relatives who never took a test.
+2. The relatives who had uploaded their DNA, and other relatives whose DNA they partly share. None of them had agreed to a criminal search.
+3. For example, searches can solve serious crimes. But people did not agree to this use of their data, and it affects relatives who never took a test.
 :::
 :::
 
 ::: {.practice-case #pc9-3 tag="Hypothetical"}
-**Thomas and Sarah's next child**
+Two partners are both carriers of a β-thalassemia variant. Their first child has transfusion-dependent β-thalassemia, and they would like another child. A friend suggests editing the variant in an embryo.
 
-Thomas and Sarah are both carriers of the family's *HBB* variant. Their daughter Lily has transfusion-dependent β-thalassemia. Their son, Jack, does not. They are thinking about having another child.
-
-1. What is the chance that each pregnancy will be affected?
-2. List three options open to them (Chapter 8), and one consideration that each option raises.
-3. Someone suggests they edit an embryo's *HBB* variant. Would this add anything that embryo testing does not already offer? What would stand in the way?
+1. What is the chance that each new pregnancy will be affected?
+2. Would editing offer this couple anything that embryo testing (Chapter 8) does not?
+3. What would stand in the way of editing an embryo?
 
 ::: answer
-1. 1 in 4 (Chapter 3).
-2. For example: embryo testing with IVF (costly, may not work, and some people object to unused embryos); testing during pregnancy (a small risk of miscarriage, and a hard decision if the baby is affected); accepting the chance (a 1 in 4 risk of another child with thalassemia, though treatments keep improving). Other options are donor eggs or sperm, adoption, and not having more children.
-3. Very little: on average, 3 in 4 embryos are unaffected, so testing can usually find one. Editing embryos to start a pregnancy is not accepted at present [@summit2023] and is ruled out in countries that have ratified the Oviedo Convention [@oviedo1997]. Its safety is unknown.
+1. 1 in 4. The first child does not change the chance for the next one (Chapter 3).
+2. Very little. On average, 3 in 4 embryos are unaffected, so testing can usually find one. Editing could add something only for the rare couples whose embryos would all be affected, for example when both partners have β-thalassemia themselves.
+3. Its safety is unknown, and the change could be passed on to later generations. The 2023 summit called it unacceptable at this time [@summit2023]. It is also ruled out in countries that have ratified the Oviedo Convention [@oviedo1997].
 :::
 :::
 
 ## Summary
 
-- **CRISPR** uses a **guide RNA** to find a DNA sequence and **Cas9** to cut it. The cell's repair can break a gene or write in a new sequence.
-- **Somatic editing** treats one person. **Germline editing** changes eggs, sperm or embryos and is passed to future generations.
+- **CRISPR** uses a **guide RNA** to find a DNA sequence and **Cas9** to cut it. The cell's repair can break a gene or write in a new sequence. **Off-target** changes are a risk.
+- **Somatic editing** treats one person. **Germline editing** changes eggs, sperm or embryos and can be passed to future generations.
 - **Exa-cel** edits a patient's own blood stem cells so that they make fetal hemoglobin. It is approved for severe sickle cell disease (with repeated pain crises) and transfusion-dependent β-thalassemia.
 - The 2018 embryo editing was condemned. An international summit of scientists has stated that heritable genome editing is unacceptable at present.
 - Sharing your DNA also shares information about your relatives. **Forensic genealogy** uses this to identify suspects.
-- Laws such as GINA limit **genetic discrimination**, but they have gaps that differ between countries.
-- Secular and religious traditions reason differently about gene editing, and many share caution about heritable changes.
+- Laws such as GINA limit **genetic discrimination**, but they have gaps that differ between countries. Companies that hold DNA data can be sold or attacked.
+- People reason differently about gene editing, depending on their values and their own experience. Several views share caution about heritable changes.
 
 ## Next: One family at the genetics clinic
 
-You now have all the tools of this book: DNA, genes, inheritance, family trees, variants, many genes, populations, testing and editing. In Chapter 10 you will use them all to follow one family from their first questions to their answers.
+You now have all the tools of this book: DNA, genes, inheritance, family trees, variants, many genes, populations, testing and editing. In Chapter 10, you will use them all to follow one family from their first questions to their answers.

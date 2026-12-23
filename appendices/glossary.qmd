@@ -471,6 +471,9 @@ Terms in **bold** in the chapters link here the first time they appear in each c
 
 ## O {.unnumbered .unlisted}
 
+[off-target change]{#gl-off-target-change}
+: A change made by gene editing at the wrong place in the DNA, usually a place that resembles the target. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
+
 [Okazaki fragment]{#gl-okazaki-fragment}
 : One of the short pieces in which the lagging strand is built. The pieces are later joined. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 

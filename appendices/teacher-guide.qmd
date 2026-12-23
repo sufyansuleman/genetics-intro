@@ -519,15 +519,16 @@ Learners shade one grid per card, write each number as a percentage and a fracti
 
 Safety: No hazards. Nobody has to share personal or family information. Respect every view.
 
-The teacher reads a statement (the chapter's examples are "Parents should be allowed to edit embryos to prevent a serious disease" and "Police should be allowed to search genealogy databases"). Learners stand at the point on the line that matches their view, a few people at different points explain their reasons, and anyone whose mind is changed may move and say what moved them. Each learner finishes by writing one sentence on the strongest argument they heard that they disagree with. There is no right answer. The chapter notes that the viewpoints it presents agree more than expected: most accept somatic treatment of disease and are cautious about heritable changes, at least for now.
+The teacher reads a statement (the chapter's examples are "Parents should be allowed to edit embryos to prevent a serious disease" and "Police should be allowed to search genealogy databases"). Learners stand at the point on the line that matches their view, a few people at different points explain their reasons, and anyone whose mind is changed may move and say what moved them. Each learner finishes by writing one sentence on the strongest argument they heard that they disagree with. There is no right answer. The chapter notes that the viewpoints it presents overlap in part. Most accept the treatment of disease in body cells, and several are cautious about heritable changes, at least for now.
 
 ### Discussion questions
 
 1. Why does it matter whether an edit is somatic or germline, and who cannot agree to a germline edit?
 2. When you share your DNA with a genealogy site, you also share information about relatives. Who should decide how that information is used?
-3. The perspectives in the chapter reach different views for different reasons. Which reasons do you find strongest, including any from a view you do not hold?
+3. Exa-cel is approved for the same condition in several countries, but many people cannot get it. Who should decide how such treatments are paid for and shared?
+4. The perspectives in the chapter reach different views for different reasons. Which reasons do you find strongest, including any from a view you do not hold?
 
-**Running this discussion.** Learners may hold strong personal, family or religious views, and some may have a disability or a relative with a genetic condition. Set ground rules first: respond to arguments, not to people, and respect every view. No one has to share personal or family information. The chapter's quoted and summarized views show how some thinkers and traditions reason, and they do not speak for everyone who shares a background, so do not ask a learner to speak for a religion or group. Avoid ranking groups, traditions or ways of living as better or worse.
+**Running this discussion.** Learners may hold strong personal, family or religious views, and some may have a disability or a relative with a genetic condition. Set ground rules first: respond to arguments, not to people, and respect every view. No one has to share personal or family information. The chapter's quoted and summarized views show how some people and traditions reason, and they do not speak for everyone who shares a background, so do not ask a learner to speak for a religion or group. Avoid ranking groups, traditions or ways of living as better or worse.
 
 ### Worksheet
 
@@ -536,6 +537,7 @@ The teacher reads a statement (the chapter's examples are "Parents should be all
 3. Can the children of a patient treated with exa-cel inherit the edit? Why or why not? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 4. Give two reasons scientists condemned the 2018 embryo editing. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 5. In the US, which kinds of insurance does GINA not cover? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+6. What is an off-target change? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ### Worksheet answers
 
@@ -543,8 +545,9 @@ The teacher reads a statement (the chapter's examples are "Parents should be all
 1. Guide RNA: its bases match the target DNA sequence and lead Cas9 to it. Cas9: a protein that cuts both strands of the DNA.
 2. Somatic editing changes the body cells of one person and is not passed on. Germline editing changes an egg, a sperm or an early embryo, so the change can be passed to children and later generations.
 3. No. Exa-cel is somatic editing of blood stem cells, so eggs and sperm are not changed.
-4. Any two of: no medical need (there were already safe ways to stop the father passing on HIV); unknown risks (including unexpected edits, and the babies were mosaics); flawed consent and secrecy.
+4. Any two of: no medical need (there were already safe ways to stop the father passing on HIV); unknown risks (including unexpected edits, and the babies were mosaics); flawed consent and secrecy; going against broad international agreement.
 5. Life, disability and long-term care insurance. GINA covers health insurance and employment.
+6. A change at a place in the DNA that only resembles the target. It could damage an important gene.
 :::
 
 ## Chapter 10: Case study: one family at the genetics clinic {.unnumbered}

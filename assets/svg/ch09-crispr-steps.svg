@@ -1,23 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="382" viewBox="0 0 760 382" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="456" viewBox="0 0 760 456" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
 <title id="t">How CRISPR edits DNA</title>
-<desc id="d">Guide RNA finds the matching DNA sequence; Cas9 cuts both DNA strands; the cell repairs the cut. Two outcomes: a quick repair adds or loses a few letters and usually switches the gene off, or repair using a supplied template writes in a new sequence.</desc>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#343a40"/></marker></defs>
-<rect x="150" y="12" width="460" height="44" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
-<text x="380" y="39" font-size="16" font-weight="700" text-anchor="middle">Guide RNA finds the matching DNA sequence</text>
-<rect x="150" y="102" width="460" height="44" rx="10" fill="#e6f1f8" stroke="#0072B2" stroke-width="2.5"/>
-<text x="380" y="129" font-size="16" font-weight="700" text-anchor="middle">Cas9 cuts both DNA strands</text>
-<line x1="380" y1="58" x2="380" y2="99" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
-<rect x="150" y="192" width="460" height="44" rx="10" fill="#fbe9dd" stroke="#D55E00" stroke-width="2.5"/>
-<text x="380" y="219" font-size="16" font-weight="700" text-anchor="middle">The cell repairs the cut</text>
-<line x1="380" y1="148" x2="380" y2="189" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
-<rect x="12" y="282" width="359" height="88" rx="10" fill="#f8f9fa" stroke="#6c757d" stroke-width="2.5"/>
-<text x="192" y="309" font-size="16" font-weight="700" text-anchor="middle">Quick repair</text>
-<text x="192" y="331" font-size="16" text-anchor="middle">a few letters added or lost;</text>
-<text x="192" y="353" font-size="16" text-anchor="middle">the gene is usually switched off</text>
-<rect x="389" y="282" width="359" height="66" rx="10" fill="#e0f4ee" stroke="#009E73" stroke-width="2.5"/>
-<text x="568" y="309" font-size="16" font-weight="700" text-anchor="middle">Repair with a supplied template</text>
-<text x="568" y="331" font-size="16" text-anchor="middle">a new sequence is written in</text>
-<line x1="380" y1="238" x2="192" y2="279" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
-<line x1="380" y1="238" x2="568" y2="279" stroke="#343a40" stroke-width="2" marker-end="url(#ah)"/>
+<desc id="d">Three panels. Find: a double-stranded DNA stretch is opened at the target, the guide RNA pairs with one strand, and Cas9 surrounds them. Cut: both DNA strands are cut at the same place. Repair: a quick repair loses or adds a few letters and the gene usually stops working, or a repair with a supplied template writes in a new sequence.</desc>
+<rect width="760" height="456" fill="#fff"/>
+<g id="find">
+<text x="10" y="26" font-size="19" font-weight="700" text-anchor="start">1  Find</text>
+<ellipse cx="346" cy="108" rx="170" ry="90" fill="#e6f1f8" stroke="#0072B2" stroke-width="2"/>
+<text x="346" y="40" font-size="17" font-weight="700" text-anchor="middle">Cas9</text>
+<path d="M85 82H186L204 54H488L506 82H659" fill="none" stroke="#000" stroke-width="3"/>
+<path d="M85 137H186L204 161H488L506 137H659" fill="none" stroke="#000" stroke-width="3"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="94" y="100">A</text><text x="118" y="100">T</text><text x="142" y="100">G</text><text x="166" y="100">C</text><text x="190" y="100">A</text></g>
+<path d="M94 105V113M118 105V113M142 105V113M166 105V113M190 105V113" stroke="#6c757d" stroke-width="2"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="94" y="130">T</text><text x="118" y="130">A</text><text x="142" y="130">C</text><text x="166" y="130">G</text><text x="190" y="130">T</text></g>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="530" y="100">G</text><text x="554" y="100">A</text><text x="578" y="100">T</text><text x="602" y="100">T</text><text x="626" y="100">C</text><text x="650" y="100">A</text></g>
+<path d="M530 105V113M554 105V113M578 105V113M602 105V113M626 105V113M650 105V113" stroke="#6c757d" stroke-width="2"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="530" y="130">C</text><text x="554" y="130">T</text><text x="578" y="130">A</text><text x="602" y="130">A</text><text x="626" y="130">G</text><text x="650" y="130">T</text></g>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="214" y="73">G</text><text x="238" y="73">T</text><text x="262" y="73">C</text><text x="286" y="73">C</text><text x="310" y="73">T</text><text x="334" y="73">G</text><text x="358" y="73">A</text><text x="382" y="73">A</text><text x="406" y="73">G</text><text x="430" y="73">T</text><text x="454" y="73">A</text><text x="478" y="73">C</text></g>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="214" y="154">C</text><text x="238" y="154">A</text><text x="262" y="154">G</text><text x="286" y="154">G</text><text x="310" y="154">A</text><text x="334" y="154">C</text><text x="358" y="154">T</text><text x="382" y="154">T</text><text x="406" y="154">C</text><text x="430" y="154">A</text><text x="454" y="154">T</text><text x="478" y="154">G</text></g>
+<path d="M205 105H487C524 105 512 52 556 50" fill="none" stroke="#D55E00" stroke-width="4"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#a84800" text-anchor="middle"><text x="214" y="124">G</text><text x="238" y="124">U</text><text x="262" y="124">C</text><text x="286" y="124">C</text><text x="310" y="124">U</text><text x="334" y="124">G</text><text x="358" y="124">A</text><text x="382" y="124">A</text><text x="406" y="124">G</text><text x="430" y="124">U</text><text x="454" y="124">A</text><text x="478" y="124">C</text></g>
+<path d="M214 129V139M238 129V139M262 129V139M286 129V139M310 129V139M334 129V139M358 129V139M382 129V139M406 129V139M430 129V139M454 129V139M478 129V139" stroke="#6c757d" stroke-width="2"/>
+<text x="562" y="56" font-size="17" font-weight="700" text-anchor="start" fill="#a84800">Guide RNA</text>
+<text x="12" y="185" font-size="17" font-weight="700" text-anchor="start">Target DNA</text>
+<path d="M70 169L108 139" fill="none" stroke="#000" stroke-width="1.5"/>
+</g>
+<g id="cut">
+<text x="10" y="228" font-size="19" font-weight="700" text-anchor="start">2  Cut</text>
+<path d="M81 238H411" fill="none" stroke="#000" stroke-width="3"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="90" y="256">A</text><text x="114" y="256">T</text><text x="138" y="256">G</text><text x="162" y="256">C</text><text x="186" y="256">A</text><text x="210" y="256">G</text><text x="234" y="256">T</text><text x="258" y="256">C</text><text x="282" y="256">C</text><text x="306" y="256">T</text><text x="330" y="256">G</text><text x="354" y="256">A</text><text x="378" y="256">A</text><text x="402" y="256">G</text></g>
+<path d="M90 261V269M114 261V269M138 261V269M162 261V269M186 261V269M210 261V269M234 261V269M258 261V269M282 261V269M306 261V269M330 261V269M354 261V269M378 261V269M402 261V269" stroke="#6c757d" stroke-width="2"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="90" y="286">T</text><text x="114" y="286">A</text><text x="138" y="286">C</text><text x="162" y="286">G</text><text x="186" y="286">T</text><text x="210" y="286">C</text><text x="234" y="286">A</text><text x="258" y="286">G</text><text x="282" y="286">G</text><text x="306" y="286">A</text><text x="330" y="286">C</text><text x="354" y="286">T</text><text x="378" y="286">T</text><text x="402" y="286">C</text></g>
+<path d="M81 293H411" fill="none" stroke="#000" stroke-width="3"/>
+<path d="M445 238H655" fill="none" stroke="#000" stroke-width="3"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="454" y="256">T</text><text x="478" y="256">A</text><text x="502" y="256">C</text><text x="526" y="256">G</text><text x="550" y="256">A</text><text x="574" y="256">T</text><text x="598" y="256">T</text><text x="622" y="256">C</text><text x="646" y="256">A</text></g>
+<path d="M454 261V269M478 261V269M502 261V269M526 261V269M550 261V269M574 261V269M598 261V269M622 261V269M646 261V269" stroke="#6c757d" stroke-width="2"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="454" y="286">A</text><text x="478" y="286">T</text><text x="502" y="286">G</text><text x="526" y="286">C</text><text x="550" y="286">T</text><text x="574" y="286">A</text><text x="598" y="286">A</text><text x="622" y="286">G</text><text x="646" y="286">T</text></g>
+<path d="M445 293H655" fill="none" stroke="#000" stroke-width="3"/>
+<path d="M428 232V299" fill="none" stroke="#D55E00" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="428" y="225" font-size="17" font-weight="700" text-anchor="middle">Cut</text>
+</g>
+<g id="repair">
+<text x="10" y="322" font-size="19" font-weight="700" text-anchor="start">3  Repair</text>
+<path d="M350 328V450" fill="none" stroke="#6c757d" stroke-width="1.5"/>
+<text x="175" y="342" font-size="17" font-weight="700" text-anchor="middle">Quick repair</text>
+<path d="M85 356H265" fill="none" stroke="#000" stroke-width="3"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="94" y="374">C</text><text x="112" y="374">T</text><text x="130" y="374">G</text><text x="148" y="374">A</text><text x="166" y="374">T</text><text x="184" y="374">A</text><text x="202" y="374">C</text><text x="220" y="374">G</text><text x="238" y="374">A</text><text x="256" y="374">T</text></g>
+<path d="M94 379V387M112 379V387M130 379V387M148 379V387M166 379V387M184 379V387M202 379V387M220 379V387M238 379V387M256 379V387" stroke="#6c757d" stroke-width="2"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="94" y="404">G</text><text x="112" y="404">A</text><text x="130" y="404">C</text><text x="148" y="404">T</text><text x="166" y="404">A</text><text x="184" y="404">T</text><text x="202" y="404">G</text><text x="220" y="404">C</text><text x="238" y="404">T</text><text x="256" y="404">A</text></g>
+<path d="M85 411H265" fill="none" stroke="#000" stroke-width="3"/>
+<path d="M157 349V415" fill="none" stroke="#D55E00" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="175" y="431" font-size="16" text-anchor="middle">A few letters lost or added.</text>
+<text x="175" y="450" font-size="16" text-anchor="middle">The gene usually stops working.</text>
+<text x="555" y="342" font-size="17" font-weight="700" text-anchor="middle">Repair with a supplied template</text>
+<rect x="516.5" y="353" width="77" height="62" rx="4" fill="#cdebe0" stroke="#009E73" stroke-width="2.5"/>
+<path d="M403.5 356H706.5" fill="none" stroke="#000" stroke-width="3"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="412.5" y="374">C</text><text x="431.5" y="374">T</text><text x="450.5" y="374">G</text><text x="469.5" y="374">A</text><text x="488.5" y="374">A</text><text x="507.5" y="374">G</text><text x="526.5" y="374">G</text><text x="545.5" y="374">C</text><text x="564.5" y="374">T</text><text x="583.5" y="374">C</text><text x="602.5" y="374">T</text><text x="621.5" y="374">A</text><text x="640.5" y="374">C</text><text x="659.5" y="374">G</text><text x="678.5" y="374">A</text><text x="697.5" y="374">T</text></g>
+<path d="M412.5 379V387M431.5 379V387M450.5 379V387M469.5 379V387M488.5 379V387M507.5 379V387M526.5 379V387M545.5 379V387M564.5 379V387M583.5 379V387M602.5 379V387M621.5 379V387M640.5 379V387M659.5 379V387M678.5 379V387M697.5 379V387" stroke="#6c757d" stroke-width="2"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="412.5" y="404">G</text><text x="431.5" y="404">A</text><text x="450.5" y="404">C</text><text x="469.5" y="404">T</text><text x="488.5" y="404">T</text><text x="507.5" y="404">C</text><text x="526.5" y="404">C</text><text x="545.5" y="404">G</text><text x="564.5" y="404">A</text><text x="583.5" y="404">G</text><text x="602.5" y="404">A</text><text x="621.5" y="404">T</text><text x="640.5" y="404">G</text><text x="659.5" y="404">C</text><text x="678.5" y="404">T</text><text x="697.5" y="404">A</text></g>
+<path d="M403.5 411H706.5" fill="none" stroke="#000" stroke-width="3"/>
+<text x="555" y="440" font-size="16" text-anchor="middle">A new sequence is written in (boxed)</text>
+</g>
 </svg>

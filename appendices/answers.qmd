@@ -334,9 +334,9 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 9.1.** Correct answer: B.
 
-- A. It is made normally, just more slowly — A nonsense variant does more than slow things down. Look back at Chapter 5.
-- B. Little or no working β-globin is made — Correct. A nonsense variant puts a "stop" signal too early, so no full-length protein is made (Chapter 5).
-- C. It is made with one different amino acid — That describes a missense variant, such as the sickle cell variant.
+- A. A U G C — This is the same sequence written as RNA. Pairing needs the partner of each letter.
+- B. U A C G — Correct. In RNA, U takes the place of T, so A pairs with U (Chapter 2).
+- C. T A C G — These letters would pair with the strand in DNA. RNA uses U in place of T.
 
 **Question 9.2.** Correct answer: C.
 
@@ -358,8 +358,8 @@ In the online version, each quiz question gives instant feedback on every option
 
 **Question 9.5.** Correct answer: C.
 
-- A. There were already safe ways to stop the father passing on HIV — This was a reason: there was no medical need.
-- B. The edits were unexpected, and the babies were mosaics — This was a reason: the risks were unknown.
+- A. There were already safe ways to stop the father passing on HIV — This was a reason. There was no medical need.
+- B. The edits were unexpected, and the babies were mosaics — This was a reason. The risks were unknown.
 - C. CRISPR cannot cut human DNA — Correct, this was not a reason. CRISPR can cut human DNA, which is why the work was possible.
 
 **Question 9.6.** Correct answer: B.
@@ -711,23 +711,23 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### Genome editing, privacy and ethics {.unnumbered}
 
-**Practice case 9.1** (**Exa-cel: somatic or germline?**)
+**Practice case 9.1** (A 3-year-old child has transfusion-dependent β-thalassemia. The par...)
 
-1. Somatic. Only blood stem cells are edited, not eggs, sperm or embryos.
-2. The edit cannot be inherited. Each child of a patient with thalassemia still inherits one of the patient's two *HBB* copies, with the original variant.
-3. A stem cell (bone marrow) transplant from a matched donor (Chapter 8).
+1. In the US, yes, because it is approved from age 2. In the UK, not yet, because it is approved from age 5.
+2. For example, no child this young took part in the trials, so how well do the results apply? What are the risks of the chemotherapy? Is there a matched donor for a stem cell transplant (Chapter 8)?
+3. It depends on where they live. Countries differ in the ages they approve, in who pays and in how many hospitals can give the treatment.
 
-**Practice case 9.2** (**The Golden State Killer**)
+**Practice case 9.2** (In the Golden State Killer cases, investigators uploaded DNA from t...)
 
 1. Relatives share DNA. Matches to distant cousins, combined with family trees, narrowed the search to him.
-2. The relatives who uploaded their DNA, and other relatives whose DNA they partly share, none of whom agreed to a criminal search.
-3. For: it can solve serious crimes and free wrongly suspected people. Against: people did not agree to this use of their data, and it affects relatives who never took a test.
+2. The relatives who had uploaded their DNA, and other relatives whose DNA they partly share. None of them had agreed to a criminal search.
+3. For example, searches can solve serious crimes. But people did not agree to this use of their data, and it affects relatives who never took a test.
 
-**Practice case 9.3** (**Thomas and Sarah's next child**)
+**Practice case 9.3** (Two partners are both carriers of a β-thalassemia variant. Their fi...)
 
-1. 1 in 4 (Chapter 3).
-2. For example: embryo testing with IVF (costly, may not work, and some people object to unused embryos); testing during pregnancy (a small risk of miscarriage, and a hard decision if the baby is affected); accepting the chance (a 1 in 4 risk of another child with thalassemia, though treatments keep improving). Other options are donor eggs or sperm, adoption, and not having more children.
-3. Very little: on average, 3 in 4 embryos are unaffected, so testing can usually find one. Editing embryos to start a pregnancy is not accepted at present [@summit2023] and is ruled out in countries that have ratified the Oviedo Convention [@oviedo1997]. Its safety is unknown.
+1. 1 in 4. The first child does not change the chance for the next one (Chapter 3).
+2. Very little. On average, 3 in 4 embryos are unaffected, so testing can usually find one. Editing could add something only for the rare couples whose embryos would all be affected, for example when both partners have β-thalassemia themselves.
+3. Its safety is unknown, and the change could be passed on to later generations. The 2023 summit called it unacceptable at this time [@summit2023]. It is also ruled out in countries that have ratified the Oviedo Convention [@oviedo1997].
 
 ### Case study: one family at the genetics clinic {.unnumbered}
 

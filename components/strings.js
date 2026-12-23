@@ -591,7 +591,7 @@ export const strings =
       {
         "id": "s1",
         "title": "Choosing embryos",
-        "situation": "Thomas and Sarah are both carriers of β-thalassemia. Their daughter Lily has the condition. They are thinking about having another child.",
+        "situation": "Two partners are both carriers of β-thalassemia. Their first child has the condition. They are thinking about having another child.",
         "choices": [
           {
             "label": "IVF with embryo testing",
@@ -663,7 +663,7 @@ export const strings =
             ]
           }
         ],
-        "good": "This is somatic editing: it changes one person's blood cells, not their eggs or sperm."
+        "good": "This is somatic editing. It changes one person's blood cells, not their eggs or sperm."
       },
       {
         "id": "s3",
