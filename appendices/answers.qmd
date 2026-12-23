@@ -740,10 +740,10 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### Rare monogenic disorders {.unnumbered}
 
-**Practice case A1.1** (**Lily's sequencing panel**)
+**Practice case A1.1** (**One panel, four variants**)
 
 1. *HBB*: pathogenic. Variant A: benign (far too common). Variant B: uncertain significance (not enough evidence). Variant C: likely benign (healthy adults with two copies, supported by the computer predictions).
-2. The *HBB* variant explains her condition. Variant B is uncertain and should not be used for medical decisions; it may be reclassified later. Variants A and C need no action.
+2. The *HBB* variant explains the condition. Variant B is uncertain and should not be used for medical decisions. It may be reclassified later. Variants A and C need no action.
 
 **Practice case A1.2** (**Reading a ClinVar record**)
 

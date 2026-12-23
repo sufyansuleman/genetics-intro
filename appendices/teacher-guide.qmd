@@ -637,6 +637,7 @@ Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38
 1. People with 36 to 39 CAG repeats in *HTT* carry a disease-causing allele, yet some never develop symptoms. How should a doctor explain a result like this to a patient?
 2. A healthy couple have a child with a new dominant condition. What would you want them to understand about the chance of it happening again?
 3. Two people with the same variant can have the condition differently. What else besides the variant might explain this?
+4. In the study of a gene therapy for Huntington disease, the treated people were compared with people outside the trials. Why does this make it harder to say that the treatment worked? What would a better comparison look like?
 
 ### Worksheet
 
@@ -653,7 +654,7 @@ Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38
 2. No. It is far too common. If 1 in 10 people carried a cause of a rare, serious dominant condition, the condition could not be rare.
 3. Penetrance is the share of people with a variant who develop the condition. Expressivity is how strongly the condition shows in people who have it, such as how severe it is or how early it starts.
 4. The faulty protein joins with normal proteins and spoils them, as with a variant that disrupts the whole collagen triple helix.
-5. One parent may have germline mosaicism: the variant is in some of their eggs or sperm. The chance is low, but higher than for other families.
+5. One parent may have germline mosaicism, with the variant in some of their eggs or sperm. The chance is low, but higher than for other families.
 :::
 
 ## Advanced chapter A2: The genetics of common complex disorders {.unnumbered}

@@ -6,7 +6,9 @@ This chapter assumes you have read Chapters 3 to 9. It goes further than the cor
 
 ## Introduction
 
-Around Lake Maracaibo in Venezuela live some of the largest families ever studied with Huntington disease. Researchers have traced more than 18,000 of their members across 10 generations [@wexler2004]. In 1983, a team studying families with the disease found a DNA marker on chromosome 4 that was inherited together with it [@gusella1983]. Ten years later, the gene itself was found: in every one of 75 families studied, people with the disease had a stretch of repeated CAG letters that was longer than usual [@hdcrg1993]. A single variant was enough to cause the disease. But finding a variant is only the first step. Geneticists must also show that it causes the disease, and explain why its effects differ from person to person.
+Around Lake Maracaibo in Venezuela live some of the largest families ever studied with Huntington disease. Researchers have traced more than 18,000 of their members across 10 generations [@wexler2004]. In 1983, a team studying families with the disease found a DNA marker on chromosome 4 that was inherited together with it [@gusella1983]. Ten years later, the gene itself was found. In every one of 75 families studied, people with the disease had a stretch of repeated CAG letters that was longer than usual [@hdcrg1993].
+
+A single variant is enough to cause this disease. But finding a variant is only the first step. How do geneticists show that a variant causes a disease? And why does the same variant affect people differently?
 
 ## Recap
 
@@ -52,17 +54,17 @@ Sequencing one person's genes finds thousands of variants. Almost all are harmle
 - **De novo status.** A new variant, absent from both parents, in a child with a severe condition that fits the gene, is strong evidence.
 - **Functional tests.** Laboratory experiments can show whether the altered protein still works.
 
-No single kind of evidence usually settles the question. The laboratory combines them by agreed rules and places the variant in one of the five tiers you met in Chapter 8: **pathogenic**, **likely pathogenic**, **uncertain significance**, **likely benign** or **benign**.
+No single kind of evidence usually settles the question. The laboratory combines them by agreed rules and places the variant in one of the five categories from Chapter 8, from pathogenic to benign. Together they are called the **five-tier scale**. @fig-a1-classify-variant shows how the evidence leads to a tier.
 
 ![Laboratories weigh several kinds of evidence before classifying a variant.](../assets/svg/a1-classify-variant.svg){#fig-a1-classify-variant fig-alt="A variant is found; evidence is gathered (frequency, predicted effect, family, de novo status, lab tests); the question is whether the evidence points toward disease or away from it. Strongly toward: pathogenic or likely pathogenic. Not enough either way: uncertain significance. Strongly away: benign or likely benign."}
 
 ## How variants break genes
 
-Think of a protein as a machine, and each copy of a gene as a factory that makes it. You have two copies, so two factories. A variant can affect the machine in four main ways, and the way it acts decides whether one altered copy is enough to cause disease.
+Think of a protein as a machine, and each copy of a gene as a factory that makes it. You have two copies, so two factories. A variant can affect the machine in four main ways, and the way it acts decides whether one altered copy is enough to cause disease (@fig-a1-mechanisms).
 
-- **Loss of function.** The altered copy makes no working protein. If the other copy makes enough, the person is a healthy carrier, and the condition is **recessive**. Lily's *HBB* variant works this way.
-- **Haploinsufficiency.** Some proteins are needed in large amounts, and one working copy cannot make enough. Then losing one copy causes disease, and the condition is **dominant**. In osteogenesis imperfecta ("brittle bone disease"), variants that stop one copy of *COL1A1* from making collagen, the main structural protein of bone and skin, halve the amount made, and usually cause the mildest form [@wang2026].
-- **Gain of function.** The altered protein does too much, or something new. In achondroplasia, the *FGFR3* variant you met in a Chapter 5 practice case makes FGFR3, a receptor protein that passes growth signals into cells, active even without its usual signal [@naski1996]. This slows bone growth, and one altered copy is enough.
+- **Loss of function.** The altered copy makes no working protein. If the other copy makes enough, the person is a healthy carrier, and the condition is **recessive**. The codon 39 variant in *HBB* (Chapter 5) works this way.
+- **Haploinsufficiency.** Some proteins are needed in large amounts, and one working copy cannot make enough. Then losing one copy causes disease, and the condition is **dominant**. An example is osteogenesis imperfecta, or "brittle bone disease". The gene *COL1A1* is needed to make collagen, the main structural protein of bone and skin. A variant that silences one copy halves the amount of collagen and usually causes the mildest form [@wang2026].
+- **Gain of function.** The altered protein does too much, or something new. An example is achondroplasia, from a Chapter 5 practice case. The FGFR3 protein is a receptor that passes growth signals into cells. The variant keeps it active even without its usual signal [@naski1996]. This slows bone growth, and one altered copy is enough.
 - **Dominant negative.** The faulty protein joins with normal proteins and spoils them. Collagen is built from three chains wound into a rope-like triple helix. A variant that replaces a key glycine in a collagen chain disrupts the whole helix. It causes more severe forms of osteogenesis imperfecta than variants that simply halve the amount of collagen [@wang2026].
 
 So the same gene can cause a mild or a severe condition, depending on how its variant acts.
@@ -73,54 +75,7 @@ So the same gene can cause a mild or a severe condition, depending on how its va
 
 Even when a variant causes disease, not everyone who has it is affected in the same way.
 
-**Penetrance** is the share of people with a variant who develop the condition. Huntington disease shows this clearly. People with 40 or more CAG repeats in *HTT* have a fully penetrant allele: if they live long enough, they develop the disease. People with 36 to 39 repeats have a reduced-penetrance allele: they are at risk, but some never develop symptoms [@gr_hd].
-
-**Expressivity** describes how strongly the condition shows in people who do have it: how severe it is, or how early it starts. In the Venezuelan families, the length of the repeat was the most important factor in the age when Huntington disease began. But people with the same repeat length still started at different ages. Of the variation that the repeat length did not explain, the researchers estimated that about 40% came from other genes and about 60% from the environment [@wexler2004].
-
-So "having the variant" is not the whole story. Other genes, the environment and chance all play a part.
-
-## When the parents are unaffected
-
-How can a dominant condition appear in a child whose parents are both unaffected? Usually because the variant is **de novo**. About 80% of people with achondroplasia have parents of average height, and their variant is new [@gr_achon]. You saw in Chapter 5 that this is more likely when the father is older.
-
-For most such families, the chance that another child will have the same condition is very low, though a little higher than for other families [@gr_achon]. The reason is **germline mosaicism**. Sometimes the new variant arose not in one sperm or egg, but earlier, in a cell that went on to make many of them. The parent is healthy, because few or none of their body cells carry the variant, but some of their eggs or sperm do, so a "de novo" variant can then appear in two children. In osteogenesis imperfecta caused by *COL1A1* or *COL1A2*, up to 16% of the parents of affected children have been found to be mosaic [@gr_oi].
-
-Mosaicism can also affect body cells. In **somatic mosaicism**, a variant that arose after conception is present in only some of a person's body cells. Recall that the 2018 gene-edited babies were mosaics (Chapter 9).
-
-## Beyond single letters: larger variants
-
-So far, most variants in this book have changed one or a few letters. Some variants are much larger.
-
-- **Repeat expansions.** A short sequence repeated many times can grow longer from one generation to the next. In Huntington disease, expansion of the CAG repeat happens far more often when the gene is passed on by the father [@gr_hd]. Because the repeat can grow, the disease can start earlier in the next generation, a pattern called **anticipation**. In fragile X syndrome, a CGG repeat in *FMR1* causes the condition when it grows beyond 200 repeats (a full mutation). People with 55 to 200 repeats have a **premutation**. When a woman passes on a premutation, it can expand into a full mutation in her children [@gr_fmr1].
-- **Copy-number variants.** A stretch of thousands to millions of letters can be deleted or duplicated. The 22q11.2 deletion removes about 3 million letters from chromosome 22, and in more than 90% of people it is new rather than inherited [@gr_22q].
-- **Aneuploidy.** A whole chromosome can be extra or missing. Most cases of Down syndrome are caused by an extra copy of chromosome 21 (trisomy 21). The error usually happens when an egg is made, and the chance increases as a mother gets older [@antonarakis2020].
-
-![Variants range in size from a single letter to a whole chromosome.](../assets/svg/a1-variant-ladder.svg){#fig-a1-ladder fig-alt="A ladder with five rungs from smallest to largest: single-letter change, for example the sickle cell variant in HBB; small insertion or deletion, for example a frameshift; repeat expansion, for example the CAG repeat in HTT in Huntington disease; copy-number variant, a stretch of thousands to millions of letters deleted or duplicated, for example the 22q11.2 deletion; aneuploidy, a whole extra or missing chromosome, for example trisomy 21, which causes Down syndrome."}
-
-::: {.content-visible when-format="html"}
-## Interactive model
-:::
-
-::::: {.content-visible when-format="html"}
-::: {.callout-tip title="Try it yourself"}
-**Variant detective.** Five people, five variants. Reveal the evidence for each and decide where it belongs on the five-tier scale. Only Lily's variant is real; the other four are fictional, made for learning.
-:::
-:::::
-
-::: {.content-visible when-format="html"}
-```{ojs}
-import {variantDetective} from "../components/variant-detective.js"
-variantDetective()
-```
-:::
-
-::: {.content-visible unless-format="html"}
-![Five variants with their key evidence and classification.](../assets/fallback/a1-variant-detective.svg)
-
-::: {.qr-model model="variant-detective" title="Variant detective"}
-Reveal the evidence for five variants and classify each one.
-:::
-:::
+**Penetrance** is the share of people with a variant who develop the condition. Huntington disease shows this clearly. People with 40 or more CAG repeats in *HTT* have a fully penetrant allele. If they live long enough, they develop the disease. People with 36 to 39 repeats have a reduced-penetrance allele. They are at risk, but some never develop symptoms [@gr_hd]. [@fig-a1-penetrance shows a family with a variant that has a penetrance of 50%.]{.content-visible unless-format="html"}
 
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
@@ -136,11 +91,54 @@ penetranceSim()
 :::
 
 ::: {.content-visible unless-format="html"}
-![A three-generation family at 50% penetrance, in which 4 of 7 carriers have the condition.](../assets/fallback/a1-penetrance.svg)
-
-::: {.qr-model model="penetrance-sim" title="Penetrance simulator"}
-Change the penetrance and see who in the family develops the condition.
+![A three-generation family at 50% penetrance, in which 4 of 7 carriers have the condition.](../assets/fallback/a1-penetrance.svg){#fig-a1-penetrance fig-alt="A family tree with 13 people in three generations. Seven carry a dominant variant. Four of them have the condition and are shown as filled symbols. The other three carry the variant without the condition and are shown with a dot. Six people do not carry it."}
 :::
+
+**Expressivity** describes how strongly the condition shows in people who do have it. It can differ in how severe it is, or in how early it starts. In the Venezuelan families, the length of the repeat was the most important factor in the age when Huntington disease began. But the disease still started at different ages in people with the same repeat length. The researchers estimated that about 40% of this remaining variation came from other genes and about 60% from the environment [@wexler2004].
+
+So "having the variant" is not the whole story. Other genes, the environment and chance all play a part.
+
+## When the parents are unaffected
+
+How can a dominant condition appear in a child whose parents are both unaffected? Usually because the variant is **de novo**. About 80% of people with achondroplasia have parents of average height, and their variant is new [@gr_achon]. Chapter 5 explained why an older father makes this more likely.
+
+For most such families, the chance that another child will have the same condition is very low, though a little higher than for other families [@gr_achon]. The reason is **germline mosaicism**. Sometimes the new variant arose not in one sperm or egg, but earlier, in a cell that went on to make many of them. The parent is healthy, because few or none of their body cells carry the variant. But some of their eggs or sperm do, so a "de novo" variant can appear in two children. In osteogenesis imperfecta caused by *COL1A1* or *COL1A2*, up to 16% of the parents of affected children have been found to be mosaic [@gr_oi].
+
+Mosaicism can also affect body cells. In **somatic mosaicism**, a variant that arose after conception is present in only some of a person's body cells. The gene-edited babies in Chapter 9 were mosaics.
+
+## Beyond single letters: larger variants
+
+So far, most variants in this book have changed one or a few letters. Some variants are much larger (@fig-a1-ladder).
+
+- **Repeat expansions.** A short sequence repeated many times can grow longer from one generation to the next. In Huntington disease, expansion of the CAG repeat happens far more often when the gene is passed on by the father [@gr_hd]. Because the repeat can grow, the disease can start earlier in the next generation, a pattern called **anticipation**. In fragile X syndrome, a CGG repeat in *FMR1* causes the condition when it grows beyond 200 repeats (a full mutation). People with 55 to 200 repeats have a **premutation**. When a woman passes on a premutation, it can expand into a full mutation in her children [@gr_fmr1].
+- **Copy-number variants.** A stretch of thousands to millions of letters can be deleted or duplicated. The 22q11.2 deletion usually removes 2.5 to 3 million letters from chromosome 22, and in more than 90% of people it is new rather than inherited [@gr_22q].
+- **Aneuploidy.** A whole chromosome can be extra or missing. Down syndrome (Chapter 3) is the best-known example. The error usually happens when an egg is made, and the chance increases as a mother gets older [@antonarakis2020].
+
+![Variants range in size from a single letter to a whole chromosome.](../assets/svg/a1-variant-ladder.svg){#fig-a1-ladder fig-alt="A ladder with five rungs from smallest to largest: single-letter change, for example the sickle cell variant in HBB; small insertion or deletion, for example a frameshift; repeat expansion, for example the CAG repeat in HTT in Huntington disease; copy-number variant, a stretch of thousands to millions of letters deleted or duplicated, for example the 22q11.2 deletion; aneuploidy, a whole extra or missing chromosome, for example trisomy 21, which causes Down syndrome."}
+
+## Huntington disease today
+
+Finding the gene made it possible to test people before symptoms begin (Chapter 8). A treatment has been much harder to find, and no approved medicine slows the disease [@amt2026].
+
+In 2026, researchers published three-year results of a **gene therapy** given by surgery directly into the brain. It is designed to lower the amount of the harmful protein. They compared 12 people who had received a high dose with similar people from another study who had not been treated. On a scale of movement, thinking and daily function, the treated people got worse more slowly [@amt2026].
+
+This is promising, but it is not proof. The group was small, and the comparison was with people outside the trials, who may have differed in other ways. Four people in the high-dose group had serious side effects from inflammation in the nervous system, and all recovered. The authors say the results cannot show that the treatment caused the difference. They plan a new trial in which chance decides who gets the treatment [@amt2026].
+
+::: {.content-visible when-format="html"}
+## Interactive model
+:::
+
+::::: {.content-visible when-format="html"}
+::: {.callout-tip title="Try it yourself"}
+**Variant detective.** Five people, five variants. Reveal the evidence for each and decide where it belongs on the five-tier scale. Only the first variant is real. The other four are fictional, made for learning.
+:::
+:::::
+
+::: {.content-visible when-format="html"}
+```{ojs}
+import {variantDetective} from "../components/variant-detective.js"
+variantDetective()
+```
 :::
 
 ## Activity
@@ -148,7 +146,7 @@ Change the penetrance and see who in the family develops the condition.
 ::: {.activity safety="No hazards. All sequences are fictional."}
 **Count the repeats**
 
-Each sequence below is part of one copy of *HTT* from a fictional person. Count the CAG repeats in each (mark every third letter with a pencil to help). Then decide which group each person is in: fewer than 36 repeats; 36 to 39 (reduced penetrance); or 40 or more (full penetrance).
+Each sequence below is part of one copy of *HTT* from a fictional person. Count the CAG repeats in each (mark every third letter with a pencil to help). Then decide which group each person is in: fewer than 36 repeats, 36 to 39 (reduced penetrance), or 40 or more (full penetrance).
 
 ```
 Person 1: CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG
@@ -214,16 +212,16 @@ Healthy parents have a child with a de novo dominant condition. Why might it hap
 ## Common misconceptions
 
 ::: {.callout-warning title="Common misconception: “Pathogenic means you will definitely get the disease”"}
-A pathogenic variant is one that can cause disease. Whether it does depends on penetrance. People with 36 to 39 CAG repeats in *HTT* carry a disease-causing allele, yet some never develop symptoms [@gr_hd]. Carriers of recessive variants, like Thomas and Sarah, have a pathogenic variant and are healthy.
+A pathogenic variant is one that can cause disease. Whether it does depends on penetrance. People with 36 to 39 CAG repeats in *HTT* carry a disease-causing allele, yet some never develop symptoms [@gr_hd]. Carriers of a recessive condition also have a pathogenic variant, and they are usually healthy.
 :::
 
 ::: {.callout-warning title="Common misconception: “If neither parent has it, it can't be genetic”"}
 A genetic condition can appear in a child of unaffected parents in several ways:
 
-- both parents may be healthy carriers of a recessive variant, as with Lily;
-- the variant may be de novo, as in most cases of achondroplasia [@gr_achon];
-- a parent may have germline mosaicism;
-- a parent may carry a variant with reduced penetrance.
+- Both parents may be healthy carriers of a recessive variant, as in β-thalassemia.
+- The variant may be de novo, as in most cases of achondroplasia [@gr_achon].
+- A parent may have germline mosaicism.
+- A parent may carry a variant with reduced penetrance.
 :::
 
 ## In depth
@@ -234,11 +232,11 @@ A genetic condition can appear in a child of unaffected parents in several ways:
 The guidelines of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology (ACMG/AMP) give each kind of evidence a code and a strength [@richards2015]. A few examples:
 
 | Code | Strength | Meaning |
-|---|---|---|
+|------|----------------|---------------------------|
 | PVS1 | Very strong, pathogenic | A null variant (for example, nonsense or frameshift) in a gene where loss of function is a known cause of disease |
 | PS2 | Strong, pathogenic | De novo, with both parents confirmed as the biological parents, in a patient with the disease and no family history |
 | PS3 | Strong, pathogenic | Well-established lab studies show a damaging effect |
-| PM2 | Moderate, pathogenic | Absent from population databases (or extremely rare, for recessive conditions). Moderate in the 2015 guidelines; many laboratories now count it as supporting evidence |
+| PM2 | Moderate, pathogenic | Absent from population databases (or extremely rare, for recessive conditions). Many laboratories now count it as supporting evidence |
 | PP1 | Supporting, pathogenic | Travels with the disease in affected family members |
 | PP3 | Supporting, pathogenic | Several computer tools predict a damaging effect |
 | BA1 | Stand-alone, benign | Allele frequency above 5% in large population databases |
@@ -247,7 +245,7 @@ The guidelines of the American College of Medical Genetics and Genomics and the 
 
 Laboratories combine the codes by set rules. For example, one very strong and one strong pathogenic criterion together give "pathogenic".
 
-Two free public databases are central. **gnomAD** collects sequence data to show how common each variant is; its version 4 includes 807,162 people [@gnomad2023]. **ClinVar** is a public archive where laboratories share their classifications of variants and the evidence for them [@landrum2014]. When laboratories disagree, ClinVar shows it.
+Two free public databases are central. **gnomAD** collects sequence data to show how common each variant is. Its version 4 includes 807,162 people [@gnomad2023]. **ClinVar** is a public archive where laboratories share their classifications of variants and the evidence for them [@landrum2014]. When laboratories disagree, ClinVar shows it.
 :::
 
 ::: {.callout-note title="In depth" collapse="true"}
@@ -255,29 +253,29 @@ Two free public databases are central. **gnomAD** collects sequence data to show
 
 For a few genes, only one parent's copy is switched on. This is called **imprinting**. On chromosome 15, some genes are active only on the copy inherited from the father. If that part of the father's chromosome 15 is lost (or both copies come from the mother), the result is Prader-Willi syndrome [@cassidy2012]. Nearby, the gene *UBE3A* is active in the brain only on the copy inherited from the mother. If the mother's copy is lost or does not work, the result is Angelman syndrome [@buiting2016]. The same region of DNA can therefore lead to two different conditions, depending on which parent's copy is missing.
 
-Each cell contains many mitochondria, each with its own small genome (Chapter 4). A cell can contain a mixture of normal mitochondrial DNA and copies with a variant, which is called **heteroplasmy**. Disease usually appears only when the share of variant copies passes a threshold, and a higher share usually means more severe disease [@stewart2015].
+Chapter 4 described cells that carry a mitochondrial variant in only some of their copies. This mixture is called **heteroplasmy**. Disease usually appears only when the share of variant copies passes a threshold, and a higher share usually means more severe disease [@stewart2015].
 :::
 
 ## Practice cases
 
 ::: {.practice-case #pca1-1 tag="Hypothetical"}
-**Lily's sequencing panel**
+**One panel, four variants**
 
-Lily's gene panel found her *HBB* variant and three other rare variants. The other three are fictional, made for learning.
+A baby with transfusion-dependent β-thalassemia has a gene panel test. It finds the *HBB* variant and three others. Those three are fictional, made for learning.
 
 | Variant | Evidence |
 |---|---|
-| *HBB* `c.118C>T p.(Gln40Ter)`, homozygous | Nonsense; no β-globin made; found in many people with β-thalassemia; both parents are carriers |
+| *HBB* `c.118C>T p.(Gln40Ter)`, homozygous | Nonsense, so no β-globin is made. Found in many people with β-thalassemia. Both parents are carriers |
 | Variant A, heterozygous, in a gene linked to a dominant heart condition | Found in about 20 in 100 people in a population database |
-| Variant B, heterozygous, in a gene linked to a recessive condition | Very rare; computer tools disagree; no other information |
-| Variant C, heterozygous, in a gene linked to a recessive kidney condition | Rare; seen in several healthy adults who have two copies; computer tools predict little effect |
+| Variant B, heterozygous, in a gene linked to a recessive condition | Very rare. Computer tools disagree. No other information |
+| Variant C, heterozygous, in a gene linked to a recessive kidney condition | Rare. Seen in several healthy adults who have two copies. Computer tools predict little effect |
 
 1. Classify each variant.
-2. Which one explains Lily's condition? Should any of the others change her care?
+2. Which one explains the baby's condition? Should any of the others change the baby's care?
 
 ::: answer
 1. *HBB*: pathogenic. Variant A: benign (far too common). Variant B: uncertain significance (not enough evidence). Variant C: likely benign (healthy adults with two copies, supported by the computer predictions).
-2. The *HBB* variant explains her condition. Variant B is uncertain and should not be used for medical decisions; it may be reclassified later. Variants A and C need no action.
+2. The *HBB* variant explains the condition. Variant B is uncertain and should not be used for medical decisions. It may be reclassified later. Variants A and C need no action.
 :::
 :::
 
@@ -300,7 +298,7 @@ Look up ClinVar record VCV000015333, the sickle cell variant, `NM_000518.5(HBB):
 ::: {.practice-case #pca1-3 tag="Real"}
 **When the database is not diverse**
 
-Hypertrophic cardiomyopathy is an inherited thickening of the heart muscle. Researchers re-examined variants that had been reported to patients as pathogenic for it. Patients of African or unspecified ancestry had received positive reports, but all of the reported variants were later reclassified as benign. These variants were much more common among Black Americans than among white Americans. Simulations showed that including even small numbers of Black Americans in the reference groups would probably have prevented the misclassifications [@manrai2016].
+Hypertrophic cardiomyopathy is an inherited thickening of the heart muscle. Researchers re-examined variants that had been reported to patients as pathogenic for it. Patients of African or unspecified ancestry had received positive reports, but all of the reported variants were later reclassified as benign. These variants were more common among Black Americans than among white Americans. Simulations showed that including even small numbers of Black Americans in the reference groups would probably have prevented the misclassifications [@manrai2016].
 
 1. Which kind of evidence was misleading, and why?
 2. How could the mistake have harmed patients and their relatives?
@@ -317,10 +315,10 @@ Hypertrophic cardiomyopathy is an inherited thickening of the heart muscle. Rese
 
 - Laboratories classify variants on a **five-tier scale**, combining frequency, predicted effect, family data, de novo status and lab tests.
 - Variants can cause **loss of function**, **haploinsufficiency**, **gain of function** or a **dominant negative** effect. The mechanism decides whether one altered copy is enough.
-- **Penetrance** is the share of people with a variant who develop the condition; **expressivity** is how strongly it shows.
+- **Penetrance** is the share of people with a variant who develop the condition. **Expressivity** is how strongly it shows.
 - A dominant condition in a child of unaffected parents is usually **de novo**. **Germline mosaicism** explains why it can occasionally recur.
 - Variants range from single letters to **repeat expansions**, **copy-number variants** and whole chromosomes.
 
 ## Next: The genetics of common complex disorders
 
-Lily's condition is caused by one variant in one gene. The diabetes on Paul's side of the family may be different. Chapter A2 looks at how rare variants and thousands of common ones contribute to diseases such as diabetes.
+Each condition in this chapter comes from a change in one gene or one part of the genome. Most common diseases are different. Chapter A2 looks at how rare variants and thousands of common ones contribute to diseases such as diabetes.

@@ -19,14 +19,14 @@
       "gene": "HBB",
       "variant": "c.118C>T p.(Gln40Ter)",
       "real": true,
-      "name": "Lily",
+      "name": "Person 1",
       "detail": "8 months, transfusion-dependent β-thalassemia",
       "evidence": [
         "Rare in large population databases, though more common in some Mediterranean populations.",
         "Changes a codon to a stop codon, so no β-globin is made.",
-        "Lily has two copies and is affected. Both parents have one copy and are healthy carriers.",
-        "No. Lily inherited one copy from each parent.",
-        "Lily's red cells make no adult hemoglobin. The variant has been found in many people with β-thalassemia worldwide."
+        "This person has two copies and is affected. Both parents have one copy and are healthy carriers.",
+        "No. This person inherited one copy from each parent.",
+        "This person's red cells make no adult hemoglobin. The variant has been found in many people with β-thalassemia worldwide."
       ],
       "answer": "pathogenic",
       "carried": [
@@ -40,8 +40,8 @@
       "gene": "LDLR",
       "variant": "Missense variant (fictional)",
       "real": false,
-      "name": "Ahmed",
-      "detail": "45, high cholesterol in his family",
+      "name": "Person 2",
+      "detail": "45, high cholesterol in the family",
       "evidence": [
         "Found in about 20 in 100 people in a large population database.",
         "Computer tools predict little effect on the protein.",
@@ -60,13 +60,13 @@
       "gene": "SCN1A",
       "variant": "Missense variant (fictional)",
       "real": false,
-      "name": "Maya",
-      "detail": "2, severe epilepsy that began in her first year",
+      "name": "Person 3",
+      "detail": "2, severe epilepsy that began in the first year",
       "evidence": [
         "Not found in any large population database.",
         "Changes an amino acid that is the same in many species; computer tools predict damage.",
         "Neither parent has the variant; parentage confirmed.",
-        "Yes, new in Maya.",
+        "Yes, new in this person.",
         "No laboratory test yet."
       ],
       "answer": "likelyPathogenic",
@@ -75,14 +75,14 @@
         1,
         3
       ],
-      "key": "A new (de novo) variant, absent from the population, in a gene that matches her condition. Strong, but without lab evidence it stays \"likely\"."
+      "key": "A new (de novo) variant, absent from the population, in a gene that matches the condition. Strong, but without lab evidence it stays \"likely\"."
     },
     {
       "id": "c4",
       "gene": "MYH7",
       "variant": "Missense variant (fictional)",
       "real": false,
-      "name": "Daniel",
+      "name": "Person 4",
       "detail": "30, thickened heart muscle",
       "evidence": [
         "Very rare: found in 2 of more than 100,000 people.",
@@ -100,21 +100,21 @@
       "gene": "CFTR",
       "variant": "Missense variant (fictional)",
       "real": false,
-      "name": "Sofia",
+      "name": "Person 5",
       "detail": "25, healthy, carrier screening",
       "evidence": [
         "Found in about 1 in 300 people.",
-        "Computer tools predict a mild change.",
+        "Computer tools predict little effect on the protein.",
         "Several healthy adults in the database have two copies.",
         "No, inherited.",
-        "Cells with the variant move chloride normally in a lab test."
+        "No laboratory test."
       ],
       "answer": "likelyBenign",
       "carried": [
-        2,
-        4
+        1,
+        2
       ],
-      "key": "Healthy people with two copies of a variant in a recessive-disease gene, plus a normal lab test, point away from disease."
+      "key": "Healthy adults with two copies of a variant in a gene for an early-onset recessive disease point strongly away from disease. Without a lab test, it stays \"likely\"."
     }
   ]
 }
