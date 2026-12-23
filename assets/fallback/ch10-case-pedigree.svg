@@ -1,33 +1,166 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 708" width="760" height="708" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
-<title id="t">Lily's family tree, complete</title>
-<desc id="d">Four-generation family tree. Generation I: a deceased couple. Generation II: their sons Peter and John, with wives Margaret and Anne. Generation III: Peter's children Emma and Thomas, John's children Sarah, Mark and Helen, with partners Paul, Laura and David. Thomas and Sarah are first cousins, joined by a double line, and both are carriers. Generation IV: Oliver and Grace; Jack, and Lily, who is affected and is the proband; Chloe, a carrier, and Ben, who tested negative, joined by a dashed line labeled engaged. The notes early diabetes are under Paul and Oliver. A key explains the symbols.</desc><g id="numerals" fill="#000"><text x="8" y="37" font-size="20" font-weight="700">I</text><text x="8" y="165" font-size="20" font-weight="700">II</text><text x="8" y="293" font-size="20" font-weight="700">III</text><text x="8" y="421" font-size="20" font-weight="700">IV</text></g>
-<g id="partner-lines" fill="none"><line x1="284" y1="283" x2="336" y2="283" stroke="#000" stroke-width="2"/><line x1="284" y1="289" x2="336" y2="289" stroke="#000" stroke-width="2"/><line x1="330" y1="30" x2="382" y2="30" stroke="#000" stroke-width="2"/><line x1="192" y1="158" x2="244" y2="158" stroke="#000" stroke-width="2"/><line x1="468" y1="158" x2="520" y2="158" stroke="#000" stroke-width="2"/><line x1="100" y1="286" x2="152" y2="286" stroke="#000" stroke-width="2"/><line x1="468" y1="286" x2="520" y2="286" stroke="#000" stroke-width="2"/><line x1="652" y1="286" x2="704" y2="286" stroke="#000" stroke-width="2"/><line x1="514" y1="414" x2="658" y2="414" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/></g>
-<g id="sibship-lines" fill="none"><line x1="310" y1="286" x2="310" y2="378" stroke="#000" stroke-width="2"/><line x1="264" y1="378" x2="356" y2="378" stroke="#000" stroke-width="2"/><line x1="356" y1="378" x2="356" y2="394" stroke="#000" stroke-width="2"/><line x1="264" y1="378" x2="264" y2="394" stroke="#000" stroke-width="2"/><line x1="356" y1="30" x2="356" y2="122" stroke="#000" stroke-width="2"/><line x1="264" y1="122" x2="448" y2="122" stroke="#000" stroke-width="2"/><line x1="264" y1="122" x2="264" y2="138" stroke="#000" stroke-width="2"/><line x1="448" y1="122" x2="448" y2="138" stroke="#000" stroke-width="2"/><line x1="218" y1="158" x2="218" y2="250" stroke="#000" stroke-width="2"/><line x1="172" y1="250" x2="264" y2="250" stroke="#000" stroke-width="2"/><line x1="264" y1="250" x2="264" y2="266" stroke="#000" stroke-width="2"/><line x1="172" y1="250" x2="172" y2="266" stroke="#000" stroke-width="2"/><line x1="494" y1="158" x2="494" y2="250" stroke="#000" stroke-width="2"/><line x1="356" y1="250" x2="632" y2="250" stroke="#000" stroke-width="2"/><line x1="356" y1="250" x2="356" y2="266" stroke="#000" stroke-width="2"/><line x1="448" y1="250" x2="448" y2="266" stroke="#000" stroke-width="2"/><line x1="632" y1="250" x2="632" y2="266" stroke="#000" stroke-width="2"/><line x1="126" y1="286" x2="126" y2="378" stroke="#000" stroke-width="2"/><line x1="80" y1="378" x2="172" y2="378" stroke="#000" stroke-width="2"/><line x1="80" y1="378" x2="80" y2="394" stroke="#000" stroke-width="2"/><line x1="172" y1="378" x2="172" y2="394" stroke="#000" stroke-width="2"/><line x1="494" y1="286" x2="494" y2="378" stroke="#000" stroke-width="2"/><line x1="494" y1="378" x2="494" y2="394" stroke="#000" stroke-width="2"/><line x1="678" y1="286" x2="678" y2="378" stroke="#000" stroke-width="2"/><line x1="678" y1="378" x2="678" y2="394" stroke="#000" stroke-width="2"/></g>
-<g id="symbols"><g id="lily"><circle cx="356" cy="414" r="20" fill="#000" stroke="#000" stroke-width="2"/><line x1="314.6" y1="455.4" x2="335.6" y2="434.4" stroke="#000" stroke-width="2"/><polygon points="338.6,431.4 327.6,434.4 335.6,442.4" fill="#000"/><text x="308.6" y="467.4" font-size="16" font-weight="700" text-anchor="middle">P</text></g>
-<g id="thomas"><rect x="244" y="266" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/><circle cx="264" cy="286" r="4.8" fill="#000"/></g>
-<g id="sarah"><circle cx="356" cy="286" r="20" fill="#fff" stroke="#000" stroke-width="2"/><circle cx="356" cy="286" r="4.8" fill="#000"/></g>
-<g id="jack"><rect x="244" y="394" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="i1"><rect x="290" y="10" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/><line x1="285" y1="55" x2="335" y2="5" stroke="#000" stroke-width="2"/></g>
-<g id="i2"><circle cx="402" cy="30" r="20" fill="#fff" stroke="#000" stroke-width="2"/><line x1="377" y1="55" x2="427" y2="5" stroke="#000" stroke-width="2"/></g>
-<g id="peter"><rect x="244" y="138" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="margaret"><circle cx="172" cy="158" r="20" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="john"><rect x="428" y="138" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="anne"><circle cx="540" cy="158" r="20" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="emma"><circle cx="172" cy="286" r="20" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="paul"><rect x="60" y="266" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="mark"><rect x="428" y="266" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="laura"><circle cx="540" cy="286" r="20" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="helen"><circle cx="632" cy="286" r="20" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="david"><rect x="704" y="266" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="oliver"><rect x="60" y="394" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="grace"><circle cx="172" cy="414" r="20" fill="#fff" stroke="#000" stroke-width="2"/></g>
-<g id="chloe"><circle cx="494" cy="414" r="20" fill="#fff" stroke="#000" stroke-width="2"/><circle cx="494" cy="414" r="4.8" fill="#000"/></g>
-<g id="ben"><rect x="658" y="394" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g></g>
-<g id="names" fill="#000"><text x="356" y="453" font-size="16" text-anchor="middle"><tspan x="356" dy="0">Lily</tspan></text><text x="264" y="325" font-size="16" text-anchor="middle"><tspan x="264" dy="0">Thomas</tspan></text><text x="356" y="325" font-size="16" text-anchor="middle"><tspan x="356" dy="0">Sarah</tspan></text><text x="264" y="453" font-size="16" text-anchor="middle"><tspan x="264" dy="0">Jack</tspan></text><text x="264" y="197" font-size="16" text-anchor="middle"><tspan x="264" dy="0">Peter</tspan></text><text x="172" y="197" font-size="16" text-anchor="middle"><tspan x="172" dy="0">Margaret</tspan></text><text x="448" y="197" font-size="16" text-anchor="middle"><tspan x="448" dy="0">John</tspan></text><text x="540" y="197" font-size="16" text-anchor="middle"><tspan x="540" dy="0">Anne</tspan></text><text x="172" y="325" font-size="16" text-anchor="middle"><tspan x="172" dy="0">Emma</tspan></text><text x="80" y="325" font-size="16" text-anchor="middle"><tspan x="80" dy="0">Paul</tspan><tspan x="80" dy="18">early diabetes</tspan></text><text x="448" y="325" font-size="16" text-anchor="middle"><tspan x="448" dy="0">Mark</tspan></text><text x="540" y="325" font-size="16" text-anchor="middle"><tspan x="540" dy="0">Laura</tspan></text><text x="632" y="325" font-size="16" text-anchor="middle"><tspan x="632" dy="0">Helen</tspan></text><text x="724" y="325" font-size="16" text-anchor="middle"><tspan x="724" dy="0">David</tspan></text><text x="80" y="453" font-size="16" text-anchor="middle"><tspan x="80" dy="0">Oliver</tspan><tspan x="80" dy="18">early diabetes</tspan></text><text x="172" y="453" font-size="16" text-anchor="middle"><tspan x="172" dy="0">Grace</tspan></text><text x="494" y="453" font-size="16" text-anchor="middle"><tspan x="494" dy="0">Chloe</tspan></text><text x="678" y="453" font-size="16" text-anchor="middle"><tspan x="678" dy="0">Ben</tspan><tspan x="678" dy="18">tested: no variant</tspan></text><text x="586" y="406" font-size="16" text-anchor="middle" font-style="italic">engaged</text></g>
-<g id="legend"><text x="8" y="508" font-size="20" font-weight="700">Key</text><g id="legend-affected"><circle cx="40" cy="540" r="18" fill="#000" stroke="#000" stroke-width="2"/><text x="70" y="546" font-size="16">affected</text></g>
-<g id="legend-carrier"><circle cx="40" cy="606" r="18" fill="#fff" stroke="#000" stroke-width="2"/><circle cx="40" cy="606" r="4.3" fill="#000"/><text x="70" y="612" font-size="16">carrier (one variant copy, healthy)</text></g>
-<g id="legend-deceased"><rect x="22" y="654" width="36" height="36" fill="#fff" stroke="#000" stroke-width="2"/><line x1="17" y1="695" x2="63" y2="649" stroke="#000" stroke-width="2"/><text x="70" y="678" font-size="16">deceased</text></g>
-<g id="legend-proband"><circle cx="430" cy="540" r="18" fill="#000" stroke="#000" stroke-width="2"/><line x1="390" y1="580" x2="411" y2="559" stroke="#000" stroke-width="2"/><polygon points="414,556 403,559 411,567" fill="#000"/><text x="384" y="592" font-size="16" font-weight="700" text-anchor="middle">P</text><text x="460" y="546" font-size="16">proband (arrow)</text></g>
-<g id="legend-double-line"><g fill="none"><line x1="380" y1="603" x2="440" y2="603" stroke="#000" stroke-width="2"/><line x1="380" y1="609" x2="440" y2="609" stroke="#000" stroke-width="2"/></g><text x="450" y="612" font-size="16">partners who are relatives</text></g>
-<g id="legend-engaged"><g fill="none"><line x1="380" y1="672" x2="440" y2="672" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/></g><text x="450" y="678" font-size="16">engaged</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672 608" width="672" height="608" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">The case family, complete</title>
+<desc id="d">Four generations. I-1, male, and I-2, female, have died; their sons are II-2 and II-3. II-1 and II-2 have three children: III-2, III-3 and III-5. II-3 and II-4 have two: III-6 and III-7. III-1 and III-2 have a son, IV-1, who was tested and has no variant. III-3 and III-4 have a daughter, IV-2, a carrier. III-5 and III-6, both carriers and joined by a double line, have an unaffected son, IV-3, and an affected daughter, IV-4, the proband. III-7 and III-8 have a son, IV-5, and a daughter, IV-6. III-8 and IV-5 have early diabetes. IV-1 and IV-2 are engaged, shown by a dashed line. A key explains the symbols.</desc>
+<g id="numerals">
+<text x="8" y="36" font-size="18" font-weight="700">I</text>
+<text x="8" y="146" font-size="18" font-weight="700">II</text>
+<text x="8" y="268" font-size="18" font-weight="700">III</text>
+<text x="8" y="378" font-size="18" font-weight="700">IV</text>
+</g>
+<g id="partner-lines">
+<line x1="350" y1="30" x2="394" y2="30" stroke="#000" stroke-width="2"/>
+<line x1="233" y1="140" x2="277" y2="140" stroke="#000" stroke-width="2"/>
+<line x1="467" y1="140" x2="511" y2="140" stroke="#000" stroke-width="2"/>
+<line x1="77" y1="262" x2="121" y2="262" stroke="#000" stroke-width="2"/>
+<line x1="233" y1="262" x2="277" y2="262" stroke="#000" stroke-width="2"/>
+<line x1="389" y1="259" x2="433" y2="259" stroke="#000" stroke-width="2"/>
+<line x1="389" y1="265" x2="433" y2="265" stroke="#000" stroke-width="2"/>
+<line x1="545" y1="262" x2="589" y2="262" stroke="#000" stroke-width="2"/>
+<line x1="116" y1="372" x2="238" y2="372" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="177" y="364" font-size="14" font-style="italic" text-anchor="middle">engaged</text>
+</g>
+<g id="descent-lines">
+<!-- I-1 and I-2: sons II-2, II-3 -->
+<line x1="372" y1="30" x2="372" y2="96" stroke="#000" stroke-width="2"/>
+<line x1="294" y1="96" x2="450" y2="96" stroke="#000" stroke-width="2"/>
+<line x1="294" y1="96" x2="294" y2="123" stroke="#000" stroke-width="2"/>
+<line x1="450" y1="96" x2="450" y2="123" stroke="#000" stroke-width="2"/>
+<!-- II-1 and II-2: III-2, III-3, III-5 (no drop to III-4) -->
+<line x1="255" y1="140" x2="255" y2="218" stroke="#000" stroke-width="2"/>
+<line x1="138" y1="218" x2="372" y2="218" stroke="#000" stroke-width="2"/>
+<line x1="138" y1="218" x2="138" y2="245" stroke="#000" stroke-width="2"/>
+<line x1="216" y1="218" x2="216" y2="245" stroke="#000" stroke-width="2"/>
+<line x1="372" y1="218" x2="372" y2="245" stroke="#000" stroke-width="2"/>
+<!-- II-3 and II-4: III-6, III-7 -->
+<line x1="489" y1="140" x2="489" y2="218" stroke="#000" stroke-width="2"/>
+<line x1="450" y1="218" x2="528" y2="218" stroke="#000" stroke-width="2"/>
+<line x1="450" y1="218" x2="450" y2="245" stroke="#000" stroke-width="2"/>
+<line x1="528" y1="218" x2="528" y2="245" stroke="#000" stroke-width="2"/>
+<!-- fourth generation -->
+<line x1="99" y1="262" x2="99" y2="355" stroke="#000" stroke-width="2"/>
+<line x1="255" y1="262" x2="255" y2="355" stroke="#000" stroke-width="2"/>
+<line x1="411" y1="265" x2="411" y2="328" stroke="#000" stroke-width="2"/>
+<line x1="372" y1="328" x2="450" y2="328" stroke="#000" stroke-width="2"/>
+<line x1="372" y1="328" x2="372" y2="355" stroke="#000" stroke-width="2"/>
+<line x1="450" y1="328" x2="450" y2="355" stroke="#000" stroke-width="2"/>
+<line x1="567" y1="262" x2="567" y2="328" stroke="#000" stroke-width="2"/>
+<line x1="528" y1="328" x2="606" y2="328" stroke="#000" stroke-width="2"/>
+<line x1="528" y1="328" x2="528" y2="355" stroke="#000" stroke-width="2"/>
+<line x1="606" y1="328" x2="606" y2="355" stroke="#000" stroke-width="2"/>
+</g>
+<g id="people">
+<g id="I-1">
+<rect x="316" y="13" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="311" y1="52" x2="355" y2="8" stroke="#000" stroke-width="2"/>
+<text x="333" y="63" font-size="14" text-anchor="middle">I-1</text>
+</g>
+<g id="I-2">
+<circle cx="411" cy="30" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="389" y1="52" x2="433" y2="8" stroke="#000" stroke-width="2"/>
+<text x="411" y="63" font-size="14" text-anchor="middle">I-2</text>
+</g>
+<g id="II-1">
+<circle cx="216" cy="140" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="216" y="173" font-size="14" text-anchor="middle">II-1</text>
+</g>
+<g id="II-2">
+<rect x="277" y="123" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="294" y="173" font-size="14" text-anchor="middle">II-2</text>
+</g>
+<g id="II-3">
+<rect x="433" y="123" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="450" y="173" font-size="14" text-anchor="middle">II-3</text>
+</g>
+<g id="II-4">
+<circle cx="528" cy="140" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="528" y="173" font-size="14" text-anchor="middle">II-4</text>
+</g>
+<g id="III-1">
+<rect x="43" y="245" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="60" y="295" font-size="14" text-anchor="middle">III-1</text>
+</g>
+<g id="III-2">
+<circle cx="138" cy="262" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="138" y="295" font-size="14" text-anchor="middle">III-2</text>
+</g>
+<g id="III-3">
+<rect x="199" y="245" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="216" y="295" font-size="14" text-anchor="middle">III-3</text>
+</g>
+<g id="III-4">
+<circle cx="294" cy="262" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="294" y="295" font-size="14" text-anchor="middle">III-4</text>
+</g>
+<g id="III-5">
+<circle cx="372" cy="262" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="372" cy="262" r="4.3" fill="#000"/>
+<text x="372" y="295" font-size="14" text-anchor="middle">III-5</text>
+</g>
+<g id="III-6">
+<rect x="433" y="245" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="450" cy="262" r="4.3" fill="#000"/>
+<text x="450" y="295" font-size="14" text-anchor="middle">III-6</text>
+</g>
+<g id="III-7">
+<circle cx="528" cy="262" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="528" y="295" font-size="14" text-anchor="middle">III-7</text>
+</g>
+<g id="III-8">
+<rect x="589" y="245" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="606" y="295" font-size="14" text-anchor="middle">III-8</text>
+<text x="574" y="313" font-size="14">early diabetes</text>
+</g>
+<g id="IV-1">
+<rect x="82" y="355" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="99" y="405" font-size="14" text-anchor="middle">IV-1</text>
+<text x="99" y="423" font-size="14" text-anchor="middle">tested: no variant</text>
+</g>
+<g id="IV-2">
+<circle cx="255" cy="372" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="255" cy="372" r="4.3" fill="#000"/>
+<text x="255" y="405" font-size="14" text-anchor="middle">IV-2</text>
+</g>
+<g id="IV-3">
+<rect x="355" y="355" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="372" y="405" font-size="14" text-anchor="middle">IV-3</text>
+</g>
+<g id="IV-4">
+<circle cx="450" cy="372" r="17" fill="#000" stroke="#000" stroke-width="2"/>
+<text x="450" y="405" font-size="14" text-anchor="middle">IV-4</text>
+<line x1="416" y1="406" x2="433" y2="389" stroke="#000" stroke-width="2"/>
+<polygon points="437,385 427,388 434,395" fill="#000"/>
+<text x="408" y="419" font-size="14" font-weight="700" text-anchor="middle">P</text>
+</g>
+<g id="IV-5">
+<rect x="511" y="355" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="528" y="405" font-size="14" text-anchor="middle">IV-5</text>
+<text x="528" y="423" font-size="14" text-anchor="middle">early diabetes</text>
+</g>
+<g id="IV-6">
+<circle cx="606" cy="372" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="606" y="405" font-size="14" text-anchor="middle">IV-6</text>
+</g>
+</g>
+<g id="key">
+<text x="8" y="462" font-size="18" font-weight="700">Key</text>
+<circle cx="40" cy="493" r="15" fill="#000" stroke="#000" stroke-width="2"/>
+<text x="72" y="498" font-size="14">affected</text>
+<circle cx="40" cy="535" r="15" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="40" cy="535" r="4.3" fill="#000"/>
+<text x="72" y="540" font-size="14">carrier (one variant copy, healthy)</text>
+<rect x="25" y="562" width="30" height="30" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="20" y1="597" x2="60" y2="557" stroke="#000" stroke-width="2"/>
+<text x="72" y="582" font-size="14">deceased</text>
+<circle cx="396" cy="489" r="15" fill="#000" stroke="#000" stroke-width="2"/>
+<line x1="360" y1="511.5" x2="376" y2="501.7" stroke="#000" stroke-width="2"/>
+<polygon points="382,498 371.2,499.4 375.8,507" fill="#000"/>
+<text x="352" y="519" font-size="14" font-weight="700" text-anchor="middle">P</text>
+<text x="426" y="498" font-size="14">proband (arrow)</text>
+<line x1="360" y1="532" x2="416" y2="532" stroke="#000" stroke-width="2"/>
+<line x1="360" y1="538" x2="416" y2="538" stroke="#000" stroke-width="2"/>
+<text x="426" y="540" font-size="14">partners who are relatives</text>
+<line x1="360" y1="577" x2="416" y2="577" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="426" y="582" font-size="14">engaged</text>
+</g>
+</svg>

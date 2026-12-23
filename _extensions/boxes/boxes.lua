@@ -1,5 +1,5 @@
 -- Boxes filter: .activity (safety="...") and .practice-case (tag="Real|Hypothetical"),
--- with a nested .answer div (collapsed <details> in HTML, omitted in print formats and collected in the answer key).
+-- with a nested .hint div and a nested .answer div (collapsed <details> in HTML, omitted in print formats and collected in the answer key).
 
 local ext_dir = PANDOC_SCRIPT_FILE and PANDOC_SCRIPT_FILE:match("^(.*)[/\\][^/\\]*$") or "."
 
@@ -128,7 +128,25 @@ local function practice_case(el)
   return out
 end
 
+-- .hint inside a practice case: collapsed <details> in HTML, one plain line in print.
+local function hint(el)
+  if is_html() then
+    local out = pandoc.List({ pandoc.RawBlock("html", '<details class="hint"><summary>Hint</summary>') })
+    out:extend(el.content)
+    out:insert(pandoc.RawBlock("html", '</details>'))
+    return out
+  end
+  local first = el.content[1]
+  if first and first.t == "Para" then
+    first.content:insert(1, pandoc.Space())
+    first.content:insert(1, pandoc.Strong({ pandoc.Str("Hint:") }))
+    el.content[1] = first
+  end
+  return el.content
+end
+
 function Div(el)
+  if el.classes:includes("hint") then return hint(el) end
   if el.classes:includes("activity") then return hands_on(el) end
   if el.classes:includes("practice-case") then return practice_case(el) end
   return nil

@@ -742,7 +742,7 @@ export const strings =
   "courseName": "Similar Yet Different: An Introduction to Human Genetics",
   "casePedigree": {
     "title": "Build the family tree",
-    "intro": "Build Lily's family tree one step at a time. Read the family history, then answer the question. The drawing grows when you choose the right answer.",
+    "intro": "Build the family tree of the girl (IV-4) one step at a time. Read the family history, then answer the question. The drawing grows when you choose the right answer.",
     "stepOf": "Step {n} of {total}",
     "historyHeading": "Family history",
     "startOver": "Start over",
@@ -754,26 +754,26 @@ export const strings =
     "started": "Started over. {step}.",
     "newStep": "{step}. Read the family history, then answer the question.",
     "done": "The family tree is complete. Use it to answer the guided questions below.",
-    "chartTitle": "Lily's family tree",
-    "chartEmpty": "The drawing is empty. Answer step 1 to add Lily.",
+    "chartTitle": "The case family",
+    "chartEmpty": "The drawing is empty. Answer step 1 to add the girl (IV-4).",
     "noteDiabetes": "early diabetes",
     "noteTested": "tested: no variant",
     "engaged": "engaged",
     "steps": [
       {
-        "text": "Lily is 8 months old. She is pale and tired and has thalassemia. She is the person who brought the family to the clinic.",
-        "question": "How do we draw Lily?",
-        "added": "Lily",
+        "text": "The girl (IV-4) is 8 months old. She is pale and tired and has thalassemia. She is the reason the family came to the clinic.",
+        "question": "How do we draw her?",
+        "added": "the girl (IV-4)",
         "options": [
           {
             "label": "Filled circle with an arrow",
             "correct": true,
-            "feedback": "Yes. A circle for a female, filled because she is affected; the arrow marks the proband, the person who brought the family to the clinic."
+            "feedback": "Yes. A circle means female, and it is filled because she is affected. The arrow marks the proband, the person who brought the family to the clinic."
           },
           {
             "label": "Empty circle",
             "correct": false,
-            "feedback": "An empty symbol means unaffected. Lily has the condition."
+            "feedback": "An empty symbol means unaffected. She has the condition."
           },
           {
             "label": "Filled square",
@@ -781,12 +781,12 @@ export const strings =
             "feedback": "Squares are for males."
           }
         ],
-        "alt": "A pedigree with one person: Lily, a filled circle with an arrow marking her as the proband."
+        "alt": "A pedigree with one person, IV-4, a filled circle with an arrow marking her as the proband."
       },
       {
-        "text": "Lily's parents, Thomas and Sarah, are healthy. They are first cousins. Lily has a brother, Jack, who is 6 and healthy.",
-        "question": "How do we join Thomas and Sarah?",
-        "added": "Thomas, Sarah and Jack",
+        "text": "Her parents (III-5 and III-6) are healthy. They are first cousins. She has a brother (IV-3), who is 6 and healthy.",
+        "question": "How do we join her parents?",
+        "added": "her parents (III-5 and III-6) and her brother (IV-3)",
         "options": [
           {
             "label": "A double line",
@@ -804,12 +804,12 @@ export const strings =
             "feedback": "In this family tree, a dashed line shows an engagement."
           }
         ],
-        "alt": "Generation IV now has Jack, a healthy boy, and Lily. Their parents Thomas and Sarah are in generation III, joined by a double line because they are first cousins."
+        "alt": "Generation IV now has IV-3, a healthy boy, and IV-4. Their parents, III-5 and III-6, are in generation III, joined by a double line because they are first cousins."
       },
       {
-        "text": "Thomas's parents are Peter and Margaret. Sarah's parents are John and Anne. Peter and John are brothers. Their parents died many years ago.",
-        "question": "How do we show that Peter and John's parents have died?",
-        "added": "generations I and II: Peter, Margaret, John, Anne and Peter and John's deceased parents",
+        "text": "Her father's parents are II-3 and II-4. Her mother's parents are II-1 and II-2. II-2 and II-3 are brothers. Their parents (I-1 and I-2) died many years ago.",
+        "question": "How do we show that I-1 and I-2 have died?",
+        "added": "generations I and II: her grandparents (II-1 to II-4) and the deceased parents of II-2 and II-3 (I-1 and I-2)",
         "options": [
           {
             "label": "A diagonal line through each symbol",
@@ -824,71 +824,71 @@ export const strings =
           {
             "label": "Leave them out",
             "correct": false,
-            "feedback": "They are needed: they are the link between Thomas and Sarah."
+            "feedback": "They are needed. They are the link between her parents."
           }
         ],
-        "alt": "Generations I and II are added. Generation I: a deceased couple, each symbol crossed by a diagonal line. Generation II: their sons Peter and John with their wives Margaret and Anne. Peter and Margaret are the parents of Thomas; John and Anne are the parents of Sarah."
+        "alt": "Generations I and II are added. Generation I has a deceased couple, I-1 and I-2, each symbol crossed by a diagonal line. Generation II has their sons II-2 and II-3 with their wives II-1 and II-4. II-3 and II-4 are the parents of III-6. II-1 and II-2 are the parents of III-5."
       },
       {
-        "text": "Thomas's sister Emma is married to Paul; their children are Oliver and Grace. Sarah's brother Mark is married to Laura; their daughter is Chloe. Sarah's sister Helen is married to David; their son is Ben. Chloe and Ben are engaged. Paul and his mother both developed diabetes at a young age, and Oliver was recently found to have high blood sugar.",
-        "question": "Is Paul a blood relative of Lily?",
-        "added": "Emma, Paul, Mark, Laura, Helen, David, Oliver, Grace, Chloe and Ben, with a note \"early diabetes\" under Paul and Oliver",
+        "text": "Her father's sister (III-7) is married to III-8, and their children are IV-5 and IV-6. Her mother's brother (III-3) is married to III-4, and their daughter is IV-2. Her mother's sister (III-2) is married to III-1, and their son is IV-1. IV-1 and IV-2 are engaged. III-8 and his mother both developed diabetes at a young age. IV-5 was recently found to have high blood sugar.",
+        "question": "Is III-8 a blood relative of the girl (IV-4)?",
+        "added": "III-1 to III-4, III-7, III-8, IV-1, IV-2, IV-5 and IV-6, with a note \"early diabetes\" under III-8 and IV-5",
         "options": [
           {
             "label": "No, he married into the family",
             "correct": true,
-            "feedback": "Right. Paul is related to Lily only by marriage, so his diabetes did not come down Lily's side of the family."
+            "feedback": "Right. III-8 is related to her only by marriage, so his diabetes did not come down her side of the family."
           },
           {
             "label": "Yes, he is her uncle by blood",
             "correct": false,
-            "feedback": "Paul is Emma's husband. He is Lily's uncle by marriage."
+            "feedback": "III-8 is married to her father's sister (III-7). He is her uncle by marriage."
           },
           {
-            "label": "Yes, through Peter",
+            "label": "Yes, through II-3",
             "correct": false,
-            "feedback": "Peter is Emma's father, not Paul's."
+            "feedback": "II-3 is the father of III-7, not of III-8."
           }
         ],
-        "alt": "The tree now has four generations. Generation III also has Emma and Paul, Mark and Laura, and Helen and David. Generation IV also has Oliver and Grace, Chloe and Ben. Chloe and Ben are joined by a dashed line labeled engaged. The notes \"early diabetes\" are under Paul and Oliver."
+        "alt": "The tree now has four generations. Generation III also has III-1 and III-2, III-3 and III-4, and III-7 and III-8. Generation IV also has IV-1, IV-2, IV-5 and IV-6. IV-1 and IV-2 are joined by a dashed line labeled engaged. The notes \"early diabetes\" are under III-8 and IV-5."
       },
       {
-        "text": "Lily has two copies of the thalassemia variant.",
+        "text": "The girl (IV-4) has two copies of the thalassemia variant.",
         "question": "From this family tree alone, who MUST be a carrier?",
-        "added": "carrier dots on Thomas and Sarah",
+        "added": "carrier dots on her parents (III-5 and III-6)",
         "options": [
           {
-            "label": "Thomas and Sarah",
+            "label": "Her parents (III-5 and III-6)",
             "correct": true,
-            "feedback": "Yes. Lily got one variant copy from each parent, so both parents must carry it. They are obligate carriers."
+            "feedback": "Yes. She got one variant copy from each parent, so both parents must carry it. They are obligate carriers."
           },
           {
-            "label": "Peter and John",
+            "label": "II-2 and II-3",
             "correct": false,
             "feedback": "One of each pair of grandparents probably passed it on, but we cannot tell which one."
           },
           {
             "label": "Everyone in generation III",
             "correct": false,
-            "feedback": "Emma, Mark and Helen each have a 1 in 2 chance, but none must be a carrier."
+            "feedback": "III-2, III-3 and III-7 each have a 1 in 2 chance, but none must be a carrier."
           }
         ],
-        "alt": "Thomas and Sarah now have a dot in the middle of their symbols to show that they are carriers."
+        "alt": "III-5 and III-6 now have a dot in the middle of their symbols to show that they are carriers."
       },
       {
-        "text": "Chloe and Ben had carrier tests (Chapter 8). Chloe is a carrier. Ben's test found no variant.",
-        "question": "How do we show Chloe's result?",
-        "added": "a carrier dot on Chloe and the note \"tested: no variant\" under Ben",
+        "text": "The two engaged cousins (IV-1 and IV-2) had carrier tests, which are explained later in this chapter. IV-2 is a carrier. IV-1's test found no variant. Both agreed to share their results with the clinic for the family tree.",
+        "question": "How do we show IV-2's result?",
+        "added": "a carrier dot on IV-2 and the note \"tested: no variant\" under IV-1",
         "options": [
           {
             "label": "A dot in the middle of her symbol",
             "correct": true,
-            "feedback": "Yes. A dot in the middle of a symbol marks a carrier: a healthy person with one copy of the variant."
+            "feedback": "Yes. A dot in the middle of a symbol marks a carrier, a healthy person with one copy of the variant."
           },
           {
             "label": "Fill her symbol",
             "correct": false,
-            "feedback": "Filling means affected. Chloe is healthy."
+            "feedback": "Filling means affected. She is healthy."
           },
           {
             "label": "No change",
@@ -896,7 +896,7 @@ export const strings =
             "feedback": "Her test result is useful information for the family tree."
           }
         ],
-        "alt": "The finished tree. Chloe has a carrier dot and the note \"tested: no variant\" is under Ben."
+        "alt": "The finished tree. IV-2 has a carrier dot and the note \"tested: no variant\" is under IV-1."
       }
     ]
   },

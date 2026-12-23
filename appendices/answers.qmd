@@ -370,95 +370,65 @@ In the online version, each quiz question gives instant feedback on every option
 
 ## Case study: one family at the genetics clinic {.unnumbered}
 
-**Question 10.1.** Correct answer: C.
+**Question 10.1.** Correct answer: B.
 
-- A. Genes only — Height has risen in many countries over a century, much faster than genes can change. The environment matters too.
-- B. The environment only — Height is highly heritable. Genes matter a lot.
-- C. Both genes and the environment — Correct. Most traits are shaped by both (Chapters 0 and 6).
+- A. 5′-UAC-3′ — The mRNA pairs with the template strand. It does not copy it.
+- B. 5′-AUG-3′ — Correct. A pairs with T, U with A and G with C, and the strands run in opposite directions (Chapters 1 and 2).
+- C. 5′-ATG-3′ — This is DNA. RNA uses U in place of T.
 
-**Question 10.2.** Correct answer: A.
+**Question 10.2.** Correct answer: B.
 
-- A. 3′-TACG-5′ — Correct. A pairs with T and G pairs with C, and the strands run in opposite directions (Chapter 1).
-- B. 3′-ATGC-5′ — This copies the sequence instead of pairing each base with its partner.
-- C. 3′-UACG-5′ — U is found in RNA, not DNA.
+- A. The variant is found only in the cells of the eye — An inherited variant is in every cell, because all cells come from one fertilized egg.
+- B. The gene is used mainly in the eye, so its loss matters most there — Correct. All cells have the same genes, but each cell type uses only some of them (Chapters 2 and 5).
+- C. The other cells have repaired the variant — Repair fixes damage before it becomes permanent. It does not remove inherited variants.
 
-**Question 10.3.** Correct answer: B.
+**Question 10.3.** Correct answer: C.
 
-- A. Protein → RNA → DNA — The flow runs the other way.
-- B. DNA → RNA → protein — Correct. Transcription makes RNA from DNA; translation makes protein from RNA (Chapter 2).
-- C. RNA → DNA → protein — DNA is copied into RNA, not the other way round, in this process.
+- A. Both parents are carriers — Carriers without the condition belong to recessive inheritance. Here, one copy is enough to cause it.
+- B. The child's surroundings changed all the child's cells after birth — A change after birth affects single cells, not the whole body.
+- C. A new variant arose in the egg or the sperm — Correct. This is a de novo variant (Chapters 4 and 5).
 
 **Question 10.4.** Correct answer: A.
 
-- A. All round — Correct. Every offspring is Rr, and one R is enough for round seeds (Chapter 3).
-- B. Half round, half wrinkled — That would need one parent to be Rr. Here every offspring gets one R and one r.
-- C. All wrinkled — Wrinkled needs two r alleles, but every offspring gets an R from the round parent.
+- A. 1 in 4 — Correct. Each child has a 1 in 2 chance of not inheriting it, and 1/2 × 1/2 = 1/4 (Chapters 3 and 4).
+- B. 1 in 2 — This is the chance for one child.
+- C. 3 in 4 — This is the chance that at least one of the two children inherits it.
 
-**Question 10.5.** Correct answer: A.
+**Question 10.5.** Correct answer: B.
 
-- A. Meiosis shuffles chromosomes and crossing over mixes them — Correct. Each egg and sperm gets a different mix (Chapter 3).
-- B. Mutations change most genes in every generation — New variants are few: about 60 in each child (Chapter 5).
-- C. The older sibling takes the better genes — Each pregnancy gets a new random mix; birth order does not matter.
+- A. 1% — This is the share of women with two copies, 0.1 × 0.1.
+- B. 10% — Correct. A man has one X chromosome, so one copy is enough (Chapters 4 and 7).
+- C. 20% — A man has only one copy of the X chromosome, so the frequency is not doubled.
 
-**Question 10.6.** Correct answer: B.
+**Question 10.6.** Correct answer: C.
 
-- A. Autosomal recessive — Recessive conditions often skip generations.
-- B. Autosomal dominant — Correct. One copy is enough, so the condition appears in each generation, and father-to-son passing makes X-linked inheritance very unlikely (Chapter 4).
-- C. X-linked recessive — A father passes his Y, not his X, to his sons.
+- A. Height is not inherited — Height is highly heritable (Chapter 6).
+- B. A baby's DNA sequence changes completely as the child grows — The DNA sequence stays almost the same throughout life.
+- C. Height depends on thousands of variants with small effects, and on the environment — Correct. A test like this can give a rough estimate at best (Chapters 6 and 8).
 
-**Question 10.7.** Correct answer: B.
+**Question 10.7.** Correct answer: A.
 
-- A. Nonsense — A nonsense variant creates a stop codon. That is Lily's variant.
-- B. Missense — Correct. One amino acid is swapped for another (Chapter 5).
-- C. Frameshift — A frameshift adds or removes letters and changes every codon after it.
+- A. 10 — Correct. 0.1 × 0.1 = 0.01, and 1% of 1,000 couples is 10 (Chapters 7 and 8).
+- B. 100 — This is 10% of the couples, the chance for one partner only.
+- C. 200 — The two chances are multiplied, not added.
 
-**Question 10.8.** Correct answer: A.
+**Question 10.8.** Correct answer: B.
 
-- A. Harmless — Correct. Most variants have no effect on health; only a few cause disease (Chapter 5).
-- B. Harmful — Each person carries millions of variants and most cause no problems.
-- C. New in that person — Most variants are inherited; only about 60 are new in each child.
+- A. Carriers have no variant in their DNA — A carrier has one copy of a disease-causing variant.
+- B. The variant may lie in a part that the test did not read, such as the promoter — Correct. Variants outside the coding parts can also lower how much protein is made (Chapters 5 and 8).
+- C. The test should have been done on another tissue — An inherited variant is present in every tissue.
 
-**Question 10.9.** Correct answer: B.
+**Question 10.9.** Correct answer: C.
 
-- A. Your height is mostly fixed by your genes — Heritability describes a population, not a person.
-- B. In a particular population, much of the variation in height is linked to genetic differences — Correct. It is a population statistic, and it can change if the environment changes (Chapter 6).
-- C. Tall parents always have tall children — Children of tall parents are often tall, but not always (Chapter 6).
+- A. By writing the typical sequence into the harmful copy — Writing in a chosen sequence needs a template.
+- B. By adding a third copy of the gene — Cas9 cuts DNA. It does not add genes.
+- C. By cutting the harmful copy, so that a quick repair stops it from working — Correct. A quick repair often breaks a gene (Chapters 5 and 9).
 
-**Question 10.10.** Correct answer: B.
+**Question 10.10.** Correct answer: A.
 
-- A. Natural selection — Selection depends on an allele's effect on survival or reproduction.
-- B. Genetic drift — Correct. Chance changes in allele frequency are strongest in small populations (Chapter 7).
-- C. Migration — Migration brings alleles in from other populations.
-
-**Question 10.11.** Correct answer: B.
-
-- A. Each "race" has its own set of genes — All humans share the same genes. Variants differ gradually across the world.
-- B. Most genetic variation is found within populations, not between them — Correct (Chapter 7).
-- C. People from different continents share no variants — People everywhere share most of their genetic variation.
-
-**Question 10.12.** Correct answer: B.
-
-- A. Treat it as disease-causing — There is not enough evidence to say that.
-- B. Do not act on it as if it causes disease; it may be reclassified later — Correct. Most reclassified VUS turn out to be benign (Chapter 8).
-- C. Repeat the same test until the answer changes — The test result is not the problem; the evidence about the variant is.
-
-**Question 10.13.** Correct answer: B.
-
-- A. True positives — When a condition is rare, even a few false positives can outnumber the true cases.
-- B. False alarms that need a diagnostic test — Correct. This is why a positive screening result should always be followed by a diagnostic test (Chapter 8).
-- C. Impossible to interpret — They can be interpreted, using natural frequencies.
-
-**Question 10.14.** Correct answer: A.
-
-- A. It is somatic editing and is not passed to the patient's children — Correct. Only egg, sperm or embryo editing is passed on (Chapter 9).
-- B. It is germline editing because DNA is changed — All editing changes DNA. What matters is which cells are changed.
-- C. It changes every cell in the body — Only the cells that the editor reaches are changed.
-
-**Question 10.15.** Correct answer: B.
-
-- A. All kinds of insurance — GINA does not cover life, disability or long-term care insurance.
-- B. Health insurance and employment — Correct (Chapter 9).
-- C. Nothing; it is only advice — GINA is a federal law.
+- A. The egg or sperm may have come from cells that were not edited — Correct. The person is a mosaic, and each child develops from a single egg and a single sperm (Chapters 3 and 9).
+- B. An edit disappears after a few cell divisions — A change in the DNA sequence is copied each time a cell divides.
+- C. Edits in embryos are never passed on — They can be passed on, if they are present in the egg or sperm cells.
 
 ## Rare monogenic disorders {.unnumbered}
 
@@ -731,42 +701,42 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### Case study: one family at the genetics clinic {.unnumbered}
 
-**Practice case 10.1** (**Step 1: How did Lily inherit thalassemia?** *(Chapter 3)*)
+**Practice case 10.1** (**Step 1: How did the girl inherit thalassemia?** *(Chapter 3)*)
 
-1. Lily is bb. Thomas and Sarah are both Bb.
-2. For each pregnancy: 1 in 4 affected (bb), 1 in 2 a carrier (Bb) and 1 in 4 not a carrier (BB). Each pregnancy has the same chances, whatever happened before.
+1. The girl is *bb*. Both her parents are *Bb*.
+2. For each pregnancy, the chances are 1 in 4 affected (*bb*), 1 in 2 a carrier (*Bb*) and 1 in 4 not a carrier (*BB*). They are the same each time, whatever happened before.
 
-**Practice case 10.2** (**Step 2: Is Jack a carrier?** *(Chapter 4)*)
+**Practice case 10.2** (**Step 2: Who else might be a carrier?** *(Chapters 3 and 4)*)
 
-1. 2 in 3.
-2. Jack is healthy, so he cannot be bb. That leaves three equally likely boxes: BB, Bb and bB. Two of the three are carriers. Knowing he is unaffected changes the chance, which is why it is called a conditional chance.
+1. 1 in 2. Her brother is a carrier, so one of their parents (II-3 or II-4) is almost certainly a carrier.
+2. 1/2 × 1/2 = 1/4 for each child, if their father is not a carrier.
+3. Both of the boy's parents are carriers, so he could have received the variant from either of them. Only one of his aunt's parents is likely to be a carrier.
 
-**Practice case 10.3** (**Step 3: What does Lily's variant do?** *(Chapters 2 and 5)*)
+**Practice case 10.3** (**Step 3: What does the variant do?** *(Chapters 2 and 5)*)
 
-1. *HBB* is the gene. `c.118C>T` means that position 118 of the coding DNA has a T where the reference sequence has a C. `p.(Gln40Ter)` means that, in the protein, amino acid 40 (glutamine) is replaced by a stop signal.
-2. The codon CAG becomes TAG, a stop codon. Translation stops early, and the faulty mRNA is mostly destroyed by nonsense-mediated decay, so no working β-globin is made. This makes it a β⁰ variant.
+1. *HBB* is the gene. `c.118C>T` means that letter 118 of the coding DNA is T, where the reference sequence has C. `p.(Gln40Ter)` describes the expected effect on the protein. Amino acid 40, glutamine, is replaced by a stop signal.
+2. The codon CAG becomes TAG, a stop codon. Most of the faulty mRNA is destroyed by nonsense-mediated decay, and any protein that is made ends too early to work. This makes it a β⁰ variant.
 
 **Practice case 10.4** (**Step 4: Eyes and height** *(Chapter 6)*)
 
-1. In the simple model, Thomas and Sarah each carry one brown-associated and one blue-associated allele, and have brown eyes. Jack inherited the blue-associated allele from both of them.
-2. Height is affected by thousands of variants. Each child inherits a different random mix of their parents' variants, so one child can get more "taller" variants and another more "shorter" ones. Food and health during childhood also matter.
-3. No. Eye color is mostly explained by one region (*HERC2*/*OCA2*), although other genes have small effects. Height depends on very many genes plus the environment.
+1. 1 in 4. Their son has two blue-associated alleles, so each parent must carry one. Other genes also affect eye color, so this is a simplification.
+2. No. Thousands of variants affect height, and each child gets a different mix of them. That is how parents of average height can have a tall son and a short daughter. Food and health during childhood also matter.
 
 **Practice case 10.5** (**Step 5: Milk and malaria** *(Chapter 7)*)
 
-1. In populations that kept dairy animals, adults who could digest milk had an extra source of food and drink, so the variant was favored by natural selection and became common.
-2. Carriers of β-thalassemia are thought to be partly protected against malaria. This heterozygote advantage kept the variant common, even though people with two copies were severely ill.
+1. Natural selection. Carriers of β-thalassemia are thought to be partly protected against malaria. The milk variant also shows signs of strong selection, but how it helped people is still debated.
+2. The *HBB* variant helps only people with one copy, so selection also removes it through people with two copies. This keeps it from becoming very common. The milk variant has no such cost.
 
-**Practice case 10.6** (**Step 6: Chloe and Ben** *(Chapter 8)*)
+**Practice case 10.6** (**Step 6: The two cousins after testing** *(Chapter 8)*)
 
-1. 1/4 × 1/4 × 1/4 = 1/64, or about 16 in 1,000 pregnancies.
-2. Ben is almost certainly not a carrier, so their children are very unlikely to have β-thalassemia. Each child has a 1 in 2 chance of being a carrier like Chloe.
-3. Like every couple, they have a background chance of about 3 to 4 in 100 that a baby has a serious birth defect or genetic condition. As first cousins, they also have a small extra chance from other recessive variants they might share. And no test can find every possible variant.
+1. A child with β-thalassemia is now very unlikely. The variant that runs in the family is known, and his test did not find it. A very small chance remains, because no test finds every variant. Each child still has a 1 in 2 chance of being a carrier like the mother.
+2. It says nothing about other conditions. Like every couple, they have a background chance that a baby has a serious birth defect or genetic condition. As first cousins, they also have some extra chance from other recessive variants that both may carry (Chapter 4).
 
 **Practice case 10.7** (**Step 7: Choices** *(Chapters 8 and 9)*)
 
-1. Accepting the 1 in 4 chance; testing during pregnancy; IVF with embryo testing; donor eggs or sperm; adoption; or not having more children. Each raises different medical, practical, ethical and religious considerations, and the choice is theirs.
-2. No. Exa-cel edits blood stem cells, which is somatic editing. Lily's eggs would not be changed. Each of her children would inherit one of her two *HBB* copies, both of which carry the family variant, so every child would be at least a carrier. (When exa-cel was first approved, it was for people aged 12 and over.)
+1. For example, testing during pregnancy gives a clear answer, but it carries a small risk of miscarriage and may lead to a hard decision. IVF with embryo testing avoids that decision, but does not always work. Accepting the chance needs no tests, but the child may need lifelong treatment. The choice is theirs.
+2. At 8 months she is too young. In 2026, exa-cel is approved from age 2 in the US and from age 5 in the UK (Chapter 9). It needs strong chemotherapy, and its long-term effects are still being studied. A transplant from a matched donor is another option (Chapter 8).
+3. No. Exa-cel edits blood stem cells, which is somatic editing. Her eggs would not be changed. Both her *HBB* copies carry the family variant, so each of her children would inherit one and be at least a carrier.
 
 ### Rare monogenic disorders {.unnumbered}
 

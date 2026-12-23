@@ -564,38 +564,39 @@ The teacher reads a statement (the chapter's examples are "Parents should be all
 - Reading (presentation, family history, investigations, letter): 15 minutes
 - Interactive model ("Build the family tree"): 10 minutes
 - Activity: 20 minutes
-- Guided questions (seven steps) and final quiz (15 questions): about 45 minutes, best split across a second lesson
+- Guided questions (seven steps) and final quiz (10 questions): about 45 minutes, best split across a second lesson
 
 ### Activity
 
-**Counseling role-play.** Materials: paper for the observer's notes. Learners work in groups of three: a genetic counselor, Sarah and an observer.
+**Counseling role-play.** Materials: paper for the observer's notes. Learners work in groups of three. One is a genetic counselor, one is a parent of the girl, and one is an observer.
 
-Safety: No hazards. Use the case family only; nobody shares personal or family information.
+Safety: No hazards. Use the case family only. Nobody shares personal or family information.
 
-The counselor explains Lily's result and the chance for another pregnancy, using a natural frequency such as "1 in 4". Sarah asks two questions, such as "Did we do something wrong?" or "Should we test Jack?" The observer checks whether the counselor used plain words, explained the chance clearly, listed options without pushing one, and checked that Sarah understood. The observer gives feedback, and roles are swapped until everyone has played the counselor. This follows the chapter's description of good counseling, which explains risks clearly, often as natural frequencies, lists options without pushing one, and respects each family's values.
+The counselor explains the girl's result and the chance for another pregnancy, using a natural frequency such as "1 in 4". The parent asks two questions, such as "Did we do something wrong?" or "Should we test our son?" The observer checks whether the counselor used plain words, explained the chance clearly, listed options without pushing one, and checked that the parent understood. The observer gives feedback, and roles are swapped until everyone has played the counselor. This follows the chapter's description of good counseling, which explains risks clearly, often as natural frequencies, lists options without pushing one, and respects each family's values.
 
 ### Discussion questions
 
 1. The clinic letter says "Nothing you did caused this." Why might parents need to hear this, and how else could a counselor reassure them without false reassurance?
-2. Many families wait until a child is old enough to decide about testing for themselves, as the letter says of Jack. What are the arguments for waiting, and what are the arguments for testing earlier?
-3. The family's story involves one-gene, many-gene and population ideas. Which family detail was easiest to explain, and which was hardest? Why?
+2. Guidelines advise waiting with a carrier test until a child can take part in the decision, but they allow for exceptions when a brother or sister is affected. What are the arguments for waiting in this family, and what are the arguments for testing earlier?
+3. The young man and the young woman agreed that the clinic could add their results to the family tree. What should a clinic do if one relative does not want a result to be shared, and it could matter to others?
+4. The family's story involves one-gene, many-gene and population ideas. Which family detail was easiest to explain, and which was hardest? Why?
 
 ### Worksheet
 
-1. What are the genotypes of Lily, Thomas and Sarah? Use B for the typical *HBB* allele and b for the family variant. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-2. What is Jack's chance of being a carrier, and why is it not 1 in 2? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+1. What are the genotypes of the girl (IV-4) and her parents? Use *B* for the typical *HBB* allele and *b* for the family variant. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. What is the chance that the father's sister (III-7) is a carrier, and what is the chance for each of her children? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 3. What does `p.(Gln40Ter)` mean? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-4. Before testing, what was the chance that a pregnancy of Chloe and Ben would be affected, as a natural frequency? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-5. Could Lily pass on an exa-cel edit to her children? Why or why not? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. Before testing, what was the chance that a pregnancy of the two engaged cousins would be affected, as a natural frequency? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+5. Could a person treated with exa-cel pass the edit on to their children? Why or why not? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ### Worksheet answers
 
 ::: {.callout-note collapse="true" title="Worksheet answers"}
-1. Lily is bb. Thomas and Sarah are both Bb.
-2. 2 in 3. Jack is healthy, so he cannot be bb. That leaves three equally likely boxes (BB, Bb, bB), and two of the three are carriers.
+1. The girl is *bb*. Both her parents are *Bb*.
+2. 1 in 2 for the sister, because one of her parents is almost certainly a carrier. 1 in 4 for each of her children, if their father is not a carrier.
 3. In the protein, amino acid 40 (glutamine) is replaced by a stop signal.
 4. 1/64, or about 16 in 1,000 pregnancies of couples like them.
-5. No. Exa-cel edits blood stem cells (somatic editing), so Lily's eggs would not be changed.
+5. No. Exa-cel edits blood stem cells (somatic editing), so the person's eggs or sperm are not changed.
 :::
 
 ## Advanced chapter A1: Rare monogenic disorders {.unnumbered}

@@ -4,7 +4,9 @@
 This is a hypothetical case constructed for teaching. Any resemblance to real persons is coincidental.
 :::
 
-You have met Lily's family throughout this book. In this chapter, they come to a genetics clinic together. You will work through their case the way a clinical team does: what brought them in, their family history, the test results, the questions they ask and a final summary. Each step uses tools from earlier chapters. [Hints are there if you need them]{.content-visible when-format="html"}[Hints are given with the questions]{.content-visible unless-format="html"}, and each step links back to the chapter it draws on.
+In Chapter 4, you met the family of a girl with β-thalassemia. In this chapter, they come to a genetics clinic. You will work through their case the way a clinical team does, from the first signs to a final letter.
+
+As in Chapter 4, people are identified by their place in the family tree. The girl is IV-4, and her parents are III-5 and III-6.
 
 ## Learning objectives
 
@@ -17,13 +19,13 @@ After this chapter, you should be able to:
 
 ## Presentation
 
-Lily is 8 months old when her parents, Thomas and Sarah, bring her to their family doctor. Over the last few months she has become paler and more tired, she feeds poorly, and she is not gaining weight as expected.
+The girl (IV-4) is 8 months old when her parents bring her to their family doctor. Over the last few months she has become paler and more tired. She feeds poorly, and she is not gaining weight as expected.
 
-These signs are typical of severe β-thalassemia, which usually appears between 6 and 24 months of age [@galanello2010]. Remember from Chapter 2 why it starts then: before birth, red blood cells make fetal hemoglobin, which does not need β-globin. In the months after birth, the cells switch to adult hemoglobin, which does. A baby who cannot make β-globin is healthy at birth and becomes ill as the switch happens.
+These signs are typical of severe β-thalassemia, which usually appears between 6 and 24 months of age [@galanello2010]. Chapter 2 explained why it starts then. Before birth, red blood cells make fetal hemoglobin, which does not need β-globin. In the months after birth, the cells switch to adult hemoglobin, which does. A baby who cannot make β-globin is healthy at birth and becomes ill as the switch happens.
 
 ## Family history
 
-At the genetics clinic, a genetic counselor takes the family history and draws a family tree (Chapter 4). Build the tree with the counselor, one step at a time.
+At the genetics clinic, a genetic counselor takes the family history and draws a family tree. [@fig-ch10-pedigree shows the finished tree.]{.content-visible unless-format="html"}
 
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
@@ -39,373 +41,318 @@ casePedigree()
 :::
 
 ::: {.content-visible unless-format="html"}
-@fig-ch10-pedigree shows the finished tree.
-
-![The finished family tree: four generations, with Lily as the affected proband, her parents Thomas and Sarah as first cousins and carriers, and Chloe marked as a carrier after testing.](../assets/fallback/ch10-case-pedigree.svg){#fig-ch10-pedigree fig-alt="A four-generation pedigree. Generation I: a deceased couple. Generation II: their sons Peter and John with their wives Margaret and Anne. Generation III: Emma and Thomas, children of Peter and Margaret; Sarah, Mark and Helen, children of John and Anne; with partners Paul, Laura and David. Thomas and Sarah are joined by a double line and have carrier dots. Generation IV: Oliver and Grace; Jack and Lily, with Lily filled in as affected and marked with an arrow as the proband; Chloe, with a carrier dot, and Ben, labeled as tested with no variant, joined by a dashed line labeled engaged. Paul and Oliver are labeled early diabetes."}
+![The finished family tree, with the affected girl (IV-4), her parents (III-5 and III-6), and the test results of two cousins (IV-1 and IV-2).](../assets/fallback/ch10-case-pedigree.svg){#fig-ch10-pedigree fig-alt="A four-generation pedigree. I-1 and I-2, both dead, have two sons, II-2 and II-3. II-1 and II-2 have three children, III-2, III-3 and III-5. II-3 and II-4 have two, III-6 and III-7. III-5 and III-6, both carriers, are joined by a double line and have a son, IV-3, and an affected daughter, IV-4, marked as the proband. IV-1, son of III-1 and III-2, is labeled tested, no variant. IV-2, daughter of III-3 and III-4, has a carrier dot. A dashed line shows that they are engaged. IV-5 and IV-6 are children of III-7 and III-8. III-8 and IV-5 are labeled early diabetes."}
 :::
 
 The counselor also notes some details that are not about thalassemia:
 
-- **Peter** (Lily's grandfather) drinks milk every day with no trouble. Sarah cannot digest milk well.
-- **Margaret** (Lily's grandmother) has blue eyes. So does **Jack**, although both his parents have brown eyes.
-- **Oliver** (17) is tall and his sister **Grace** (14) is short, although their parents, Emma and Paul, are of average height.
-- **Paul** and his mother both developed diabetes at a young age, and Oliver was recently found to have high blood sugar.
+- The girl's grandfather on her father's side (II-3) drinks milk every day with no trouble. Her mother (III-5) cannot digest milk well.
+- Her grandmother on the same side (II-4) has blue eyes. So does her brother (IV-3), although both their parents have brown eyes.
+- Her father's sister (III-7) and that sister's husband (III-8) are of average height. Their son (IV-5), who is 17, is tall, and their daughter (IV-6), who is 14, is short.
+- The husband (III-8) and his mother both developed diabetes at a young age. His son (IV-5) was recently found to have high blood sugar.
 
 ## Investigations
 
-The doctors order three kinds of test for Lily, and carrier tests for her parents.
+The doctors order three kinds of test for the girl, and carrier tests for her parents.
 
-| Test | Lily's result | What it means |
+| Test | Result | What it means |
 |---|---|---|
-| Blood count | Severe anemia; red blood cells are small and pale | She has too little hemoglobin, and each red cell carries less of it |
-| Hemoglobin analysis | No adult hemoglobin (HbA); almost all is fetal hemoglobin (HbF) | Her cells cannot make β-globin, so they cannot make adult hemoglobin |
+| Blood count | Severe anemia, with small and pale red blood cells | She has too little hemoglobin, and each red cell carries less of it |
+| Hemoglobin analysis | No adult hemoglobin (HbA). Almost all is fetal hemoglobin (HbF) | Her cells cannot make β-globin, so they cannot make adult hemoglobin |
 | DNA test of *HBB* | `c.118C>T p.(Gln40Ter)` on both copies (homozygous) | Both copies of *HBB* carry a nonsense variant |
-| Carrier tests for Thomas and Sarah | Each has one copy of `c.118C>T` (heterozygous) | Both parents are carriers |
+| Carrier tests for her parents | Each has one copy of `c.118C>T` (heterozygous) | Both parents are carriers |
 
-In babies with two copies of a β⁰ variant, one that allows no β-globin at all, adult hemoglobin is absent and fetal hemoglobin makes up about 92–95% of the total [@galanello2010]. Lily is diagnosed with **transfusion-dependent β-thalassemia** and starts regular blood transfusions (Chapter 8).
+A variant that allows no β-globin at all is called a β⁰ variant. In babies with two such copies, adult hemoglobin is absent, and fetal hemoglobin makes up about 92 to 95% of the total [@galanello2010]. The girl is diagnosed with **transfusion-dependent β-thalassemia** and starts regular blood transfusions (Chapter 8).
+
+## Two engaged cousins
+
+The girl's diagnosis matters to other relatives too. Her mother has a niece (IV-2, aged 19) and a nephew (IV-1, aged 23) who are engaged. They are first cousins. They ask the clinic what the variant in the family means for children they may have.
+
+The counselor starts from what is known. The girl's mother (III-5) is a carrier, so one of her own parents (II-1 or II-2) must almost certainly be a carrier too. Each of her brothers and sisters then had a 1 in 2 chance of inheriting the variant. That includes the young woman's father (III-3) and the young man's mother (III-2). A parent who has the variant passes it to a child in 1 of 2 cases. The chance of being a carrier is therefore 1/2 × 1/2 = 1/4 for each of the two cousins.
+
+This assumes that only one of the grandparents is a carrier, and that the parents who married into the family (III-1 and III-4) are not. The chance that both cousins are carriers is 1/4 × 1/4 = 1/16. If both are, each pregnancy has a 1 in 4 chance of being affected.
+
+| Step | Chance for each pregnancy | In 1,000 pregnancies |
+|-----------------|------------|---------|
+| Before testing | 1/4 × 1/4 × 1/4 = 1/64 | about 16 |
+| Her test shows that she is a carrier | 1 × 1/4 × 1/4 = 1/16 | about 63 |
+
+These numbers belong to this couple. Their chance is raised because a known variant runs in the family and both of them could have inherited it. It is not an average for cousins.
+
+The young man is tested as well, and his test finds no variant. Practice case 10.6 asks what that means. Both of them have agreed that the clinic may add their results to the family tree.
 
 ## Guided questions
 
-The family has many questions. Work through them in order. [Try each one before you open the hint or the answer.]{.content-visible when-format="html"}[Try each one before you read the hint or check the answer in the Answers appendix.]{.content-visible unless-format="html"}
+[Try each one before you open the hint or the answer.]{.content-visible when-format="html"}[The answers are in the Answers appendix.]{.content-visible unless-format="html"}
 
 ::: {.practice-case #pc10-1 tag="Hypothetical"}
-**Step 1: How did Lily inherit thalassemia?** *(Chapter 3)*
+**Step 1: How did the girl inherit thalassemia?** *(Chapter 3)*
 
-Use B for the typical *HBB* allele and b for the family variant.
+Use *B* for the typical *HBB* allele and *b* for the family variant.
 
-1. What are the genotypes of Lily, Thomas and Sarah?
-2. Thomas and Sarah are thinking about having another child. What is the chance that the child will have β-thalassemia? That the child will be a carrier?
-
-::: {.callout-note title="Hint" collapse="true"}
-Draw a Punnett square for two carriers.
-:::
+1. What are the genotypes of the girl and her parents?
+2. Her parents are thinking about having another child. What is the chance that the child will have β-thalassemia? What is the chance that the child will be a carrier?
 
 ::: answer
-1. Lily is bb. Thomas and Sarah are both Bb.
-2. For each pregnancy: 1 in 4 affected (bb), 1 in 2 a carrier (Bb) and 1 in 4 not a carrier (BB). Each pregnancy has the same chances, whatever happened before.
+1. The girl is *bb*. Both her parents are *Bb*.
+2. For each pregnancy, the chances are 1 in 4 affected (*bb*), 1 in 2 a carrier (*Bb*) and 1 in 4 not a carrier (*BB*). They are the same each time, whatever happened before.
 :::
 :::
 
 ::: {.practice-case #pc10-2 tag="Hypothetical"}
-**Step 2: Is Jack a carrier?** *(Chapter 4)*
+**Step 2: Who else might be a carrier?** *(Chapters 3 and 4)*
 
-Jack is 6 and healthy. His parents want to know whether he carries the family variant.
+The girl's father (III-6) has a sister (III-7). She has a son (IV-5) and a daughter (IV-6). None of them has been tested.
 
-1. What is Jack's chance of being a carrier?
-2. Why is it not 1 in 2?
-
-::: {.callout-note title="Hint" collapse="true"}
-Start from the Punnett square for two carriers, then cross out the box that cannot be Jack.
-:::
+1. What is the chance that the sister is a carrier?
+2. What is the chance for each of her children? What do you have to assume about their father (III-8)?
+3. The girl's healthy brother (IV-3) has a 2 in 3 chance of being a carrier (Chapter 4). Why is his chance higher than his aunt's?
 
 ::: answer
-1. 2 in 3.
-2. Jack is healthy, so he cannot be bb. That leaves three equally likely boxes: BB, Bb and bB. Two of the three are carriers. Knowing he is unaffected changes the chance, which is why it is called a conditional chance.
+1. 1 in 2. Her brother is a carrier, so one of their parents (II-3 or II-4) is almost certainly a carrier.
+2. 1/2 × 1/2 = 1/4 for each child, if their father is not a carrier.
+3. Both of the boy's parents are carriers, so he could have received the variant from either of them. Only one of his aunt's parents is likely to be a carrier.
 :::
 :::
 
 ::: {.practice-case #pc10-3 tag="Hypothetical"}
-**Step 3: What does Lily's variant do?** *(Chapters 2 and 5)*
+**Step 3: What does the variant do?** *(Chapters 2 and 5)*
 
-Lily's DNA report says `HBB c.118C>T p.(Gln40Ter)`.
+The girl's DNA report says `HBB c.118C>T p.(Gln40Ter)`.
 
-1. Explain what each part of the name means.
+1. Explain each part of the name.
 2. Why does this variant mean that no β-globin is made?
 
-::: {.callout-note title="Hint" collapse="true"}
-"Ter" means a stop codon. Older papers call this the codon 39 variant, because they did not count the starting methionine.
-:::
-
 ::: answer
-1. *HBB* is the gene. `c.118C>T` means that position 118 of the coding DNA has a T where the reference sequence has a C. `p.(Gln40Ter)` means that, in the protein, amino acid 40 (glutamine) is replaced by a stop signal.
-2. The codon CAG becomes TAG, a stop codon. Translation stops early, and the faulty mRNA is mostly destroyed by nonsense-mediated decay, so no working β-globin is made. This makes it a β⁰ variant.
+1. *HBB* is the gene. `c.118C>T` means that letter 118 of the coding DNA is T, where the reference sequence has C. `p.(Gln40Ter)` describes the expected effect on the protein. Amino acid 40, glutamine, is replaced by a stop signal.
+2. The codon CAG becomes TAG, a stop codon. Most of the faulty mRNA is destroyed by nonsense-mediated decay, and any protein that is made ends too early to work. This makes it a β⁰ variant.
 :::
 :::
 
 ::: {.practice-case #pc10-4 tag="Hypothetical"}
 **Step 4: Eyes and height** *(Chapter 6)*
 
-1. Jack has blue eyes, but both his parents have brown eyes. Using the simple one-gene model, explain how.
-2. Oliver is tall and Grace is short, but their parents are of average height. Why can siblings differ so much?
-3. Does this mean that eye color and height are inherited in the same way?
+The girl's parents have brown eyes, and their son has blue eyes. They ask the counselor what their next child might look like.
 
-::: {.callout-note title="Hint" collapse="true"}
-For question 3, think about how many genes affect each trait, and whether the environment matters.
-:::
+1. Using the simple one-gene model, what is the chance that the next child will have blue eyes?
+2. Could the counselor predict how tall the child will be in the same way? Use the cousins IV-5 and IV-6 in your answer.
 
 ::: answer
-1. In the simple model, Thomas and Sarah each carry one brown-associated and one blue-associated allele, and have brown eyes. Jack inherited the blue-associated allele from both of them.
-2. Height is affected by thousands of variants. Each child inherits a different random mix of their parents' variants, so one child can get more "taller" variants and another more "shorter" ones. Food and health during childhood also matter.
-3. No. Eye color is mostly explained by one region (*HERC2*/*OCA2*), although other genes have small effects. Height depends on very many genes plus the environment.
+1. 1 in 4. Their son has two blue-associated alleles, so each parent must carry one. Other genes also affect eye color, so this is a simplification.
+2. No. Thousands of variants affect height, and each child gets a different mix of them. That is how parents of average height can have a tall son and a short daughter. Food and health during childhood also matter.
 :::
 :::
 
 ::: {.practice-case #pc10-5 tag="Hypothetical"}
 **Step 5: Milk and malaria** *(Chapter 7)*
 
-1. Peter can digest milk as an adult because he carries the −13910T variant. Why is this variant common in some populations?
-2. Why are β-thalassemia variants common in places where malaria was once widespread?
+The girl's grandfather (II-3) carries the −13910T variant and can digest milk as an adult. The *HBB* variant in the family is found mostly around the Mediterranean, where malaria was once widespread.
 
-::: {.callout-note title="Hint" collapse="true"}
-Both answers involve natural selection, but in different ways.
+1. What do researchers think made β-thalassemia variants and the milk variant common?
+2. People with two copies of the *HBB* variant are severely ill. People with two copies of the milk variant are not. How does this affect how common each variant can become?
+
+::: hint
+Compare people with one copy and two copies.
 :::
 
 ::: answer
-1. In populations that kept dairy animals, adults who could digest milk had an extra source of food and drink, so the variant was favored by natural selection and became common.
-2. Carriers of β-thalassemia are thought to be partly protected against malaria. This heterozygote advantage kept the variant common, even though people with two copies were severely ill.
+1. Natural selection. Carriers of β-thalassemia are thought to be partly protected against malaria. The milk variant also shows signs of strong selection, but how it helped people is still debated.
+2. The *HBB* variant helps only people with one copy, so selection also removes it through people with two copies. This keeps it from becoming very common. The milk variant has no such cost.
 :::
 :::
 
 ::: {.practice-case #pc10-6 tag="Hypothetical"}
-**Step 6: Chloe and Ben** *(Chapter 8)*
+**Step 6: The two cousins after testing** *(Chapter 8)*
 
-Chloe and Ben are first cousins and are engaged. Before testing, each had a 1 in 4 chance of being a carrier. Chloe's test shows that she is a carrier. Ben's test finds no disease-causing variant.
+The young woman (IV-2) is a carrier. The young man's test (IV-1) finds no variant in *HBB*.
 
-1. Before testing, what was the chance that a pregnancy of theirs would be affected by β-thalassemia? Give it as a natural frequency.
-2. What is their chance now?
-3. What does Ben's negative result *not* rule out?
-
-::: {.callout-note title="Hint" collapse="true"}
-Before testing: (chance both are carriers) × (chance a child of two carriers is affected).
-:::
+1. What can the counselor tell them about their chance of a child with β-thalassemia?
+2. What does his negative result *not* rule out?
 
 ::: answer
-1. 1/4 × 1/4 × 1/4 = 1/64, or about 16 in 1,000 pregnancies.
-2. Ben is almost certainly not a carrier, so their children are very unlikely to have β-thalassemia. Each child has a 1 in 2 chance of being a carrier like Chloe.
-3. Like every couple, they have a background chance of about 3 to 4 in 100 that a baby has a serious birth defect or genetic condition. As first cousins, they also have a small extra chance from other recessive variants they might share. And no test can find every possible variant.
+1. A child with β-thalassemia is now very unlikely. The variant that runs in the family is known, and his test did not find it. A very small chance remains, because no test finds every variant. Each child still has a 1 in 2 chance of being a carrier like the mother.
+2. It says nothing about other conditions. Like every couple, they have a background chance that a baby has a serious birth defect or genetic condition. As first cousins, they also have some extra chance from other recessive variants that both may carry (Chapter 4).
 :::
 :::
 
 ::: {.practice-case #pc10-7 tag="Hypothetical"}
 **Step 7: Choices** *(Chapters 8 and 9)*
 
-1. List the options Thomas and Sarah have for another pregnancy.
-2. Thomas and Sarah ask whether exa-cel could treat Lily one day. If it did, could Lily pass the edit on to her own children?
+1. The girl's parents are considering another pregnancy. Choose three of the options in Chapter 8, and name one thing they may want to weigh for each.
+2. The parents ask whether exa-cel could treat their daughter. What could you tell them?
+3. If she had the treatment one day, could she pass the edit on to her own children?
 
-::: {.callout-note title="Hint" collapse="true"}
-For question 2, decide whether exa-cel is somatic or germline editing.
+::: hint
+For question 3, decide whether exa-cel is somatic or germline editing.
 :::
 
 ::: answer
-1. Accepting the 1 in 4 chance; testing during pregnancy; IVF with embryo testing; donor eggs or sperm; adoption; or not having more children. Each raises different medical, practical, ethical and religious considerations, and the choice is theirs.
-2. No. Exa-cel edits blood stem cells, which is somatic editing. Lily's eggs would not be changed. Each of her children would inherit one of her two *HBB* copies, both of which carry the family variant, so every child would be at least a carrier. (When exa-cel was first approved, it was for people aged 12 and over.)
+1. For example, testing during pregnancy gives a clear answer, but it carries a small risk of miscarriage and may lead to a hard decision. IVF with embryo testing avoids that decision, but does not always work. Accepting the chance needs no tests, but the child may need lifelong treatment. The choice is theirs.
+2. At 8 months she is too young. In 2026, exa-cel is approved from age 2 in the US and from age 5 in the UK (Chapter 9). It needs strong chemotherapy, and its long-term effects are still being studied. A transplant from a matched donor is another option (Chapter 8).
+3. No. Exa-cel edits blood stem cells, which is somatic editing. Her eggs would not be changed. Both her *HBB* copies carry the family variant, so each of her children would inherit one and be at least a carrier.
 :::
 :::
 
 ## Discussion
 
-After the appointment, genetic counselors usually write a letter that summarizes what was discussed, in plain words. Here is an example of the letter Thomas and Sarah might receive.
+After the appointment, a genetic counselor usually sums up the discussion in a letter, in plain words. A real letter would use names.
 
 ::: {.callout-note title="Letter from the genetics clinic (fictional)"}
-Dear Thomas and Sarah,
+Dear parents,
 
-Thank you for coming to the genetics clinic with Lily. This letter summarizes what we discussed.
+Thank you for coming to the genetics clinic with your daughter. Here is a summary of our talk.
 
-**Lily's diagnosis.** Lily has transfusion-dependent β-thalassemia. Her DNA test found the same variant in both copies of her *HBB* gene, `c.118C>T p.(Gln40Ter)`. Because of it, her body cannot make β-globin, which is needed for adult hemoglobin. She will have regular blood transfusions, and later medicine to remove the extra iron that transfusions bring. A stem cell transplant from a matched donor can cure the condition, and gene therapies are now approved for older children and adults. Her care team will talk with you about these options as she grows.
+**Your daughter's diagnosis.** Your daughter has transfusion-dependent β-thalassemia. Her DNA test found the same variant in both copies of her *HBB* gene, `c.118C>T p.(Gln40Ter)`. Because of it, her body cannot make β-globin, which is needed for adult hemoglobin. She will have regular blood transfusions, and later medicine to remove the extra iron that transfusions bring. A stem cell transplant from a matched donor can cure the condition. A gene-editing treatment, exa-cel, is approved in some countries, but not for children as young as she is. Her care team will discuss these options with you.
 
-**How it was inherited.** You are both carriers of this variant. Carriers are usually healthy. You are related as first cousins, and you probably both inherited the variant from the grandparents you share. Lily inherited one copy from each of you. Nothing you did caused this.
+**How it was inherited.** You are both carriers of this variant. Carriers are usually healthy. You are first cousins, and you probably both inherited the variant from the grandparents you share. Your daughter inherited one copy from each of you. Nothing you did caused this.
 
-**Future pregnancies.** In each pregnancy, there is a 1 in 4 chance that the baby will have β-thalassemia, a 1 in 2 chance that the baby will be a healthy carrier, and a 1 in 4 chance that the baby will not be a carrier. We discussed the options available to you: accepting this chance, testing during pregnancy, IVF with embryo testing, donor eggs or sperm, and adoption. There is no right or wrong choice. We are happy to meet again whenever you would like to talk about any of them.
+**Future pregnancies.** In each pregnancy, there is a 1 in 4 chance that the baby will have β-thalassemia. There is a 1 in 2 chance that the baby will be a healthy carrier, and a 1 in 4 chance that the baby will not be a carrier. No choice is right for everyone. We are happy to meet again.
 
-**Jack.** Jack has a 2 in 3 chance of being a carrier. This does not affect his health. Many families wait until a child is old enough to decide about testing for themselves; you may wish to discuss this with us.
+**Your son.** Your son has a 2 in 3 chance of being a carrier. Being a carrier would usually not affect his health. Guidelines advise waiting with a carrier test until a child can understand it and take part in the decision. A family with an affected child may have reasons to test earlier.
 
-**Your relatives.** Your brothers and sisters each have a 1 in 2 chance of being carriers, and they may want to be tested. Offering testing to the relatives of someone with a known variant is called **cascade testing**. We have prepared a letter you can share with them if you wish. We understand that Chloe and Ben have already had their own tests.
+**Your relatives.** Your brothers and sisters each have a 1 in 2 chance of being carriers, and they may want to be tested. Offering tests to the relatives of a person with a known variant is called **cascade testing**. We enclose a letter that you can share with them if you wish. We do not normally pass one person's results on to another without permission.
 
-**Other family history.** You mentioned that Paul, his mother and Oliver have had diabetes or high blood sugar at a young age. This is on Paul's side of the family and is not related to Lily's condition. We suggest that Paul and Oliver ask their own doctor whether a referral to a genetics service would be useful.
+**Other family history.** You told us about diabetes at a young age in your brother-in-law and his mother, and high blood sugar in his son. This comes from his side of the family and is not related to your daughter's condition. He and his son may want to ask their own doctor about genetic testing.
 
 With best wishes,
 
 Your genetic counselor
 :::
 
+European guidelines discourage carrier tests until a child is mature enough to understand and consent. They add that a test might be considered when another child in the family has the condition [@eshg2009]. In cascade testing, a clinic can prepare a letter for the family to pass on. Relatives then learn that a test may be useful, but not who has which result [@jcgm2019; @eshg2025].
+
 ## Activity
 
-::: {.activity safety="No hazards. Use the case family only; nobody shares personal or family information."}
+::: {.activity safety="No hazards. Use the case family only. Nobody shares personal or family information."}
 **Counseling role-play**
 
-Work in groups of three: a **genetic counselor**, **Sarah** and an **observer**.
+Work in groups of three. One person is the **genetic counselor**, one is a **parent** of the girl, and one is the **observer**.
 
-1. The counselor explains Lily's result and the chance for another pregnancy, using a natural frequency such as "1 in 4".
-2. Sarah asks two questions, such as "Did we do something wrong?" or "Should we test Jack?"
-3. The observer uses this checklist: Did the counselor use plain words? Explain the chance clearly? List options without pushing one? Check that Sarah understood?
+1. The counselor explains the girl's result and the chance for another pregnancy.
+2. The parent asks two questions, such as "Did we do something wrong?" or "Should we test our son?"
+3. The observer uses this checklist: Did the counselor use plain words? Explain the chance clearly? List options without pushing one? Check that the parent understood?
 4. The observer gives feedback. Then swap roles until everyone has played the counselor.
 :::
 
 ## Final quiz
 
-These 15 questions mix ideas from every chapter. Take them in order; each gives feedback.
+Each of these ten questions combines ideas from at least two chapters.
 
 ::: {.quiz #q10-1}
-A trait such as height is shaped by:
+The template strand of a gene contains the letters 3′-TAC-5′. Which codon does the mRNA have at this place?
 
-- [ ] Genes only
-  : Height has risen in many countries over a century, much faster than genes can change. The environment matters too.
-- [ ] The environment only
-  : Height is highly heritable. Genes matter a lot.
-- [x] Both genes and the environment
-  : Correct. Most traits are shaped by both (Chapters 0 and 6).
+- [ ] 5′-UAC-3′
+  : The mRNA pairs with the template strand. It does not copy it.
+- [x] 5′-AUG-3′
+  : Correct. A pairs with T, U with A and G with C, and the strands run in opposite directions (Chapters 1 and 2).
+- [ ] 5′-ATG-3′
+  : This is DNA. RNA uses U in place of T.
 :::
 
 ::: {.quiz #q10-2}
-A segment of DNA has the sequence 5′-ATGC-3′ on one strand. Which sequence pairs with it on the other strand?
+A person inherits a nonsense variant that is present in every cell of the body, but only their sight is affected. What is the most likely reason?
 
-- [x] 3′-TACG-5′
-  : Correct. A pairs with T and G pairs with C, and the strands run in opposite directions (Chapter 1).
-- [ ] 3′-ATGC-5′
-  : This copies the sequence instead of pairing each base with its partner.
-- [ ] 3′-UACG-5′
-  : U is found in RNA, not DNA.
+- [ ] The variant is found only in the cells of the eye
+  : An inherited variant is in every cell, because all cells come from one fertilized egg.
+- [x] The gene is used mainly in the eye, so its loss matters most there
+  : Correct. All cells have the same genes, but each cell type uses only some of them (Chapters 2 and 5).
+- [ ] The other cells have repaired the variant
+  : Repair fixes damage before it becomes permanent. It does not remove inherited variants.
 :::
 
 ::: {.quiz #q10-3}
-Which is the correct order in which information flows to make a protein?
+A child has an autosomal dominant condition that always shows in people with the variant. Neither parent has the condition. What is the most likely explanation?
 
-- [ ] Protein → RNA → DNA
-  : The flow runs the other way.
-- [x] DNA → RNA → protein
-  : Correct. Transcription makes RNA from DNA; translation makes protein from RNA (Chapter 2).
-- [ ] RNA → DNA → protein
-  : DNA is copied into RNA, not the other way round, in this process.
+- [ ] Both parents are carriers
+  : Carriers without the condition belong to recessive inheritance. Here, one copy is enough to cause it.
+- [ ] The child's surroundings changed all the child's cells after birth
+  : A change after birth affects single cells, not the whole body.
+- [x] A new variant arose in the egg or the sperm
+  : Correct. This is a de novo variant (Chapters 4 and 5).
 :::
 
 ::: {.quiz #q10-4}
-Mendel crossed a true-breeding pea plant with round seeds (RR) with one with wrinkled seeds (rr). Round is dominant. What seeds did the offspring have?
+A man has an autosomal dominant condition, with one variant copy. His partner does not have it. What is the chance that neither of their two children inherits the variant?
 
-- [x] All round
-  : Correct. Every offspring is Rr, and one R is enough for round seeds (Chapter 3).
-- [ ] Half round, half wrinkled
-  : That would need one parent to be Rr. Here every offspring gets one R and one r.
-- [ ] All wrinkled
-  : Wrinkled needs two r alleles, but every offspring gets an R from the round parent.
+- [x] 1 in 4
+  : Correct. Each child has a 1 in 2 chance of not inheriting it, and 1/2 × 1/2 = 1/4 (Chapters 3 and 4).
+- [ ] 1 in 2
+  : This is the chance for one child.
+- [ ] 3 in 4
+  : This is the chance that at least one of the two children inherits it.
 :::
 
 ::: {.quiz #q10-5}
-Why do two siblings, apart from identical twins, never inherit exactly the same DNA from their parents?
+In a population, an X-linked recessive allele has a frequency of 0.1. About what share of the men have the trait?
 
-- [x] Meiosis shuffles chromosomes and crossing over mixes them
-  : Correct. Each egg and sperm gets a different mix (Chapter 3).
-- [ ] Mutations change most genes in every generation
-  : New variants are few: about 60 in each child (Chapter 5).
-- [ ] The older sibling takes the better genes
-  : Each pregnancy gets a new random mix; birth order does not matter.
+- [ ] 1%
+  : This is the share of women with two copies, 0.1 × 0.1.
+- [x] 10%
+  : Correct. A man has one X chromosome, so one copy is enough (Chapters 4 and 7).
+- [ ] 20%
+  : A man has only one copy of the X chromosome, so the frequency is not doubled.
 :::
 
 ::: {.quiz #q10-6}
-In a family tree, a condition appears in every generation, affects both males and females, and passes from father to son. Which pattern fits best?
+A company sells a DNA test that promises to tell parents exactly how tall their baby will become. Why should they doubt it?
 
-- [ ] Autosomal recessive
-  : Recessive conditions often skip generations.
-- [x] Autosomal dominant
-  : Correct. One copy is enough, so the condition appears in each generation, and father-to-son passing makes X-linked inheritance very unlikely (Chapter 4).
-- [ ] X-linked recessive
-  : A father passes his Y, not his X, to his sons.
+- [ ] Height is not inherited
+  : Height is highly heritable (Chapter 6).
+- [ ] A baby's DNA sequence changes completely as the child grows
+  : The DNA sequence stays almost the same throughout life.
+- [x] Height depends on thousands of variants with small effects, and on the environment
+  : Correct. A test like this can give a rough estimate at best (Chapters 6 and 8).
 :::
 
 ::: {.quiz #q10-7}
-The sickle cell variant changes one amino acid in β-globin. What kind of variant is it?
+In a population, 10% of people are carriers of a recessive condition. A program tests 1,000 couples who are not related. In about how many couples are both partners carriers?
 
-- [ ] Nonsense
-  : A nonsense variant creates a stop codon. That is Lily's variant.
-- [x] Missense
-  : Correct. One amino acid is swapped for another (Chapter 5).
-- [ ] Frameshift
-  : A frameshift adds or removes letters and changes every codon after it.
+- [x] 10
+  : Correct. 0.1 × 0.1 = 0.01, and 1% of 1,000 couples is 10 (Chapters 7 and 8).
+- [ ] 100
+  : This is 10% of the couples, the chance for one partner only.
+- [ ] 200
+  : The two chances are multiplied, not added.
 :::
 
 ::: {.quiz #q10-8}
-Most variants in a person's genome are:
+A carrier test reads all the coding parts of *HBB* and finds nothing. The person is still a carrier of β-thalassemia. How is this possible?
 
-- [x] Harmless
-  : Correct. Most variants have no effect on health; only a few cause disease (Chapter 5).
-- [ ] Harmful
-  : Each person carries millions of variants and most cause no problems.
-- [ ] New in that person
-  : Most variants are inherited; only about 60 are new in each child.
+- [ ] Carriers have no variant in their DNA
+  : A carrier has one copy of a disease-causing variant.
+- [x] The variant may lie in a part that the test did not read, such as the promoter
+  : Correct. Variants outside the coding parts can also lower how much protein is made (Chapters 5 and 8).
+- [ ] The test should have been done on another tissue
+  : An inherited variant is present in every tissue.
 :::
 
 ::: {.quiz #q10-9}
-The heritability of height is high. What does this mean?
+In a dominant condition, one copy of a gene makes a harmful protein. The other copy is typical, and one working copy is enough. How could CRISPR help without a supplied template?
 
-- [ ] Your height is mostly fixed by your genes
-  : Heritability describes a population, not a person.
-- [x] In a particular population, much of the variation in height is linked to genetic differences
-  : Correct. It is a population statistic, and it can change if the environment changes (Chapter 6).
-- [ ] Tall parents always have tall children
-  : Children of tall parents are often tall, but not always (Chapter 6).
+- [ ] By writing the typical sequence into the harmful copy
+  : Writing in a chosen sequence needs a template.
+- [ ] By adding a third copy of the gene
+  : Cas9 cuts DNA. It does not add genes.
+- [x] By cutting the harmful copy, so that a quick repair stops it from working
+  : Correct. A quick repair often breaks a gene (Chapters 5 and 9).
 :::
 
 ::: {.quiz #q10-10}
-In a small, isolated population, an allele becomes common purely by chance. This is called:
+An embryo is edited after its cells have begun to divide, and only some of the cells are changed. Years later, the person has a child without the edit. Why?
 
-- [ ] Natural selection
-  : Selection depends on an allele's effect on survival or reproduction.
-- [x] Genetic drift
-  : Correct. Chance changes in allele frequency are strongest in small populations (Chapter 7).
-- [ ] Migration
-  : Migration brings alleles in from other populations.
-:::
-
-::: {.quiz #q10-11}
-Which statement about human genetic variation is correct?
-
-- [ ] Each "race" has its own set of genes
-  : All humans share the same genes. Variants differ gradually across the world.
-- [x] Most genetic variation is found within populations, not between them
-  : Correct (Chapter 7).
-- [ ] People from different continents share no variants
-  : People everywhere share most of their genetic variation.
-:::
-
-::: {.quiz #q10-12}
-A carrier test report says "variant of uncertain significance". What should happen next?
-
-- [ ] Treat it as disease-causing
-  : There is not enough evidence to say that.
-- [x] Do not act on it as if it causes disease; it may be reclassified later
-  : Correct. Most reclassified VUS turn out to be benign (Chapter 8).
-- [ ] Repeat the same test until the answer changes
-  : The test result is not the problem; the evidence about the variant is.
-:::
-
-::: {.quiz #q10-13}
-A screening test is very accurate, but the condition is very rare. Most positive results will be:
-
-- [ ] True positives
-  : When a condition is rare, even a few false positives can outnumber the true cases.
-- [x] False alarms that need a diagnostic test
-  : Correct. This is why a positive screening result should always be followed by a diagnostic test (Chapter 8).
-- [ ] Impossible to interpret
-  : They can be interpreted, using natural frequencies.
-:::
-
-::: {.quiz #q10-14}
-A CRISPR therapy edits a patient's liver cells. Which statement is true?
-
-- [x] It is somatic editing and is not passed to the patient's children
-  : Correct. Only egg, sperm or embryo editing is passed on (Chapter 9).
-- [ ] It is germline editing because DNA is changed
-  : All editing changes DNA. What matters is which cells are changed.
-- [ ] It changes every cell in the body
-  : Only the cells that the editor reaches are changed.
-:::
-
-::: {.quiz #q10-15}
-In the US, GINA protects against genetic discrimination in:
-
-- [ ] All kinds of insurance
-  : GINA does not cover life, disability or long-term care insurance.
-- [x] Health insurance and employment
-  : Correct (Chapter 9).
-- [ ] Nothing; it is only advice
-  : GINA is a federal law.
+- [x] The egg or sperm may have come from cells that were not edited
+  : Correct. The person is a mosaic, and each child develops from a single egg and a single sperm (Chapters 3 and 9).
+- [ ] An edit disappears after a few cell divisions
+  : A change in the DNA sequence is copied each time a cell divides.
+- [ ] Edits in embryos are never passed on
+  : They can be passed on, if they are present in the egg or sperm cells.
 :::
 
 ## Summary
 
-- A clinical case moves from **presentation** to **family history**, **investigations**, **questions** and a **summary**.
-- One family's questions used every part of this book: DNA and proteins, inheritance, family trees, variants, many-gene traits, populations, testing and editing.
-- Good genetic counseling explains risks clearly, often as natural frequencies, lists the options without pushing one, and respects each family's values.
+- When a variant is known in a family, the chance for each relative can be worked out step by step, and a test can replace the estimate.
+- Good genetic counseling explains risks clearly, often as natural frequencies. It lists options without pushing one, and it protects each person's results.
 
 ## Where to go from here
 
-You have completed the core chapters. [Further reading and next steps](where-next.qmd) suggests free resources, including the optional advanced chapters, which return to this family to look at rare and common diseases in more depth.
+You have completed the core chapters. [Further reading and next steps](where-next.qmd) suggests free resources. The optional advanced chapters look at rare and common diseases, and A2 explains the early diabetes in this family.

@@ -1,4 +1,4 @@
-// Case pedigree: guided build of Lily's four-generation family tree, six steps. Usage in an OJS cell:
+// Case pedigree: guided build of the case family's four-generation family tree, six steps. Usage in an OJS cell:
 //   import {casePedigree} from "../components/case-pedigree.js"
 //   casePedigree()
 import { strings } from "./strings.js";
@@ -6,36 +6,40 @@ import { pedigreeSvg, wrapSvg } from "./pedigree-draw.js";
 
 const T = strings.casePedigree;
 let uid = 0;
+// Notes break onto two lines so they stay clear of the descent lines.
+const NOTE_DIABETES = T.noteDiabetes.replace(" ", "|");
 
 // Compact person builder: [id, sex, gen, x, name, parents, partner, flags]
 const P = (id, sex, gen, x, name = "", parents = null, partner = null, flags = {}) =>
   ({ id, sex, gen, x, affected: false, name, ...(parents ? { parents } : {}), ...(partner ? { partner } : {}), ...flags });
 
 // x is in slot units (same layout as assets/svg/ch04-case-pedigree.svg). "step" = step that adds the person.
+const person = (id, label, sex, gen, x, parents = null, partner = null, flags = {}) =>
+  P(id, sex, gen, x, label, parents, partner, flags);
 const FAMILY = [
-  { ...P("lily", "f", 3, 3, "Lily", ["thomas", "sarah"], null, { affected: true, proband: true }), step: 1 },
-  { ...P("thomas", "m", 2, 2, "Thomas", ["peter", "margaret"], "sarah", { consanguineous: true }), step: 2 },
-  { ...P("sarah", "f", 2, 3, "Sarah", ["john", "anne"]), step: 2 },
-  { ...P("jack", "m", 3, 2, "Jack", ["thomas", "sarah"]), step: 2 },
-  { ...P("i1", "m", 0, 2.5, "", null, "i2", { deceased: true }), step: 3 },
-  { ...P("i2", "f", 0, 3.5, "", null, null, { deceased: true }), step: 3 },
-  { ...P("peter", "m", 1, 2, "Peter", ["i1", "i2"], "margaret"), step: 3 },
-  { ...P("margaret", "f", 1, 1, "Margaret"), step: 3 },
-  { ...P("john", "m", 1, 4, "John", ["i1", "i2"], "anne"), step: 3 },
-  { ...P("anne", "f", 1, 5, "Anne"), step: 3 },
-  { ...P("emma", "f", 2, 1, "Emma", ["peter", "margaret"], "paul"), step: 4 },
-  { ...P("paul", "m", 2, 0, "Paul|" + T.noteDiabetes), step: 4 },
-  { ...P("mark", "m", 2, 4, "Mark", ["john", "anne"], "laura"), step: 4 },
-  { ...P("laura", "f", 2, 5, "Laura"), step: 4 },
-  { ...P("helen", "f", 2, 6, "Helen", ["john", "anne"], "david"), step: 4 },
-  { ...P("david", "m", 2, 7, "David"), step: 4 },
-  { ...P("oliver", "m", 3, 0, "Oliver|" + T.noteDiabetes, ["emma", "paul"]), step: 4 },
-  { ...P("grace", "f", 3, 1, "Grace", ["emma", "paul"]), step: 4 },
-  { ...P("chloe", "f", 3, 4.5, "Chloe", ["mark", "laura"]), step: 4 },
-  { ...P("ben", "m", 3, 6.5, "Ben", ["helen", "david"]), step: 4 },
+  { ...person("iv4", "IV-4", "f", 3, 5, ["iii5", "iii6"], null, { affected: true, proband: true }), step: 1 },
+  { ...person("iii5", "III-5", "f", 2, 4, ["ii1", "ii2"], "iii6", { consanguineous: true }), step: 2 },
+  { ...person("iii6", "III-6", "m", 2, 5, ["ii3", "ii4"]), step: 2 },
+  { ...person("iv3", "IV-3", "m", 3, 4, ["iii5", "iii6"]), step: 2 },
+  { ...person("i1", "I-1", "m", 0, 3.5, null, "i2", { deceased: true }), step: 3 },
+  { ...person("i2", "I-2", "f", 0, 4.5, null, null, { deceased: true }), step: 3 },
+  { ...person("ii1", "II-1", "f", 1, 2, null, "ii2"), step: 3 },
+  { ...person("ii2", "II-2", "m", 1, 3, ["i1", "i2"]), step: 3 },
+  { ...person("ii3", "II-3", "m", 1, 5, ["i1", "i2"], "ii4"), step: 3 },
+  { ...person("ii4", "II-4", "f", 1, 6), step: 3 },
+  { ...person("iii1", "III-1", "m", 2, 0, null, "iii2"), step: 4 },
+  { ...person("iii2", "III-2", "f", 2, 1, ["ii1", "ii2"]), step: 4 },
+  { ...person("iii3", "III-3", "m", 2, 2, ["ii1", "ii2"], "iii4"), step: 4 },
+  { ...person("iii4", "III-4", "f", 2, 3), step: 4 },
+  { ...person("iii7", "III-7", "f", 2, 6, ["ii3", "ii4"], "iii8"), step: 4 },
+  { ...person("iii8", "III-8|" + NOTE_DIABETES, "m", 2, 7), step: 4 },
+  { ...person("iv1", "IV-1", "m", 3, 0.5, ["iii1", "iii2"]), step: 4 },
+  { ...person("iv2", "IV-2", "f", 3, 2.5, ["iii3", "iii4"]), step: 4 },
+  { ...person("iv5", "IV-5|" + NOTE_DIABETES, "m", 3, 6, ["iii7", "iii8"]), step: 4 },
+  { ...person("iv6", "IV-6", "f", 3, 7, ["iii7", "iii8"]), step: 4 },
 ];
-const CARRIERS = { thomas: 5, sarah: 5, chloe: 6 };   // id -> step that adds the carrier dot
-const TESTED_NOTE = { ben: 6 };                        // id -> step that adds the "tested" note
+const CARRIERS = { iii5: 5, iii6: 5, iv2: 6 };         // id -> step that adds the carrier dot
+const TESTED_NOTE = { iv1: 6 };                        // id -> step that adds the "tested" note
 const LAYOUT = { size: 40, unit: 92, pitch: 128, left: 50, fontSize: 16, names: true, right: 16 };
 
 // Pedigree after `stage` steps are solved (0 = empty). The canvas size is fixed so the drawing does not jump.
@@ -44,14 +48,14 @@ export function pedigreeAt(stage) {
   const ids = new Set(FAMILY.filter((p) => p.step <= stage).map((p) => p.id));
   const people = FAMILY.filter((p) => ids.has(p.id)).map(({ step, ...p }) => {
     const q = { ...p, carrier: !!CARRIERS[p.id] && CARRIERS[p.id] <= stage };
-    if (TESTED_NOTE[p.id] && TESTED_NOTE[p.id] <= stage) q.name = `${p.name}|${T.noteTested}`;
+    if (TESTED_NOTE[p.id] && TESTED_NOTE[p.id] <= stage) q.name = `${p.name}|${T.noteTested.replace(" ", "|")}`;
     if (q.parents && !(ids.has(q.parents[0]) && ids.has(q.parents[1]))) delete q.parents;
     if (q.partner && !ids.has(q.partner)) delete q.partner;
     return q;
   });
   if (!people.length) return { body: "", width: full.width, height: full.height };
   const minX = Math.min(...people.map((p) => p.x));
-  const extra = ids.has("chloe") && ids.has("ben") ? [{ a: "chloe", b: "ben", dashed: true, label: T.engaged }] : [];
+  const extra = ids.has("iv1") && ids.has("iv2") ? [{ a: "iv1", b: "iv2", dashed: true, label: T.engaged }] : [];
   const d = pedigreeSvg(people, { ...LAYOUT, left: LAYOUT.left + minX * LAYOUT.unit, extraCouples: extra });
   return { body: d.body, width: full.width, height: full.height };
 }
