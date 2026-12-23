@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif" font-size="16">
+<title id="t">The obesity signal lies in FTO but acts on IRX3 and IRX5</title>
+<desc id="d">Schematic of part of chromosome 16, not to scale. Three genes lie in order from left to right: FTO, IRX3 and IRX5. Above FTO, dots rise to a peak above a dashed threshold line, the strongest obesity signal. Inside FTO is an enhancer, a switch region. Arrows from the enhancer lead to IRX3 and IRX5 and show that it raises the activity of these two genes.</desc>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker>
+</defs>
+<rect id="background" width="760" height="400" fill="#fff"/>
+<text x="10" y="24" font-size="18" font-weight="700">Part of chromosome 16 (not to scale)</text>
+<g id="signal" fill="#0072B2"><circle cx="92" cy="214" r="5"/><circle cx="104" cy="196" r="5"/><circle cx="108" cy="218" r="5"/><circle cx="118" cy="178" r="5"/><circle cx="122" cy="205" r="5"/><circle cx="130" cy="152" r="5"/><circle cx="134" cy="186" r="5"/><circle cx="140" cy="122" r="5"/><circle cx="146" cy="164" r="5"/><circle cx="150" cy="82" r="5"/><circle cx="154" cy="108" r="5"/><circle cx="160" cy="136" r="5"/><circle cx="166" cy="168" r="5"/><circle cx="170" cy="200" r="5"/><circle cx="180" cy="184" r="5"/><circle cx="188" cy="212" r="5"/><circle cx="200" cy="218" r="5"/><circle cx="228" cy="216" r="5"/><circle cx="262" cy="220" r="5"/><circle cx="300" cy="212" r="5"/><circle cx="346" cy="218" r="5"/><circle cx="390" cy="214" r="5"/><circle cx="470" cy="219" r="5"/><circle cx="545" cy="213" r="5"/><circle cx="615" cy="220" r="5"/><circle cx="690" cy="215" r="5"/></g>
+<path d="M60 144 H730" stroke="#000" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="730" y="136" text-anchor="end">significance threshold</text>
+<text x="170" y="86" font-weight="700">Strongest obesity signal</text>
+<path id="dna" d="M10 250 H750" stroke="#000" stroke-width="3"/>
+<g id="genes" fill="#f1f3f5" stroke="#000" stroke-width="2">
+<rect x="40" y="228" width="390" height="44"/>
+<rect x="500" y="228" width="90" height="44"/>
+<rect x="640" y="228" width="90" height="44"/>
+</g>
+<g id="gene-names" font-size="18" font-weight="700" font-style="italic" text-anchor="middle">
+<text x="330" y="256">FTO</text>
+<text x="545" y="256">IRX3</text>
+<text x="685" y="256">IRX5</text>
+</g>
+<rect id="enhancer" x="126" y="234" width="48" height="32" fill="#E69F00" stroke="#000" stroke-width="3"/>
+<path d="M174 236 L212 196" stroke="#000" stroke-width="1.5"/>
+<text x="216" y="194">Enhancer (switch region)</text>
+<g id="arrows" fill="none" stroke="#000" stroke-width="3">
+<path d="M162 267 C230 335 470 335 540 276" marker-end="url(#ar)"/>
+<path d="M140 267 C170 390 620 390 684 276" marker-end="url(#ar)"/>
+</g>
+<text x="400" y="388" text-anchor="middle">raises the activity of these two genes</text>
+</svg>

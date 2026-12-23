@@ -1247,7 +1247,7 @@ export const strings =
     "note": "These are teaching examples. Real care decisions depend on a full medical assessment.",
     "profiles": [
       {
-        "name": "Hannah",
+        "name": "Patient 1",
         "age": 24,
         "text": "Diabetes diagnosed at 21, at a healthy weight. Her mother and grandfather were both diagnosed with diabetes in their twenties. Tests for the antibodies of type 1 diabetes are negative.",
         "answer": "mono",
@@ -1271,7 +1271,7 @@ export const strings =
         ]
       },
       {
-        "name": "Robert",
+        "name": "Patient 2",
         "age": 56,
         "text": "Diabetes diagnosed at 53. He has a high body weight and exercises rarely. Two of his brothers were diagnosed in their fifties.",
         "answer": "poly",
@@ -1295,9 +1295,9 @@ export const strings =
         ]
       },
       {
-        "name": "Leo",
+        "name": "Patient 3",
         "age": 4,
-        "text": "Severe obesity since infancy, with constant hunger.",
+        "text": "He has had severe obesity since infancy, with constant hunger.",
         "answer": "mono",
         "why": "Severe obesity from very early childhood with intense hunger can point to a single-gene cause, such as variants in MC4R.",
         "steps": [
@@ -1319,7 +1319,7 @@ export const strings =
         ]
       },
       {
-        "name": "Mia",
+        "name": "Patient 4",
         "age": 15,
         "text": "Her weight has risen steadily since age 10. Several relatives have a high body weight.",
         "answer": "poly",
@@ -1345,7 +1345,7 @@ export const strings =
     ],
     "fallback": {
       "title": "Monogenic or polygenic: four fictional patients and their answers",
-      "desc": "Four fictional patients. Hannah, 24, young-onset diabetes in every generation: monogenic, next step a genetic test for MODY genes. Robert, 56, later-onset diabetes with a high body weight: polygenic, next step standard type 2 diabetes care. Leo, 4, severe obesity since infancy: monogenic, next step a genetic test for monogenic obesity genes. Mia, 15, gradual weight gain with a family pattern: polygenic, next step support with food, activity and sleep."
+      "desc": "Four fictional patients. Patient 1, 24, young-onset diabetes in every generation: monogenic, next step a genetic test for MODY genes. Patient 2, 56, later-onset diabetes with a high body weight: polygenic, next step standard type 2 diabetes care. Patient 3, 4, severe obesity since infancy: monogenic, next step a genetic test for monogenic obesity genes. Patient 4, 15, gradual weight gain with a family pattern: polygenic, next step support with food, activity and sleep."
     }
   },
   "prsExplorer": {

@@ -491,14 +491,14 @@ In the online version, each quiz question gives instant feedback on every option
 **Question A2.4.** Correct answer: B.
 
 - A. That gene causes the trait — The peak marks a region. The causal gene may be nearby, as with *FTO* and *IRX3*/*IRX5*.
-- B. Variants in that region are linked to the trait; the causal gene still has to be found — Correct. Follow-up studies are needed to find which variant and gene matter.
+- B. Variants in that region are linked to the trait, but the causal gene still has to be found — Correct. Follow-up studies are needed to find which variant and gene matter.
 - C. Everyone with the variant will have the trait — GWAS variants usually have tiny effects.
 
 **Question A2.5.** Correct answer: B.
 
-- A. Sam will develop heart disease — Many people with a high score do not develop the condition. In one analysis, about 7 in 8 people aged 50 in the top 2.5% for coronary artery disease would not be expected to develop it within 10 years.
-- B. Sam's chance is higher than average, but not certain, and lifestyle can still lower it — Correct. A score describes risk, not destiny.
-- C. Sam's genes are faulty — A high score reflects many common variants, each with a tiny effect, that everyone carries in some mix.
+- A. The person will develop heart disease — Many people with a high score do not develop the condition.
+- B. The chance is higher than average, but not certain, and lifestyle can still lower it — Correct. A score describes risk, not destiny.
+- C. The person's genes are faulty — A high score reflects many common variants, each with a tiny effect, that everyone carries in some mix.
 
 **Question A2.6.** Correct answer: B.
 
@@ -759,11 +759,11 @@ In the online version, each quiz question gives instant feedback on every option
 
 ### The genetics of common complex disorders {.unnumbered}
 
-**Practice case A2.1** (**Oliver's high blood sugar**)
+**Practice case A2.1** (**High blood sugar at 17**)
 
 1. Young onset, diabetes in three generations (a dominant pattern) and a healthy weight.
-2. People with *HNF1A*-MODY are very sensitive to sulfonylurea tablets, and many can stop insulin after a genetic diagnosis [@shepherd2009]. Paul's doctor may try a switch.
-3. 1 in 2, because Paul has one copy. Testing could tell her for certain, and she can choose when to be tested.
+2. People with *HNF1A*-MODY are very sensitive to sulfonylurea tablets, and many can stop insulin after a genetic diagnosis [@shepherd2009]. His doctor may try a switch.
+3. 1 in 2, because her father has one copy. A test could tell her for certain. At 14, she can take part in that decision with her parents.
 
 **Practice case A2.2** (**MC4R and severe childhood obesity**)
 

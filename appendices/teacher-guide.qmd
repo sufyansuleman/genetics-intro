@@ -663,7 +663,7 @@ Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38
 
 1. Explain why common variants usually have small effects and rare variants can have large ones.
 2. Place conditions on the frequency–effect spectrum, from single-gene to many-gene.
-3. Read a simplified Manhattan plot and explain why a GWAS hit is often not the causal gene.
+3. Explain what a peak in a Manhattan plot shows, and why the gene at the peak is often not the causal gene.
 4. Explain what polygenic scores can and cannot predict.
 5. Compare a single-gene and a many-gene form of the same trait, and explain why the diagnosis matters.
 
@@ -680,13 +680,31 @@ Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38
 
 Safety: No hazards.
 
-In groups, learners place each card on the chart and write one sentence explaining its position, then say which cards were hardest to place and compare their chart with the interactive version. From the chapter: rare variants with large effects cause single-gene conditions (such as thalassemia); common variants with small effects shape traits such as height and type 2 diabetes; common variants with large effects are rare exceptions that became common because selection favored them (lactase persistence, and thalassemia and sickle cell variants where malaria was common). These two variants are rare worldwide but common where malaria was common, so both a "rare" and a "common" placement are defensible if the group explains it. For cards the chapter text does not place, use the interactive version.
+In groups, learners place each card on the chart and write one sentence explaining its position. They then say which cards were hardest to place, and compare their chart with that of another group. On the website, they can also compare it with the interactive version.
+
+Answer key:
+
+| Card | Place on the chart |
+|---|---|
+| *HBB* thalassemia variant | Rare, large effect. Common where malaria was common |
+| Sickle cell variant | Rare, large effect. Common where malaria was common |
+| Huntington disease | Rare, large effect |
+| *HNF1A*-MODY | Rare, large effect |
+| Achondroplasia (*FGFR3*) | Rare, large effect |
+| *MC4R* variant | Rare, large to intermediate effect. Two altered copies have a stronger effect than one |
+| Type 2 diabetes GWAS variant | Common, small effect |
+| BMI GWAS variant | Common, small effect |
+| Height GWAS variant | Common, small effect |
+| Lactase persistence | Common, large effect. An exception that selection favored |
+
+For the two *HBB* variants, accept both a "rare" and a "common" placement if the group explains it.
 
 ### Discussion questions
 
 1. Why does natural selection keep variants with large harmful effects rare, and why can variants with tiny effects become common?
 2. A polygenic score puts someone in the top 2.5% for coronary artery disease. What would you want them to understand, and what would you not want them to conclude?
 3. Why does a genetic diagnosis of MODY matter for treatment, when most diabetes is not caused by one gene?
+4. A company offers polygenic scores for embryos. What would you want parents to know before they decide?
 
 ### Worksheet
 
@@ -701,7 +719,7 @@ In groups, learners place each card on the chart and write one sentence explaini
 ::: {.callout-note collapse="true" title="Worksheet answers"}
 1. Rare variants with large effects cause single-gene conditions. Common variants with small effects, together, shape traits such as height.
 2. A region linked to the trait, not necessarily the gene that causes the effect, because neighboring variants are inherited together.
-3. Any two of: many people with a high score do not develop the condition, and many who develop it do not have a high score; lifestyle still matters; scores work less well across ancestries.
+3. Any two of: many people with a high score do not develop the condition, and many who develop it do not have a high score. Lifestyle still matters. Scores work less well across ancestries.
 4. Any one of: diagnosis at a young age, with a parent and grandparent diagnosed young (a dominant pattern); not being overweight.
-5. Variants in *MC4R*. No: most obesity is polygenic, and among people with severe childhood obesity in the study, only 5.8% carried *MC4R* variants.
+5. Variants in *MC4R*. No, because most obesity is polygenic. Among people with severe childhood obesity in the study, only 5.8% carried *MC4R* variants.
 :::
