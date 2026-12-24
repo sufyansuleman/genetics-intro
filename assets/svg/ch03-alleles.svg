@@ -1,32 +1,238 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-<title id="t">Alleles on a pair of chromosomes</title>
-<desc id="d">A chromosome pair: a plain blue chromosome from the mother with allele A, and a hatched yellow chromosome from the father with allele a at the same position. Below, three genotypes: AA homozygous, Aa heterozygous and aa homozygous.</desc>
-<defs><pattern id="hatchO" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#E69F00"/><rect width="2.5" height="8" fill="#6b4a00"/></pattern></defs>
-<g id="pair" font-size="21" fill="#111">
-<text x="10" y="59" font-weight="700">from mother</text>
-<text x="10" y="129" font-weight="700">from father</text>
-<rect x="170" y="36" width="540" height="32" rx="16" fill="#0072B2" stroke="#111" stroke-width="2"/>
-<rect x="170" y="106" width="540" height="32" rx="16" fill="#E69F00" stroke="none"/><rect x="170" y="106" width="540" height="32" rx="16" fill="url(#hatchO)" stroke="#111" stroke-width="2"/>
-<rect x="404" y="24" width="72" height="126" rx="6" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
-<g fill="#fff" stroke="#111" stroke-width="2"><rect x="420" y="32" width="40" height="40"/><rect x="420" y="102" width="40" height="40"/></g>
-<g font-size="28" font-weight="700" font-style="italic" text-anchor="middle"><text x="440" y="62">A</text><text x="440" y="131">a</text></g>
-<text x="730" y="59">allele <tspan font-style="italic">A</tspan></text>
-<text x="730" y="129">allele <tspan font-style="italic">a</tspan></text>
-<text x="440" y="178" text-anchor="middle">the same gene, at the same position</text>
-</g>
-<line x1="10" y1="200" x2="890" y2="200" stroke="#999" stroke-width="1.5"/>
-<text x="450" y="234" font-size="22" font-weight="700" text-anchor="middle" fill="#111">Three possible genotypes</text>
-<g id="chromosomes" stroke="#111" stroke-width="2">
-<g fill="#0072B2"><rect x="50" y="260" width="220" height="28" rx="14"/><rect x="340" y="260" width="220" height="28" rx="14"/><rect x="630" y="260" width="220" height="28" rx="14"/></g>
-<g fill="url(#hatchO)"><rect x="50" y="316" width="220" height="28" rx="14"/><rect x="340" y="316" width="220" height="28" rx="14"/><rect x="630" y="316" width="220" height="28" rx="14"/></g>
-<g fill="#fff"><rect x="143" y="257" width="34" height="34"/><rect x="143" y="313" width="34" height="34"/><rect x="433" y="257" width="34" height="34"/><rect x="433" y="313" width="34" height="34"/><rect x="723" y="257" width="34" height="34"/><rect x="723" y="313" width="34" height="34"/></g>
-</g>
-<g id="allele-letters" font-size="24" font-weight="700" font-style="italic" text-anchor="middle" fill="#111">
-<text x="160" y="283">A</text><text x="160" y="339">A</text><text x="450" y="283">A</text><text x="450" y="338">a</text><text x="740" y="282">a</text><text x="740" y="338">a</text>
-</g>
-<g id="genotype-labels" text-anchor="middle" fill="#111">
-<g font-size="26" font-weight="700" font-style="italic"><text x="160" y="386">AA</text><text x="450" y="386">Aa</text><text x="740" y="386">aa</text></g>
-<g font-size="21"><text x="160" y="418">homozygous</text><text x="450" y="418">heterozygous</text><text x="740" y="418">homozygous</text></g>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 215.43" width="425.2pt" height="215.43pt">
+  <defs>
+    <clipPath id="clip-2"><path d="M30.5 29.5 C30.5 22.17 41.5 22.17 41.5 29.5 L41.5 69.22 C41.5 72.24 38.48 73.75 38.48 75.27 C38.48 76.78 41.5 78.29 41.5 81.32 L41.5 183.5 C41.5 190.83 30.5 190.83 30.5 183.5 L30.5 81.32 C30.5 78.29 33.52 76.78 33.52 75.27 C33.52 73.75 30.5 72.24 30.5 69.22 Z"/></clipPath>
+    <clipPath id="clip-4"><path d="M52.5 29.5 C52.5 22.17 63.5 22.17 63.5 29.5 L63.5 69.22 C63.5 72.24 60.48 73.75 60.48 75.27 C60.48 76.78 63.5 78.29 63.5 81.32 L63.5 183.5 C63.5 190.83 52.5 190.83 52.5 183.5 L52.5 81.32 C52.5 78.29 55.52 76.78 55.52 75.27 C55.52 73.75 52.5 72.24 52.5 69.22 Z"/></clipPath>
+    <pattern id="hatch-B87F00-45-26-none" patternUnits="userSpaceOnUse" width="2.6" height="2.6" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2.6" stroke="#B87F00" stroke-width="0.7"/></pattern>
+    <clipPath id="clip-7"><path d="M145 27.5 C145 22.83 152 22.83 152 27.5 L152 34.15 C152 36.08 150.07 37.04 150.07 38 C150.07 38.96 152 39.92 152 41.85 L152 64.5 C152 69.17 145 69.17 145 64.5 L145 41.85 C145 39.92 146.93 38.96 146.93 38 C146.93 37.04 145 36.08 145 34.15 Z"/></clipPath>
+    <clipPath id="clip-9"><path d="M156 27.5 C156 22.83 163 22.83 163 27.5 L163 34.15 C163 36.08 161.07 37.04 161.07 38 C161.07 38.96 163 39.92 163 41.85 L163 64.5 C163 69.17 156 69.17 156 64.5 L156 41.85 C156 39.92 157.93 38.96 157.93 38 C157.93 37.04 156 36.08 156 34.15 Z"/></clipPath>
+    <clipPath id="clip-12"><path d="M194.6 27.5 C194.6 22.83 201.6 22.83 201.6 27.5 L201.6 34.15 C201.6 36.08 199.67 37.04 199.67 38 C199.67 38.96 201.6 39.92 201.6 41.85 L201.6 64.5 C201.6 69.17 194.6 69.17 194.6 64.5 L194.6 41.85 C194.6 39.92 196.53 38.96 196.53 38 C196.53 37.04 194.6 36.08 194.6 34.15 Z"/></clipPath>
+    <clipPath id="clip-14"><path d="M205.6 27.5 C205.6 22.83 212.6 22.83 212.6 27.5 L212.6 34.15 C212.6 36.08 210.67 37.04 210.67 38 C210.67 38.96 212.6 39.92 212.6 41.85 L212.6 64.5 C212.6 69.17 205.6 69.17 205.6 64.5 L205.6 41.85 C205.6 39.92 207.53 38.96 207.53 38 C207.53 37.04 205.6 36.08 205.6 34.15 Z"/></clipPath>
+    <clipPath id="clip-17"><path d="M244.2 27.5 C244.2 22.83 251.2 22.83 251.2 27.5 L251.2 34.15 C251.2 36.08 249.27 37.04 249.27 38 C249.27 38.96 251.2 39.92 251.2 41.85 L251.2 64.5 C251.2 69.17 244.2 69.17 244.2 64.5 L244.2 41.85 C244.2 39.92 246.12 38.96 246.12 38 C246.12 37.04 244.2 36.08 244.2 34.15 Z"/></clipPath>
+    <clipPath id="clip-19"><path d="M255.2 27.5 C255.2 22.83 262.2 22.83 262.2 27.5 L262.2 34.15 C262.2 36.08 260.27 37.04 260.27 38 C260.27 38.96 262.2 39.92 262.2 41.85 L262.2 64.5 C262.2 69.17 255.2 69.17 255.2 64.5 L255.2 41.85 C255.2 39.92 257.12 38.96 257.12 38 C257.12 37.04 255.2 36.08 255.2 34.15 Z"/></clipPath>
+    <clipPath id="clip-22"><path d="M293.8 27.5 C293.8 22.83 300.8 22.83 300.8 27.5 L300.8 34.15 C300.8 36.08 298.88 37.04 298.88 38 C298.88 38.96 300.8 39.92 300.8 41.85 L300.8 64.5 C300.8 69.17 293.8 69.17 293.8 64.5 L293.8 41.85 C293.8 39.92 295.73 38.96 295.73 38 C295.73 37.04 293.8 36.08 293.8 34.15 Z"/></clipPath>
+    <clipPath id="clip-24"><path d="M304.8 27.5 C304.8 22.83 311.8 22.83 311.8 27.5 L311.8 34.15 C311.8 36.08 309.88 37.04 309.88 38 C309.88 38.96 311.8 39.92 311.8 41.85 L311.8 64.5 C311.8 69.17 304.8 69.17 304.8 64.5 L304.8 41.85 C304.8 39.92 306.73 38.96 306.73 38 C306.73 37.04 304.8 36.08 304.8 34.15 Z"/></clipPath>
+    <clipPath id="clip-27"><path d="M343.4 27.5 C343.4 22.83 350.4 22.83 350.4 27.5 L350.4 34.15 C350.4 36.08 348.47 37.04 348.47 38 C348.47 38.96 350.4 39.92 350.4 41.85 L350.4 64.5 C350.4 69.17 343.4 69.17 343.4 64.5 L343.4 41.85 C343.4 39.92 345.32 38.96 345.32 38 C345.32 37.04 343.4 36.08 343.4 34.15 Z"/></clipPath>
+    <clipPath id="clip-29"><path d="M354.4 27.5 C354.4 22.83 361.4 22.83 361.4 27.5 L361.4 34.15 C361.4 36.08 359.47 37.04 359.47 38 C359.47 38.96 361.4 39.92 361.4 41.85 L361.4 64.5 C361.4 69.17 354.4 69.17 354.4 64.5 L354.4 41.85 C354.4 39.92 356.32 38.96 356.32 38 C356.32 37.04 354.4 36.08 354.4 34.15 Z"/></clipPath>
+    <clipPath id="clip-32"><path d="M393 27.5 C393 22.83 400 22.83 400 27.5 L400 34.15 C400 36.08 398.07 37.04 398.07 38 C398.07 38.96 400 39.92 400 41.85 L400 64.5 C400 69.17 393 69.17 393 64.5 L393 41.85 C393 39.92 394.93 38.96 394.93 38 C394.93 37.04 393 36.08 393 34.15 Z"/></clipPath>
+    <clipPath id="clip-34"><path d="M404 27.5 C404 22.83 411 22.83 411 27.5 L411 34.15 C411 36.08 409.07 37.04 409.07 38 C409.07 38.96 411 39.92 411 41.85 L411 64.5 C411 69.17 404 69.17 404 64.5 L404 41.85 C404 39.92 405.93 38.96 405.93 38 C405.93 37.04 404 36.08 404 34.15 Z"/></clipPath>
+  </defs>
+  <text x="2" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <text x="47" y="14" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">chromosome 9</text>
+  <g id="chromosome-mother-1">
+    <g clip-path="url(#clip-2)">
+      <rect x="30.5" y="24" width="11" height="165" fill="#99C7E0" stroke="none"/>
+    </g>
+    <path d="M30.5 29.5 C30.5 22.17 41.5 22.17 41.5 29.5 L41.5 69.22 C41.5 72.24 38.48 73.75 38.48 75.27 C38.48 76.78 41.5 78.29 41.5 81.32 L41.5 183.5 C41.5 190.83 30.5 190.83 30.5 183.5 L30.5 81.32 C30.5 78.29 33.52 76.78 33.52 75.27 C33.52 73.75 30.5 72.24 30.5 69.22 Z" fill="none" stroke="#0072B2" stroke-width="1.1"/>
+  </g>
+  <rect x="30.5" y="181.27" width="11" height="3.2" fill="#1A1A1A" stroke="none"/>
+  <text x="25.5" y="185.87" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">A</text>
+  <g id="chromosome-father-3">
+    <g clip-path="url(#clip-4)">
+      <rect x="52.5" y="24" width="11" height="165" fill="#F5D999" stroke="none"/>
+      <rect x="52.5" y="24" width="11" height="165" fill="url(#hatch-B87F00-45-26-none)" stroke="none"/>
+    </g>
+    <path d="M52.5 29.5 C52.5 22.17 63.5 22.17 63.5 29.5 L63.5 69.22 C63.5 72.24 60.48 73.75 60.48 75.27 C60.48 76.78 63.5 78.29 63.5 81.32 L63.5 183.5 C63.5 190.83 52.5 190.83 52.5 183.5 L52.5 81.32 C52.5 78.29 55.52 76.78 55.52 75.27 C55.52 73.75 52.5 72.24 52.5 69.22 Z" fill="none" stroke="#E69F00" stroke-width="1.1"/>
+  </g>
+  <rect x="52.5" y="181.27" width="11" height="3.2" fill="#1A1A1A" stroke="none"/>
+  <text x="68.5" y="185.87" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">O</text>
+  <text x="36" y="202" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">from the</text>
+  <text x="36" y="211.44" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">mother</text>
+  <text x="58" y="202" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">from the</text>
+  <text x="58" y="211.44" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">father</text>
+  <text x="84" y="165.87" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-style="italic">ABO</text>
+  <text x="84" y="175.87" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">gene</text>
+  <path d="M83 168.87 L62.5 182.37" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+  <circle cx="62.5" cy="182.37" r="1.1" fill="#1A1A1A" stroke="none"/>
+  <text x="77" y="78.27" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">centromere</text>
+  <path d="M75 75.27 L61 75.27" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+  <circle cx="61" cy="75.27" r="1.1" fill="#6E6E6E" stroke="none"/>
+  <text x="128" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <g id="genotype-AA-5">
+    <g id="chromosome-mother-6">
+      <g clip-path="url(#clip-7)">
+        <rect x="145" y="24" width="7" height="44" fill="#99C7E0" stroke="none"/>
+      </g>
+      <path d="M145 27.5 C145 22.83 152 22.83 152 27.5 L152 34.15 C152 36.08 150.07 37.04 150.07 38 C150.07 38.96 152 39.92 152 41.85 L152 64.5 C152 69.17 145 69.17 145 64.5 L145 41.85 C145 39.92 146.93 38.96 146.93 38 C146.93 37.04 145 36.08 145 34.15 Z" fill="none" stroke="#0072B2" stroke-width="1"/>
+    </g>
+    <rect x="145" y="56" width="7" height="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="140" y="60.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">A</text>
+    <g id="chromosome-father-8">
+      <g clip-path="url(#clip-9)">
+        <rect x="156" y="24" width="7" height="44" fill="#F5D999" stroke="none"/>
+        <rect x="156" y="24" width="7" height="44" fill="url(#hatch-B87F00-45-26-none)" stroke="none"/>
+      </g>
+      <path d="M156 27.5 C156 22.83 163 22.83 163 27.5 L163 34.15 C163 36.08 161.07 37.04 161.07 38 C161.07 38.96 163 39.92 163 41.85 L163 64.5 C163 69.17 156 69.17 156 64.5 L156 41.85 C156 39.92 157.93 38.96 157.93 38 C157.93 37.04 156 36.08 156 34.15 Z" fill="none" stroke="#E69F00" stroke-width="1"/>
+    </g>
+    <rect x="156" y="56" width="7" height="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="168" y="60.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">A</text>
+    <text x="154" y="84" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">AA</text>
+    <path d="M137 116 C137 106 144.65 106 148.05 109 C151.45 112 156.55 112 159.95 109 C163.35 106 171 106 171 116 C171 126 163.35 126 159.95 123 C156.55 120 151.45 120 148.05 123 C144.65 126 137 126 137 116 Z" fill="#E8B4A8" stroke="#8E3B2C" stroke-width="0.75"/>
+    <line x1="143" y1="107" x2="141.33" y2="100.72" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M140.23 96.56 L144.52 99.87 L138.14 101.56 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.5"/>
+    <line x1="165" y1="107" x2="166.68" y2="100.72" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M167.78 96.57 L169.86 101.57 L163.49 99.87 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.5"/>
+    <line x1="143" y1="125" x2="141.33" y2="131.28" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M140.23 135.44 L138.14 130.44 L144.52 132.13 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.5"/>
+    <line x1="165" y1="125" x2="166.68" y2="131.28" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M167.78 135.43 L163.49 132.13 L169.86 130.43 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="154" y="153" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">group A</text>
+    <text x="154" y="165" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">homozygous</text>
+  </g>
+  <g id="genotype-AO-10">
+    <g id="chromosome-mother-11">
+      <g clip-path="url(#clip-12)">
+        <rect x="194.6" y="24" width="7" height="44" fill="#99C7E0" stroke="none"/>
+      </g>
+      <path d="M194.6 27.5 C194.6 22.83 201.6 22.83 201.6 27.5 L201.6 34.15 C201.6 36.08 199.67 37.04 199.67 38 C199.67 38.96 201.6 39.92 201.6 41.85 L201.6 64.5 C201.6 69.17 194.6 69.17 194.6 64.5 L194.6 41.85 C194.6 39.92 196.53 38.96 196.53 38 C196.53 37.04 194.6 36.08 194.6 34.15 Z" fill="none" stroke="#0072B2" stroke-width="1"/>
+    </g>
+    <rect x="194.6" y="56" width="7" height="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="189.6" y="60.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">A</text>
+    <g id="chromosome-father-13">
+      <g clip-path="url(#clip-14)">
+        <rect x="205.6" y="24" width="7" height="44" fill="#F5D999" stroke="none"/>
+        <rect x="205.6" y="24" width="7" height="44" fill="url(#hatch-B87F00-45-26-none)" stroke="none"/>
+      </g>
+      <path d="M205.6 27.5 C205.6 22.83 212.6 22.83 212.6 27.5 L212.6 34.15 C212.6 36.08 210.67 37.04 210.67 38 C210.67 38.96 212.6 39.92 212.6 41.85 L212.6 64.5 C212.6 69.17 205.6 69.17 205.6 64.5 L205.6 41.85 C205.6 39.92 207.53 38.96 207.53 38 C207.53 37.04 205.6 36.08 205.6 34.15 Z" fill="none" stroke="#E69F00" stroke-width="1"/>
+    </g>
+    <rect x="205.6" y="56" width="7" height="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="217.6" y="60.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">O</text>
+    <text x="203.6" y="84" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">AO</text>
+    <path d="M186.6 116 C186.6 106 194.25 106 197.65 109 C201.05 112 206.15 112 209.55 109 C212.95 106 220.6 106 220.6 116 C220.6 126 212.95 126 209.55 123 C206.15 120 201.05 120 197.65 123 C194.25 126 186.6 126 186.6 116 Z" fill="#E8B4A8" stroke="#8E3B2C" stroke-width="0.75"/>
+    <line x1="192.6" y1="107" x2="190.93" y2="100.72" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M189.83 96.56 L194.12 99.87 L187.74 101.56 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.5"/>
+    <line x1="214.6" y1="107" x2="216.28" y2="100.72" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M217.38 96.57 L219.46 101.57 L213.09 99.87 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.5"/>
+    <line x1="192.6" y1="125" x2="190.93" y2="131.28" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M189.83 135.44 L187.74 130.44 L194.12 132.13 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.5"/>
+    <line x1="214.6" y1="125" x2="216.28" y2="131.28" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M217.38 135.43 L213.09 132.13 L219.46 130.43 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="203.6" y="153" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">group A</text>
+    <text x="203.6" y="165" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">heterozygous</text>
+  </g>
+  <g id="genotype-BB-15">
+    <g id="chromosome-mother-16">
+      <g clip-path="url(#clip-17)">
+        <rect x="244.2" y="24" width="7" height="44" fill="#99C7E0" stroke="none"/>
+      </g>
+      <path d="M244.2 27.5 C244.2 22.83 251.2 22.83 251.2 27.5 L251.2 34.15 C251.2 36.08 249.27 37.04 249.27 38 C249.27 38.96 251.2 39.92 251.2 41.85 L251.2 64.5 C251.2 69.17 244.2 69.17 244.2 64.5 L244.2 41.85 C244.2 39.92 246.12 38.96 246.12 38 C246.12 37.04 244.2 36.08 244.2 34.15 Z" fill="none" stroke="#0072B2" stroke-width="1"/>
+    </g>
+    <rect x="244.2" y="56" width="7" height="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="239.2" y="60.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">B</text>
+    <g id="chromosome-father-18">
+      <g clip-path="url(#clip-19)">
+        <rect x="255.2" y="24" width="7" height="44" fill="#F5D999" stroke="none"/>
+        <rect x="255.2" y="24" width="7" height="44" fill="url(#hatch-B87F00-45-26-none)" stroke="none"/>
+      </g>
+      <path d="M255.2 27.5 C255.2 22.83 262.2 22.83 262.2 27.5 L262.2 34.15 C262.2 36.08 260.27 37.04 260.27 38 C260.27 38.96 262.2 39.92 262.2 41.85 L262.2 64.5 C262.2 69.17 255.2 69.17 255.2 64.5 L255.2 41.85 C255.2 39.92 257.12 38.96 257.12 38 C257.12 37.04 255.2 36.08 255.2 34.15 Z" fill="none" stroke="#E69F00" stroke-width="1"/>
+    </g>
+    <rect x="255.2" y="56" width="7" height="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="267.2" y="60.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">B</text>
+    <text x="253.2" y="84" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">BB</text>
+    <path d="M236.2 116 C236.2 106 243.85 106 247.25 109 C250.65 112 255.75 112 259.15 109 C262.55 106 270.2 106 270.2 116 C270.2 126 262.55 126 259.15 123 C255.75 120 250.65 120 247.25 123 C243.85 126 236.2 126 236.2 116 Z" fill="#E8B4A8" stroke="#8E3B2C" stroke-width="0.75"/>
+    <line x1="242.2" y1="107" x2="240.53" y2="100.72" stroke="#1A1A1A" stroke-width="0.75"/>
+    <circle cx="239.92" cy="98.4" r="2.7" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+    <line x1="264.2" y1="107" x2="265.88" y2="100.72" stroke="#1A1A1A" stroke-width="0.75"/>
+    <circle cx="266.49" cy="98.4" r="2.7" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+    <line x1="242.2" y1="125" x2="240.53" y2="131.28" stroke="#1A1A1A" stroke-width="0.75"/>
+    <circle cx="239.92" cy="133.6" r="2.7" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+    <line x1="264.2" y1="125" x2="265.88" y2="131.28" stroke="#1A1A1A" stroke-width="0.75"/>
+    <circle cx="266.49" cy="133.6" r="2.7" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+    <text x="253.2" y="153" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">group B</text>
+    <text x="253.2" y="165" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">homozygous</text>
+  </g>
+  <g id="genotype-BO-20">
+    <g id="chromosome-mother-21">
+      <g clip-path="url(#clip-22)">
+        <rect x="293.8" y="24" width="7" height="44" fill="#99C7E0" stroke="none"/>
+      </g>
+      <path d="M293.8 27.5 C293.8 22.83 300.8 22.83 300.8 27.5 L300.8 34.15 C300.8 36.08 298.88 37.04 298.88 38 C298.88 38.96 300.8 39.92 300.8 41.85 L300.8 64.5 C300.8 69.17 293.8 69.17 293.8 64.5 L293.8 41.85 C293.8 39.92 295.73 38.96 295.73 38 C295.73 37.04 293.8 36.08 293.8 34.15 Z" fill="none" stroke="#0072B2" stroke-width="1"/>
+    </g>
+    <rect x="293.8" y="56" width="7" height="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="288.8" y="60.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">B</text>
+    <g id="chromosome-father-23">
+      <g clip-path="url(#clip-24)">
+        <rect x="304.8" y="24" width="7" height="44" fill="#F5D999" stroke="none"/>
+        <rect x="304.8" y="24" width="7" height="44" fill="url(#hatch-B87F00-45-26-none)" stroke="none"/>
+      </g>
+      <path d="M304.8 27.5 C304.8 22.83 311.8 22.83 311.8 27.5 L311.8 34.15 C311.8 36.08 309.88 37.04 309.88 38 C309.88 38.96 311.8 39.92 311.8 41.85 L311.8 64.5 C311.8 69.17 304.8 69.17 304.8 64.5 L304.8 41.85 C304.8 39.92 306.73 38.96 306.73 38 C306.73 37.04 304.8 36.08 304.8 34.15 Z" fill="none" stroke="#E69F00" stroke-width="1"/>
+    </g>
+    <rect x="304.8" y="56" width="7" height="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="316.8" y="60.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">O</text>
+    <text x="302.8" y="84" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">BO</text>
+    <path d="M285.8 116 C285.8 106 293.45 106 296.85 109 C300.25 112 305.35 112 308.75 109 C312.15 106 319.8 106 319.8 116 C319.8 126 312.15 126 308.75 123 C305.35 120 300.25 120 296.85 123 C293.45 126 285.8 126 285.8 116 Z" fill="#E8B4A8" stroke="#8E3B2C" stroke-width="0.75"/>
+    <line x1="291.8" y1="107" x2="290.13" y2="100.72" stroke="#1A1A1A" stroke-width="0.75"/>
+    <circle cx="289.52" cy="98.4" r="2.7" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+    <line x1="313.8" y1="107" x2="315.48" y2="100.72" stroke="#1A1A1A" stroke-width="0.75"/>
+    <circle cx="316.09" cy="98.4" r="2.7" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+    <line x1="291.8" y1="125" x2="290.13" y2="131.28" stroke="#1A1A1A" stroke-width="0.75"/>
+    <circle cx="289.52" cy="133.6" r="2.7" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+    <line x1="313.8" y1="125" x2="315.48" y2="131.28" stroke="#1A1A1A" stroke-width="0.75"/>
+    <circle cx="316.09" cy="133.6" r="2.7" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+    <text x="302.8" y="153" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">group B</text>
+    <text x="302.8" y="165" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">heterozygous</text>
+  </g>
+  <g id="genotype-AB-25">
+    <g id="chromosome-mother-26">
+      <g clip-path="url(#clip-27)">
+        <rect x="343.4" y="24" width="7" height="44" fill="#99C7E0" stroke="none"/>
+      </g>
+      <path d="M343.4 27.5 C343.4 22.83 350.4 22.83 350.4 27.5 L350.4 34.15 C350.4 36.08 348.47 37.04 348.47 38 C348.47 38.96 350.4 39.92 350.4 41.85 L350.4 64.5 C350.4 69.17 343.4 69.17 343.4 64.5 L343.4 41.85 C343.4 39.92 345.32 38.96 345.32 38 C345.32 37.04 343.4 36.08 343.4 34.15 Z" fill="none" stroke="#0072B2" stroke-width="1"/>
+    </g>
+    <rect x="343.4" y="56" width="7" height="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="338.4" y="60.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">A</text>
+    <g id="chromosome-father-28">
+      <g clip-path="url(#clip-29)">
+        <rect x="354.4" y="24" width="7" height="44" fill="#F5D999" stroke="none"/>
+        <rect x="354.4" y="24" width="7" height="44" fill="url(#hatch-B87F00-45-26-none)" stroke="none"/>
+      </g>
+      <path d="M354.4 27.5 C354.4 22.83 361.4 22.83 361.4 27.5 L361.4 34.15 C361.4 36.08 359.47 37.04 359.47 38 C359.47 38.96 361.4 39.92 361.4 41.85 L361.4 64.5 C361.4 69.17 354.4 69.17 354.4 64.5 L354.4 41.85 C354.4 39.92 356.32 38.96 356.32 38 C356.32 37.04 354.4 36.08 354.4 34.15 Z" fill="none" stroke="#E69F00" stroke-width="1"/>
+    </g>
+    <rect x="354.4" y="56" width="7" height="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="366.4" y="60.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">B</text>
+    <text x="352.4" y="84" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">AB</text>
+    <path d="M335.4 116 C335.4 106 343.05 106 346.45 109 C349.85 112 354.95 112 358.35 109 C361.75 106 369.4 106 369.4 116 C369.4 126 361.75 126 358.35 123 C354.95 120 349.85 120 346.45 123 C343.05 126 335.4 126 335.4 116 Z" fill="#E8B4A8" stroke="#8E3B2C" stroke-width="0.75"/>
+    <line x1="341.4" y1="107" x2="339.73" y2="100.72" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M338.63 96.56 L342.92 99.87 L336.54 101.56 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.5"/>
+    <line x1="363.4" y1="107" x2="365.08" y2="100.72" stroke="#1A1A1A" stroke-width="0.75"/>
+    <circle cx="365.69" cy="98.4" r="2.7" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+    <line x1="341.4" y1="125" x2="339.73" y2="131.28" stroke="#1A1A1A" stroke-width="0.75"/>
+    <circle cx="339.12" cy="133.6" r="2.7" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+    <line x1="363.4" y1="125" x2="365.08" y2="131.28" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M366.18 135.43 L361.89 132.13 L368.26 130.43 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="352.4" y="153" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">group AB</text>
+    <text x="352.4" y="165" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">heterozygous</text>
+  </g>
+  <g id="genotype-OO-30">
+    <g id="chromosome-mother-31">
+      <g clip-path="url(#clip-32)">
+        <rect x="393" y="24" width="7" height="44" fill="#99C7E0" stroke="none"/>
+      </g>
+      <path d="M393 27.5 C393 22.83 400 22.83 400 27.5 L400 34.15 C400 36.08 398.07 37.04 398.07 38 C398.07 38.96 400 39.92 400 41.85 L400 64.5 C400 69.17 393 69.17 393 64.5 L393 41.85 C393 39.92 394.93 38.96 394.93 38 C394.93 37.04 393 36.08 393 34.15 Z" fill="none" stroke="#0072B2" stroke-width="1"/>
+    </g>
+    <rect x="393" y="56" width="7" height="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="388" y="60.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">O</text>
+    <g id="chromosome-father-33">
+      <g clip-path="url(#clip-34)">
+        <rect x="404" y="24" width="7" height="44" fill="#F5D999" stroke="none"/>
+        <rect x="404" y="24" width="7" height="44" fill="url(#hatch-B87F00-45-26-none)" stroke="none"/>
+      </g>
+      <path d="M404 27.5 C404 22.83 411 22.83 411 27.5 L411 34.15 C411 36.08 409.07 37.04 409.07 38 C409.07 38.96 411 39.92 411 41.85 L411 64.5 C411 69.17 404 69.17 404 64.5 L404 41.85 C404 39.92 405.93 38.96 405.93 38 C405.93 37.04 404 36.08 404 34.15 Z" fill="none" stroke="#E69F00" stroke-width="1"/>
+    </g>
+    <rect x="404" y="56" width="7" height="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="416" y="60.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">O</text>
+    <text x="402" y="84" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">OO</text>
+    <path d="M385 116 C385 106 392.65 106 396.05 109 C399.45 112 404.55 112 407.95 109 C411.35 106 419 106 419 116 C419 126 411.35 126 407.95 123 C404.55 120 399.45 120 396.05 123 C392.65 126 385 126 385 116 Z" fill="#E8B4A8" stroke="#8E3B2C" stroke-width="0.75"/>
+    <text x="402" y="153" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">group O</text>
+    <text x="402" y="165" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">homozygous</text>
+  </g>
+  <g id="antigen-key-35">
+    <line x1="190" y1="196" x2="190" y2="189.5" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M190 185.2 L193.3 189.5 L186.7 189.5 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="198" y="194" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">A antigen</text>
+    <line x1="268" y1="196" x2="268" y2="189.5" stroke="#1A1A1A" stroke-width="0.75"/>
+    <circle cx="268" cy="187.1" r="2.7" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+    <text x="276" y="194" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">B antigen</text>
+    <text x="330" y="194" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">red blood cell, side view</text>
+  </g>
 </svg>

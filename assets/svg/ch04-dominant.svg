@@ -1,59 +1,450 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 478 276" width="478" height="276" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
-<title id="t">A dominant pedigree</title>
-<desc id="d">Pedigree with three generations. Generation I: an affected father (I-1) and an unaffected mother (I-2). Generation II: an unaffected son (II-1) and an affected daughter (II-2), who has an unaffected husband (II-3). Generation III: their children, an affected son (III-1), an affected daughter (III-2) and an unaffected daughter (III-3).</desc>
-<g id="numerals" fill="#000">
-<text x="8" y="35" font-size="22" font-weight="700">I</text>
-<text x="8" y="135" font-size="22" font-weight="700">II</text>
-<text x="8" y="235" font-size="22" font-weight="700">III</text>
-</g>
-<g id="partner-lines" fill="none">
-<line x1="154" y1="28" x2="210" y2="28" stroke="#000" stroke-width="2"/>
-<line x1="304" y1="128" x2="360" y2="128" stroke="#000" stroke-width="2"/>
-</g>
-<g id="sibship-lines" fill="none">
-<line x1="182" y1="28" x2="182" y2="90" stroke="#000" stroke-width="2"/>
-<line x1="82" y1="90" x2="282" y2="90" stroke="#000" stroke-width="2"/>
-<line x1="82" y1="90" x2="82" y2="106" stroke="#000" stroke-width="2"/>
-<line x1="282" y1="90" x2="282" y2="106" stroke="#000" stroke-width="2"/>
-<line x1="332" y1="128" x2="332" y2="190" stroke="#000" stroke-width="2"/>
-<line x1="232" y1="190" x2="432" y2="190" stroke="#000" stroke-width="2"/>
-<line x1="232" y1="190" x2="232" y2="206" stroke="#000" stroke-width="2"/>
-<line x1="332" y1="190" x2="332" y2="206" stroke="#000" stroke-width="2"/>
-<line x1="432" y1="190" x2="432" y2="206" stroke="#000" stroke-width="2"/>
-</g>
-<g id="symbols">
-<g id="I-1">
-<rect x="110" y="6" width="44" height="44" fill="#000" stroke="#000" stroke-width="2"/>
-<text x="132" y="67" font-size="16" text-anchor="middle">I-1</text>
-</g>
-<g id="I-2">
-<circle cx="232" cy="28" r="22" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="232" y="67" font-size="16" text-anchor="middle">I-2</text>
-</g>
-<g id="II-1">
-<rect x="60" y="106" width="44" height="44" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="82" y="167" font-size="16" text-anchor="middle">II-1</text>
-</g>
-<g id="II-2">
-<circle cx="282" cy="128" r="22" fill="#000" stroke="#000" stroke-width="2"/>
-<text x="282" y="167" font-size="16" text-anchor="middle">II-2</text>
-</g>
-<g id="II-3">
-<rect x="360" y="106" width="44" height="44" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="382" y="167" font-size="16" text-anchor="middle">II-3</text>
-</g>
-<g id="III-1">
-<rect x="210" y="206" width="44" height="44" fill="#000" stroke="#000" stroke-width="2"/>
-<text x="232" y="267" font-size="16" text-anchor="middle">III-1</text>
-</g>
-<g id="III-2">
-<circle cx="332" cy="228" r="22" fill="#000" stroke="#000" stroke-width="2"/>
-<text x="332" y="267" font-size="16" text-anchor="middle">III-2</text>
-</g>
-<g id="III-3">
-<circle cx="432" cy="228" r="22" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="432" y="267" font-size="16" text-anchor="middle">III-3</text>
-</g>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 250" width="425.2pt" height="250pt">
+  <text x="2" y="19.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">I</text>
+  <text x="2" y="63.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">II</text>
+  <text x="2" y="109.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">III</text>
+  <text x="2" y="157.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">IV</text>
+  <text x="2" y="207.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">V</text>
+  <g id="lines-1">
+    <g id="sibship-2">
+      <line x1="278.48" y1="20.25" x2="278.48" y2="43" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="190.48" y1="43" x2="366.48" y2="43" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="190.48" y1="43" x2="190.48" y2="55.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="212.48" y1="43" x2="212.48" y2="55.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="234.48" y1="43" x2="234.48" y2="55.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="256.48" y1="43" x2="256.48" y2="55.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="278.48" y1="43" x2="278.48" y2="55.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="300.48" y1="43" x2="300.48" y2="55.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="322.48" y1="43" x2="322.48" y2="55.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="344.48" y1="43" x2="344.48" y2="55.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="366.48" y1="43" x2="366.48" y2="55.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-3">
+      <line x1="212.48" y1="64.25" x2="212.48" y2="89" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="95.57" y1="89" x2="373.39" y2="89" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="95.57" y1="89" x2="95.57" y2="101.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="112.57" y1="89" x2="112.57" y2="101.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="140.41" y1="89" x2="140.41" y2="101.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="168.26" y1="89" x2="168.26" y2="101.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="196.1" y1="89" x2="196.1" y2="101.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="223.95" y1="89" x2="223.95" y2="101.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="258.04" y1="89" x2="258.04" y2="101.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="292.14" y1="89" x2="292.14" y2="101.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="308.31" y1="89" x2="308.31" y2="101.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="324.47" y1="89" x2="324.47" y2="101.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="340.64" y1="89" x2="340.64" y2="101.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="373.39" y1="89" x2="373.39" y2="101.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-4">
+      <line x1="112.57" y1="110.25" x2="112.57" y2="136" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="46.88" y1="136" x2="178.26" y2="136" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="46.88" y1="136" x2="46.88" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="60.88" y1="136" x2="60.88" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="133.51" y1="136" x2="133.51" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="178.26" y1="136" x2="178.26" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-5">
+      <line x1="223.95" y1="110.25" x2="223.95" y2="136" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="192.26" y1="136" x2="255.64" y2="136" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="192.26" y1="136" x2="192.26" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="255.64" y1="136" x2="255.64" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-6">
+      <line x1="292.14" y1="110.25" x2="292.14" y2="136" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="269.64" y1="136" x2="314.64" y2="136" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="269.64" y1="136" x2="269.64" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="280.14" y1="136" x2="280.14" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="293.64" y1="136" x2="293.64" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="304.14" y1="136" x2="304.14" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="314.64" y1="136" x2="314.64" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-7">
+      <line x1="340.64" y1="110.25" x2="340.64" y2="136" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="328.64" y1="136" x2="352.64" y2="136" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="328.64" y1="136" x2="328.64" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="342.14" y1="136" x2="342.14" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="352.64" y1="136" x2="352.64" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-8">
+      <line x1="373.39" y1="110.25" x2="373.39" y2="136" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="366.64" y1="136" x2="380.14" y2="136" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="366.64" y1="136" x2="366.64" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="380.14" y1="136" x2="380.14" y2="149.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-9">
+      <line x1="60.88" y1="158.25" x2="60.88" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="19.25" y1="185" x2="102.5" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="19.25" y1="185" x2="19.25" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="28.5" y1="185" x2="28.5" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="37.75" y1="185" x2="37.75" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="47" y1="185" x2="47" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="56.25" y1="185" x2="56.25" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="65.5" y1="185" x2="65.5" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="74.75" y1="185" x2="74.75" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="84" y1="185" x2="84" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="93.25" y1="185" x2="93.25" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="102.5" y1="185" x2="102.5" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-10">
+      <line x1="133.51" y1="158.25" x2="133.51" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="115.01" y1="185" x2="152.01" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="115.01" y1="185" x2="115.01" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="124.26" y1="185" x2="124.26" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="133.51" y1="185" x2="133.51" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="142.76" y1="185" x2="142.76" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="152.01" y1="185" x2="152.01" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-11">
+      <line x1="192.26" y1="158.25" x2="192.26" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="164.51" y1="185" x2="220.01" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="164.51" y1="185" x2="164.51" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="173.76" y1="185" x2="173.76" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="183.01" y1="185" x2="183.01" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="192.26" y1="185" x2="192.26" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="201.51" y1="185" x2="201.51" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="210.76" y1="185" x2="210.76" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="220.01" y1="185" x2="220.01" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-12">
+      <line x1="255.64" y1="158.25" x2="255.64" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="232.51" y1="185" x2="278.76" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="232.51" y1="185" x2="232.51" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="241.76" y1="185" x2="241.76" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="251.01" y1="185" x2="251.01" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="260.26" y1="185" x2="260.26" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="269.51" y1="185" x2="269.51" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="278.76" y1="185" x2="278.76" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-13">
+      <line x1="293.64" y1="158.25" x2="293.64" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="293.64" y1="185" x2="293.64" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="293.64" y1="185" x2="293.64" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-14">
+      <line x1="342.14" y1="158.25" x2="342.14" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="337.51" y1="185" x2="346.76" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="337.51" y1="185" x2="337.51" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="346.76" y1="185" x2="346.76" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="sibship-15">
+      <line x1="380.14" y1="158.25" x2="380.14" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="375.51" y1="185" x2="384.76" y2="185" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="375.51" y1="185" x2="375.51" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="384.76" y1="185" x2="384.76" y2="199.75" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+  </g>
+  <g id="people-16">
+    <g id="person-17">
+      <path d="M274.23 16 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="276.88" y="27.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">1</text>
+    <g id="person-18">
+      <path d="M186.23 55.75 L194.73 55.75 L194.73 64.25 L186.23 64.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="190.48" y="71.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">1</text>
+    <g id="person-19">
+      <path d="M208.23 55.75 L216.73 55.75 L216.73 64.25 L208.23 64.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="210.88" y="71.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">2</text>
+    <g id="person-20">
+      <path d="M230.23 55.75 L238.73 55.75 L238.73 64.25 L230.23 64.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="234.48" y="71.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">3</text>
+    <g id="person-21">
+      <path d="M252.23 55.75 L260.73 55.75 L260.73 64.25 L252.23 64.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="256.48" y="71.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">4</text>
+    <g id="person-22">
+      <path d="M274.23 55.75 L282.73 55.75 L282.73 64.25 L274.23 64.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="278.48" y="71.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">5</text>
+    <g id="person-23">
+      <path d="M296.23 60 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="300.48" y="71.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">6</text>
+    <g id="person-24">
+      <path d="M318.23 60 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="322.48" y="71.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">7</text>
+    <g id="person-25">
+      <path d="M340.23 60 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="344.48" y="71.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">8</text>
+    <g id="person-26">
+      <path d="M91.32 106 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="95.57" y="117.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">1</text>
+    <g id="person-27">
+      <path d="M108.32 106 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="110.97" y="117.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">2</text>
+    <g id="person-28">
+      <path d="M136.16 106 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="140.41" y="117.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">3</text>
+    <g id="person-29">
+      <path d="M164.01 101.75 L172.51 101.75 L172.51 110.25 L164.01 110.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="168.26" y="117.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">4</text>
+    <g id="person-30">
+      <path d="M191.85 106 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="196.1" y="117.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">5</text>
+    <g id="person-31">
+      <path d="M219.7 101.75 L228.2 101.75 L228.2 110.25 L219.7 110.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="222.35" y="117.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">6</text>
+    <g id="person-32">
+      <path d="M253.79 106 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="258.04" y="117.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">7</text>
+    <g id="person-33">
+      <path d="M287.89 106 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="290.54" y="117.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">8</text>
+    <g id="person-34">
+      <path d="M304.05 106 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="308.31" y="117.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">9</text>
+    <g id="person-35">
+      <path d="M320.22 101.75 L328.72 101.75 L328.72 110.25 L320.22 110.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="324.47" y="117.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">10</text>
+    <g id="person-36">
+      <path d="M336.39 106 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="339.04" y="117.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">11</text>
+    <g id="person-37">
+      <path d="M369.14 101.75 L377.64 101.75 L377.64 110.25 L369.14 110.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="371.79" y="117.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">12</text>
+    <g id="person-38">
+      <path d="M42.62 154 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="46.88" y="165.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">1</text>
+    <g id="person-39">
+      <path d="M56.62 149.75 L65.13 149.75 L65.13 158.25 L56.62 158.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="59.28" y="165.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">2</text>
+    <g id="person-40">
+      <path d="M129.25 149.75 L137.76 149.75 L137.76 158.25 L129.25 158.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="131.91" y="165.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">3</text>
+    <g id="person-41">
+      <path d="M174.01 154 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="178.26" y="165.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">4</text>
+    <g id="person-42">
+      <path d="M188.01 154 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="190.66" y="165.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">5</text>
+    <g id="person-43">
+      <path d="M251.39 154 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="254.04" y="165.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">6</text>
+    <g id="person-44">
+      <path d="M265.39 154 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="269.64" y="165.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">7</text>
+    <g id="person-45">
+      <path d="M275.89 154 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="280.14" y="165.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">8</text>
+    <g id="person-46">
+      <path d="M289.39 154 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="292.04" y="165.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">9</text>
+    <g id="person-47">
+      <path d="M299.89 149.75 L308.39 149.75 L308.39 158.25 L299.89 158.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="304.14" y="165.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">10</text>
+    <g id="person-48">
+      <path d="M310.39 154 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="314.64" y="165.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">11</text>
+    <g id="person-49">
+      <path d="M324.39 154 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="328.64" y="165.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">12</text>
+    <g id="person-50">
+      <path d="M337.89 149.75 L346.39 149.75 L346.39 158.25 L337.89 158.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="340.54" y="165.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">13</text>
+    <g id="person-51">
+      <path d="M348.39 154 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="352.64" y="165.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">14</text>
+    <g id="person-52">
+      <path d="M362.39 154 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="366.64" y="165.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">15</text>
+    <g id="person-53">
+      <path d="M375.89 154 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="378.54" y="165.25" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="end">16</text>
+    <g id="person-54">
+      <path d="M15 199.75 L23.5 199.75 L23.5 208.25 L15 208.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="19.25" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">1</text>
+    <g id="person-55">
+      <path d="M24.25 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="28.5" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">2</text>
+    <g id="person-56">
+      <path d="M33.5 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="37.75" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">3</text>
+    <g id="person-57">
+      <path d="M42.75 199.75 L51.25 199.75 L51.25 208.25 L42.75 208.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="47" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">4</text>
+    <g id="person-58">
+      <path d="M52 199.75 L60.5 199.75 L60.5 208.25 L52 208.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="56.25" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">5</text>
+    <g id="person-59">
+      <path d="M61.25 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="65.5" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">6</text>
+    <g id="person-60">
+      <path d="M70.5 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="74.75" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">7</text>
+    <g id="person-61">
+      <path d="M79.75 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="84" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">8</text>
+    <g id="person-62">
+      <path d="M89 199.75 L97.5 199.75 L97.5 208.25 L89 208.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="93.25" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">9</text>
+    <g id="person-63">
+      <path d="M98.25 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="102.5" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">10</text>
+    <g id="person-64">
+      <path d="M110.75 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="115.01" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">11</text>
+    <g id="person-65">
+      <path d="M120 199.75 L128.51 199.75 L128.51 208.25 L120 208.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="124.26" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">12</text>
+    <g id="person-66">
+      <path d="M129.25 199.75 L137.76 199.75 L137.76 208.25 L129.25 208.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="133.51" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">13</text>
+    <g id="person-67">
+      <path d="M138.5 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="142.76" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">14</text>
+    <g id="person-68">
+      <path d="M147.75 199.75 L156.26 199.75 L156.26 208.25 L147.75 208.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="152.01" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">15</text>
+    <g id="person-69">
+      <path d="M160.26 199.75 L168.76 199.75 L168.76 208.25 L160.26 208.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="164.51" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">16</text>
+    <g id="person-70">
+      <path d="M169.51 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="173.76" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">17</text>
+    <g id="person-71">
+      <path d="M178.76 199.75 L187.26 199.75 L187.26 208.25 L178.76 208.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="183.01" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">18</text>
+    <g id="person-72">
+      <path d="M188.01 199.75 L196.51 199.75 L196.51 208.25 L188.01 208.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="192.26" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">19</text>
+    <g id="person-73">
+      <path d="M197.26 199.75 L205.76 199.75 L205.76 208.25 L197.26 208.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="201.51" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">20</text>
+    <g id="person-74">
+      <path d="M206.51 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="210.76" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">21</text>
+    <g id="person-75">
+      <path d="M215.76 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="220.01" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">22</text>
+    <g id="person-76">
+      <path d="M228.26 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="232.51" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">23</text>
+    <g id="person-77">
+      <path d="M237.51 199.75 L246.02 199.75 L246.02 208.25 L237.51 208.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="241.76" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">24</text>
+    <g id="person-78">
+      <path d="M246.76 199.75 L255.27 199.75 L255.27 208.25 L246.76 208.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="251.01" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">25</text>
+    <g id="person-79">
+      <path d="M256.01 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="260.26" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">26</text>
+    <g id="person-80">
+      <path d="M265.26 199.75 L273.77 199.75 L273.77 208.25 L265.26 208.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="269.51" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">27</text>
+    <g id="person-81">
+      <path d="M274.51 199.75 L283.02 199.75 L283.02 208.25 L274.51 208.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="278.76" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">28</text>
+    <g id="person-82">
+      <path d="M289.39 199.75 L297.89 199.75 L297.89 208.25 L289.39 208.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="293.64" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">29</text>
+    <g id="person-83">
+      <path d="M333.26 204 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="337.51" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">30</text>
+    <g id="person-84">
+      <path d="M342.51 199.75 L351.02 199.75 L351.02 208.25 L342.51 208.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="346.76" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">31</text>
+    <g id="person-85">
+      <path d="M371.26 199.75 L379.77 199.75 L379.77 208.25 L371.26 208.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="375.51" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">32</text>
+    <g id="person-86">
+      <path d="M380.51 199.75 L389.02 199.75 L389.02 208.25 L380.51 208.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="384.76" y="215.75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">33</text>
+    <g id="person-87">
+      <path d="M366.48 53.4 L373.08 60 L366.48 66.6 L359.88 60 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="366.48" y="62.5" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">3</text>
+    <text x="375.48" y="63" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">?</text>
+    <text x="366.48" y="75" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#1A1A1A" text-anchor="middle">9–11</text>
+  </g>
+  <g id="counts-88">
+    <text x="400" y="14" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">affected /</text>
+    <text x="400" y="23.44" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">not affected</text>
+    <text x="409" y="63" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">4 / 4</text>
+    <text x="409" y="109" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">7 / 5</text>
+    <text x="409" y="157" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">9 / 7</text>
+    <text x="409" y="207" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">16 / 17</text>
+  </g>
+  <g id="key-89">
+    <line x1="3" y1="225" x2="422.2" y2="225" stroke="#D6D6D6" stroke-width="0.5"/>
+    <g id="person-90">
+      <path d="M65.75 236 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="79" y="239" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">affected woman</text>
+    <g id="person-91">
+      <path d="M165.75 231.75 L174.25 231.75 L174.25 240.25 L165.75 240.25 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="179" y="239" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">affected man</text>
+    <g id="person-92">
+      <path d="M257.75 236 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-93">
+      <path d="M269.75 231.75 L278.25 231.75 L278.25 240.25 L269.75 240.25 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="283" y="239" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">not affected</text>
+  </g>
 </svg>

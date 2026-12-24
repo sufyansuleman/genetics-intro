@@ -1,0 +1,4 @@
+# Plug et al. 2006, Blood 108:52, abstract; clotting factor level in IU/mL; range, not a confidence interval
+group,n,median,min,max
+carriers,274,0.6,0.05,2.19
+not carriers,272,1.02,0.45,3.28

@@ -108,11 +108,21 @@
   aliases: []
   def: "A classification meaning the variant does not cause disease."
   chapter: chapters/08-genetics-in-your-life.qmd
+- term: binomial distribution
+  slug: binomial-distribution
+  aliases: []
+  def: "The chances of each possible number of successes in a fixed number of independent trials, such as the number of affected children in a family of four."
+  chapter: chapters/03-inheritance.qmd
 - term: blood transfusion
   slug: blood-transfusion
   aliases: [blood transfusions]
   def: "A treatment that brings in blood from a donor. People with transfusion-dependent β-thalassemia need regular transfusions all their lives."
   chapter: chapters/08-genetics-in-your-life.qmd
+- term: cap
+  slug: cap
+  aliases: []
+  def: "A modified guanine added to the 5′ end of a new messenger RNA. It protects the RNA and helps the ribosome to attach."
+  chapter: chapters/02-gene-to-protein.qmd
 - term: carrier
   slug: carrier
   aliases: [carriers]
@@ -143,6 +153,11 @@
   aliases: []
   def: "Small pieces of DNA that float in the blood outside cells. In pregnancy, some of it comes from the placenta, so a sample of the mother's blood can be used to screen for some chromosome conditions."
   chapter: chapters/08-genetics-in-your-life.qmd
+- term: centimorgan
+  slug: centimorgan
+  aliases: []
+  def: "A unit for the distance between two places on a chromosome, abbreviated cM. One centimorgan means one crossover between them in 100 gametes on average."
+  chapter: chapters/03-inheritance.qmd
 - term: "Chargaff's rules"
   slug: chargaffs-rules
   aliases: []
@@ -253,6 +268,11 @@
   aliases: [de novo variant]
   def: "A variant that is new in a person, not present in either parent. The term is Latin for \"anew\"."
   chapter: chapters/05-variants.qmd
+- term: degrees of freedom
+  slug: degrees-of-freedom
+  aliases: []
+  def: "The number that sets the limit in a chi-square test. When counts are compared with a fixed ratio, it is the number of classes minus one."
+  chapter: chapters/03-inheritance.qmd
 - term: deletion
   slug: deletion
   aliases: [deletions]
@@ -523,6 +543,11 @@
   aliases: [histones]
   def: "A protein that DNA is wrapped around, like thread on spools, so that it fits into the nucleus."
   chapter: chapters/01-dna.qmd
+- term: homologous chromosomes
+  slug: homologous-chromosomes
+  aliases: []
+  def: "The two chromosomes of a pair, one from each parent. They carry the same genes at the same positions."
+  chapter: chapters/03-inheritance.qmd
 - term: homozygous
   slug: homozygous
   aliases: []
@@ -603,6 +628,11 @@
   aliases: []
   def: "A classification meaning the variant probably causes disease."
   chapter: chapters/08-genetics-in-your-life.qmd
+- term: linkage
+  slug: linkage
+  aliases: []
+  def: "The tendency of genes that lie close together on the same chromosome to be inherited together."
+  chapter: chapters/03-inheritance.qmd
 - term: loss of function
   slug: loss-of-function
   aliases: []
@@ -798,6 +828,16 @@
   aliases: []
   def: "A treatment that looks like the one being tested but contains no active medicine. It is given to a comparison group in a trial."
   chapter: chapters/00-introduction.qmd
+- term: polar body
+  slug: polar-body
+  aliases: []
+  def: "One of the small cells formed when an egg is made. It receives a set of chromosomes but does not become an egg."
+  chapter: chapters/03-inheritance.qmd
+- term: poly-A tail
+  slug: poly-a-tail
+  aliases: []
+  def: "A tail of about 200 adenines added to the 3′ end of a messenger RNA. It protects the RNA."
+  chapter: chapters/02-gene-to-protein.qmd
 - term: polygenic
   slug: polygenic
   aliases: []
@@ -823,6 +863,11 @@
   aliases: [positive]
   def: "A test result showing that a variant that causes disease (pathogenic or likely pathogenic) was found."
   chapter: chapters/08-genetics-in-your-life.qmd
+- term: posterior probability
+  slug: posterior-probability
+  aliases: []
+  def: "The chance of something after new information has been taken into account."
+  chapter: chapters/04-family-trees.qmd
 - term: predictive test
   slug: predictive-test
   aliases: [predictive]
@@ -838,6 +883,11 @@
   aliases: [prenatal]
   def: "A test during a pregnancy that asks whether the baby has a particular condition."
   chapter: chapters/08-genetics-in-your-life.qmd
+- term: prior probability
+  slug: prior-probability
+  aliases: []
+  def: "The chance of something before new information is considered."
+  chapter: chapters/04-family-trees.qmd
 - term: proband
   slug: proband
   aliases: [probands]
@@ -968,6 +1018,11 @@
   aliases: [single-nucleotide variants, snv, snvs]
   def: "A position in the DNA where one letter is replaced by another."
   chapter: chapters/00-introduction.qmd
+- term: sister chromatids
+  slug: sister-chromatids
+  aliases: []
+  def: "The two identical copies of a chromosome after its DNA has been copied, joined at the centromere."
+  chapter: chapters/03-inheritance.qmd
 - term: SNP
   slug: snp
   aliases: [snps, single-nucleotide polymorphism]
@@ -1063,6 +1118,11 @@
   aliases: [transcription factors]
   def: "A protein that binds to certain stretches of DNA and either helps or blocks RNA polymerase."
   chapter: chapters/02-gene-to-protein.qmd
+- term: transcripts per million
+  slug: transcripts-per-million
+  aliases: []
+  def: "A unit for the activity of a gene, abbreviated TPM. It is the share of the gene among one million RNA transcripts in a sample."
+  chapter: chapters/02-gene-to-protein.qmd
 - term: transfer RNA
   slug: transfer-rna
   aliases: [trna, trnas, transfer rnas, transfer rnas (trnas)]
@@ -1093,6 +1153,11 @@
   aliases: []
   def: "The most common form of diabetes, in which blood sugar rises because the body makes too little insulin or responds to it poorly. It is shaped by many common variants of small effect together with body weight, activity and age."
   chapter: advanced/a2-rare-to-common.qmd
+- term: untranslated region
+  slug: untranslated-region
+  aliases: []
+  def: "A part of a messenger RNA, before the start codon or after the stop codon, that is not translated into protein."
+  chapter: chapters/02-gene-to-protein.qmd
 - term: uracil
   slug: uracil
   aliases: [uracil (u)]
@@ -1113,6 +1178,11 @@
   aliases: []
   def: "The differences between individuals."
   chapter: chapters/00-introduction.qmd
+- term: X-inactivation
+  slug: x-inactivation
+  aliases: []
+  def: "The switching off of one of the two X chromosomes in each cell of a female embryo, at random."
+  chapter: chapters/04-family-trees.qmd
 - term: X-linked dominant
   slug: x-linked-dominant
   aliases: []

@@ -649,7 +649,7 @@ def pedigree_symbol(c, x, y, sex="F", status="unaffected", dead=False, size=16):
         c.path(d, fill=INK if status == "affected" else WHITE)
         if status == "carrier":
             with c.group(clip_path=c.clip(d)):
-                c.rect(x, y - size, size, 2 * size, fill=INK)
+                c.rect(x - size, y - size, size, 2 * size, fill=INK)  # left half
             c.path(d)
         if status == "obligate":
             c.line(x, y - h, x, y + h)

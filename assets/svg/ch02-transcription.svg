@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255.1 205" width="255.1pt" height="205pt">
+  <g id="rna-polymerase-1">
+    <path d="M46 92 C49.33 75.67 51 53.17 62 42 C73 30.83 93.67 26.33 112 25 C130.33 23.67 156.17 26.5 172 34 C187.83 41.5 196.33 56 207 70 C217.67 84 233.5 101.33 236 118 C238.5 134.67 236.33 159.33 222 170 C207.67 180.67 173.67 181 150 182 C126.33 183 98 183 80 176 C62 169 47.67 154 42 140 C36.33 126 42.67 108.33 46 92 Z" fill="#F2F2F2" stroke="#6E6E6E" stroke-width="1.1"/>
+  </g>
+  <g id="closed-dna-2">
+    <line x1="18" y1="106" x2="18" y2="140" stroke="#6E6E6E" stroke-width="1"/>
+    <line x1="27" y1="106" x2="27" y2="140" stroke="#6E6E6E" stroke-width="1"/>
+    <line x1="36" y1="106" x2="36" y2="140" stroke="#6E6E6E" stroke-width="1"/>
+    <line x1="226.4" y1="106" x2="226.4" y2="140" stroke="#6E6E6E" stroke-width="1"/>
+    <line x1="235.4" y1="106" x2="235.4" y2="140" stroke="#6E6E6E" stroke-width="1"/>
+  </g>
+  <g id="rna-3">
+    <path d="M175.8 99.0 L57.0 99.0 C44 99.0 46 74 24 66" fill="none" stroke="#8A3D00" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M175.8 99.0 L57.0 99.0 C44 99.0 46 74 24 66" fill="none" stroke="#D55E00" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="62" y="111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <line x1="62" y1="114" x2="62" y2="125" stroke="#6E6E6E" stroke-width="1"/>
+    <text x="75.6" y="111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">U</text>
+    <line x1="75.6" y1="114" x2="75.6" y2="125" stroke="#6E6E6E" stroke-width="1"/>
+    <text x="89.2" y="111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <line x1="89.2" y1="114" x2="89.2" y2="125" stroke="#6E6E6E" stroke-width="1"/>
+    <text x="102.8" y="111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <line x1="102.8" y1="114" x2="102.8" y2="125" stroke="#6E6E6E" stroke-width="1"/>
+    <text x="116.4" y="111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">U</text>
+    <line x1="116.4" y1="114" x2="116.4" y2="125" stroke="#6E6E6E" stroke-width="1"/>
+    <text x="130" y="111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <line x1="130" y1="114" x2="130" y2="125" stroke="#6E6E6E" stroke-width="1"/>
+    <text x="143.6" y="111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <line x1="143.6" y1="114" x2="143.6" y2="125" stroke="#6E6E6E" stroke-width="1"/>
+    <text x="157.2" y="111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <line x1="157.2" y1="114" x2="157.2" y2="125" stroke="#6E6E6E" stroke-width="1"/>
+    <text x="170.8" y="111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">U</text>
+    <line x1="170.8" y1="114" x2="170.8" y2="125" stroke="#6E6E6E" stroke-width="1"/>
+  </g>
+  <g id="coding-strand-4">
+    <path d="M14 104.0 L31.200000000000003 104.0 C47.2 104.0 37.2 56.0 62.0 56.0 L184.39999999999998 56.0 C195.39999999999998 56.0 190.0 104.0 201.0 104.0 L244 104.0" fill="none" stroke="#004A74" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M14 104.0 L31.200000000000003 104.0 C47.2 104.0 37.2 56.0 62.0 56.0 L184.39999999999998 56.0 C195.39999999999998 56.0 190.0 104.0 201.0 104.0 L244 104.0" fill="none" stroke="#0072B2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="62" y="69" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="75.6" y="69" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="89.2" y="69" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="102.8" y="69" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="116.4" y="69" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="130" y="69" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="143.6" y="69" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="157.2" y="69" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="170.8" y="69" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="184.4" y="69" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="198" y="116" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="211.6" y="116" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+  </g>
+  <g id="template-strand-5">
+    <path d="M14 142.0 L244 142.0" fill="none" stroke="#004A74" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M14 142.0 L244 142.0" fill="none" stroke="#0072B2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="62" y="136" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="75.6" y="136" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="89.2" y="136" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="102.8" y="136" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="116.4" y="136" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="130" y="136" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="143.6" y="136" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="157.2" y="136" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="170.8" y="136" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="184.4" y="136" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="198" y="136" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <line x1="198" y1="119" x2="198" y2="126" stroke="#6E6E6E" stroke-width="1"/>
+    <text x="211.6" y="136" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <line x1="211.6" y1="119" x2="211.6" y2="126" stroke="#6E6E6E" stroke-width="1"/>
+  </g>
+  <g id="ends-6">
+    <text x="8" y="107" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">5′</text>
+    <text x="251" y="107" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">3′</text>
+    <text x="8" y="145" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">3′</text>
+    <text x="251" y="145" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">5′</text>
+    <text x="18" y="66" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">5′</text>
+    <text x="183.8" y="102" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">3′</text>
+  </g>
+  <g id="labels-7">
+    <text x="14" y="14" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">coding strand</text>
+    <path d="M48 18 L75.6 54" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="75.6" cy="54" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <text x="245" y="14" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end">RNA polymerase</text>
+    <path d="M200 19 L178 40" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="178" cy="40" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <text x="4" y="44" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">RNA</text>
+    <path d="M14 48 L31 68" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="31" cy="68" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <text x="14" y="197" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">template strand</text>
+    <path d="M46 188 L52 144" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="52" cy="144" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <path d="M128 194 L153 194" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+    <path d="M158 194 L153 196.4 L153 191.6 Z" fill="#1A1A1A" stroke="none"/>
+    <text x="163" y="197" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">transcription</text>
+  </g>
+</svg>

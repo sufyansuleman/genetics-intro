@@ -185,16 +185,22 @@ local function exercise(el)
     return el
   end
   -- Print formats: answers are collected in appendices/answers.qmd.
-  -- Inside an exercise, figures and tables do not float, and a long table continues on the next page.
+  -- Inside an exercise, figures and tables do not float, and only a table of more than 12 rows may continue on the next page.
   -- The "sticky" block keeps the label from staying alone at the bottom of a page.
   if is_typst() then
+    local rows = 0
+    pandoc.Div(body):walk({ Table = function(tb)
+      local n = 0
+      for _, b in ipairs(tb.bodies) do n = n + #b.body end
+      rows = math.max(rows, n)
+    end })
     if #body > 1 then
       body:insert(2, pandoc.RawBlock("typst", "]"))
       body:insert(1, pandoc.RawBlock("typst", "#block(width: 100%, sticky: true, above: 0pt, below: 0.8em)["))
     end
     body:insert(1, pandoc.RawBlock("typst", "#block(width: 100%, above: 1.4em, below: 1.4em)[\n"
       .. "#set figure(placement: none)\n"
-      .. '#show figure.where(kind: "quarto-float-tbl"): set block(breakable: true)'))
+      .. '#show figure.where(kind: "quarto-float-tbl"): set block(breakable: ' .. tostring(rows > 12) .. ')'))
     body:insert(pandoc.RawBlock("typst", "]"))
   end
   return body

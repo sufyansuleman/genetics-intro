@@ -1,21 +1,277 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-<title id="t">DNA to RNA to protein</title>
-<desc id="d">Three boxes from left to right: DNA in the nucleus, an arrow labeled transcription to mRNA, the working copy, and an arrow labeled translation to protein, a chain of amino acids.</desc>
-<rect x="10" y="20" width="190" height="100" rx="12" fill="#D6E9F5" stroke="#0072B2" stroke-width="3"/>
-<text x="105" y="62" font-size="21" text-anchor="middle" fill="#111" font-weight="700">DNA</text>
-<text x="105" y="90" font-size="21" text-anchor="middle" fill="#111">in the nucleus</text>
-<rect x="355" y="20" width="190" height="100" rx="12" fill="#FBE0CC" stroke="#D55E00" stroke-width="3"/>
-<text x="450" y="62" font-size="21" text-anchor="middle" fill="#111" font-weight="700">mRNA</text>
-<text x="450" y="90" font-size="21" text-anchor="middle" fill="#111">working copy</text>
-<rect x="700" y="20" width="190" height="100" rx="12" fill="#E0F4EE" stroke="#009E73" stroke-width="3"/>
-<text x="795" y="50" font-size="21" text-anchor="middle" fill="#111" font-weight="700">Protein</text>
-<text x="795" y="78" font-size="21" text-anchor="middle" fill="#111">chain of</text>
-<text x="795" y="104" font-size="21" text-anchor="middle" fill="#111">amino acids</text>
-<line x1="208" y1="70" x2="337" y2="70" stroke="#333" stroke-width="2.5"/>
-<path d="M347 70 L334 63 L334 77 Z" fill="#333"/>
-<text x="277.5" y="52" font-size="20" text-anchor="middle" fill="#111" font-style="italic">transcription</text>
-<line x1="553" y1="70" x2="682" y2="70" stroke="#333" stroke-width="2.5"/>
-<path d="M692 70 L679 63 L679 77 Z" fill="#333"/>
-<text x="622.5" y="52" font-size="20" text-anchor="middle" fill="#111" font-style="italic">translation</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 255.1" width="425.2pt" height="255.1pt">
+  <g id="cell-1">
+    <ellipse cx="163" cy="128" rx="159" ry="124" fill="#F9F1EF" stroke="#977F68" stroke-width="1.2"/>
+  </g>
+  <g id="nucleus-2">
+    <circle cx="100" cy="130" r="90" fill="#EBF4F9" stroke="#005B8E" stroke-width="1.1"/>
+    <circle cx="100" cy="130" r="86.5" fill="none" stroke="#005B8E" stroke-width="0.6"/>
+  </g>
+  <g id="nuclear-pore-3">
+    <circle cx="178.1" cy="172" r="8" fill="#EBF4F9" stroke="none"/>
+    <ellipse cx="179.1" cy="163.5" rx="4.5" ry="3" fill="#A8A8A8" stroke="#6E6E6E" stroke-width="0.5"/>
+    <ellipse cx="174.1" cy="180.5" rx="4.5" ry="3" fill="#A8A8A8" stroke="#6E6E6E" stroke-width="0.5"/>
+  </g>
+  <g id="chromosome-loop-4">
+    <path d="M18 122 C18.83 118.5 20.5 107.17 23 101 C25.5 94.83 28.83 89.33 33 85 C37.17 80.67 42.83 76.5 48 75 C53.17 73.5 60.5 73.67 64 76 C67.5 78.33 70 85.17 69 89 C68 92.83 62.33 97 58 99 C53.67 101 46.5 99 43 101 C39.5 103 35.83 108.5 37 111 C38.17 113.5 47.83 115.17 50 116" fill="none" stroke="#00507D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M18 122 C18.83 118.5 20.5 107.17 23 101 C25.5 94.83 28.83 89.33 33 85 C37.17 80.67 42.83 76.5 48 75 C53.17 73.5 60.5 73.67 64 76 C67.5 78.33 70 85.17 69 89 C68 92.83 62.33 97 58 99 C53.67 101 46.5 99 43 101 C39.5 103 35.83 108.5 37 111 C38.17 113.5 47.83 115.17 50 116" fill="none" stroke="#0072B2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="nucleosome-5" transform="translate(24 100) rotate(-68)">
+      <path d="M-6.5 -4.03 L-6.5 4.03 A6.5 1.82 0 0 0 6.5 4.03 L6.5 -4.03 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-4.03" rx="6.5" ry="1.82" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-6.5 3.02 C-2.93 4.84 2.93 2.22 6.5 0.4" fill="none" stroke="#00446B" stroke-width="3.14"/>
+      <path d="M-6.5 3.02 C-2.93 4.84 2.93 2.22 6.5 0.4" fill="none" stroke="#0072B2" stroke-width="2.34"/>
+      <path d="M-6.5 0 C-2.93 1.82 2.93 -0.8 6.5 -2.62" fill="none" stroke="#00446B" stroke-width="3.14"/>
+      <path d="M-6.5 0 C-2.93 1.82 2.93 -0.8 6.5 -2.62" fill="none" stroke="#0072B2" stroke-width="2.34"/>
+    </g>
+    <g id="nucleosome-6" transform="translate(45 77) rotate(-24)">
+      <path d="M-6.5 -4.03 L-6.5 4.03 A6.5 1.82 0 0 0 6.5 4.03 L6.5 -4.03 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-4.03" rx="6.5" ry="1.82" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-6.5 3.02 C-2.93 4.84 2.93 2.22 6.5 0.4" fill="none" stroke="#00446B" stroke-width="3.14"/>
+      <path d="M-6.5 3.02 C-2.93 4.84 2.93 2.22 6.5 0.4" fill="none" stroke="#0072B2" stroke-width="2.34"/>
+      <path d="M-6.5 0 C-2.93 1.82 2.93 -0.8 6.5 -2.62" fill="none" stroke="#00446B" stroke-width="3.14"/>
+      <path d="M-6.5 0 C-2.93 1.82 2.93 -0.8 6.5 -2.62" fill="none" stroke="#0072B2" stroke-width="2.34"/>
+    </g>
+    <g id="nucleosome-7" transform="translate(67 84) rotate(68)">
+      <path d="M-6.5 -4.03 L-6.5 4.03 A6.5 1.82 0 0 0 6.5 4.03 L6.5 -4.03 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-4.03" rx="6.5" ry="1.82" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-6.5 3.02 C-2.93 4.84 2.93 2.22 6.5 0.4" fill="none" stroke="#00446B" stroke-width="3.14"/>
+      <path d="M-6.5 3.02 C-2.93 4.84 2.93 2.22 6.5 0.4" fill="none" stroke="#0072B2" stroke-width="2.34"/>
+      <path d="M-6.5 0 C-2.93 1.82 2.93 -0.8 6.5 -2.62" fill="none" stroke="#00446B" stroke-width="3.14"/>
+      <path d="M-6.5 0 C-2.93 1.82 2.93 -0.8 6.5 -2.62" fill="none" stroke="#0072B2" stroke-width="2.34"/>
+    </g>
+    <g id="nucleosome-8" transform="translate(53 100) rotate(170)">
+      <path d="M-6.5 -4.03 L-6.5 4.03 A6.5 1.82 0 0 0 6.5 4.03 L6.5 -4.03 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-4.03" rx="6.5" ry="1.82" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-6.5 3.02 C-2.93 4.84 2.93 2.22 6.5 0.4" fill="none" stroke="#00446B" stroke-width="3.14"/>
+      <path d="M-6.5 3.02 C-2.93 4.84 2.93 2.22 6.5 0.4" fill="none" stroke="#0072B2" stroke-width="2.34"/>
+      <path d="M-6.5 0 C-2.93 1.82 2.93 -0.8 6.5 -2.62" fill="none" stroke="#00446B" stroke-width="3.14"/>
+      <path d="M-6.5 0 C-2.93 1.82 2.93 -0.8 6.5 -2.62" fill="none" stroke="#0072B2" stroke-width="2.34"/>
+    </g>
+  </g>
+  <g id="dna-helix-9">
+    <g id="back-strands-10">
+      <path d="M59 124.46 L59.5 124.36 L60 124.18 L60.5 123.93 L61 123.61 L61.5 123.23 L62 122.78 L62.5 122.28 L63 121.73 L63.5 121.12 L64 120.47 L64.5 119.79 L65 119.07 L65.5 118.33 L66 117.56 L66.5 116.78 L67 116 L67.5 115.22 L68 114.44 L68.5 113.67 L69 112.93 L69.5 112.21 L70 111.53 L70.5 110.88 L71 110.27 L71.5 109.72 L72 109.22 L72.5 108.77 L73 108.39 L73.5 108.07 L74 107.82 L74.5 107.64 L75 107.54 L75.5 107.5 L76 107.54" fill="none" stroke="#4185AB" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M59 124.46 L59.5 124.36 L60 124.18 L60.5 123.93 L61 123.61 L61.5 123.23 L62 122.78 L62.5 122.28 L63 121.73 L63.5 121.12 L64 120.47 L64.5 119.79 L65 119.07 L65.5 118.33 L66 117.56 L66.5 116.78 L67 116 L67.5 115.22 L68 114.44 L68.5 113.67 L69 112.93 L69.5 112.21 L70 111.53 L70.5 110.88 L71 110.27 L71.5 109.72 L72 109.22 L72.5 108.77 L73 108.39 L73.5 108.07 L74 107.82 L74.5 107.64 L75 107.54 L75.5 107.5 L76 107.54" fill="none" stroke="#73B1D5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M93 124.46 L93.5 124.36 L94 124.18 L94.5 123.93 L95 123.61 L95.5 123.23 L96 122.78 L96.5 122.28 L97 121.73 L97.5 121.12 L98 120.47 L98.5 119.79 L99 119.07 L99.5 118.33 L100 117.56 L100.5 116.78 L101 116 L101.5 115.22 L102 114.44 L102.5 113.67 L103 112.93 L103.5 112.21 L104 111.53 L104.5 110.88 L105 110.27 L105.5 109.72 L106 109.22 L106.5 108.77 L107 108.39 L107.5 108.07 L108 107.82 L108.5 107.64 L109 107.54 L109.5 107.5 L110 107.54" fill="none" stroke="#4185AB" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M93 124.46 L93.5 124.36 L94 124.18 L94.5 123.93 L95 123.61 L95.5 123.23 L96 122.78 L96.5 122.28 L97 121.73 L97.5 121.12 L98 120.47 L98.5 119.79 L99 119.07 L99.5 118.33 L100 117.56 L100.5 116.78 L101 116 L101.5 115.22 L102 114.44 L102.5 113.67 L103 112.93 L103.5 112.21 L104 111.53 L104.5 110.88 L105 110.27 L105.5 109.72 L106 109.22 L106.5 108.77 L107 108.39 L107.5 108.07 L108 107.82 L108.5 107.64 L109 107.54 L109.5 107.5 L110 107.54" fill="none" stroke="#73B1D5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M127 124.46 L127.5 124.36 L128 124.18 L128.5 123.93 L129 123.61 L129.5 123.23 L130 122.78 L130.5 122.28 L131 121.73 L131.5 121.12 L132 120.47 L132.5 119.79 L133 119.07 L133.5 118.33 L134 117.56 L134.5 116.78 L135 116 L135.5 115.22 L136 114.44 L136.5 113.67 L137 112.93 L137.5 112.21 L138 111.53 L138.5 110.88 L139 110.27 L139.5 109.72 L140 109.22 L140.5 108.77 L141 108.39 L141.5 108.07 L142 107.82 L142.5 107.64 L143 107.54 L143.5 107.5" fill="none" stroke="#4185AB" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M127 124.46 L127.5 124.36 L128 124.18 L128.5 123.93 L129 123.61 L129.5 123.23 L130 122.78 L130.5 122.28 L131 121.73 L131.5 121.12 L132 120.47 L132.5 119.79 L133 119.07 L133.5 118.33 L134 117.56 L134.5 116.78 L135 116 L135.5 115.22 L136 114.44 L136.5 113.67 L137 112.93 L137.5 112.21 L138 111.53 L138.5 110.88 L139 110.27 L139.5 109.72 L140 109.22 L140.5 108.77 L141 108.39 L141.5 108.07 L142 107.82 L142.5 107.64 L143 107.54 L143.5 107.5" fill="none" stroke="#73B1D5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M160.5 124.5 L161 124.46 L161.5 124.36 L162 124.18" fill="none" stroke="#4185AB" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M160.5 124.5 L161 124.46 L161.5 124.36 L162 124.18" fill="none" stroke="#73B1D5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M50 121.46 L50.5 120.84 L51 120.17 L51.5 119.47 L52 118.74 L52.5 117.99 L53 117.22 L53.5 116.44 L54 115.65 L54.5 114.87 L55 114.1 L55.5 113.34 L56 112.61 L56.5 111.9 L57 111.23 L57.5 110.6 L58 110.02 L58.5 109.49 L59 109.01 L59.5 108.6 L60 108.24 L60.5 107.95 L61 107.74 L61.5 107.59 L62 107.51 L62.5 107.51" fill="none" stroke="#4185AB" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M50 121.46 L50.5 120.84 L51 120.17 L51.5 119.47 L52 118.74 L52.5 117.99 L53 117.22 L53.5 116.44 L54 115.65 L54.5 114.87 L55 114.1 L55.5 113.34 L56 112.61 L56.5 111.9 L57 111.23 L57.5 110.6 L58 110.02 L58.5 109.49 L59 109.01 L59.5 108.6 L60 108.24 L60.5 107.95 L61 107.74 L61.5 107.59 L62 107.51 L62.5 107.51" fill="none" stroke="#73B1D5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M79.5 124.49 L80 124.42 L80.5 124.28 L81 124.07 L81.5 123.79 L82 123.45 L82.5 123.04 L83 122.57 L83.5 122.04 L84 121.46 L84.5 120.84 L85 120.17 L85.5 119.47 L86 118.74 L86.5 117.99 L87 117.22 L87.5 116.44 L88 115.65 L88.5 114.87 L89 114.1 L89.5 113.34 L90 112.61 L90.5 111.9 L91 111.23 L91.5 110.6 L92 110.02 L92.5 109.49 L93 109.01 L93.5 108.6 L94 108.24 L94.5 107.95 L95 107.74 L95.5 107.59 L96 107.51 L96.5 107.51" fill="none" stroke="#4185AB" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M79.5 124.49 L80 124.42 L80.5 124.28 L81 124.07 L81.5 123.79 L82 123.45 L82.5 123.04 L83 122.57 L83.5 122.04 L84 121.46 L84.5 120.84 L85 120.17 L85.5 119.47 L86 118.74 L86.5 117.99 L87 117.22 L87.5 116.44 L88 115.65 L88.5 114.87 L89 114.1 L89.5 113.34 L90 112.61 L90.5 111.9 L91 111.23 L91.5 110.6 L92 110.02 L92.5 109.49 L93 109.01 L93.5 108.6 L94 108.24 L94.5 107.95 L95 107.74 L95.5 107.59 L96 107.51 L96.5 107.51" fill="none" stroke="#73B1D5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M113.5 124.49 L114 124.42 L114.5 124.28 L115 124.07 L115.5 123.79 L116 123.45 L116.5 123.04 L117 122.57 L117.5 122.04 L118 121.46 L118.5 120.84 L119 120.17 L119.5 119.47 L120 118.74 L120.5 117.99 L121 117.22 L121.5 116.44 L122 115.65 L122.5 114.87 L123 114.1 L123.5 113.34 L124 112.61 L124.5 111.9 L125 111.23 L125.5 110.6 L126 110.02 L126.5 109.49 L127 109.01 L127.5 108.6 L128 108.24 L128.5 107.95 L129 107.74 L129.5 107.59 L130 107.51 L130.5 107.51" fill="none" stroke="#4185AB" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M113.5 124.49 L114 124.42 L114.5 124.28 L115 124.07 L115.5 123.79 L116 123.45 L116.5 123.04 L117 122.57 L117.5 122.04 L118 121.46 L118.5 120.84 L119 120.17 L119.5 119.47 L120 118.74 L120.5 117.99 L121 117.22 L121.5 116.44 L122 115.65 L122.5 114.87 L123 114.1 L123.5 113.34 L124 112.61 L124.5 111.9 L125 111.23 L125.5 110.6 L126 110.02 L126.5 109.49 L127 109.01 L127.5 108.6 L128 108.24 L128.5 107.95 L129 107.74 L129.5 107.59 L130 107.51 L130.5 107.51" fill="none" stroke="#73B1D5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M147.5 124.49 L148 124.42 L148.5 124.28 L149 124.07 L149.5 123.79 L150 123.45 L150.5 123.04 L151 122.57 L151.5 122.04 L152 121.46 L152.5 120.84 L153 120.17 L153.5 119.47 L154 118.74 L154.5 117.99 L155 117.22 L155.5 116.44 L156 115.65 L156.5 114.87 L157 114.1 L157.5 113.34 L158 112.61 L158.5 111.9 L159 111.23 L159.5 110.6 L160 110.02 L160.5 109.49 L161 109.01 L161.5 108.6 L162 108.24" fill="none" stroke="#4185AB" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M147.5 124.49 L148 124.42 L148.5 124.28 L149 124.07 L149.5 123.79 L150 123.45 L150.5 123.04 L151 122.57 L151.5 122.04 L152 121.46 L152.5 120.84 L153 120.17 L153.5 119.47 L154 118.74 L154.5 117.99 L155 117.22 L155.5 116.44 L156 115.65 L156.5 114.87 L157 114.1 L157.5 113.34 L158 112.61 L158.5 111.9 L159 111.23 L159.5 110.6 L160 110.02 L160.5 109.49 L161 109.01 L161.5 108.6 L162 108.24" fill="none" stroke="#73B1D5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+    </g>
+    <g id="base-pairs-11">
+      <line x1="51.7" y1="118.63" x2="51.7" y2="118.96" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="51.7" y1="118.96" x2="51.7" y2="119.18" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="55.1" y1="122.88" x2="55.1" y2="119.3" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="55.1" y1="119.3" x2="55.1" y2="113.94" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="58.5" y1="124.5" x2="58.5" y2="115.49" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="58.5" y1="115.49" x2="58.5" y2="109.49" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="61.9" y1="122.88" x2="61.9" y2="113.66" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="61.9" y1="113.66" x2="61.9" y2="107.52" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="65.3" y1="118.63" x2="65.3" y2="114.69" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="65.3" y1="114.69" x2="65.3" y2="108.79" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="68.7" y1="113.37" x2="68.7" y2="113.04" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="68.7" y1="113.04" x2="68.7" y2="112.82" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="72.1" y1="109.12" x2="72.1" y2="114.48" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="72.1" y1="114.48" x2="72.1" y2="118.06" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="75.5" y1="107.5" x2="75.5" y2="113.5" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="75.5" y1="113.5" x2="75.5" y2="122.51" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="78.9" y1="109.12" x2="78.9" y2="118.34" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="78.9" y1="118.34" x2="78.9" y2="124.48" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="82.3" y1="113.37" x2="82.3" y2="119.27" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="82.3" y1="119.27" x2="82.3" y2="123.21" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="85.7" y1="118.63" x2="85.7" y2="118.85" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="85.7" y1="118.85" x2="85.7" y2="119.18" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="89.1" y1="122.88" x2="89.1" y2="117.52" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="89.1" y1="117.52" x2="89.1" y2="113.94" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="92.5" y1="124.5" x2="92.5" y2="115.49" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="92.5" y1="115.49" x2="92.5" y2="109.49" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="95.9" y1="122.88" x2="95.9" y2="116.73" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="95.9" y1="116.73" x2="95.9" y2="107.52" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="99.3" y1="118.63" x2="99.3" y2="112.73" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="99.3" y1="112.73" x2="99.3" y2="108.79" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="102.7" y1="113.37" x2="102.7" y2="113.04" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="102.7" y1="113.04" x2="102.7" y2="112.82" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="106.1" y1="109.12" x2="106.1" y2="112.7" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="106.1" y1="112.7" x2="106.1" y2="118.06" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="109.5" y1="107.5" x2="109.5" y2="116.51" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="109.5" y1="116.51" x2="109.5" y2="122.51" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="112.9" y1="109.12" x2="112.9" y2="118.34" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="112.9" y1="118.34" x2="112.9" y2="124.48" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="116.3" y1="113.37" x2="116.3" y2="117.31" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="116.3" y1="117.31" x2="116.3" y2="123.21" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="119.7" y1="118.63" x2="119.7" y2="118.96" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="119.7" y1="118.96" x2="119.7" y2="119.18" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="123.1" y1="122.88" x2="123.1" y2="117.52" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="123.1" y1="117.52" x2="123.1" y2="113.94" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="126.5" y1="124.5" x2="126.5" y2="118.5" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="126.5" y1="118.5" x2="126.5" y2="109.49" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="129.9" y1="122.88" x2="129.9" y2="113.66" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="129.9" y1="113.66" x2="129.9" y2="107.52" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="133.3" y1="118.63" x2="133.3" y2="112.73" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="133.3" y1="112.73" x2="133.3" y2="108.79" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="136.7" y1="113.37" x2="136.7" y2="113.15" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="136.7" y1="113.15" x2="136.7" y2="112.82" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="140.1" y1="109.12" x2="140.1" y2="114.48" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="140.1" y1="114.48" x2="140.1" y2="118.06" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="143.5" y1="107.5" x2="143.5" y2="116.51" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="143.5" y1="116.51" x2="143.5" y2="122.51" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="146.9" y1="109.12" x2="146.9" y2="115.27" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="146.9" y1="115.27" x2="146.9" y2="124.48" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="150.3" y1="113.37" x2="150.3" y2="119.27" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="150.3" y1="119.27" x2="150.3" y2="123.21" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="153.7" y1="118.63" x2="153.7" y2="118.96" stroke="#006CA9" stroke-width="1.43"/>
+      <line x1="153.7" y1="118.96" x2="153.7" y2="119.18" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="157.1" y1="122.88" x2="157.1" y2="119.3" stroke="#80B8D8" stroke-width="1.43"/>
+      <line x1="157.1" y1="119.3" x2="157.1" y2="113.94" stroke="#006CA9" stroke-width="1.43"/>
+    </g>
+    <g id="front-strands-12">
+      <path d="M50 116 L50.5 116.78 L51 117.56 L51.5 118.33 L52 119.07 L52.5 119.79 L53 120.47 L53.5 121.12 L54 121.73 L54.5 122.28 L55 122.78 L55.5 123.23 L56 123.61 L56.5 123.93 L57 124.18 L57.5 124.36 L58 124.46 L58.5 124.5 L59 124.46 L59.5 124.36 L60 124.18 L60.5 123.93" fill="none" stroke="#00446B" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M50 116 L50.5 116.78 L51 117.56 L51.5 118.33 L52 119.07 L52.5 119.79 L53 120.47 L53.5 121.12 L54 121.73 L54.5 122.28 L55 122.78 L55.5 123.23 L56 123.61 L56.5 123.93 L57 124.18 L57.5 124.36 L58 124.46 L58.5 124.5 L59 124.46 L59.5 124.36 L60 124.18 L60.5 123.93" fill="none" stroke="#0072B2" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M74.5 107.64 L75 107.54 L75.5 107.5 L76 107.54 L76.5 107.64 L77 107.82 L77.5 108.07 L78 108.39 L78.5 108.77 L79 109.22 L79.5 109.72 L80 110.27 L80.5 110.88 L81 111.53 L81.5 112.21 L82 112.93 L82.5 113.67 L83 114.44 L83.5 115.22 L84 116 L84.5 116.78 L85 117.56 L85.5 118.33 L86 119.07 L86.5 119.79 L87 120.47 L87.5 121.12 L88 121.73 L88.5 122.28 L89 122.78 L89.5 123.23 L90 123.61 L90.5 123.93 L91 124.18 L91.5 124.36 L92 124.46 L92.5 124.5 L93 124.46 L93.5 124.36 L94 124.18 L94.5 123.93" fill="none" stroke="#00446B" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M74.5 107.64 L75 107.54 L75.5 107.5 L76 107.54 L76.5 107.64 L77 107.82 L77.5 108.07 L78 108.39 L78.5 108.77 L79 109.22 L79.5 109.72 L80 110.27 L80.5 110.88 L81 111.53 L81.5 112.21 L82 112.93 L82.5 113.67 L83 114.44 L83.5 115.22 L84 116 L84.5 116.78 L85 117.56 L85.5 118.33 L86 119.07 L86.5 119.79 L87 120.47 L87.5 121.12 L88 121.73 L88.5 122.28 L89 122.78 L89.5 123.23 L90 123.61 L90.5 123.93 L91 124.18 L91.5 124.36 L92 124.46 L92.5 124.5 L93 124.46 L93.5 124.36 L94 124.18 L94.5 123.93" fill="none" stroke="#0072B2" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M108.5 107.64 L109 107.54 L109.5 107.5 L110 107.54 L110.5 107.64 L111 107.82 L111.5 108.07 L112 108.39 L112.5 108.77 L113 109.22 L113.5 109.72 L114 110.27 L114.5 110.88 L115 111.53 L115.5 112.21 L116 112.93 L116.5 113.67 L117 114.44 L117.5 115.22 L118 116 L118.5 116.78 L119 117.56 L119.5 118.33 L120 119.07 L120.5 119.79 L121 120.47 L121.5 121.12 L122 121.73 L122.5 122.28 L123 122.78 L123.5 123.23 L124 123.61 L124.5 123.93 L125 124.18 L125.5 124.36 L126 124.46 L126.5 124.5 L127 124.46 L127.5 124.36 L128 124.18 L128.5 123.93" fill="none" stroke="#00446B" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M108.5 107.64 L109 107.54 L109.5 107.5 L110 107.54 L110.5 107.64 L111 107.82 L111.5 108.07 L112 108.39 L112.5 108.77 L113 109.22 L113.5 109.72 L114 110.27 L114.5 110.88 L115 111.53 L115.5 112.21 L116 112.93 L116.5 113.67 L117 114.44 L117.5 115.22 L118 116 L118.5 116.78 L119 117.56 L119.5 118.33 L120 119.07 L120.5 119.79 L121 120.47 L121.5 121.12 L122 121.73 L122.5 122.28 L123 122.78 L123.5 123.23 L124 123.61 L124.5 123.93 L125 124.18 L125.5 124.36 L126 124.46 L126.5 124.5 L127 124.46 L127.5 124.36 L128 124.18 L128.5 123.93" fill="none" stroke="#0072B2" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M142 107.82 L142.5 107.64 L143 107.54 L143.5 107.5 L144 107.54 L144.5 107.64 L145 107.82 L145.5 108.07 L146 108.39 L146.5 108.77 L147 109.22 L147.5 109.72 L148 110.27 L148.5 110.88 L149 111.53 L149.5 112.21 L150 112.93 L150.5 113.67 L151 114.44 L151.5 115.22 L152 116 L152.5 116.78 L153 117.56 L153.5 118.33 L154 119.07 L154.5 119.79 L155 120.47 L155.5 121.12 L156 121.73 L156.5 122.28 L157 122.78 L157.5 123.23 L158 123.61 L158.5 123.93 L159 124.18 L159.5 124.36 L160 124.46 L160.5 124.5 L161 124.46 L161.5 124.36 L162 124.18" fill="none" stroke="#00446B" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M142 107.82 L142.5 107.64 L143 107.54 L143.5 107.5 L144 107.54 L144.5 107.64 L145 107.82 L145.5 108.07 L146 108.39 L146.5 108.77 L147 109.22 L147.5 109.72 L148 110.27 L148.5 110.88 L149 111.53 L149.5 112.21 L150 112.93 L150.5 113.67 L151 114.44 L151.5 115.22 L152 116 L152.5 116.78 L153 117.56 L153.5 118.33 L154 119.07 L154.5 119.79 L155 120.47 L155.5 121.12 L156 121.73 L156.5 122.28 L157 122.78 L157.5 123.23 L158 123.61 L158.5 123.93 L159 124.18 L159.5 124.36 L160 124.46 L160.5 124.5 L161 124.46 L161.5 124.36 L162 124.18" fill="none" stroke="#0072B2" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M61 107.74 L61.5 107.59 L62 107.51 L62.5 107.51 L63 107.58 L63.5 107.72 L64 107.93 L64.5 108.21 L65 108.55 L65.5 108.96 L66 109.43 L66.5 109.96 L67 110.54 L67.5 111.16 L68 111.83 L68.5 112.53 L69 113.26 L69.5 114.01 L70 114.78 L70.5 115.56 L71 116.35 L71.5 117.13 L72 117.9 L72.5 118.66 L73 119.39 L73.5 120.1 L74 120.77 L74.5 121.4 L75 121.98 L75.5 122.51 L76 122.99 L76.5 123.4 L77 123.76 L77.5 124.05 L78 124.26 L78.5 124.41 L79 124.49 L79.5 124.49 L80 124.42 L80.5 124.28 L81 124.07" fill="none" stroke="#00446B" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M61 107.74 L61.5 107.59 L62 107.51 L62.5 107.51 L63 107.58 L63.5 107.72 L64 107.93 L64.5 108.21 L65 108.55 L65.5 108.96 L66 109.43 L66.5 109.96 L67 110.54 L67.5 111.16 L68 111.83 L68.5 112.53 L69 113.26 L69.5 114.01 L70 114.78 L70.5 115.56 L71 116.35 L71.5 117.13 L72 117.9 L72.5 118.66 L73 119.39 L73.5 120.1 L74 120.77 L74.5 121.4 L75 121.98 L75.5 122.51 L76 122.99 L76.5 123.4 L77 123.76 L77.5 124.05 L78 124.26 L78.5 124.41 L79 124.49 L79.5 124.49 L80 124.42 L80.5 124.28 L81 124.07" fill="none" stroke="#0072B2" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M95 107.74 L95.5 107.59 L96 107.51 L96.5 107.51 L97 107.58 L97.5 107.72 L98 107.93 L98.5 108.21 L99 108.55 L99.5 108.96 L100 109.43 L100.5 109.96 L101 110.54 L101.5 111.16 L102 111.83 L102.5 112.53 L103 113.26 L103.5 114.01 L104 114.78 L104.5 115.56 L105 116.35 L105.5 117.13 L106 117.9 L106.5 118.66 L107 119.39 L107.5 120.1 L108 120.77 L108.5 121.4 L109 121.98 L109.5 122.51 L110 122.99 L110.5 123.4 L111 123.76 L111.5 124.05 L112 124.26 L112.5 124.41 L113 124.49 L113.5 124.49 L114 124.42 L114.5 124.28 L115 124.07" fill="none" stroke="#00446B" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M95 107.74 L95.5 107.59 L96 107.51 L96.5 107.51 L97 107.58 L97.5 107.72 L98 107.93 L98.5 108.21 L99 108.55 L99.5 108.96 L100 109.43 L100.5 109.96 L101 110.54 L101.5 111.16 L102 111.83 L102.5 112.53 L103 113.26 L103.5 114.01 L104 114.78 L104.5 115.56 L105 116.35 L105.5 117.13 L106 117.9 L106.5 118.66 L107 119.39 L107.5 120.1 L108 120.77 L108.5 121.4 L109 121.98 L109.5 122.51 L110 122.99 L110.5 123.4 L111 123.76 L111.5 124.05 L112 124.26 L112.5 124.41 L113 124.49 L113.5 124.49 L114 124.42 L114.5 124.28 L115 124.07" fill="none" stroke="#0072B2" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+      <path d="M129 107.74 L129.5 107.59 L130 107.51 L130.5 107.51 L131 107.58 L131.5 107.72 L132 107.93 L132.5 108.21 L133 108.55 L133.5 108.96 L134 109.43 L134.5 109.96 L135 110.54 L135.5 111.16 L136 111.83 L136.5 112.53 L137 113.26 L137.5 114.01 L138 114.78 L138.5 115.56 L139 116.35 L139.5 117.13 L140 117.9 L140.5 118.66 L141 119.39 L141.5 120.1 L142 120.77 L142.5 121.4 L143 121.98 L143.5 122.51 L144 122.99 L144.5 123.4 L145 123.76 L145.5 124.05 L146 124.26 L146.5 124.41 L147 124.49 L147.5 124.49 L148 124.42 L148.5 124.28 L149 124.07" fill="none" stroke="#00446B" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M129 107.74 L129.5 107.59 L130 107.51 L130.5 107.51 L131 107.58 L131.5 107.72 L132 107.93 L132.5 108.21 L133 108.55 L133.5 108.96 L134 109.43 L134.5 109.96 L135 110.54 L135.5 111.16 L136 111.83 L136.5 112.53 L137 113.26 L137.5 114.01 L138 114.78 L138.5 115.56 L139 116.35 L139.5 117.13 L140 117.9 L140.5 118.66 L141 119.39 L141.5 120.1 L142 120.77 L142.5 121.4 L143 121.98 L143.5 122.51 L144 122.99 L144.5 123.4 L145 123.76 L145.5 124.05 L146 124.26 L146.5 124.41 L147 124.49 L147.5 124.49 L148 124.42 L148.5 124.28 L149 124.07" fill="none" stroke="#0072B2" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+    </g>
+  </g>
+  <g id="rna-polymerase-13">
+    <ellipse cx="119" cy="116" rx="15" ry="15" fill="#D6D6D6" stroke="#6E6E6E" stroke-width="0.75" fill-opacity="0.93"/>
+  </g>
+  <g id="growing-rna-14">
+    <path d="M119 112 C120 96 104 90 112 78 C120 66 138 74 140 60" fill="none" stroke="#954200" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M119 112 C120 96 104 90 112 78 C120 66 138 74 140 60" fill="none" stroke="#D55E00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="140" cy="60" r="3" fill="#D55E00" stroke="#954200" stroke-width="0.75"/>
+  </g>
+  <text x="106" y="56" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">transcription</text>
+  <g id="unspliced-rna-15">
+    <circle cx="30" cy="160" r="3" fill="#D55E00" stroke="#954200" stroke-width="0.75"/>
+    <path d="M33 160 L58 160" fill="none" stroke="#954200" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M33 160 L58 160" fill="none" stroke="#D55E00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M58 160 C62 156 48 134 68 135 C90 136 72 156 78 160" fill="none" stroke="#D55E00" stroke-width="1.3"/>
+    <path d="M78 160 L104 160" fill="none" stroke="#954200" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M78 160 L104 160" fill="none" stroke="#D55E00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="67" y="176" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">splicing</text>
+  <path d="M98 171 C100.33 172.83 107.83 180.28 112 182 C116.17 183.72 121.17 181.43 123.01 181.31" fill="none" stroke="#6E6E6E" stroke-width="1.1"/>
+  <path d="M128 181 L123.16 183.71 L122.86 178.92 Z" fill="#6E6E6E" stroke="none"/>
+  <g id="mrna-leaving-the-nucleus-16">
+    <path d="M134 180.0 C150 180.0 160 172.0 178.6 172.0 L200.6 172.0" fill="none" stroke="#954200" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M134 180.0 C150 180.0 160 172.0 178.6 172.0 L200.6 172.0" fill="none" stroke="#D55E00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="202.6" cy="172" r="3" fill="#D55E00" stroke="#954200" stroke-width="0.75"/>
+    <text x="134" y="194" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#954200" text-anchor="middle">AAAA</text>
+  </g>
+  <text x="194.6" y="194" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">export</text>
+  <path d="M208.6 170 C210.33 168 219.15 165.22 219 158 C218.85 150.78 209.58 131.92 207.7 126.7" fill="none" stroke="#6E6E6E" stroke-width="1.1"/>
+  <path d="M206 122 L209.96 125.89 L205.44 127.52 Z" fill="#6E6E6E" stroke="none"/>
+  <g id="translated-mrna-17">
+    <path d="M194 108.0 L290 108.0" fill="none" stroke="#954200" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M194 108.0 L290 108.0" fill="none" stroke="#D55E00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="193" cy="108" r="3" fill="#D55E00" stroke="#954200" stroke-width="0.75"/>
+    <text x="292" y="111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#954200">AAAA</text>
+  </g>
+  <g id="ribosome-18">
+    <ellipse cx="209" cy="115" rx="12" ry="6" fill="#D6D6D6" stroke="#6E6E6E" stroke-width="0.5"/>
+    <ellipse cx="209" cy="99" rx="13.5" ry="11" fill="#E4E4E4" stroke="#6E6E6E" stroke-width="0.5"/>
+  </g>
+  <g id="protein-19">
+    <path d="M209 99 C209.84 98.17 213.34 95.67 214.02 94 C214.7 92.33 214.22 90.67 213.1 89 C211.99 87.33 208.29 84.83 207.33 84" fill="none" stroke="#006F50" stroke-width="1"/>
+    <circle cx="209" cy="99" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="214.02" cy="94" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="213.1" cy="89" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="207.33" cy="84" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+  </g>
+  <g id="ribosome-20">
+    <ellipse cx="240" cy="115" rx="12" ry="6" fill="#D6D6D6" stroke="#6E6E6E" stroke-width="0.5"/>
+    <ellipse cx="240" cy="99" rx="13.5" ry="11" fill="#E4E4E4" stroke="#6E6E6E" stroke-width="0.5"/>
+  </g>
+  <g id="protein-21">
+    <path d="M240 99 C240.84 98.17 244.34 95.67 245.02 94 C245.7 92.33 245.22 90.67 244.1 89 C242.99 87.33 239.92 85.67 238.33 84 C236.74 82.33 234.72 80.67 234.53 79 C234.35 77.33 235.76 75.67 237.2 74 C238.65 72.33 242.19 69.83 243.18 69" fill="none" stroke="#006F50" stroke-width="1"/>
+    <circle cx="240" cy="99" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="245.02" cy="94" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="244.1" cy="89" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="238.33" cy="84" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="234.53" cy="79" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="237.2" cy="74" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="243.18" cy="69" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+  </g>
+  <g id="ribosome-22">
+    <ellipse cx="273" cy="115" rx="12" ry="6" fill="#D6D6D6" stroke="#6E6E6E" stroke-width="0.5"/>
+    <ellipse cx="273" cy="99" rx="13.5" ry="11" fill="#E4E4E4" stroke="#6E6E6E" stroke-width="0.5"/>
+  </g>
+  <g id="protein-23">
+    <path d="M273 99 C273.84 98.17 277.34 95.67 278.02 94 C278.7 92.33 278.22 90.67 277.1 89 C275.99 87.33 272.92 85.67 271.33 84 C269.74 82.33 267.72 80.67 267.53 79 C267.35 77.33 268.76 75.67 270.2 74 C271.65 72.33 274.82 70.67 276.18 69 C277.55 67.33 278.72 65.67 278.39 64 C278.07 62.33 275.86 60.67 274.23 59 C272.59 57.33 269.61 55.67 268.61 54 C267.6 52.33 268.26 49.83 268.19 49" fill="none" stroke="#006F50" stroke-width="1"/>
+    <circle cx="273" cy="99" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="278.02" cy="94" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="277.1" cy="89" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="271.33" cy="84" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="267.53" cy="79" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="270.2" cy="74" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="276.18" cy="69" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="278.39" cy="64" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="274.23" cy="59" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="268.61" cy="54" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+    <circle cx="268.19" cy="49" r="2.7" fill="#73CAB2" stroke="#006F50" stroke-width="0.5"/>
+  </g>
+  <text x="244" y="134" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">translation</text>
+  <g id="folded-beta-globin-24">
+    <path d="M357.25 67.75 C356.83 64.62 353.08 54.42 354.75 49 C356.42 43.58 363.29 35.25 367.25 35.25 C371.21 35.25 378.5 45.25 378.5 49 C378.5 52.75 368.08 53.79 367.25 57.75 C366.42 61.71 369.96 70.67 373.5 72.75 C377.04 74.83 384.75 72.96 388.5 70.25 C392.25 67.54 396.62 59.42 396 56.5 C395.38 53.58 387.25 55.88 384.75 52.75 C382.25 49.62 379.33 40.25 381 37.75 C382.67 35.25 392.46 37.75 394.75 37.75" fill="none" stroke="#00674B" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M357.25 67.75 C356.83 64.62 353.08 54.42 354.75 49 C356.42 43.58 363.29 35.25 367.25 35.25 C371.21 35.25 378.5 45.25 378.5 49 C378.5 52.75 368.08 53.79 367.25 57.75 C366.42 61.71 369.96 70.67 373.5 72.75 C377.04 74.83 384.75 72.96 388.5 70.25 C392.25 67.54 396.62 59.42 396 56.5 C395.38 53.58 387.25 55.88 384.75 52.75 C382.25 49.62 379.33 40.25 381 37.75 C382.67 35.25 392.46 37.75 394.75 37.75" fill="none" stroke="#008E68" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="376" y="93" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">β-globin</text>
+  </g>
+  <g id="hemoglobin-25">
+    <circle cx="360" cy="155" r="17.5" fill="#CBEBE3" stroke="#00674B" stroke-width="0.5"/>
+    <path d="M352.85 145.25 C354.48 145.03 359.78 143.08 362.6 143.95 C365.42 144.82 369.75 148.39 369.75 150.45 C369.75 152.51 364.55 156.3 362.6 156.3 C360.65 156.3 360.11 150.88 358.05 150.45 C355.99 150.02 351.33 151.86 350.25 153.7 C349.17 155.54 350.14 159.55 351.55 161.5 C352.96 163.45 357.18 165.72 358.7 165.4 C360.22 165.08 359.02 160.85 360.65 159.55 C362.27 158.25 367.15 156.73 368.45 157.6 C369.75 158.47 368.45 163.56 368.45 164.75" fill="none" stroke="#00674B" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M352.85 145.25 C354.48 145.03 359.78 143.08 362.6 143.95 C365.42 144.82 369.75 148.39 369.75 150.45 C369.75 152.51 364.55 156.3 362.6 156.3 C360.65 156.3 360.11 150.88 358.05 150.45 C355.99 150.02 351.33 151.86 350.25 153.7 C349.17 155.54 350.14 159.55 351.55 161.5 C352.96 163.45 357.18 165.72 358.7 165.4 C360.22 165.08 359.02 160.85 360.65 159.55 C362.27 158.25 367.15 156.73 368.45 157.6 C369.75 158.47 368.45 163.56 368.45 164.75" fill="none" stroke="#8CD3C0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="360" cy="155" r="7" fill="#FFFFFF" stroke="#00674B" stroke-width="0.5"/>
+    <text x="360" y="158" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">α</text>
+    <circle cx="394" cy="155" r="17.5" fill="#8CCCBB" stroke="#00674B" stroke-width="0.5"/>
+    <path d="M403.75 147.85 C403.97 149.47 405.92 154.78 405.05 157.6 C404.18 160.42 400.61 164.75 398.55 164.75 C396.49 164.75 392.7 159.55 392.7 157.6 C392.7 155.65 398.12 155.11 398.55 153.05 C398.98 150.99 397.14 146.33 395.3 145.25 C393.46 144.17 389.45 145.14 387.5 146.55 C385.55 147.96 383.28 152.18 383.6 153.7 C383.93 155.22 388.15 154.03 389.45 155.65 C390.75 157.28 392.27 162.15 391.4 163.45 C390.53 164.75 385.44 163.45 384.25 163.45" fill="none" stroke="#00674B" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M403.75 147.85 C403.97 149.47 405.92 154.78 405.05 157.6 C404.18 160.42 400.61 164.75 398.55 164.75 C396.49 164.75 392.7 159.55 392.7 157.6 C392.7 155.65 398.12 155.11 398.55 153.05 C398.98 150.99 397.14 146.33 395.3 145.25 C393.46 144.17 389.45 145.14 387.5 146.55 C385.55 147.96 383.28 152.18 383.6 153.7 C383.93 155.22 388.15 154.03 389.45 155.65 C390.75 157.28 392.27 162.15 391.4 163.45 C390.53 164.75 385.44 163.45 384.25 163.45" fill="none" stroke="#008E68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="394" cy="155" r="7" fill="#FFFFFF" stroke="#00674B" stroke-width="0.5"/>
+    <text x="394" y="158" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">β</text>
+    <circle cx="360" cy="189" r="17.5" fill="#8CCCBB" stroke="#00674B" stroke-width="0.5"/>
+    <path d="M367.15 198.75 C365.52 198.97 360.22 200.92 357.4 200.05 C354.58 199.18 350.25 195.61 350.25 193.55 C350.25 191.49 355.45 187.7 357.4 187.7 C359.35 187.7 359.89 193.12 361.95 193.55 C364.01 193.98 368.67 192.14 369.75 190.3 C370.83 188.46 369.86 184.45 368.45 182.5 C367.04 180.55 362.82 178.28 361.3 178.6 C359.78 178.92 360.98 183.15 359.35 184.45 C357.73 185.75 352.85 187.27 351.55 186.4 C350.25 185.53 351.55 180.44 351.55 179.25" fill="none" stroke="#00674B" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M367.15 198.75 C365.52 198.97 360.22 200.92 357.4 200.05 C354.58 199.18 350.25 195.61 350.25 193.55 C350.25 191.49 355.45 187.7 357.4 187.7 C359.35 187.7 359.89 193.12 361.95 193.55 C364.01 193.98 368.67 192.14 369.75 190.3 C370.83 188.46 369.86 184.45 368.45 182.5 C367.04 180.55 362.82 178.28 361.3 178.6 C359.78 178.92 360.98 183.15 359.35 184.45 C357.73 185.75 352.85 187.27 351.55 186.4 C350.25 185.53 351.55 180.44 351.55 179.25" fill="none" stroke="#008E68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="360" cy="189" r="7" fill="#FFFFFF" stroke="#00674B" stroke-width="0.5"/>
+    <text x="360" y="192" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">β</text>
+    <circle cx="394" cy="189" r="17.5" fill="#CBEBE3" stroke="#00674B" stroke-width="0.5"/>
+    <path d="M384.25 196.15 C384.03 194.53 382.08 189.22 382.95 186.4 C383.82 183.58 387.39 179.25 389.45 179.25 C391.51 179.25 395.3 184.45 395.3 186.4 C395.3 188.35 389.88 188.89 389.45 190.95 C389.02 193.01 390.86 197.67 392.7 198.75 C394.54 199.83 398.55 198.86 400.5 197.45 C402.45 196.04 404.72 191.82 404.4 190.3 C404.07 188.78 399.85 189.97 398.55 188.35 C397.25 186.72 395.73 181.85 396.6 180.55 C397.47 179.25 402.56 180.55 403.75 180.55" fill="none" stroke="#00674B" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M384.25 196.15 C384.03 194.53 382.08 189.22 382.95 186.4 C383.82 183.58 387.39 179.25 389.45 179.25 C391.51 179.25 395.3 184.45 395.3 186.4 C395.3 188.35 389.88 188.89 389.45 190.95 C389.02 193.01 390.86 197.67 392.7 198.75 C394.54 199.83 398.55 198.86 400.5 197.45 C402.45 196.04 404.72 191.82 404.4 190.3 C404.07 188.78 399.85 189.97 398.55 188.35 C397.25 186.72 395.73 181.85 396.6 180.55 C397.47 179.25 402.56 180.55 403.75 180.55" fill="none" stroke="#8CD3C0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="394" cy="189" r="7" fill="#FFFFFF" stroke="#00674B" stroke-width="0.5"/>
+    <text x="394" y="192" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">α</text>
+    <text x="377" y="221" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">hemoglobin</text>
+  </g>
+  <path d="M284 55 C290 52.5 310.48 41.69 320 40 C329.52 38.31 337.61 44.06 341.13 44.88" fill="none" stroke="#6E6E6E" stroke-width="1.1"/>
+  <path d="M346 46 L340.59 47.21 L341.67 42.54 Z" fill="#6E6E6E" stroke="none"/>
+  <text x="318" y="29" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">folding</text>
+  <path d="M377 101 L377 127" fill="none" stroke="#6E6E6E" stroke-width="1.1"/>
+  <path d="M377 132 L374.6 127 L379.4 127 Z" fill="#6E6E6E" stroke="none"/>
+  <g id="labels-26">
+    <text x="100" y="33" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">nucleus</text>
+    <text x="256" y="215" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">cytoplasm</text>
+    <text x="6" y="30" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">chromosome</text>
+    <path d="M26 34 L44 72" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="44" cy="72" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <text x="149" y="102" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">DNA</text>
+    <path d="M154 105 L148 110" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="148" cy="110" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <text x="147" y="70" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">RNA</text>
+    <text x="298" y="126" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">mRNA</text>
+  </g>
 </svg>

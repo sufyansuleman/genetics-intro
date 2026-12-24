@@ -35,8 +35,8 @@ After this chapter, you should be able to:
 1. Use the terms allele, genotype, phenotype, homozygous and heterozygous correctly.
 2. Explain dominant and recessive alleles using Mendel's pea crosses, and codominant alleles using blood groups.
 3. Describe how meiosis gives each egg or sperm one copy of each chromosome, and what can happen when it goes wrong.
-4. Explain why siblings differ, using independent assortment and crossing over.
-5. Use a Punnett square and simple probability to predict the children of a couple, and explain why each pregnancy is independent.
+4. Explain why siblings differ, using independent assortment and crossing over, and why genes close together tend to be inherited together.
+5. Use a Punnett square and simple probability to predict the children of a couple, explain why each pregnancy is independent, and test counts against an expected ratio.
 
 ## Genes come in pairs
 
@@ -48,7 +48,7 @@ The pair of alleles a person carries for a gene is their **genotype**. If both a
 
 The trait that we can see or measure is the **phenotype**. Examples are the shape of a seed and a medical condition. Some phenotypes, such as blood group, follow directly from the genotype at one gene. Others, such as height, depend on many genes and on the environment, as Chapter 6 explains.
 
-![A pair of chromosomes, one from each parent. The same gene sits at the same position on both, but the two copies can be different alleles.](../assets/svg/ch03-alleles.svg){#fig-ch3-alleles fig-alt="Two matching chromosomes, one from the mother with allele A and one from the father with allele a at the same position. Below, three genotypes: AA homozygous, Aa heterozygous, aa homozygous."}
+![Two copies of one gene. **a** The two copies of chromosome 9, blue from the mother and amber from the father, with the gene *ABO* at the same position on both. **b** The six genotypes of *ABO*, the antigens on the red blood cells, and the blood groups [@dean2005]. The antigens are drawn much too large.](../assets/svg/ch03-alleles.svg){#fig-ch3-alleles fig-alt="Panel a shows a blue chromosome and a hatched amber chromosome, each with a narrow middle and a thin dark band near the lower end labeled A or O. Panel b shows six pairs of chromosomes, AA, AO, BB, BO, AB and OO, each above a red blood cell. Cells of group A carry triangles, group B circles, group AB both and group O none."}
 
 ## Dominant and recessive alleles in Mendel's peas
 
@@ -56,33 +56,40 @@ Mendel began with pea plants that were **true-breeding**. Plants with round seed
 
 He then crossed the two kinds (@fig-ch03-mendel-cross). The seeds that formed on the crossed plants were the first generation of offspring, and all of them were round. Mendel grew these seeds into plants and let the plants pollinate themselves. In the second generation, wrinkled seeds came back, in about one seed out of four.
 
-Mendel explained this with a simple idea. Each plant carries two "factors" for seed shape and passes one of them to each offspring. Today we call these factors alleles. Write the round allele as *R* and the wrinkled allele as *r*. The first-generation seeds were all *Rr*, and they were round because one *R* allele is enough.
+What had happened to the wrinkled form in between? Mendel explained it with a simple idea. Each plant carries two "factors" for seed shape and passes one of them to each offspring. Today we call these factors alleles. Write the round allele as *R* and the wrinkled allele as *r*. The first-generation seeds were all *Rr*, and they were round because one *R* allele is enough.
+
+He also tested this idea. If it is right, the round seeds of the second generation look the same but are of two kinds, one third *RR* and two thirds *Rr*. Mendel grew 565 plants from such seeds. Of these, 193 gave only round seeds and 372 gave both kinds, close to 1 to 2 [@mendel1866]. The ratio of 3 to 1 that we see therefore hides a ratio of 1 to 2 to 1.
+
+Single plants varied widely. One had 43 round and 2 wrinkled seeds, and another had 14 and 15. The ratio appears only when many seeds are counted (@fig-ch03-mendel-cross).
 
 An allele that shows its effect with only one copy is **dominant**. An allele that shows its effect only with two copies is **recessive**. A recessive allele is often a version of a gene that does not work. One working copy usually makes enough protein, so the faulty copy stays hidden.
 
 The same logic applies to people. A person with one working and one non-working copy of *HBB*, the β-globin gene, is a **carrier** of β-thalassemia. Carriers usually have no symptoms or only mild anemia, a shortage of healthy red blood cells [@galanello2010]. A child who inherits two non-working copies cannot make enough β-globin and has β-thalassemia.
 
-Not all alleles are simply dominant or recessive. When both alleles show their effect in the same person, they are called **codominant**. The blood group alleles *A* and *B* are an example. Each leads to its own marker, called an antigen, on the surface of red blood cells. A person with one *A* and one *B* allele has both antigens, and so has blood group AB [@dean2005]. The *O* allele gives neither antigen and is recessive to both. A person with blood group A can therefore have the genotype *AA* or *AO*.
+Not all alleles are simply dominant or recessive. When both alleles show their effect in the same person, they are **codominant**. The blood group alleles *A* and *B* are an example. Each leads to its own marker, an antigen, on the surface of red blood cells (@fig-ch3-alleles). A person with one *A* and one *B* allele has both antigens, and so has blood group AB [@dean2005]. The *O* allele gives neither antigen and is recessive to both. A person with blood group A can therefore have the genotype *AA* or *AO*.
 
-![Mendel's seed-shape crosses. The wrinkled trait disappears in the first generation and returns in about a quarter of the second.](../assets/svg/ch03-mendel-cross.svg){#fig-ch03-mendel-cross fig-alt="Three rows of drawn seeds. Parents: round RR and wrinkled rr. First generation: all round, Rr. Second generation, after self-pollination: three round seeds, RR, Rr and Rr, to one wrinkled, rr."}
+![Mendel's cross for seed shape. **a** The wrinkled form disappears in the first generation and returns in about a quarter of the second. The third generation shows that the round seeds are of two kinds. **b** The share of wrinkled seeds on single plants. Mendel listed ten plants and his two most extreme ones. The gray band holds 95% of chance results if the true share is 25%. Data from [@mendel1866].](../assets/svg/ch03-mendel-cross.svg){#fig-ch03-mendel-cross fig-alt="Panel a shows drawn seeds in three generations. A round RR and a wrinkled rr parent give a round Rr seed. A pea pod then holds three round seeds and one wrinkled seed. In the third generation, one pod has only round seeds and another has both kinds. Panel b plots the percentage of wrinkled seeds against seeds counted per plant. The ten listed plants lie near 25 percent. Two extreme plants, at about 4 and 52 percent, lie outside the gray band."}
 
 ## Meiosis and the making of eggs and sperm
 
-If an egg and a sperm each carried 46 chromosomes, a child would have 92. Instead, eggs and sperm, together called **gametes**, carry 23 chromosomes, one from each pair. They are made by a special kind of cell division called **meiosis**. It has three steps (@fig-ch3-meiosis):
+Mendel's factors come in pairs, but each offspring receives only one of each pair. The reason lies in the way eggs and sperm are made. If each of them carried 46 chromosomes, a child would have 92. Instead, eggs and sperm, together called **gametes**, carry 23 chromosomes, one from each pair.
 
-1. **The DNA is copied.** Each chromosome now consists of two copies, joined together.
-2. **The pairs separate.** In the first division, the two chromosomes of each pair move into different cells.
-3. **The copies separate.** In the second division, the two joined copies of each chromosome come apart.
+Gametes are made by a special kind of cell division, **meiosis**. Before it begins, the DNA is copied. Each chromosome then consists of two identical copies, the **sister chromatids**, joined at the centromere. Two divisions follow (@fig-ch3-meiosis):
 
-The result is four cells, each with one chromosome from every pair. In males all four become sperm. In females only one becomes an egg.
+1. **Meiosis I separates the pairs.** The two chromosomes of a pair, called **homologous chromosomes**, line up side by side and exchange pieces, as the next section explains. They then move into different cells.
+2. **Meiosis II separates the copies.** The two sister chromatids of each chromosome come apart and move into different cells.
+
+The result is four cells, each with one chromosome from every pair. In males, all four become sperm. In females, each division makes one large cell and one tiny **polar body**, and only the large cell becomes an egg. The timing differs as well. In females, meiosis starts before birth, stops around birth, and resumes only shortly before ovulation, 11 to 50 years later [@hunter2015].
 
 Because each gamete receives one chromosome of each pair, it carries only one allele of each gene. A parent with genotype *Aa* makes gametes of which half carry *A* and half carry *a*. This separation of the two alleles is Mendel's **law of segregation**.
 
-At **fertilization**, an egg and a sperm join. The fertilized egg again has 46 chromosomes in 23 pairs. It then divides by ordinary cell division, called **mitosis**, which copies all 46 chromosomes into every new cell.
+At **fertilization**, an egg and a sperm join. The fertilized egg again has 46 chromosomes in 23 pairs. It then divides by ordinary cell division, or **mitosis**, which passes a copy of all 46 chromosomes to every new cell.
 
-Meiosis sometimes goes wrong. If chromosomes fail to separate, an error called **nondisjunction**, an egg or sperm can receive one chromosome too many or too few. Most people with Down syndrome have an extra copy of chromosome 21, usually because of such an error when the egg was formed. The chance rises with the mother's age [@antonarakis2020].
+Meiosis sometimes goes wrong. If chromosomes fail to separate correctly, an error called **nondisjunction**, an egg or sperm can receive one chromosome too many or too few. Either division can fail (@fig-ch3-nondisjunction). In eggs, two causes are known. The connection between sister chromatids weakens over the years [@gruhn2019], and pairs with few or badly placed crossovers separate less reliably [@hunter2015]. Most people with Down syndrome have an extra, separate copy of chromosome 21. In about 66% of these cases, it comes from an error in the mother's meiosis I, and in 21% from her meiosis II. About 8% of the errors happen in the father, and 5% after fertilization. The chance rises with the mother's age [@antonarakis2020].
 
-![Meiosis, simplified to one chromosome pair. The two chromosomes of the pair are separated so that each egg or sperm carries one. Fertilization restores the pair.](../assets/svg/ch03-meiosis.svg){#fig-ch3-meiosis fig-alt="A cell with one chromosome pair goes through three numbered steps: the DNA is copied, the pair separates, the copies separate. Four cells result, each with one chromosome. An egg and a sperm then join to give a cell with a pair."}
+![Meiosis with two pairs of chromosomes, blue from the mother and amber from the father. **a** Sperm. **b** Eggs, where each division gives one large cell and a small polar body. The second division is completed only if a sperm enters [@openstax_eggs]. **c** Fertilization restores the pairs. The drawing is schematic, and many steps are left out.](../assets/svg/ch03-meiosis.svg){#fig-ch3-meiosis fig-alt="Panel a is a row of cells. Four single chromosomes are copied into four X shapes, which pair and exchange tips. A spindle pulls the pairs into two cells and then pulls the sister chromatids apart, giving four sperm with different contents. Panel b shows the same steps in an egg, with tiny first and second polar bodies above one large cell. A time line reads before birth, pause of 11 to 50 years, around ovulation and when a sperm enters. Panel c shows an egg and a sperm giving a cell with four chromosomes."}
+
+![Two ways in which chromosomes can be shared out wrongly. **a** In meiosis I, both homologous chromosomes go to the same cell. **b** In meiosis II, the two sister chromatids stay together. Crossing over is not shown.](../assets/svg/ch03-nondisjunction.svg){#fig-ch3-nondisjunction fig-alt="Two branching diagrams start from a cell with a blue and an amber copied chromosome. In panel a the first division fails, giving two gametes with a blue and an amber chromatid and two empty gametes. In panel b the second division fails in one cell, giving one gamete with two blue chromatids, one empty gamete and two gametes with one amber chromatid."}
 
 ## Why siblings differ
 
@@ -90,11 +97,21 @@ Brothers and sisters have the same parents, yet apart from identical twins they 
 
 The first is **independent assortment**. When the chromosome pairs separate, each pair does so on its own. Whether a gamete receives the mother's or the father's copy of chromosome 1 says nothing about which copy of chromosome 2 it receives. With 23 pairs, this gives 2^23^, or about 8.4 million, possible combinations from each parent. Mendel saw the same effect in peas, where seed shape and seed color were inherited independently of each other.
 
-The second is **crossing over**, also called **recombination** (@fig-ch3-crossing-over). It happens after the DNA has been copied, so each chromosome now consists of two identical copies, called **chromatids**, joined at the centromere. Before the pairs separate, the two chromosomes of each pair line up side by side. One chromatid of one chromosome then swaps matching pieces with one chromatid of the other. This gives two new chromatids and two unchanged ones. A chromosome that goes into a gamete is therefore often a new mixture of the two that the parent carried. The egg you came from carried pieces of the chromosomes of both your maternal grandparents.
+The second is **crossing over**, also called **recombination** (@fig-ch3-crossing-over). It takes place before meiosis I, after the DNA has been copied. While the two homologous chromosomes lie side by side, one chromatid of one chromosome swaps matching pieces with one chromatid of the other. This gives two new chromatids and two unchanged ones. A chromosome that goes into a gamete is therefore often a new mixture of the two that the parent carried. The egg you came from carried pieces of the chromosomes of both your maternal grandparents.
+
+Crossovers are few. In a study of more than 4,200 families, an egg carried about 42 of them on average and a sperm about 27, counted over the 22 autosomes [@campbell2015]. This is only one or two for each chromosome. A chromosome is therefore passed on in a few large blocks, not in many small pieces.
 
 Together, these two processes make practically every egg and sperm unique. For any stretch of DNA, two siblings may or may not have received the same copy from a parent. On average, they received the same copy about half of the time. In a study of 4,401 pairs of siblings, this share ranged from about 37% to 62% [@visscher2006]. It does not mean that siblings differ in the other half of their DNA, because most of the sequence is the same in all people.
 
-![Crossing over in one person. **a** A pair of chromosomes after copying, each with two sister chromatids. **b** One chromatid of each chromosome crosses with the other. **c** Of the four resulting chromatids, two are unchanged and two are recombinant.](../assets/svg/ch03-crossing-over.svg){#fig-ch3-crossing-over fig-alt="Three panels. a: a blue chromosome from the mother and a hatched amber chromosome from the father, each made of two sister chromatids joined at the centromere. b: below the centromeres, one blue and one amber chromatid cross. c: four chromatids. The two unchanged ones are all blue or all amber. In the two recombinant ones, the lower ends have changed places."}
+![Crossing over. **a** One crossover between two chromatids gives two new and two unchanged chromatids. The alleles *A* and *B* lie close together and stay together, whereas *C* is exchanged. **b** The genetic map of chromosome 1 in mothers and fathers. The steeper the line, the more crossovers in that part. Data from [@bherer2017].](../assets/svg/ch03-crossing-over.svg){#fig-ch3-crossing-over fig-alt="Panel a shows a copied blue chromosome and a copied hatched amber chromosome with gene positions A, B and C. The two inner chromatids cross between B and C. Below are four chromosomes, ABC, ABc, abC and abc. Panel b is a line graph. The solid line for mothers reaches 328 centimorgans and the dashed line for fathers 196. Both are flat around the centromere, drawn on a chromosome below the axis."}
+
+## Genes that travel together
+
+Independent assortment has an exception. Genes that lie close together on the same chromosome are usually passed on together, because a crossover rarely falls between them. This is **linkage**. The distance is measured in **centimorgans** (cM). Two genes are 1 cM apart if there is, on average, one crossover between them in 100 gametes.
+
+The blood group gene *ABO* gives an example. It lies on chromosome 9, 6.7 million base pairs from the gene *LMX1B*, or about 11 cM [@bherer2017]. A dominant allele of *LMX1B* causes nail-patella syndrome, which affects the nails, knees and elbows [@medlineplus_nps]. In the 1950s, James Renwick found that the syndrome and the blood group were often passed on together within a family. It was the third pair of linked traits found in humans [@mcintosh2005]. Nobody could read DNA at that time. Counting children was enough to show that the two genes are neighbors.
+
+Genes that lie far apart on a chromosome are often separated by a crossover, so they behave as if they were independent.
 
 ## Predicting chances with Punnett squares
 
@@ -107,9 +124,9 @@ Two rules matter here.
 - **The chance applies to each pregnancy separately.** Like a coin, meiosis has no memory. If the first child is *aa*, the second child still has a 1 in 4 chance.
 - **Chances of independent events multiply.** The chance that two children are both *aa* is 1/4 × 1/4 = 1/16.
 
-A Punnett square gives expected proportions, not a forecast for a particular family. With only three or four children, the actual numbers often differ from 1:2:1.
+A Punnett square gives chances, not a forecast for one family. How often does a family of four children match the expected one in four? The **binomial distribution** gives the answer. When both parents are *Aa*, 32% of such families have no *aa* child, 42% have one, 21% have two, 5% have three and 0.4% have four (@fig-ch3-punnett). One *aa* child is the most common result, yet more than half of the families differ from it. The larger the number of children, the closer the share comes to one in four. Mendel could therefore see his ratios because he counted thousands of seeds. A single human family is far too small to show them.
 
-![A Punnett square for two carriers (*Aa* × *Aa*). One box in four is *aa*.](../assets/svg/ch03-punnett.svg){#fig-ch3-punnett fig-alt="A two-by-two grid. Gametes A and a from one parent along the top, A and a from the other down the side. Boxes: AA, Aa, Aa, aa; the aa box is hatched. Below: 1 AA to 2 Aa to 1 aa, giving 3 with the dominant trait to 1 with the recessive trait."}
+![From chance to real families. **a** A Punnett square for two carriers (*Aa* × *Aa*). **b** The number of *aa* children in families of four. **c** The same for groups of 20 children, where the results lie closer to one in four.](../assets/svg/ch03-punnett.svg){#fig-ch3-punnett fig-alt="Panel a is a two-by-two grid with egg alleles along the top and sperm alleles down the side, giving AA, Aa, Aa and aa. Panel b shows bars for four children, 31.6, 42.2, 21.1, 4.7 and 0.4 percent. Panel c shows bars for 20 children in a narrower hump centered on 25 percent."}
 
 ::: {.content-visible when-format="html"}
 ## Interactive model
@@ -141,23 +158,47 @@ babySim()
 ```
 :::
 
-## Activity
+## Common misconception
 
-::: {.activity safety="Flip coins over a table or tray so they do not roll away, and keep small coins away from young children."}
-**Coin babies**
+::: {.callout-warning title="“Dominant means stronger or more common”"}
+Dominance describes how two alleles of one gene act together in one person. It says nothing about how common an allele is, or whether it is helpful.
 
-**Materials**
-
-- Two coins, one for each parent
-- Paper and a pen for a tally chart
-
-Both parents are carriers (*Aa*). For each parent, heads means the gamete carries *A* and tails means it carries *a*.
-
-1. Flip both coins. Together they give one child's genotype: *AA*, *Aa* or *aa*.
-2. Make 20 children and tally the three genotypes.
-3. Compare your tally with the expected 5 *AA*, 10 *Aa* and 5 *aa*.
-4. If you are in a group, add everyone's tallies together. Does the combined result come closer to 1:2:1?
+Huntington disease is caused by a dominant allele, yet it affects only about 6 in every 100,000 people in Europe, North America and Australia [@pringsheim2012]. The O allele of the ABO blood group gene is recessive, yet blood group O is the most common group in most populations [@dean2005].
 :::
+
+## In depth
+
+::: {.callout-note title="How close is close enough, and what makes a pea wrinkled" collapse="true"}
+**How close is close enough?** Mendel counted 5,474 round and 1,850 wrinkled seeds. Is the difference from 3:1 real, or just chance? A **chi-square test** answers this in four steps.
+
+1. State the hypothesis. The true ratio is 3:1.
+2. Calculate the expected counts. Of 7,324 seeds, 5,493 should be round and 1,831 wrinkled.
+3. For each class, square the difference, divide it by the expected count, and add the results.
+
+| Seeds | Observed | Expected | Difference² ÷ expected |
+|:----------|---------:|---------:|----------------:|
+| Round | 5,474 | 5,493 | 19² ÷ 5,493 = 0.07 |
+| Wrinkled | 1,850 | 1,831 | 19² ÷ 1,831 = 0.20 |
+
+4. Compare the sum, 0.26, with a limit. The limit depends on the **degrees of freedom**, here the number of classes minus one. For one degree of freedom it is 3.84, a value that chance alone exceeds in 5% of experiments.
+
+The sum is far below the limit, so the counts fit 3:1. A deviation this large or larger would arise by chance in 61% of such experiments (P = 0.61). This is not the chance that 3:1 is true. Large samples can detect small departures from a ratio, and small samples can miss large ones.
+
+**The binomial formula.** The chance of exactly *k* affected children among *n* is *n*! ÷ (*k*! × (*n* − *k*)!) × *p*^*k*^ × (1 − *p*)^*n*−*k*^. For one affected child among four, with *p* = 1/4, this is 4 × 1/4 × (3/4)³ = 0.42.
+
+**Were Mendel's data too good?** In 1936, the statistician Ronald Fisher claimed that most of Mendel's data had been falsified to agree with his expectations. A later analysis found no convincing evidence for this. Unconscious bias, for example when unclear seeds are sorted, can explain much of the unusually good fit [@hartl2007].
+
+**Mendel's wrinkled pea.** The gene behind the trait was identified in 1990 [@bhattacharyya1990]. It encodes an enzyme that helps the seed to build starch. In the wrinkled allele, an inserted piece of DNA interrupts the gene, so the seed makes less starch, keeps more sugar and takes up extra water. When it dries, the water is lost and the skin wrinkles.
+:::
+
+## Summary
+
+- Most genes come in two copies, one from each parent. The versions of a gene are **alleles**, and the pair a person carries is their **genotype**.
+- A **dominant** allele shows its effect with one copy, whereas a **recessive** allele needs two. **Codominant** alleles both show their effect.
+- **Meiosis** gives each egg or sperm one chromosome from each pair, and so one allele of each gene. **Fertilization** restores the pairs.
+- **Independent assortment** and **crossing over** give every egg and sperm a different mix, which is why siblings differ.
+- Genes that lie close together on a chromosome are **linked** and tend to be inherited together.
+- A **Punnett square** gives the chance of each genotype, and it applies to each pregnancy separately. Small families often differ from the expected ratio, and Mendel saw it because he counted thousands of seeds.
 
 ## Self-assessment
 
@@ -201,41 +242,145 @@ Why are two siblings who are not identical twins genetically different?
   : Correct. Each child receives a different combination of each parent's DNA.
 - [ ] Each sibling gets new variants, and that is the only reason
   : New variants do arise, but they are few. Most differences come from how meiosis shuffles the parents' chromosomes.
-- [ ] The older sibling receives more of the father's DNA
-  : Every child receives one set of chromosomes from each parent, whatever their birth order.
+- [ ] Crossing over happens in only one of the two parents
+  : It happens in both, about 42 times per egg and 27 times per sperm.
 :::
 
-## Common misconception
+## Concept questions
 
-::: {.callout-warning title="“Dominant means stronger or more common”"}
-Dominance describes how two alleles of one gene act together in one person. It says nothing about how common an allele is, or whether it is helpful.
+::: {.exercise #cq3-1}
+Which division of meiosis resembles mitosis, and which one halves the number of chromosomes? Explain why the DNA must be copied once but the cell must divide twice.
 
-Huntington disease is caused by a dominant allele, yet it affects only about 6 in every 100,000 people in Europe, North America and Australia [@pringsheim2012]. The O allele of the ABO blood group gene is recessive, yet blood group O is the most common group in most populations [@dean2005].
-
-About 1,000 Japanese junior high school students were surveyed after they had studied Mendel's laws. About 90% thought that the most common traits in a population come from dominant alleles [@yamanoi2020].
+::: answer
+Meiosis II resembles mitosis, because sister chromatids separate. Meiosis I halves the number, because whole homologous chromosomes go to different cells. After copying, a cell has four chromatids of each pair. One division leaves two and a second leaves one, which is what a gamete needs.
+:::
 :::
 
-## In depth
+::: {.exercise #cq3-2}
+The share of DNA that two siblings received as the same copies ranged from 37% to 62% in the study described in this chapter [@visscher2006]. If there were no crossing over, would the range be wider or narrower? Explain.
 
-::: {.callout-note title="Mendel's wrinkled pea, and how close is close enough" collapse="true"}
-**Mendel's wrinkled pea, explained.** In 1990, a team in England identified the gene behind his round and wrinkled seeds [@bhattacharyya1990]. The gene encodes an enzyme that helps the developing seed build starch. In the wrinkled allele, the gene is interrupted by a piece of DNA that resembles a **transposon**, a stretch of DNA that can move within the genome. No working enzyme is made. The seed then makes less starch and keeps more sugar, which draws in extra water. When the seed dries, it loses that water and its skin wrinkles. A seed with one working allele (*Rr*) makes enough enzyme to stay round.
+::: answer
+Wider. Siblings would then share or not share whole chromosomes, which is only 44 large coin tosses (22 autosomes from each of two parents). Crossing over cuts the chromosomes into more and smaller blocks, so the result lies closer to 50%. A calculation with real chromosome lengths gives a standard deviation of about 8 percentage points without crossing over. The study measured 3.6.
+:::
+:::
 
-**How close is close enough?** Mendel counted 5,474 round and 1,850 wrinkled seeds. With 7,324 seeds, a perfect 3:1 ratio would give 5,493 round and 1,831 wrinkled. Each count is off by 19. Is that a real difference, or just chance? A **chi-square test** answers this. It squares each difference from the expected count, divides by the expected count and adds the results (19²/5,493 + 19²/1,831 ≈ 0.26). A value this large or larger would arise by chance alone in about 6 out of 10 such experiments. Mendel's counts therefore fit a 3:1 ratio well.
+::: {.exercise #cq3-3}
+Most alleles that destroy a protein are recessive. Nail-patella syndrome is dominant, although the *LMX1B* allele often makes no working protein [@medlineplus_nps]. What does this tell you about the amount of LMX1B protein the body needs? What does it say about the statement "a broken gene is always recessive"?
+
+::: answer
+One working copy makes too little protein for the normal development of nails and knees. For most genes, half the usual amount is enough, so the change stays hidden. The statement is therefore false. Whether a loss is recessive depends on how much of the protein is needed. Advanced chapter A1 returns to this.
+:::
+:::
+
+## Problems
+
+::: {.exercise #pr3-1}
+A woman with blood group A and a man with blood group B have a first child with blood group O.
+
+1. Give the genotypes of both parents.
+2. What is the chance of each blood group for the next child?
+3. A child of theirs with blood group A later has a child with a partner of blood group O. What is the chance that this child has blood group O?
+
+::: answer
+1. The child is *OO*, so the parents are *AO* and *BO*.
+2. *AB*, *AO*, *BO* and *OO* each have a chance of 1/4, so each blood group has 1/4.
+3. The child with blood group A must be *AO*, because the father has no *A* to give. *AO* × *OO* gives blood group O with a chance of 1/2.
+:::
+:::
+
+::: {.exercise #pr3-2}
+Two carriers of a recessive condition have three children. Find the chance that none is affected, that exactly one is affected, and that at least one is affected.
+
+::: answer
+None: (3/4)³ = 27/64 = 42%. Exactly one: 3 × 1/4 × (3/4)² = 27/64 = 42%. The factor 3 is there because the affected child can be the first, second or third. At least one: 1 − 27/64 = 37/64 = 58%. Adding 1/4 three times gives 75%, which is wrong, because it counts families with two or three affected children more than once.
+:::
+:::
+
+::: {.exercise #pr3-3}
+The map length of a chromosome in centimorgans is the average number of crossovers per 100 gametes. Chromosome 21 is 72.6 cM long in mothers and 50.3 cM in fathers. Chromosome 1 is 328 cM in mothers and 196 cM in fathers [@bherer2017].
+
+1. One crossover involves two of the four chromatids of a pair. If each cell in meiosis had exactly one crossover on a chromosome, how long would its map be?
+2. How many crossovers per cell do the four values imply?
+3. What does the value for chromosome 21 in fathers suggest about the smallest number that a pair needs?
+4. Predict what may happen to a pair with no crossover, and name an observation that would test your prediction.
+
+::: answer
+1. Two of four gametes carry the crossover, so the average is 0.5 per gamete, or 50 cM.
+2. Divide by 50 cM. Chromosome 21 has 1.45 in mothers and 1.01 in fathers. Chromosome 1 has 6.6 and 3.9.
+3. About one per pair, even on one of the smallest chromosomes. The average alone does not prove that every pair has one, but other evidence shows that each pair normally gets at least one [@hunter2015].
+4. Crossovers help to hold a pair together until it separates, so a pair without one may go to the wrong cell. To test this, compare the crossovers on extra chromosomes with those on normally separated ones. In 31,228 sperm, chromosomes gained in meiosis I had 36% fewer crossovers than matched normal ones [@bell2020].
+:::
+:::
+
+::: {.exercise #pr3-4}
+A DNA marker is a place in the genome where people differ, so it shows which copy a child received. One marker next to the centromere of chromosome 21 has the alleles 1, 2, 3 and 4. A mother has alleles 1 and 2, and a father has 3 and 4. Suppose that three children of such parents have an extra chromosome 21. Child X has alleles 1, 2 and 3. Child Y has 2, 2 and 4. Child Z has 1, 3 and 4.
+
+1. For each child, in which parent and in which division did the error most likely happen?
+2. Why must the marker lie close to the centromere?
+
+::: answer
+1. Child X has both alleles of the mother, so her two homologous chromosomes stayed together in meiosis I. Child Y has two copies of allele 2, so two sister chromatids of the mother stayed together in meiosis II. An error after fertilization could look the same, but it is less common. Child Z has both alleles of the father, so the error happened in his meiosis I.
+2. Crossovers between the marker and the centromere are then rare, and sister chromatids carry the same allele. Farther away, a crossover can give them different alleles. An error in meiosis II could then look like one in meiosis I.
+:::
+:::
+
+## Data interpretation
+
+::: {.exercise #di3-1 title="Did all of Mendel's traits give 3 to 1?"}
+Mendel followed seven traits into the second generation (@tbl-ch3-mendel) [@mendel1866].
+
+| Trait | Dominant form | Recessive form | Total |
+|:--------------------|:---------------------|:--------------------|--------:|
+| Seed shape | 5,474 round | 1,850 wrinkled | 7,324 |
+| Seed color | 6,022 yellow | 2,001 green | 8,023 |
+| Seed-coat color | 705 gray-brown | 224 white | 929 |
+| Pod shape | 882 inflated | 299 constricted | 1,181 |
+| Unripe pod color | 428 green | 152 yellow | 580 |
+| Flower position | 651 along the stem | 207 at the tip | 858 |
+| Stem length | 787 long | 277 short | 1,064 |
+
+: Second-generation counts for Mendel's seven traits. {#tbl-ch3-mendel}
+
+1. Calculate the ratio for each trait. Which one is furthest from 3:1? Suggest a reason that has nothing to do with genes.
+2. Test stem length against 3:1 with a chi-square test (limit 3.84). What do you conclude?
+3. The seven chi-square values add up to 2.14. For seven correct 3:1 ratios, the sum should be about 7 on average, and it is 2.14 or lower in only about 1 of 20 such sets. What could explain this? Does it prove that the data were changed?
+4. To learn whether a plant with the dominant form was *AA* or *Aa*, Mendel grew ten of its seeds for five of the traits. He counted it as *AA* if all ten had the dominant form. How often would he misjudge an *Aa* plant? How many seeds would bring this below 1 in 100?
+
+::: answer
+1. In the order of the table, 2.96, 3.01, 3.15, 2.95, 2.82, 3.14 and 2.84. Pod color is furthest from 3. It also has the smallest total, so chance moves its ratio most.
+2. Expected are 798 and 266. The sum is 11² ÷ 798 + 11² ÷ 266 = 0.61, below 3.84 (P = 0.44). The counts fit 3:1.
+3. It may be chance. Unconscious bias is another explanation, for example when unclear cases are sorted, or when only surprising results are counted again. A result expected once in 20 sets is no proof of fraud.
+4. (3/4)¹⁰ = 0.056, so he would misjudge about 1 in 18 *Aa* plants. Seventeen seeds are needed, because (3/4)¹⁶ is still just above 0.01 and (3/4)¹⁷ = 0.0075.
+:::
+:::
+
+## Activity
+
+::: {.activity safety="No hazards."}
+**Predict, then simulate 16 families.** You need two coins and paper. In R, `table(rbinom(16, 4, 1/4))` does the same as step 2.
+
+1. **Predict.** Sixteen couples are all *Aa* × *Aa*, and each has four children. Write down how many of the 16 families you expect to have 0, 1, 2, 3 and 4 *aa* children.
+2. **Simulate.** Toss two coins for each child. Two tails mean *aa*. Record four children per family for 16 families.
+3. **Compare.** Set your counts against your prediction and against the binomial distribution (the percentages in @fig-ch3-punnett × 16). Join the classes 2, 3 and 4, and do a chi-square test. The limit for two degrees of freedom is 5.99.
+4. **Predict again.** A clinic sees only families with at least one affected child, so cross out all others. Before you count, predict the share of affected children in the rest. Then calculate it.
+5. **Explain** why a study that finds its families through affected children must correct its data.
 :::
 
 ## Practice cases
 
-::: {.practice-case #pc3-1 tag="Real"}
-In his seed-color experiment, Mendel grew 258 first-generation plants and let them pollinate themselves. From them he collected 6,022 yellow seeds and 2,001 green seeds [@mendel1866].
+::: {.practice-case #pc3-1 tag="Hypothetical"}
+A man has nail-patella syndrome and blood group B. The syndrome is caused by a dominant allele, here *N*, of *LMX1B*. He received *N* and *B* on one chromosome from his mother, and *n* and *O* on the other from his father. The map distance between the two genes is about 8 cM in fathers and 15 cM in mothers [@bherer2017]. His partner has blood group O and does not have the syndrome.
 
-1. What is the ratio of yellow to green seeds?
-2. What ratio would you expect if both alleles are passed on as in a Punnett square for *Yy* × *Yy*?
-3. Why is Mendel's ratio not exactly the expected one?
+1. Their child has blood group B. What is the chance that the child inherited *N*? What if the blood group is O?
+2. What would both answers be if the two genes were on different chromosomes?
+3. In another family, *N* travels with *O*. Does blood group B cause the syndrome, or make it more likely in the population?
+4. If the affected parent were the mother, would the blood group predict better or worse?
 
 ::: answer
-1. 6,022 ÷ 2,001 ≈ 3.01, so about 3.01 to 1.
-2. 3:1. One in four seeds is *yy* (green). The other three (*YY*, *Yy*, *Yy*) are yellow.
-3. Each seed receives its alleles by chance, like a coin toss. Real counts scatter around the expected ratio, and relatively less so as the number of seeds grows.
+1. About 8 in 100 sperm carry a new combination. A child with blood group B therefore has *N* with a chance of about 92%. A child with blood group O has it with a chance of about 8%.
+2. 1/2 in both cases.
+3. No to both. The blood group only marks which chromosome was passed on in this family. Crossing over has mixed the combinations over many generations.
+4. Worse, because more eggs carry a new combination. The chances would be about 85% and 15%.
 :::
 :::
 
@@ -250,12 +395,14 @@ Mendel also followed seed shape and seed color at once. Round (*R*) is dominant 
 2. Do the same for seed color.
 3. If the two genes are inherited independently, the chance of a seed being round **and** yellow is 3/4 × 3/4. What is that as a fraction? What are the expected fractions for the other three groups?
 4. What do these counts show about how the two genes are inherited?
+5. Test the four counts against 9:3:3:1 with a chi-square test. The limit for three degrees of freedom is 7.81.
 
 ::: answer
 1. Round: 315 + 108 = 423. Wrinkled: 101 + 32 = 133. 423 ÷ 133 ≈ 3.2, close to 3:1.
 2. Yellow: 315 + 101 = 416. Green: 108 + 32 = 140. 416 ÷ 140 ≈ 3.0.
 3. Round and yellow: 9/16. Round and green: 3/4 × 1/4 = 3/16. Wrinkled and yellow: 3/16. Wrinkled and green: 1/4 × 1/4 = 1/16. This is the 9:3:3:1 ratio. For 556 seeds, it predicts about 313, 104, 104 and 35.
-4. The observed counts are close to 9:3:3:1, so the shape a seed inherits does not affect the color it inherits. The two genes assort independently. (Genes that sit close together on the same chromosome are an exception, because they tend to be inherited together.)
+4. The observed counts are close to 9:3:3:1, so the shape a seed inherits does not affect the color it inherits. The two genes assort independently.
+5. Expected are 312.75, 104.25, 104.25 and 34.75. The sum is 0.47, far below 7.81 (P = 0.93), so the counts fit.
 :::
 :::
 
@@ -272,14 +419,6 @@ Two healthy parents have a baby with β-thalassemia, a recessive condition. The 
 3. A recessive allele is hidden when a working copy is present. Carriers usually have no symptoms or only mild anemia, so the allele can pass silently through several generations. Only a test would reveal it. Carriers typically have small red blood cells on a routine blood count, and a DNA test can confirm the variant [@galanello2010].
 :::
 :::
-
-## Summary
-
-- Most genes come in two copies, one from each parent. The versions of a gene are **alleles**, and the pair a person carries is their **genotype**.
-- A **dominant** allele shows its effect with one copy, whereas a **recessive** allele needs two. **Codominant** alleles both show their effect.
-- **Meiosis** gives each egg or sperm one chromosome from each pair, and so one allele of each gene. **Fertilization** restores the pairs.
-- **Independent assortment** and **crossing over** give every egg and sperm a different mix, which is why siblings differ.
-- A **Punnett square** gives the chance of each genotype. The chance applies to each pregnancy separately.
 
 ## Coming next
 

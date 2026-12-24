@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 198.4" width="425.2pt" height="198.4pt">
+  <defs>
+    <pattern id="hatch-005B8E-45-30-BFDCEC" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(45)"><rect width="3" height="3" fill="#BFDCEC"/><line x1="0" y1="0" x2="0" y2="3" stroke="#005B8E" stroke-width="1.2"/></pattern>
+  </defs>
+  <text x="4" y="12" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <g id="beta-globin-locus-1">
+    <path d="M16.0 46.0 L407.304347826087 46.0" fill="none" stroke="#004A74" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16.0 46.0 L407.304347826087 46.0" fill="none" stroke="#0072B2" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="37.22" y="38" width="46.26" height="16" fill="url(#hatch-005B8E-45-30-BFDCEC)" stroke="#00507D" stroke-width="0.75"/>
+    <rect x="100.36" y="38" width="10.57" height="16" fill="#0072B2" stroke="#00507D" stroke-width="0.75"/>
+    <text x="105.65" y="67" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-style="italic">HBE1</text>
+    <rect x="200.58" y="38" width="10.53" height="16" fill="#0072B2" stroke="#00507D" stroke-width="0.75"/>
+    <text x="205.84" y="67" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-style="italic">HBG2</text>
+    <rect x="233.12" y="38" width="10.49" height="16" fill="#0072B2" stroke="#00507D" stroke-width="0.75"/>
+    <text x="238.37" y="67" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-style="italic">HBG1</text>
+    <rect x="334.72" y="38" width="10.87" height="16" fill="#0072B2" stroke="#00507D" stroke-width="0.75"/>
+    <text x="340.16" y="67" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-style="italic">HBD</text>
+    <rect x="383.7" y="38" width="10.62" height="16" fill="#0072B2" stroke="#00507D" stroke-width="0.75"/>
+    <text x="389.01" y="67" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-style="italic">HBB</text>
+  </g>
+  <text x="10" y="49" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">5′</text>
+  <text x="415.3" y="49" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">3′</text>
+  <text x="60.35" y="67" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">locus control</text>
+  <text x="60.35" y="77.03" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">region</text>
+  <line x1="60.35" y1="27" x2="383.7" y2="27" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="60.35" y1="24" x2="60.35" y2="30" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="383.7" y1="24" x2="383.7" y2="30" stroke="#6E6E6E" stroke-width="0.5"/>
+  <rect x="193.03" y="22" width="58" height="10" fill="#FFFFFF" stroke="none"/>
+  <text x="222.03" y="30" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">about 50 kb</text>
+  <g id="scalebar-2">
+    <line x1="358" y1="9" x2="424.09" y2="9" stroke="#1A1A1A" stroke-width="1"/>
+    <line x1="358" y1="6.5" x2="358" y2="11.5" stroke="#1A1A1A" stroke-width="0.75"/>
+    <line x1="424.09" y1="6.5" x2="424.09" y2="11.5" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="391.04" y="19" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle"></text>
+  </g>
+  <text x="354" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">10 kb</text>
+  <text x="4" y="87" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <text x="16" y="87" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">developing red blood cell</text>
+  <g id="dna-loop-3">
+    <path d="M8 141.0 L92 141.0" fill="none" stroke="#004A74" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M8 141.0 L92 141.0" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M140 141.0 C178 141.0 206 130 199 116 C192 101 164 106 140 108 C110 110 66 96 46 114 C28 132 36 164.0 72 164.0 L92 164.0" fill="none" stroke="#004A74" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M140 141.0 C178 141.0 206 130 199 116 C192 101 164 106 140 108 C110 110 66 96 46 114 C28 132 36 164.0 72 164.0 L92 164.0" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M92 164.0 L272 164.0" fill="none" stroke="#004A74" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M92 164.0 L272 164.0" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="control-region-4">
+    <rect x="92" y="135.5" width="48" height="11" fill="url(#hatch-005B8E-45-30-BFDCEC)" stroke="#00507D" stroke-width="0.75"/>
+  </g>
+  <g id="hbb-gene-5">
+    <rect x="142" y="158.5" width="90" height="11" fill="#0072B2" stroke="#00507D" stroke-width="0.75"/>
+    <rect x="94" y="160" width="46" height="8" fill="#73B1D5" stroke="#00507D" stroke-width="0.5"/>
+  </g>
+  <g id="transcription-factors-6">
+    <circle cx="101" cy="152.8" r="7.2" fill="#4CBB9D" stroke="#00674B" stroke-width="0.75"/>
+    <rect x="111.2" y="146" width="13.6" height="13.6" fill="#99D8C7" stroke="#00674B" stroke-width="0.75" rx="3"/>
+    <path d="M134 144.8 L142.5 159.3 L125.5 159.3 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.75" stroke-linejoin="round"/>
+  </g>
+  <g id="polymerase-and-rna-7">
+    <ellipse cx="166" cy="163" rx="13" ry="11" fill="#D6D6D6" stroke="#6E6E6E" stroke-width="0.75"/>
+    <path d="M170 157.0 C176 146 192 154 204 140" fill="none" stroke="#8A3D00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M170 157.0 C176 146 192 154 204 140" fill="none" stroke="#D55E00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="204" cy="140" r="2.6" fill="#D55E00" stroke="#803800" stroke-width="0.5"/>
+  </g>
+  <g id="nucleosome-8" transform="translate(226 164) rotate(0)">
+    <path d="M-7.5 -4.65 L-7.5 4.65 A7.5 2.1 0 0 0 7.5 4.65 L7.5 -4.65 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+    <ellipse cx="0" cy="-4.65" rx="7.5" ry="2.1" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+    <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#00446B" stroke-width="3.5"/>
+    <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+    <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#00446B" stroke-width="3.5"/>
+    <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+  </g>
+  <g id="nucleosome-9" transform="translate(254 164) rotate(0)">
+    <path d="M-7.5 -4.65 L-7.5 4.65 A7.5 2.1 0 0 0 7.5 4.65 L7.5 -4.65 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+    <ellipse cx="0" cy="-4.65" rx="7.5" ry="2.1" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+    <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#00446B" stroke-width="3.5"/>
+    <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+    <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#00446B" stroke-width="3.5"/>
+    <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+  </g>
+  <g id="nucleosome-10" transform="translate(24 141) rotate(0)">
+    <path d="M-7.5 -4.65 L-7.5 4.65 A7.5 2.1 0 0 0 7.5 4.65 L7.5 -4.65 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+    <ellipse cx="0" cy="-4.65" rx="7.5" ry="2.1" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+    <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#00446B" stroke-width="3.5"/>
+    <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+    <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#00446B" stroke-width="3.5"/>
+    <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+  </g>
+  <g id="nucleosome-11" transform="translate(62 141) rotate(0)">
+    <path d="M-7.5 -4.65 L-7.5 4.65 A7.5 2.1 0 0 0 7.5 4.65 L7.5 -4.65 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+    <ellipse cx="0" cy="-4.65" rx="7.5" ry="2.1" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+    <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#00446B" stroke-width="3.5"/>
+    <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+    <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#00446B" stroke-width="3.5"/>
+    <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+  </g>
+  <g id="nucleosome-12" transform="translate(190 110) rotate(25)">
+    <path d="M-7.5 -4.65 L-7.5 4.65 A7.5 2.1 0 0 0 7.5 4.65 L7.5 -4.65 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+    <ellipse cx="0" cy="-4.65" rx="7.5" ry="2.1" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+    <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#00446B" stroke-width="3.5"/>
+    <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+    <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#00446B" stroke-width="3.5"/>
+    <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+  </g>
+  <g id="closed-genes-13">
+    <g id="nucleosome-14" transform="translate(97 103) rotate(-10)">
+      <path d="M-7.5 -4.65 L-7.5 4.65 A7.5 2.1 0 0 0 7.5 4.65 L7.5 -4.65 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-4.65" rx="7.5" ry="2.1" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#00446B" stroke-width="3.5"/>
+      <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+      <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#00446B" stroke-width="3.5"/>
+      <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+    </g>
+    <g id="nucleosome-15" transform="translate(110 108) rotate(15)">
+      <path d="M-7.5 -4.65 L-7.5 4.65 A7.5 2.1 0 0 0 7.5 4.65 L7.5 -4.65 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-4.65" rx="7.5" ry="2.1" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#00446B" stroke-width="3.5"/>
+      <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+      <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#00446B" stroke-width="3.5"/>
+      <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+    </g>
+    <g id="nucleosome-16" transform="translate(121 101) rotate(-20)">
+      <path d="M-7.5 -4.65 L-7.5 4.65 A7.5 2.1 0 0 0 7.5 4.65 L7.5 -4.65 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-4.65" rx="7.5" ry="2.1" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#00446B" stroke-width="3.5"/>
+      <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+      <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#00446B" stroke-width="3.5"/>
+      <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+    </g>
+    <g id="nucleosome-17" transform="translate(133 108) rotate(10)">
+      <path d="M-7.5 -4.65 L-7.5 4.65 A7.5 2.1 0 0 0 7.5 4.65 L7.5 -4.65 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-4.65" rx="7.5" ry="2.1" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#00446B" stroke-width="3.5"/>
+      <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+      <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#00446B" stroke-width="3.5"/>
+      <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+    </g>
+    <g id="nucleosome-18" transform="translate(110 98) rotate(5)">
+      <path d="M-7.5 -4.65 L-7.5 4.65 A7.5 2.1 0 0 0 7.5 4.65 L7.5 -4.65 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-4.65" rx="7.5" ry="2.1" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#00446B" stroke-width="3.5"/>
+      <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+      <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#00446B" stroke-width="3.5"/>
+      <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+    </g>
+    <g id="nucleosome-19" transform="translate(126 112) rotate(-5)">
+      <path d="M-7.5 -4.65 L-7.5 4.65 A7.5 2.1 0 0 0 7.5 4.65 L7.5 -4.65 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-4.65" rx="7.5" ry="2.1" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#00446B" stroke-width="3.5"/>
+      <path d="M-7.5 3.49 C-3.38 5.59 3.38 2.57 7.5 0.47" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+      <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#00446B" stroke-width="3.5"/>
+      <path d="M-7.5 0 C-3.38 2.1 3.38 -0.92 7.5 -3.02" fill="none" stroke="#0072B2" stroke-width="2.7"/>
+    </g>
+  </g>
+  <g id="labels-20">
+    <text x="146" y="89" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" font-style="italic">HBG</text>
+    <text x="167" y="89" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">genes, closed</text>
+    <path d="M146 92 L131 101" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="131" cy="101" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <text x="216" y="108" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">open chromatin</text>
+    <path d="M230 112 L254 156" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="254" cy="156" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <path d="M214 107 L196 108" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="196" cy="108" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <text x="66" y="127" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">control region</text>
+    <path d="M100 131 L108 137" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="108" cy="137" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <text x="8" y="191" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" font-style="italic">HBB</text>
+    <text x="30" y="191" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">promoter</text>
+    <path d="M46 182 L100 166" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="100" cy="166" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <text x="75" y="191" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">transcription factors</text>
+    <path d="M112 182 L118 160" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="118" cy="160" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <text x="225" y="191" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" font-style="italic">HBB</text>
+    <path d="M228 182 L214 169" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="214" cy="169" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <text x="228" y="135" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">RNA</text>
+    <path d="M227 134 L207 140" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="207" cy="140" r="1.1" fill="#6E6E6E" stroke="none"/>
+    <text x="182" y="191" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">polymerase</text>
+    <path d="M178 182 L168 172" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="168" cy="172" r="1.1" fill="#6E6E6E" stroke="none"/>
+  </g>
+  <text x="290" y="87" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">c</text>
+  <text x="302" y="87" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">pancreatic beta cell</text>
+  <g id="packed-chromatin-21">
+    <path d="M294 108 C297.73 109.99 309.56 117.97 316.37 119.97 C323.17 121.96 329.29 120.14 334.83 119.96 C340.36 119.78 343.9 118.76 349.59 118.86 C355.27 118.97 362.89 120.75 368.95 120.6 C375 120.46 380.11 118.58 385.91 117.99 C391.7 117.39 399.9 114.27 403.72 117.05 C407.54 119.83 410.96 131.81 408.84 134.67 C406.71 137.52 396.64 134.72 390.98 134.19 C385.31 133.66 380.33 131.9 374.85 131.51 C369.37 131.12 363.77 131.34 358.11 131.84 C352.46 132.33 346.74 134.27 340.95 134.49 C335.16 134.71 327.69 130.78 323.38 133.16 C319.08 135.54 313.2 146.19 315.11 148.76 C317.03 151.33 328.99 149.09 334.9 148.57 C340.81 148.06 345.2 146.06 350.58 145.66 C355.97 145.27 361.54 145.86 367.2 146.21 C372.85 146.55 378.55 147.37 384.51 147.71 C390.47 148.06 398.86 146.07 402.93 148.27 C407 150.48 410.99 158.49 408.95 160.92 C406.9 163.36 396.29 162.66 390.67 162.9 C385.05 163.14 380.72 162.79 375.25 162.38 C369.78 161.97 364.07 161 357.86 160.46 C351.66 159.93 343.78 159.3 338.03 159.19 C332.28 159.07 309.7 156.98 323.37 159.79 C337.03 162.59 403.89 173.3 420 176" fill="none" stroke="#004A74" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M294 108 C297.73 109.99 309.56 117.97 316.37 119.97 C323.17 121.96 329.29 120.14 334.83 119.96 C340.36 119.78 343.9 118.76 349.59 118.86 C355.27 118.97 362.89 120.75 368.95 120.6 C375 120.46 380.11 118.58 385.91 117.99 C391.7 117.39 399.9 114.27 403.72 117.05 C407.54 119.83 410.96 131.81 408.84 134.67 C406.71 137.52 396.64 134.72 390.98 134.19 C385.31 133.66 380.33 131.9 374.85 131.51 C369.37 131.12 363.77 131.34 358.11 131.84 C352.46 132.33 346.74 134.27 340.95 134.49 C335.16 134.71 327.69 130.78 323.38 133.16 C319.08 135.54 313.2 146.19 315.11 148.76 C317.03 151.33 328.99 149.09 334.9 148.57 C340.81 148.06 345.2 146.06 350.58 145.66 C355.97 145.27 361.54 145.86 367.2 146.21 C372.85 146.55 378.55 147.37 384.51 147.71 C390.47 148.06 398.86 146.07 402.93 148.27 C407 150.48 410.99 158.49 408.95 160.92 C406.9 163.36 396.29 162.66 390.67 162.9 C385.05 163.14 380.72 162.79 375.25 162.38 C369.78 161.97 364.07 161 357.86 160.46 C351.66 159.93 343.78 159.3 338.03 159.19 C332.28 159.07 309.7 156.98 323.37 159.79 C337.03 162.59 403.89 173.3 420 176" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="nucleosome-22" transform="translate(316.37 119.97) rotate(12.99)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-23" transform="translate(334.83 119.96) rotate(18.58)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-24" transform="translate(349.59 118.86) rotate(19.51)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-25" transform="translate(368.95 120.6) rotate(-17.02)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-26" transform="translate(385.91 117.99) rotate(1.93)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-27" transform="translate(403.72 117.05) rotate(-12.46)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-28" transform="translate(408.84 134.67) rotate(11.69)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-29" transform="translate(390.98 134.19) rotate(-15.89)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-30" transform="translate(374.85 131.51) rotate(-21.92)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-31" transform="translate(358.11 131.84) rotate(-12.52)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-32" transform="translate(340.95 134.49) rotate(-9.27)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-33" transform="translate(323.38 133.16) rotate(7.82)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-34" transform="translate(315.11 148.76) rotate(8.39)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-35" transform="translate(334.9 148.57) rotate(-8.85)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-36" transform="translate(350.58 145.66) rotate(-15.59)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-37" transform="translate(367.2 146.21) rotate(4.54)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-38" transform="translate(384.51 147.71) rotate(-7.13)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-39" transform="translate(402.93 148.27) rotate(-0.85)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-40" transform="translate(408.95 160.92) rotate(9.01)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-41" transform="translate(390.67 162.9) rotate(-20.99)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-42" transform="translate(375.25 162.38) rotate(-21.21)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-43" transform="translate(357.86 160.46) rotate(3.45)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-44" transform="translate(338.03 159.19) rotate(-14.04)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+    <g id="nucleosome-45" transform="translate(323.37 159.79) rotate(11.25)">
+      <path d="M-9.5 -5.89 L-9.5 5.89 A9.5 2.66 0 0 0 9.5 5.89 L9.5 -5.89 Z" fill="#4CBB9D" stroke="#00674B" stroke-width="0.5"/>
+      <ellipse cx="0" cy="-5.89" rx="9.5" ry="2.66" fill="#9EDACA" stroke="#00674B" stroke-width="0.5"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 4.42 C-4.28 7.08 4.28 3.25 9.5 0.59" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#00446B" stroke-width="4.22"/>
+      <path d="M-9.5 0 C-4.28 2.66 4.28 -1.17 9.5 -3.83" fill="none" stroke="#0072B2" stroke-width="3.42"/>
+    </g>
+  </g>
+  <text x="358" y="191" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">packed, nothing bound</text>
+  <line x1="281" y1="94" x2="281" y2="190" stroke="#D6D6D6" stroke-width="0.5"/>
+</svg>

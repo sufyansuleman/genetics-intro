@@ -1,58 +1,148 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="425" viewBox="0 0 900 425" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-<title id="t">The parts of a gene, the first RNA copy and the mRNA</title>
-<desc id="d">Three rows. Gene in DNA: a hatched promoter, then exon 1, intron 1, exon 2, intron 2 and exon 3. Transcription gives the first RNA copy, with the same exons and introns but no promoter. Splicing cuts out the introns, giving an mRNA of exons 1, 2 and 3 joined.</desc>
-<defs><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#D6E9F5"/><line x1="0" y1="0" x2="0" y2="10" stroke="#0072B2" stroke-width="6"/></pattern></defs>
-<g id="row-gene">
-<text x="10" y="64" font-size="20" text-anchor="start" fill="#111" font-weight="700">Gene (DNA)</text>
-<line x1="170" y1="60" x2="890" y2="60" stroke="#0072B2" stroke-width="3"/>
-<rect x="190" y="40" width="70" height="40" rx="4" fill="url(#hatch)" stroke="#0072B2" stroke-width="3"/>
-<text x="225" y="28" font-size="19" text-anchor="middle" fill="#111">promoter</text>
-<rect x="350" y="53" width="150" height="14" rx="0" fill="#D6E9F5" stroke="#0072B2" stroke-width="2"/>
-<text x="425.0" y="36" font-size="19" text-anchor="middle" fill="#111">intron 1</text>
-<rect x="590" y="53" width="180" height="14" rx="0" fill="#D6E9F5" stroke="#0072B2" stroke-width="2"/>
-<text x="680.0" y="36" font-size="19" text-anchor="middle" fill="#111">intron 2</text>
-<rect x="260" y="40" width="90" height="40" rx="4" fill="#D6E9F5" stroke="#0072B2" stroke-width="3"/>
-<text x="305.0" y="67" font-size="19" text-anchor="middle" fill="#111" font-weight="700">exon 1</text>
-<rect x="500" y="40" width="90" height="40" rx="4" fill="#D6E9F5" stroke="#0072B2" stroke-width="3"/>
-<text x="545.0" y="67" font-size="19" text-anchor="middle" fill="#111" font-weight="700">exon 2</text>
-<rect x="770" y="40" width="90" height="40" rx="4" fill="#D6E9F5" stroke="#0072B2" stroke-width="3"/>
-<text x="815.0" y="67" font-size="19" text-anchor="middle" fill="#111" font-weight="700">exon 3</text>
-</g>
-<line x1="40" y1="92" x2="40" y2="156" stroke="#333" stroke-width="2.5"/>
-<path d="M40 166 L33 153 L47 153 Z" fill="#333"/>
-<text x="58" y="136" font-size="20" text-anchor="start" fill="#111" font-style="italic">transcription</text>
-<g id="row-first-rna">
-<text x="10" y="207" font-size="20" text-anchor="start" fill="#111" font-weight="700">First RNA copy</text>
-<rect x="350" y="193" width="150" height="14" rx="0" fill="#FBE0CC" stroke="#D55E00" stroke-width="2"/>
-<text x="425.0" y="176" font-size="19" text-anchor="middle" fill="#111">intron 1</text>
-<rect x="590" y="193" width="180" height="14" rx="0" fill="#FBE0CC" stroke="#D55E00" stroke-width="2"/>
-<text x="680.0" y="176" font-size="19" text-anchor="middle" fill="#111">intron 2</text>
-<rect x="260" y="180" width="90" height="40" rx="4" fill="#FBE0CC" stroke="#D55E00" stroke-width="3"/>
-<text x="305.0" y="207" font-size="19" text-anchor="middle" fill="#111" font-weight="700">exon 1</text>
-<rect x="500" y="180" width="90" height="40" rx="4" fill="#FBE0CC" stroke="#D55E00" stroke-width="3"/>
-<text x="545.0" y="207" font-size="19" text-anchor="middle" fill="#111" font-weight="700">exon 2</text>
-<rect x="770" y="180" width="90" height="40" rx="4" fill="#FBE0CC" stroke="#D55E00" stroke-width="3"/>
-<text x="815.0" y="207" font-size="19" text-anchor="middle" fill="#111" font-weight="700">exon 3</text>
-</g>
-<line x1="40" y1="230" x2="40" y2="344" stroke="#333" stroke-width="2.5"/>
-<path d="M40 354 L33 341 L47 341 Z" fill="#333"/>
-<text x="58" y="298" font-size="20" text-anchor="start" fill="#111" font-style="italic">splicing: introns are cut out</text>
-<g id="guides">
-<line x1="260" y1="222" x2="425" y2="368" stroke="#777" stroke-width="1.5" stroke-dasharray="4 4"/>
-<line x1="350" y1="222" x2="515" y2="368" stroke="#777" stroke-width="1.5" stroke-dasharray="4 4"/>
-<line x1="500" y1="222" x2="515" y2="368" stroke="#777" stroke-width="1.5" stroke-dasharray="4 4"/>
-<line x1="590" y1="222" x2="605" y2="368" stroke="#777" stroke-width="1.5" stroke-dasharray="4 4"/>
-<line x1="770" y1="222" x2="605" y2="368" stroke="#777" stroke-width="1.5" stroke-dasharray="4 4"/>
-<line x1="860" y1="222" x2="695" y2="368" stroke="#777" stroke-width="1.5" stroke-dasharray="4 4"/>
-</g>
-<g id="row-mrna">
-<text x="10" y="397" font-size="20" text-anchor="start" fill="#111" font-weight="700">mRNA</text>
-<rect x="425" y="370" width="90" height="40" rx="0" fill="#FBE0CC" stroke="#D55E00" stroke-width="3"/>
-<text x="470" y="397" font-size="19" text-anchor="middle" fill="#111" font-weight="700">exon 1</text>
-<rect x="515" y="370" width="90" height="40" rx="0" fill="#FBE0CC" stroke="#D55E00" stroke-width="3"/>
-<text x="560" y="397" font-size="19" text-anchor="middle" fill="#111" font-weight="700">exon 2</text>
-<rect x="605" y="370" width="90" height="40" rx="0" fill="#FBE0CC" stroke="#D55E00" stroke-width="3"/>
-<text x="650" y="397" font-size="19" text-anchor="middle" fill="#111" font-weight="700">exon 3</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 325" width="425.2pt" height="325pt">
+  <text x="4" y="12" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <text x="4" y="49" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">DNA</text>
+  <text x="4" y="99" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">first RNA</text>
+  <text x="4" y="109.03" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">copy</text>
+  <text x="4" y="157" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">mRNA</text>
+  <g id="hbb-gene-1">
+    <line x1="48" y1="46" x2="422" y2="46" stroke="#0072B2" stroke-width="1.6"/>
+    <rect x="62" y="42" width="10.95" height="8" fill="#99C7E0" stroke="#005686" stroke-width="0.5"/>
+    <rect x="72.95" y="38" width="20.14" height="16" fill="#0072B2" stroke="#005686" stroke-width="0.5"/>
+    <rect x="121.54" y="38" width="48.82" height="16" fill="#0072B2" stroke="#005686" stroke-width="0.5"/>
+    <rect x="356.43" y="38" width="28.24" height="16" fill="#0072B2" stroke="#005686" stroke-width="0.5"/>
+    <rect x="384.67" y="42" width="29.33" height="8" fill="#99C7E0" stroke="#005686" stroke-width="0.5"/>
+  </g>
+  <g id="promoter-2">
+    <path d="M62 37 L62 17 L71 17" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+    <path d="M70 17 L74 17" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+    <path d="M79 17 L74 19.4 L74 14.6 Z" fill="#1A1A1A" stroke="none"/>
+    <text x="83" y="20" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">promoter</text>
+  </g>
+  <text x="77.54" y="33" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">exon 1</text>
+  <text x="77.54" y="65" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">142</text>
+  <text x="145.95" y="33" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">exon 2</text>
+  <text x="145.95" y="65" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">223</text>
+  <text x="385.21" y="33" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">exon 3</text>
+  <text x="385.21" y="65" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">263</text>
+  <text x="107.31" y="33" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" text-anchor="middle">intron 1</text>
+  <text x="107.31" y="65" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" text-anchor="middle">130</text>
+  <text x="263.39" y="40" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" text-anchor="middle">intron 2, 850 bp</text>
+  <g id="scalebar-3">
+    <line x1="370.22" y1="12" x2="414" y2="12" stroke="#1A1A1A" stroke-width="1"/>
+    <line x1="370.22" y1="9.5" x2="370.22" y2="14.5" stroke="#1A1A1A" stroke-width="0.75"/>
+    <line x1="414" y1="9.5" x2="414" y2="14.5" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="392.11" y="22" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">200 bp</text>
+  </g>
+  <path d="M30 55 L30 79" fill="none" stroke="#6E6E6E" stroke-width="1.1"/>
+  <path d="M30 84 L27.6 79 L32.4 79 Z" fill="#6E6E6E" stroke="none"/>
+  <text x="35" y="73.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">transcription</text>
+  <g id="first-rna-copy-4">
+    <line x1="62" y1="101" x2="414" y2="101" stroke="#D55E00" stroke-width="1.6"/>
+    <rect x="62" y="97" width="10.95" height="8" fill="#EEBF99" stroke="#A04600" stroke-width="0.5"/>
+    <rect x="72.95" y="93" width="20.14" height="16" fill="#D55E00" stroke="#A04600" stroke-width="0.5"/>
+    <rect x="121.54" y="93" width="48.82" height="16" fill="#D55E00" stroke="#A04600" stroke-width="0.5"/>
+    <rect x="356.43" y="93" width="28.24" height="16" fill="#D55E00" stroke="#A04600" stroke-width="0.5"/>
+    <rect x="384.67" y="97" width="29.33" height="8" fill="#EEBF99" stroke="#A04600" stroke-width="0.5"/>
+  </g>
+  <g id="splicing-guides-5">
+    <line x1="62" y1="110" x2="62" y2="145" stroke="#A8A8A8" stroke-width="0.5"/>
+    <line x1="93.08" y1="110" x2="93.08" y2="145" stroke="#A8A8A8" stroke-width="0.5"/>
+    <line x1="121.54" y1="110" x2="93.08" y2="145" stroke="#A8A8A8" stroke-width="0.5"/>
+    <line x1="170.36" y1="110" x2="141.9" y2="145" stroke="#A8A8A8" stroke-width="0.5"/>
+    <line x1="356.43" y1="110" x2="141.9" y2="145" stroke="#A8A8A8" stroke-width="0.5"/>
+    <line x1="414" y1="110" x2="199.47" y2="145" stroke="#A8A8A8" stroke-width="0.5"/>
+  </g>
+  <path d="M30 117 L30 140" fill="none" stroke="#6E6E6E" stroke-width="1.1"/>
+  <path d="M30 145 L27.6 140 L32.4 140 Z" fill="#6E6E6E" stroke="none"/>
+  <text x="35" y="135.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">splicing</text>
+  <g id="mrna-6">
+    <rect x="62" y="150" width="10.95" height="8" fill="#EEBF99" stroke="#A04600" stroke-width="0.5"/>
+    <rect x="72.95" y="146" width="20.14" height="16" fill="#D55E00" stroke="#A04600" stroke-width="0.5"/>
+    <rect x="93.08" y="146" width="48.82" height="16" fill="#D55E00" stroke="#A04600" stroke-width="0.5"/>
+    <rect x="141.9" y="146" width="28.24" height="16" fill="#D55E00" stroke="#A04600" stroke-width="0.5"/>
+    <rect x="170.14" y="150" width="29.33" height="8" fill="#EEBF99" stroke="#A04600" stroke-width="0.5"/>
+    <line x1="57" y1="154" x2="62" y2="154" stroke="#D55E00" stroke-width="1.6"/>
+    <circle cx="54" cy="154" r="3.6" fill="#D55E00" stroke="#803800" stroke-width="0.75"/>
+    <line x1="199.47" y1="154" x2="205.47" y2="154" stroke="#D55E00" stroke-width="1.6"/>
+    <text x="206.47" y="157" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#A04600">AAAA…</text>
+  </g>
+  <text x="54" y="175" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">cap</text>
+  <text x="235.47" y="157" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">poly-A tail</text>
+  <path d="M84 172 L72.95 163" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+  <circle cx="72.95" cy="163" r="1.1" fill="#6E6E6E" stroke="none"/>
+  <text x="82" y="181" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">start codon</text>
+  <text x="82" y="190.44" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">at letter 51</text>
+  <path d="M168.14 172 L170.14 163" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+  <circle cx="170.14" cy="163" r="1.1" fill="#6E6E6E" stroke="none"/>
+  <text x="166.14" y="181" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">stop codon ends</text>
+  <text x="166.14" y="190.44" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">at letter 494</text>
+  <text x="311.47" y="157" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">628 letters</text>
+  <g id="key-7">
+    <rect x="222" y="184" width="16" height="12" fill="#0072B2" stroke="none"/>
+    <rect x="239" y="184" width="16" height="12" fill="#D55E00" stroke="none"/>
+    <text x="260" y="193" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">coding</text>
+    <rect x="304" y="187" width="16" height="6" fill="#99C7E0" stroke="none"/>
+    <rect x="321" y="187" width="16" height="6" fill="#EEBF99" stroke="none"/>
+    <text x="342" y="193" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">untranslated</text>
+  </g>
+  <text x="4" y="212" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <g id="calca-gene-8">
+    <line x1="6" y1="260" x2="320" y2="260" stroke="#0072B2" stroke-width="1.6"/>
+    <rect x="48" y="257" width="6" height="6" fill="#FFFFFF" stroke="none"/>
+    <line x1="46.5" y1="264.5" x2="50.5" y2="255.5" stroke="#0072B2" stroke-width="0.75"/>
+    <line x1="51.5" y1="264.5" x2="55.5" y2="255.5" stroke="#0072B2" stroke-width="0.75"/>
+    <rect x="96" y="257" width="6" height="6" fill="#FFFFFF" stroke="none"/>
+    <line x1="94.5" y1="264.5" x2="98.5" y2="255.5" stroke="#0072B2" stroke-width="0.75"/>
+    <line x1="99.5" y1="264.5" x2="103.5" y2="255.5" stroke="#0072B2" stroke-width="0.75"/>
+    <rect x="149" y="257" width="6" height="6" fill="#FFFFFF" stroke="none"/>
+    <line x1="147.5" y1="264.5" x2="151.5" y2="255.5" stroke="#0072B2" stroke-width="0.75"/>
+    <line x1="152.5" y1="264.5" x2="156.5" y2="255.5" stroke="#0072B2" stroke-width="0.75"/>
+    <rect x="211" y="257" width="6" height="6" fill="#FFFFFF" stroke="none"/>
+    <line x1="209.5" y1="264.5" x2="213.5" y2="255.5" stroke="#0072B2" stroke-width="0.75"/>
+    <line x1="214.5" y1="264.5" x2="218.5" y2="255.5" stroke="#0072B2" stroke-width="0.75"/>
+    <rect x="264" y="257" width="6" height="6" fill="#FFFFFF" stroke="none"/>
+    <line x1="262.5" y1="264.5" x2="266.5" y2="255.5" stroke="#0072B2" stroke-width="0.75"/>
+    <line x1="267.5" y1="264.5" x2="271.5" y2="255.5" stroke="#0072B2" stroke-width="0.75"/>
+    <rect x="14" y="251" width="26" height="18" fill="#8CC0DC" stroke="#00507D" stroke-width="0.75"/>
+    <text x="27" y="263.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">1</text>
+    <rect x="62" y="251" width="26" height="18" fill="#8CC0DC" stroke="#00507D" stroke-width="0.75"/>
+    <text x="75" y="263.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">2</text>
+    <rect x="110" y="251" width="30" height="18" fill="#8CC0DC" stroke="#00507D" stroke-width="0.75"/>
+    <text x="125" y="263.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">3</text>
+    <rect x="164" y="251" width="38" height="18" fill="#D9EAF3" stroke="#00507D" stroke-width="0.75"/>
+    <text x="183" y="263.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">4</text>
+    <rect x="226" y="251" width="30" height="18" fill="#0072B2" stroke="#00507D" stroke-width="0.75"/>
+    <text x="241" y="263.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle" font-weight="bold">5</text>
+    <rect x="278" y="251" width="34" height="18" fill="#0072B2" stroke="#00507D" stroke-width="0.75"/>
+    <text x="295" y="263.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle" font-weight="bold">6</text>
+  </g>
+  <text x="322" y="263" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" font-style="italic">CALCA</text>
+  <g id="splicing-thyroid-9">
+    <path d="M40 251 L51 239 L62 251" fill="none" stroke="#D55E00" stroke-width="1"/>
+    <path d="M88 251 L99 239 L110 251" fill="none" stroke="#D55E00" stroke-width="1"/>
+    <path d="M140 251 L152 239 L164 251" fill="none" stroke="#D55E00" stroke-width="1"/>
+    <text x="14" y="225" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">thyroid cell, exons 1, 2, 3, 4</text>
+  </g>
+  <g id="splicing-nerve-10">
+    <path d="M40 269 L51 281 L62 269" fill="none" stroke="#D55E00" stroke-width="1"/>
+    <path d="M88 269 L99 281 L110 269" fill="none" stroke="#D55E00" stroke-width="1"/>
+    <path d="M140 269 L183 289 L226 269" fill="none" stroke="#D55E00" stroke-width="1"/>
+    <path d="M256 269 L267 281 L278 269" fill="none" stroke="#D55E00" stroke-width="1"/>
+    <text x="14" y="305" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">nerve cell, exons 1, 2, 3, 5, 6</text>
+  </g>
+  <g id="protein-calcitonin-11">
+    <rect x="322" y="213.5" width="93.06" height="11" fill="#A6DDCE" stroke="#00674B" stroke-width="0.5" rx="3"/>
+    <rect x="377.44" y="213.5" width="21.12" height="11" fill="#008662" stroke="#004F3A" stroke-width="0.5"/>
+  </g>
+  <text x="422" y="208" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">calcitonin, 32 amino acids</text>
+  <path d="M176 217 L311 218.93" fill="none" stroke="#6E6E6E" stroke-width="1.1"/>
+  <path d="M316 219 L310.97 221.33 L311.03 216.53 Z" fill="#6E6E6E" stroke="none"/>
+  <g id="protein-cgrp-12">
+    <rect x="322" y="295.5" width="84.48" height="11" fill="#A6DDCE" stroke="#00674B" stroke-width="0.5" rx="3"/>
+    <rect x="376.12" y="295.5" width="24.42" height="11" fill="#008662" stroke="#004F3A" stroke-width="0.5"/>
+  </g>
+  <text x="422" y="318" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">CGRP, 37 amino acids</text>
+  <path d="M176 302 L311 301.04" fill="none" stroke="#6E6E6E" stroke-width="1.1"/>
+  <path d="M316 301 L311.02 303.44 L310.98 298.64 Z" fill="#6E6E6E" stroke="none"/>
 </svg>

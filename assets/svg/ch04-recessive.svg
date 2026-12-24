@@ -1,68 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 328" width="520" height="328" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
-<title id="t">Part of the case family</title>
-<desc id="d">Generations II to IV. II-2 and II-3 are brothers. III-5, a carrier, is the daughter of II-1 and II-2. III-6, a carrier, is the son of II-3 and II-4. III-5 and III-6 are joined by a double line. Their son, IV-3, is unaffected, and their daughter, IV-4, is affected and marked as the proband.</desc>
-<g id="numerals">
-<text x="8" y="66" font-size="18" font-weight="700">II</text>
-<text x="8" y="172" font-size="18" font-weight="700">III</text>
-<text x="8" y="278" font-size="18" font-weight="700">IV</text>
-</g>
-<text x="260" y="20" font-size="14" font-style="italic" text-anchor="middle">II-2 and II-3 are brothers</text>
-<g id="partner-lines">
-<line x1="117" y1="60" x2="173" y2="60" stroke="#000" stroke-width="2"/>
-<line x1="347" y1="60" x2="403" y2="60" stroke="#000" stroke-width="2"/>
-<line x1="232" y1="163" x2="288" y2="163" stroke="#000" stroke-width="2"/>
-<line x1="232" y1="169" x2="288" y2="169" stroke="#000" stroke-width="2"/>
-</g>
-<g id="descent-lines">
-<line x1="145" y1="60" x2="145" y2="122" stroke="#000" stroke-width="2"/>
-<line x1="145" y1="122" x2="215" y2="122" stroke="#000" stroke-width="2"/>
-<line x1="215" y1="122" x2="215" y2="149" stroke="#000" stroke-width="2"/>
-<line x1="375" y1="60" x2="375" y2="122" stroke="#000" stroke-width="2"/>
-<line x1="305" y1="122" x2="375" y2="122" stroke="#000" stroke-width="2"/>
-<line x1="305" y1="122" x2="305" y2="149" stroke="#000" stroke-width="2"/>
-<line x1="260" y1="169" x2="260" y2="232" stroke="#000" stroke-width="2"/>
-<line x1="215" y1="232" x2="305" y2="232" stroke="#000" stroke-width="2"/>
-<line x1="215" y1="232" x2="215" y2="255" stroke="#000" stroke-width="2"/>
-<line x1="305" y1="232" x2="305" y2="255" stroke="#000" stroke-width="2"/>
-</g>
-<g id="people">
-<g id="II-1">
-<circle cx="100" cy="60" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="100" y="93" font-size="14" text-anchor="middle">II-1</text>
-</g>
-<g id="II-2">
-<rect x="173" y="43" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="190" y="93" font-size="14" text-anchor="middle">II-2</text>
-</g>
-<g id="II-3">
-<rect x="313" y="43" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="330" y="93" font-size="14" text-anchor="middle">II-3</text>
-</g>
-<g id="II-4">
-<circle cx="420" cy="60" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="420" y="93" font-size="14" text-anchor="middle">II-4</text>
-</g>
-<g id="III-5">
-<circle cx="215" cy="166" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
-<path d="M215,149 A17,17 0 0 0 215,183 Z" fill="#000"/>
-<text x="215" y="199" font-size="14" text-anchor="middle">III-5</text>
-</g>
-<g id="III-6">
-<rect x="288" y="149" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
-<rect x="288" y="149" width="17" height="34" fill="#000"/>
-<text x="305" y="199" font-size="14" text-anchor="middle">III-6</text>
-</g>
-<g id="IV-3">
-<rect x="198" y="255" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="215" y="305" font-size="14" text-anchor="middle">IV-3</text>
-</g>
-<g id="IV-4">
-<circle cx="305" cy="272" r="17" fill="#000" stroke="#000" stroke-width="2"/>
-<text x="305" y="305" font-size="14" text-anchor="middle">IV-4</text>
-<line x1="271" y1="306" x2="288" y2="289" stroke="#000" stroke-width="2"/>
-<polygon points="292,285 282,288 289,295" fill="#000"/>
-<text x="263" y="319" font-size="14" font-weight="700" text-anchor="middle">P</text>
-</g>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255.1 214" width="255.1pt" height="214pt">
+  <defs>
+    <clipPath id="clip-15"><path d="M88.91 76 a7.09 7.09 0 1 0 14.17 0 a7.09 7.09 0 1 0 -14.17 0 Z"/></clipPath>
+    <clipPath id="clip-18"><path d="M156.91 68.91 L171.09 68.91 L171.09 83.09 L156.91 83.09 Z"/></clipPath>
+    <clipPath id="clip-27"><path d="M98.33 180 a5.67 5.67 0 1 0 11.34 0 a5.67 5.67 0 1 0 -11.34 0 Z"/></clipPath>
+  </defs>
+  <text x="2" y="23.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">II</text>
+  <text x="2" y="79.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">III</text>
+  <text x="2" y="135.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">IV</text>
+  <g id="lines-1">
+    <g id="mating-2">
+      <line x1="49.09" y1="20" x2="84.91" y2="20" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="67" y1="20" x2="67" y2="48" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="67" y1="48" x2="96" y2="48" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="96" y1="48" x2="96" y2="68.91" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="mating-3">
+      <line x1="175.09" y1="20" x2="210.91" y2="20" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="193" y1="20" x2="193" y2="48" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="164" y1="48" x2="193" y2="48" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="164" y1="48" x2="164" y2="68.91" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="mating-4">
+      <line x1="103.09" y1="74.5" x2="156.91" y2="74.5" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="103.09" y1="77.5" x2="156.91" y2="77.5" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="130" y1="77.5" x2="130" y2="104" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="108" y1="104" x2="152" y2="104" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="108" y1="104" x2="108" y2="124.91" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="152" y1="104" x2="152" y2="124.91" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+  </g>
+  <g id="II-1-5">
+    <g id="person-6">
+      <path d="M34.91 20 a7.09 7.09 0 1 0 14.17 0 a7.09 7.09 0 1 0 -14.17 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="42" y="37.09" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">II-1</text>
+  </g>
+  <g id="II-2-7">
+    <g id="person-8">
+      <path d="M84.91 12.91 L99.09 12.91 L99.09 27.09 L84.91 27.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="92" y="37.09" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">II-2</text>
+  </g>
+  <g id="II-3-9">
+    <g id="person-10">
+      <path d="M160.91 12.91 L175.09 12.91 L175.09 27.09 L160.91 27.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="168" y="37.09" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">II-3</text>
+  </g>
+  <g id="II-4-11">
+    <g id="person-12">
+      <path d="M210.91 20 a7.09 7.09 0 1 0 14.17 0 a7.09 7.09 0 1 0 -14.17 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="218" y="37.09" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">II-4</text>
+  </g>
+  <g id="III-5-13">
+    <g id="person-14">
+      <path d="M88.91 76 a7.09 7.09 0 1 0 14.17 0 a7.09 7.09 0 1 0 -14.17 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+      <g clip-path="url(#clip-15)">
+        <rect x="88.91" y="61.83" width="7.09" height="28.35" fill="#1A1A1A" stroke="none"/>
+      </g>
+      <path d="M88.91 76 a7.09 7.09 0 1 0 14.17 0 a7.09 7.09 0 1 0 -14.17 0 Z" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="96" y="93.09" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">III-5</text>
+  </g>
+  <g id="III-6-16">
+    <g id="person-17">
+      <path d="M156.91 68.91 L171.09 68.91 L171.09 83.09 L156.91 83.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+      <g clip-path="url(#clip-18)">
+        <rect x="156.91" y="61.83" width="7.09" height="28.35" fill="#1A1A1A" stroke="none"/>
+      </g>
+      <path d="M156.91 68.91 L171.09 68.91 L171.09 83.09 L156.91 83.09 Z" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="164" y="93.09" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">III-6</text>
+  </g>
+  <g id="IV-3-19">
+    <g id="person-20">
+      <path d="M100.91 124.91 L115.09 124.91 L115.09 139.09 L100.91 139.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="108" y="149.09" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">IV-3</text>
+  </g>
+  <g id="IV-4-21">
+    <g id="person-22">
+      <path d="M144.91 132 a7.09 7.09 0 1 0 14.17 0 a7.09 7.09 0 1 0 -14.17 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="152" y="149.09" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">IV-4</text>
+  </g>
+  <g id="arrow-23">
+    <line x1="133.71" y1="141.69" x2="140.19" y2="137.48" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M143.71 135.19 L141.22 139.06 L139.16 135.89 Z" fill="#1A1A1A" stroke="none"/>
+    <text x="132.21" y="144.69" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end" font-weight="bold">P</text>
+  </g>
+  <g id="key-24">
+    <line x1="3" y1="166" x2="252.1" y2="166" stroke="#D6D6D6" stroke-width="0.5"/>
+    <g id="person-25">
+      <path d="M16.33 180 a5.67 5.67 0 1 0 11.34 0 a5.67 5.67 0 1 0 -11.34 0 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="34" y="183" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">affected</text>
+    <g id="person-26">
+      <path d="M98.33 180 a5.67 5.67 0 1 0 11.34 0 a5.67 5.67 0 1 0 -11.34 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+      <g clip-path="url(#clip-27)">
+        <rect x="98.33" y="168.66" width="5.67" height="22.68" fill="#1A1A1A" stroke="none"/>
+      </g>
+      <path d="M98.33 180 a5.67 5.67 0 1 0 11.34 0 a5.67 5.67 0 1 0 -11.34 0 Z" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="116" y="183" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">carrier</text>
+    <line x1="184" y1="184" x2="190.72" y2="178.62" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M194 176 L191.9 180.1 L189.54 177.15 Z" fill="#1A1A1A" stroke="none"/>
+    <text x="182" y="186" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end" font-weight="bold">P</text>
+    <text x="200" y="183" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">proband</text>
+    <g id="mating-28">
+      <line x1="10" y1="198.5" x2="34" y2="198.5" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="10" y1="201.5" x2="34" y2="201.5" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="40" y="203" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">partners who are related</text>
+  </g>
 </svg>

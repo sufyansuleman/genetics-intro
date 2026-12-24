@@ -16,8 +16,8 @@ Session counts assume sessions of 45 minutes and are suggestions. Shorten them b
 |:--|:----------------------|:--:|:------------------|
 | 0 | Introduction | 2 | What counts as one difference? |
 | 1 | DNA, chromosomes and the genome | 2 | Test three models of DNA copying |
-| 2 | From gene to protein | 2 | Translate on paper |
-| 3 | Principles of inheritance | 2 | Coin babies |
+| 2 | From gene to protein | 2 | Find the reading frame |
+| 3 | Principles of inheritance | 2 | Predict, then simulate 16 families |
 | 4 | Family trees and patterns of inheritance | 2 | Draw a family tree |
 | 5 | Genetic variants and their effects | 2 | Mutate a message |
 | 6 | Complex traits: genes and environment | 2 | Dice heights |
@@ -170,24 +170,33 @@ The detergent breaks open the cell and nuclear membranes. The salt helps the DNA
 1. Define a gene and a protein, name the main parts of a gene, and explain how genes and proteins are related.
 2. Describe transcription (DNA to RNA), splicing, and translation (RNA to protein).
 3. Use a codon table to translate a short sequence.
-4. Explain why the genetic code is described as nearly universal.
-5. Explain how cells with the same genome become different by switching genes on and off.
+4. Explain how the genetic code was worked out and why it is described as nearly universal.
+5. Explain how cells with the same genome become different by switching genes on and off, and read a table of gene activity.
 
 ### Timing
 
-- Reading: 20 minutes
-- Activity: 15 minutes
-- Quiz and practice cases: 15 minutes
+- Reading: 30 minutes
+- Activity: 30 minutes
+- Quiz and practice cases: 15 to 20 minutes
+- Concept questions, problems and data interpretation: about 75 minutes, best set as homework or for a second session
 
 ### Activity
 
-**Translate on paper.** Work alone, or race in pairs.
-
-Materials: a printed copy of the codon table, paper and a pencil.
+**Find the reading frame.** Materials: paper and a pencil, and the codon table in the chapter.
 
 Safety: No hazards.
 
-Students write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of three, replace every T with U, translate each codon with the table, and stop at the stop codon. The codons CAU (H), GAA (E), CUG (L) and CCU (P) spell HELP, after the start codon AUG (M). Students then make a new sequence for a partner that spells a word of their choice.
+The sequence is a piece of the coding strand of the human insulin gene. Ask students to write down their prediction before they translate.
+
+Answer key:
+
+| Frame | Amino acids | Stop codon |
+|:------|:-------------------------|:-------------|
+| 1 | YLVCGERGFFYTPKT | None |
+| 2 | T, stop, CAGNEASSTHPR | Second codon |
+| 3 | PSVRGTRLLLHTQD | None |
+
+Two frames have no stop codon, but only frame 1 matches the B chain of insulin, at positions 16 to 30. The chance of 15 codons without a stop is (61/64)¹⁵ = 0.49, so a short frame without a stop is common and proves little. For 147 codons it is (61/64)¹⁴⁷ = 0.0009, so a long one is rarely chance. Programs therefore search for long stretches without a stop codon, although introns make this harder in human DNA. The last codon is ACC (threonine), and a change to GCC gives alanine, as in pigs.
 
 ### Discussion questions
 
@@ -222,24 +231,27 @@ Students write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of t
 1. Use the terms allele, genotype, phenotype, homozygous and heterozygous correctly.
 2. Explain dominant and recessive alleles using Mendel's pea crosses, and codominant alleles using blood groups.
 3. Describe how meiosis gives each egg or sperm one copy of each chromosome, and what can happen when it goes wrong.
-4. Explain why siblings differ, using independent assortment and crossing over.
-5. Use a Punnett square and simple probability to predict the children of a couple, and explain why each pregnancy is independent.
+4. Explain why siblings differ, using independent assortment and crossing over, and why genes close together tend to be inherited together.
+5. Use a Punnett square and simple probability to predict the children of a couple, explain why each pregnancy is independent, and test counts against an expected ratio.
 
 ### Timing
 
-- Reading: 20 minutes
-- Activity: 20 minutes
-- Quiz and practice cases: 15 minutes
+- Reading: 30 minutes
+- Activity: 25 minutes
+- Quiz and practice cases: 15 to 20 minutes
+- Concept questions, problems and data interpretation: about 75 minutes, best set as homework or for a second session
 
 ### Activity
 
-**Coin babies**
+**Predict, then simulate 16 families.** Materials: two coins and paper for each pair of students, or R.
 
-Materials: two coins, one for each parent; paper and a pen for a tally chart.
+Safety: No hazards.
 
-Safety: Flip coins over a table or tray so they do not roll away, and keep small coins away from young children.
+Collect the predictions before the simulation starts. Expected families with 0, 1, 2, 3 and 4 *aa* children are 5.1, 6.8, 3.4, 0.8 and 0.1. With the last three classes joined, they are 5.06, 6.75 and 4.19.
 
-Both parents are carriers (*Aa*). Heads means the gamete carries *A* and tails means *a*. Students make 20 children and tally the genotypes, then compare with the expected 5 *AA*, 10 *Aa* and 5 *aa*. In a group, they add the tallies together and ask whether the combined result comes closer to 1:2:1. The chapter notes that a Punnett square gives expected proportions, and that small families often differ from 1:2:1.
+One simulated set gave 6, 6, 4, 0 and 0. The chi-square value is 0.27 (P = 0.88), so the set fits. In it, 14 of 64 children were affected (22%). Ten families remained after step 4, with 14 of 40 children affected (35%). The expected share is 0.25 ÷ (1 − 0.316) = 0.37, not 0.25.
+
+Step 5: Families of carriers in which no child is affected are never seen, so affected children are over-represented. Without a correction, a recessive condition would seem not to follow Mendel's 1 in 4.
 
 ### Discussion questions
 
@@ -271,27 +283,27 @@ Both parents are carriers (*Aa*). Heads means the gamete carries *A* and tails m
 
 ### Objectives
 
-1. Read and draw a pedigree using the standard symbols.
+1. Read and draw a pedigree using the current standard symbols.
 2. Recognize autosomal recessive, autosomal dominant, X-linked recessive and mitochondrial patterns of inheritance.
-3. Explain why X-linked recessive conditions mostly affect males and are never passed from father to son.
-4. Calculate the chance that an unaffected brother or sister of an affected child is a carrier.
+3. Explain why X-linked recessive conditions mostly affect males and are never passed from father to son, and why some female carriers have symptoms.
+4. Use conditional probability to update the chance that a person is a carrier.
 5. Explain why children of related parents have a higher chance of a recessive condition.
+6. Explain why a pedigree can mislead.
 
 ### Timing
 
-- Reading: 20 minutes
+- Reading: 35 minutes
 - Activity: 25 minutes
-- Quiz and practice cases: 15 minutes
+- Quiz and practice cases: 15 to 20 minutes
+- Concept questions, problems and data interpretation: about 75 minutes, best set as homework or for a second session
 
 ### Activity
 
-**Draw a family tree**
-
-Materials: paper, a pencil and a ruler.
+**Draw a family tree.** Materials: paper, a pencil and a ruler.
 
 Safety: No hazards. Use the hypothetical family in the chapter rather than your own, because family trees can reveal private information, such as adoption or unknown relatives.
 
-Students read the description that the mother of the affected girl gives at the clinic. They draw the family with the standard symbols, starting with the oldest generation at the top. They number the generations and the people, mark the proband and fill the left half of the symbols of the people who must be carriers. They write "2/3" next to the brother of the affected girl and say which other people might be carriers. They then compare their drawing with the full family tree in the "When parents are related" section. Only the girl's two parents must be carriers. Each of them received the allele from a parent, most likely from the two brothers, who could have inherited it from the same ancestor. The parents' brothers and sisters, and their children, might also be carriers.
+Students read the description that the mother of the affected girl gives at the clinic. They predict first, then draw, mark and check. The tree has four generations and 20 people. Only the girl's two parents (III-5 and III-6) must be carriers. Many students predict more. One of II-1 and II-2 and one of II-3 and II-4 is almost certainly a carrier, but the description does not show which. Because II-2 and II-3 are brothers, they are the most likely. The parents' brothers and sisters, and their children, might also be carriers. In step 5, only the double line and the shared grandparents disappear from the drawing. The chance for the next child stays 1 in 4, because both parents are known to be carriers. Being related made it more likely that both carry the allele, but it does not change what happens afterwards.
 
 ### Discussion questions
 
@@ -311,7 +323,7 @@ Students read the description that the mother of the affected girl gives at the 
 ### Worksheet answers
 
 ::: {.callout-note collapse="true" title="Worksheet answers"}
-1. Square: a male. Circle: a female. Filled: the person is affected.
+1. Square: a man or boy. Circle: a woman or girl. Filled: the person is affected.
 2. Autosomal recessive. Both parents must be carriers.
 3. The condition usually appears in every generation (unless penetrance is reduced) and does not skip. Each affected person has an affected parent, and unaffected people do not pass it on.
 4. All his daughters get his X and are carriers. His sons get his Y, so the condition is never passed from father to son.

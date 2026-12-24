@@ -78,10 +78,16 @@
 [benign]{#gl-benign}
 : A classification meaning the variant does not cause disease. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
+[binomial distribution]{#gl-binomial-distribution}
+: The chances of each possible number of successes in a fixed number of independent trials, such as the number of affected children in a family of four. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
+
 [blood transfusion]{#gl-blood-transfusion}
 : A treatment that brings in blood from a donor. People with transfusion-dependent β-thalassemia need regular transfusions all their lives. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 ## C {.unnumbered .unlisted}
+
+[cap]{#gl-cap}
+: A modified guanine added to the 5′ end of a new messenger RNA. It protects the RNA and helps the ribosome to attach. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [carrier]{#gl-carrier}
 : A person with one working and one non-working copy of a gene. For example, a carrier of β-thalassemia has one working and one non-working copy of *HBB*. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -100,6 +106,9 @@
 
 [cell-free DNA]{#gl-cell-free-dna}
 : Small pieces of DNA that float in the blood outside cells. In pregnancy, some of it comes from the placenta, so a sample of the mother's blood can be used to screen for some chromosome conditions. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
+[centimorgan]{#gl-centimorgan}
+: A unit for the distance between two places on a chromosome, abbreviated cM. One centimorgan means one crossover between them in 100 gametes on average. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
 [centromere]{#gl-centromere}
 : The narrow region of a chromosome where it is held when the cell divides. After copying, it also joins the two chromatids. Introduced in [Chapter 1](../chapters/01-dna.qmd).
@@ -168,6 +177,9 @@
 
 [de novo]{#gl-de-novo}
 : A variant that is new in a person, not present in either parent. The term is Latin for "anew". Introduced in [Chapter 5](../chapters/05-variants.qmd).
+
+[degrees of freedom]{#gl-degrees-of-freedom}
+: The number that sets the limit in a chi-square test. When counts are compared with a fixed ratio, it is the number of classes minus one. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
 [deletion]{#gl-deletion}
 : A variant that removes letters from a DNA sequence. Introduced in [Chapter 5](../chapters/05-variants.qmd).
@@ -339,6 +351,9 @@
 [histone]{#gl-histone}
 : A protein that DNA is wrapped around, like thread on spools, so that it fits into the nucleus. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
+[homologous chromosomes]{#gl-homologous-chromosomes}
+: The two chromosomes of a pair, one from each parent. They carry the same genes at the same positions. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
+
 [homozygous]{#gl-homozygous}
 : Having two identical alleles for a gene (*AA* or *aa*). Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
@@ -392,6 +407,9 @@
 
 [likely pathogenic]{#gl-likely-pathogenic}
 : A classification meaning the variant probably causes disease. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
+[linkage]{#gl-linkage}
+: The tendency of genes that lie close together on the same chromosome to be inherited together. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
 [loss of function]{#gl-loss-of-function}
 : An effect in which the altered copy of a gene makes little or no working protein. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
@@ -518,6 +536,12 @@
 [placebo]{#gl-placebo}
 : A treatment that looks like the one being tested but contains no active medicine. It is given to a comparison group in a trial. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
+[polar body]{#gl-polar-body}
+: One of the small cells formed when an egg is made. It receives a set of chromosomes but does not become an egg. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
+
+[poly-A tail]{#gl-poly-a-tail}
+: A tail of about 200 adenines added to the 3′ end of a messenger RNA. It protects the RNA. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+
 [polygenic]{#gl-polygenic}
 : Describes a trait shaped by many genes. The word means "many genes". Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
@@ -533,6 +557,9 @@
 [positive result]{#gl-positive-result}
 : A test result showing that a variant that causes disease (pathogenic or likely pathogenic) was found. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
+[posterior probability]{#gl-posterior-probability}
+: The chance of something after new information has been taken into account. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
+
 [predictive test]{#gl-predictive-test}
 : A test for a healthy person with a family history that asks whether they will develop a condition later in life. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
@@ -541,6 +568,9 @@
 
 [prenatal test]{#gl-prenatal-test}
 : A test during a pregnancy that asks whether the baby has a particular condition. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
+[prior probability]{#gl-prior-probability}
+: The chance of something before new information is considered. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
 [proband]{#gl-proband}
 : The person whose diagnosis brought the family to the clinic. An arrow points to this person on a pedigree. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
@@ -624,6 +654,9 @@
 [single-nucleotide variant]{#gl-single-nucleotide-variant}
 : A position in the DNA where one letter is replaced by another. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
+[sister chromatids]{#gl-sister-chromatids}
+: The two identical copies of a chromosome after its DNA has been copied, joined at the centromere. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
+
 [SNP]{#gl-snp}
 : A single-letter variant that is common in the population. The name is short for single-nucleotide polymorphism and is pronounced "snip". Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
@@ -683,6 +716,9 @@
 [transcription factor]{#gl-transcription-factor}
 : A protein that binds to certain stretches of DNA and either helps or blocks RNA polymerase. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
+[transcripts per million]{#gl-transcripts-per-million}
+: A unit for the activity of a gene, abbreviated TPM. It is the share of the gene among one million RNA transcripts in a sample. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+
 [transfer RNA]{#gl-transfer-rna}
 : An adapter molecule that brings amino acids to the ribosome. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
@@ -703,6 +739,9 @@
 
 ## U {.unnumbered .unlisted}
 
+[untranslated region]{#gl-untranslated-region}
+: A part of a messenger RNA, before the start codon or after the stop codon, that is not translated into protein. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+
 [uracil]{#gl-uracil}
 : The base (U) that RNA uses in place of thymine (T). Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
@@ -718,6 +757,9 @@
 : The differences between individuals. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 ## X {.unnumbered .unlisted}
+
+[X-inactivation]{#gl-x-inactivation}
+: The switching off of one of the two X chromosomes in each cell of a female embryo, at random. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
 [X-linked dominant]{#gl-x-linked-dominant}
 : The pattern of a condition in which one copy of an allele on the X chromosome is enough to cause it. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).

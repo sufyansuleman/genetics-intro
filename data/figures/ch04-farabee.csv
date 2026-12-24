@@ -1,0 +1,75 @@
+# Farabee 1905, Papers of the Peabody Museum 3(3), Table III (p. 74); three of unknown sex from Table V
+generation,number,family,parent,sex,status
+I,1,,,F,affected
+II,1,1,1,M,not affected
+II,2,1,1,M,affected
+II,3,1,1,M,not affected
+II,4,1,1,M,not affected
+II,5,1,1,M,not affected
+II,6,1,1,F,affected
+II,7,1,1,F,affected
+II,8,1,1,F,affected
+III,1,2,2,F,not affected
+III,2,2,2,F,affected
+III,3,2,2,F,not affected
+III,4,2,2,M,not affected
+III,5,2,2,F,affected
+III,6,2,2,M,affected
+III,7,2,2,F,not affected
+III,8,2,2,F,affected
+III,9,2,2,F,affected
+III,10,2,2,M,not affected
+III,11,2,2,F,affected
+III,12,2,2,M,affected
+IV,1,3,2,F,not affected
+IV,2,3,2,M,affected
+IV,3,3,2,M,affected
+IV,4,3,2,F,affected
+IV,5,4,6,F,affected
+IV,6,4,6,F,affected
+IV,7,5,8,F,not affected
+IV,8,5,8,F,not affected
+IV,9,5,8,F,affected
+IV,10,5,8,M,not affected
+IV,11,5,8,F,affected
+IV,12,6,11,F,not affected
+IV,13,6,11,M,affected
+IV,14,6,11,F,not affected
+IV,15,7,12,F,not affected
+IV,16,7,12,F,affected
+V,1,8,2,M,affected
+V,2,8,2,F,not affected
+V,3,8,2,F,affected
+V,4,8,2,M,not affected
+V,5,8,2,M,affected
+V,6,8,2,F,not affected
+V,7,8,2,F,affected
+V,8,8,2,F,affected
+V,9,8,2,M,affected
+V,10,8,2,F,affected
+V,11,9,3,F,not affected
+V,12,9,3,M,not affected
+V,13,9,3,M,not affected
+V,14,9,3,F,affected
+V,15,9,3,M,not affected
+V,16,10,5,M,not affected
+V,17,10,5,F,not affected
+V,18,10,5,M,not affected
+V,19,10,5,M,affected
+V,20,10,5,M,not affected
+V,21,10,5,F,affected
+V,22,10,5,F,affected
+V,23,11,6,F,affected
+V,24,11,6,M,affected
+V,25,11,6,M,affected
+V,26,11,6,F,not affected
+V,27,11,6,M,not affected
+V,28,11,6,M,not affected
+V,29,12,9,M,not affected
+V,30,13,13,F,not affected
+V,31,13,13,M,affected
+V,32,14,16,M,not affected
+V,33,14,16,M,affected
+II,9,1,1,unknown,unknown
+II,10,1,1,unknown,unknown
+II,11,1,1,unknown,unknown

@@ -460,9 +460,9 @@ In the online version, each quiz question gives instant feedback on every option
 ]
 ```
 
-- A. Adenine (A). Adenine is present in both DNA and RNA. It pairs with the base that replaces thymine.
-- B. Uracil (U). Correct. Uracil pairs with adenine, as thymine does in DNA.
-- C. Guanine (G). Guanine is present in both DNA and RNA and pairs with cytosine.
+- A. RNA polymerase skips them. The polymerase copies the whole gene, introns included.
+- B. They are copied into RNA and then cut out. Correct. Splicing removes them from the RNA, in the nucleus.
+- C. They are cut out of the DNA. The DNA does not change. Splicing acts on the RNA.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -507,6 +507,127 @@ In the online version, each quiz question gives instant feedback on every option
 - C. The insulin gene has been damaged in rod cells. The gene is intact in rod cells. It is simply not switched on.
 
 ```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 2.1.** The length of a gene includes its introns, which are cut out of the RNA, and long genes are mostly intron. The size of a protein depends on the number of codons between the start and the stop codon in the mRNA. You therefore need the length of the coding sequence.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 2.2.** The cells of these organs could use *HBB* at a low level, or the samples could contain blood. Blood is likely, because the level in whole blood is about 700 to 1,400 times higher. Measuring RNA in single cells, or staining a thin slice of tissue for *HBB* RNA, would show which cells contain it.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 2.3.** The code is redundant. Threonine and proline have four codons each, and lysine has two. The four amino acids can be encoded in 4 × 4 × 2 × 4 = 128 ways. The introns and untranslated regions are also unknown. You can design *a* gene for the protein, as was done for insulin, but you cannot recover *the* gene.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 2.4.** The missing region contains a strong enhancer. Without it, *HBB* is hardly transcribed, so little or no β-globin is made from that chromosome. Insulin should be made as usual. *INS* has its own regulatory DNA, and beta cells do not use the globin enhancer.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 2.1.**
+
+```{=typst}
+]
+```
+
+1. The gene has 142 + 130 + 223 + 850 + 263 = 1,608 base pairs. The mRNA has 142 + 223 + 263 = 628 letters.
+2. 628 ÷ 1,608 = 39%.
+3. The coding sequence has 494 − 50 = 444 letters, which is 444 ÷ 3 = 148 codons. One is the stop codon, so 147 amino acids are joined.
+4. 146 amino acids.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 2.2.**
+
+```{=typst}
+]
+```
+
+1. 5′-AUG GCC CUG UGG AUG CGC-3′.
+2. Met–Ala–Leu–Trp–Met–Arg.
+3. 5′-GCG CAU CCA CAG GGC CAU-3′. In this frame it would read Ala–His–Pro–Gln–Gly–His, and it has no start codon. The strand that is copied decides the message, and the promoter decides which strand that is.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 2.3.**
+
+```{=typst}
+]
+```
+
+1. No. Normally, 92 + 223 = 315 letters come before exon 3. These are 105 whole codons, so exon 3 starts with a new codon. Without exon 2, only 92 letters come first, which is 30 codons and two letters over.
+2. CUG GGC AGC UCC UGG GCA ACG gives Leu–Gly–Ser–Ser–Trp–Ala–Thr. From the third amino acid on, the sequence is no longer that of β-globin. In the real sequence, a stop codon follows after 83 amino acids.
+3. An internal coding exon can be left out without a change of frame if its length is a multiple of three.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 2.4.**
+
+```{=typst}
+]
+```
+
+1. UUU has (3/4)³ = 27/64. UUC, UCU and CUU have (3/4)² × 1/4 = 9/64 each. UCC, CUC and CCU have 3/64 each, and CCC has 1/64.
+2. Phe (UUU, UUC) has 36/64, Ser (UCU, UCC) 12/64, Leu (CUU, CUC) 12/64 and Pro (CCU, CCC) 4/64. The ratio is 9 to 3 to 3 to 1.
+3. No. Serine and leucine appear equally often. The result gives the composition of a codon but not its order.
+4. In threes, the RNA reads UCU CUC UCU CUC, two codons in turn. In twos it reads UC UC UC, and in fours UCUC UCUC. Both would give a chain of a single amino acid. Even this experiment does not show which of the two codons means serine. Binding tests with single codons settled such cases.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Data 2.1.** (When does the hemoglobin switch happen?)
+
+```{=typst}
+]
+```
+
+1. 100 − 46.9 = 53.1%. The switch had begun before birth.
+2. Red blood cells stay in the blood for weeks to months. The blood therefore still holds cells that were filled earlier, when more fetal hemoglobin was made. The second column shows the present use of the genes, and the first shows the past as well.
+3. The hemoglobin being made. The blood follows as old cells are replaced.
+4. They show the order and the rough timing of the switch in this child. A rule needs more infants and a measure of the spread. The full study had 37 infants. At 16 to 20 weeks, fetal hemoglobin was 3.2% of the hemoglobin being made (standard deviation 2.1).
+
+```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
@@ -524,15 +645,16 @@ In the online version, each quiz question gives instant feedback on every option
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Case 2.2** (The coding strand of a short gene reads **ATG AAA TGG TAG**.)
+**Case 2.2** (The death cap mushroom contains amanitins, toxins that block RNA...)
 
 ```{=typst}
 ]
 ```
 
-1. AUG AAA UGG UAG.
-2. Met–Lys–Trp, then stop.
-3. AUG starts translation. UAG is a stop codon and ends it.
+1. Transcription of protein-coding genes.
+2. The mRNA and the proteins already in the cell keep working until they are used up.
+3. Liver cells make a lot of protein, so they depend on a steady supply of new mRNA.
+4. Translation, at the ribosome.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -631,21 +753,127 @@ In the online version, each quiz question gives instant feedback on every option
 
 - A. Independent assortment and crossing over give each egg and sperm a different mix. Correct. Each child receives a different combination of each parent's DNA.
 - B. Each sibling gets new variants, and that is the only reason. New variants do arise, but they are few. Most differences come from how meiosis shuffles the parents' chromosomes.
-- C. The older sibling receives more of the father's DNA. Every child receives one set of chromosomes from each parent, whatever their birth order.
+- C. Crossing over happens in only one of the two parents. It happens in both, about 42 times per egg and 27 times per sperm.
 
 ```{=typst}
-#block(width: 100%, above: 1em, sticky: true)[
+#block(width: 100%, above: 1em)[
 ```
 
-**Case 3.1** (In his seed-color experiment, Mendel grew 258 first-generation...)
+**Concept 3.1.** Meiosis II resembles mitosis, because sister chromatids separate. Meiosis I halves the number, because whole homologous chromosomes go to different cells. After copying, a cell has four chromatids of each pair. One division leaves two and a second leaves one, which is what a gamete needs.
 
 ```{=typst}
 ]
 ```
 
-1. 6,022 ÷ 2,001 ≈ 3.01, so about 3.01 to 1.
-2. 3:1. One in four seeds is *yy* (green). The other three (*YY*, *Yy*, *Yy*) are yellow.
-3. Each seed receives its alleles by chance, like a coin toss. Real counts scatter around the expected ratio, and relatively less so as the number of seeds grows.
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 3.2.** Wider. Siblings would then share or not share whole chromosomes, which is only 44 large coin tosses (22 autosomes from each of two parents). Crossing over cuts the chromosomes into more and smaller blocks, so the result lies closer to 50%. A calculation with real chromosome lengths gives a standard deviation of about 8 percentage points without crossing over. The study measured 3.6.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 3.3.** One working copy makes too little protein for the normal development of nails and knees. For most genes, half the usual amount is enough, so the change stays hidden. The statement is therefore false. Whether a loss is recessive depends on how much of the protein is needed. Advanced chapter A1 returns to this.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 3.1.**
+
+```{=typst}
+]
+```
+
+1. The child is *OO*, so the parents are *AO* and *BO*.
+2. *AB*, *AO*, *BO* and *OO* each have a chance of 1/4, so each blood group has 1/4.
+3. The child with blood group A must be *AO*, because the father has no *A* to give. *AO* × *OO* gives blood group O with a chance of 1/2.
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Problem 3.2.** None: (3/4)³ = 27/64 = 42%. Exactly one: 3 × 1/4 × (3/4)² = 27/64 = 42%. The factor 3 is there because the affected child can be the first, second or third. At least one: 1 − 27/64 = 37/64 = 58%. Adding 1/4 three times gives 75%, which is wrong, because it counts families with two or three affected children more than once.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 3.3.**
+
+```{=typst}
+]
+```
+
+1. Two of four gametes carry the crossover, so the average is 0.5 per gamete, or 50 cM.
+2. Divide by 50 cM. Chromosome 21 has 1.45 in mothers and 1.01 in fathers. Chromosome 1 has 6.6 and 3.9.
+3. About one per pair, even on one of the smallest chromosomes. The average alone does not prove that every pair has one, but other evidence shows that each pair normally gets at least one [@hunter2015].
+4. Crossovers help to hold a pair together until it separates, so a pair without one may go to the wrong cell. To test this, compare the crossovers on extra chromosomes with those on normally separated ones. In 31,228 sperm, chromosomes gained in meiosis I had 36% fewer crossovers than matched normal ones [@bell2020].
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 3.4.**
+
+```{=typst}
+]
+```
+
+1. Child X has both alleles of the mother, so her two homologous chromosomes stayed together in meiosis I. Child Y has two copies of allele 2, so two sister chromatids of the mother stayed together in meiosis II. An error after fertilization could look the same, but it is less common. Child Z has both alleles of the father, so the error happened in his meiosis I.
+2. Crossovers between the marker and the centromere are then rare, and sister chromatids carry the same allele. Farther away, a crossover can give them different alleles. An error in meiosis II could then look like one in meiosis I.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Data 3.1.** (Did all of Mendel's traits give 3 to 1?)
+
+```{=typst}
+]
+```
+
+1. In the order of the table, 2.96, 3.01, 3.15, 2.95, 2.82, 3.14 and 2.84. Pod color is furthest from 3. It also has the smallest total, so chance moves its ratio most.
+2. Expected are 798 and 266. The sum is 11² ÷ 798 + 11² ÷ 266 = 0.61, below 3.84 (P = 0.44). The counts fit 3:1.
+3. It may be chance. Unconscious bias is another explanation, for example when unclear cases are sorted, or when only surprising results are counted again. A result expected once in 20 sets is no proof of fraud.
+4. (3/4)¹⁰ = 0.056, so he would misjudge about 1 in 18 *Aa* plants. Seventeen seeds are needed, because (3/4)¹⁶ is still just above 0.01 and (3/4)¹⁷ = 0.0075.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Case 3.1** (A man has nail-patella syndrome and blood group B. The syndrome is...)
+
+```{=typst}
+]
+```
+
+1. About 8 in 100 sperm carry a new combination. A child with blood group B therefore has *N* with a chance of about 92%. A child with blood group O has it with a chance of about 8%.
+2. 1/2 in both cases.
+3. No to both. The blood group only marks which chromosome was passed on in this family. Crossing over has mixed the combinations over many generations.
+4. Worse, because more eggs carry a new combination. The chances would be about 85% and 15%.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -660,7 +888,8 @@ In the online version, each quiz question gives instant feedback on every option
 1. Round: 315 + 108 = 423. Wrinkled: 101 + 32 = 133. 423 ÷ 133 ≈ 3.2, close to 3:1.
 2. Yellow: 315 + 101 = 416. Green: 108 + 32 = 140. 416 ÷ 140 ≈ 3.0.
 3. Round and yellow: 9/16. Round and green: 3/4 × 1/4 = 3/16. Wrinkled and yellow: 3/16. Wrinkled and green: 1/4 × 1/4 = 1/16. This is the 9:3:3:1 ratio. For 556 seeds, it predicts about 313, 104, 104 and 35.
-4. The observed counts are close to 9:3:3:1, so the shape a seed inherits does not affect the color it inherits. The two genes assort independently. (Genes that sit close together on the same chromosome are an exception, because they tend to be inherited together.)
+4. The observed counts are close to 9:3:3:1, so the shape a seed inherits does not affect the color it inherits. The two genes assort independently.
+5. Expected are 312.75, 104.25, 104.25 and 34.75. The sum is 0.47, far below 7.81 (P = 0.93), so the counts fit.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -718,7 +947,7 @@ In the online version, each quiz question gives instant feedback on every option
 
 - A. An affected female. An affected person is shown with a filled symbol.
 - B. A female who has died. A person who has died is shown with a diagonal line through the symbol.
-- C. A female carrier. Correct. The half fill marks a person who carries one copy of a recessive allele but is unaffected.
+- C. A female carrier. Correct. She has one copy of the variant and usually no symptoms.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -763,10 +992,104 @@ In the online version, each quiz question gives instant feedback on every option
 - C. 2 in 3. Correct. Of the three remaining boxes (*AA*, *Aa*, *Aa*), two are carriers.
 
 ```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 4.1.** It could be X-linked recessive through a carrier mother. The variant then lies on his X, and his mother has one copy. It could be a new dominant variant. The boy then has one copy and neither parent has it. It could also be a dominant variant with reduced penetrance, and one healthy parent then has it too. A mitochondrial variant is a fourth possibility, which his mother would have, perhaps in fewer copies. In the recessive case, both parents have one copy each. The pedigree alone cannot separate these, because one affected child is too little evidence.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Case 4.1** (Look at the simplified royal pedigree (@fig-ch4-victoria). Queen...)
+**Concept 4.2.**
+
+```{=typst}
+]
+```
+
+*F9* is on the X chromosome, and each early cell switched off one X at random. By chance, most of the cells that make factor IX in the first sister use the X with the variant. In the second sister, most use the other X. *HBB* is on chromosome 11, an autosome, and neither copy is switched off in this way. Differences between *HBB* carriers need another explanation, such as other genes.
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 4.3.** Neither. He does not pass on his mitochondria, so his children do not get the variant from him. His sister received the same mitochondria from their mother and passes them to all her children. Most of them will probably keep their sight, because only some people with a variant lose it. Her own good sight shows only that the variant does not always cause the disease.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 4.1.**
+
+```{=typst}
+]
+```
+
+1. The pedigree has four generations, with affected males in generations I, III and IV.
+2. X-linked recessive. Only males are affected, and the condition passes through healthy women. An autosomal recessive pattern would need two unrelated men who married into the family, in generations II and III, to carry the same rare allele.
+3. The grandmother, because her father was affected, and the mother, because she has an affected son.
+4. 1/2 that she is a carrier, and 1/2 × 1/2 = 1/4 for a son.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 4.2.**
+
+```{=typst}
+]
+```
+
+1. Carrier: 2/3, 1/10, 1/15, and a posterior chance of 1/6. Not a carrier: 1/3, 1, 1/3, and a posterior chance of 5/6.
+2. Before: 2/3 × 1/25 × 1/4 = 1/150. After: 1/6 × 1/25 × 1/4 = 1/600.
+3. If his two variants are found, the laboratory can look for exactly these in her. A negative result then makes it very unlikely that she is a carrier.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 4.3.**
+
+```{=typst}
+]
+```
+
+1. The joint chance is 1/2 × 1/5 = 1/10 with the allele and 1/2 × 1 = 1/2 without it. The posterior chance is 1/10 ÷ 6/10 = 1/6.
+2. 1/6 × 1/2 × 4/5 = 1/15, about 7%.
+3. If she has the allele, each child is healthy with a chance of 1 − 1/2 × 4/5 = 0.6, and all three with 0.6³ = 0.216. The joint chance is 0.1 × 0.216 = 0.0216. The posterior chance is 0.0216 ÷ (0.0216 + 0.5) = 4%.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Data 4.1.** (Did Mendel's laws fit a human family?)
+
+```{=typst}
+]
+```
+
+1. An affected father (II-2) has two affected sons, and his partner came from outside the family. X-linked inheritance does not pass from father to son. If the allele were recessive, every partner of an affected person with affected children would have to carry it, which is very unlikely for a rare condition. If it is dominant, unaffected people lack the allele, which fits the 70 unaffected children. It also shows that nearly everyone with the allele is affected.
+2. Expected are 34.5 and 34.5. The sum is 2 × 1.5² ÷ 34.5 = 0.13 (P = 0.72). The counts fit 1:1.
+3. Seven in a row alternate with a chance of 2 × (1/2)⁷ = 1/64. Two children differ in half of all families. Each child is independent, so there is no rule. People remember the families that fit.
+4. 59% of daughters and 44% of sons were affected (P = 0.19). The data show no clear difference between the sexes, and an autosomal allele gives no reason to expect one.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Case 4.1** (Look at the royal pedigree (@fig-ch4-victoria). Queen Victoria and...)
 
 ```{=typst}
 ]
@@ -775,6 +1098,7 @@ In the online version, each quiz question gives instant feedback on every option
 1. Each had an affected son, and each had a daughter whose son was affected. An unaffected woman with an affected son must have passed him an X carrying the variant.
 2. Not to a son, who receives his father's Y chromosome. Every daughter receives his X, so every daughter is a carrier. His daughter Alice was a carrier, and her son Rupert was affected.
 3. 1 in 2 for each son. Alix was a carrier, so each son had an equal chance of receiving her X with the variant or her X without it. Her only son, Alexei, was affected. DNA from the family's remains later confirmed the pattern. Alexandra (Alix) carried one copy of the *F9* variant, and Alexei carried only the variant copy [@rogaev2009].
+4. They had 20 sons, of whom 12 had hemophilia (60%). The expected share is 50%, or 10 sons. Twelve or more of 20 happens by chance in 25% of cases, so the difference may be chance. There is also a bias. A woman is known to be a carrier mostly because she had an affected son or grandson, so carriers with only healthy sons are missing.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[

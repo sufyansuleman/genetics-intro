@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 172" width="425.2pt" height="172pt">
+  <text x="3" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <text x="93" y="14" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" xml:space="preserve">one parent, <tspan font-style="italic">Bb</tspan></text>
+  <g transform="rotate(-90 14 94)">
+  <text x="14" y="94" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" xml:space="preserve">other parent, <tspan font-style="italic">Bb</tspan></text>
+  </g>
+  <text x="67" y="36" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">B</text>
+  <text x="32" y="71" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">B</text>
+  <text x="119" y="36" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">b</text>
+  <text x="32" y="123" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">b</text>
+  <g id="punnett-1">
+    <rect x="41" y="42" width="52" height="52" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="67" y="65" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">BB</text>
+    <text x="67" y="78" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">not a</text>
+    <text x="67" y="87.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">carrier</text>
+    <rect x="93" y="42" width="52" height="52" fill="#D9EAF3" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="119" y="65" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">Bb</text>
+    <text x="119" y="78" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">carrier</text>
+    <rect x="41" y="94" width="52" height="52" fill="#D9EAF3" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="67" y="117" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">Bb</text>
+    <text x="67" y="130" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">carrier</text>
+    <rect x="93" y="94" width="52" height="52" fill="#D6D6D6" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="119" y="117" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">bb</text>
+    <text x="119" y="130" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">affected,</text>
+    <text x="119" y="139.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">ruled out</text>
+    <line x1="93" y1="94" x2="145" y2="146" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="93" y1="146" x2="145" y2="94" stroke="#6E6E6E" stroke-width="0.75"/>
+    <rect x="98" y="107" width="42" height="36" fill="#D6D6D6" stroke="none"/>
+    <text x="119" y="117" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-style="italic">bb</text>
+    <text x="119" y="130" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">affected,</text>
+    <text x="119" y="139.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">ruled out</text>
+  </g>
+  <text x="172" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <g id="axes-2">
+    <line x1="224" y1="18" x2="224" y2="138" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="224" y1="138" x2="404" y2="138" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="221" y1="138" x2="224" y2="138" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="218" y="141" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">0</text>
+    <line x1="221" y1="114.8" x2="224" y2="114.8" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="218" y="117.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">0.1</text>
+    <line x1="221" y1="91.6" x2="224" y2="91.6" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="218" y="94.6" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">0.2</text>
+    <line x1="221" y1="68.4" x2="224" y2="68.4" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="218" y="71.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">0.3</text>
+    <line x1="221" y1="45.2" x2="224" y2="45.2" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="218" y="48.2" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">0.4</text>
+    <line x1="221" y1="22" x2="224" y2="22" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="218" y="25" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">0.5</text>
+    <line x1="234" y1="138" x2="234" y2="141" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="234" y="151" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">0</text>
+    <line x1="267.2" y1="138" x2="267.2" y2="141" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="267.2" y="151" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">1</text>
+    <line x1="300.4" y1="138" x2="300.4" y2="141" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="300.4" y="151" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">2</text>
+    <line x1="333.6" y1="138" x2="333.6" y2="141" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="333.6" y="151" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">3</text>
+    <line x1="366.8" y1="138" x2="366.8" y2="141" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="366.8" y="151" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">4</text>
+    <line x1="400" y1="138" x2="400" y2="141" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="400" y="151" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">5</text>
+    <text x="314" y="165" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">number of unaffected sons</text>
+    <text x="186" y="80" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 186 80.0)">chance that she</text>
+    <text x="196" y="80" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 196 80.0)">is a carrier</text>
+  </g>
+  <g id="data-3">
+    <path d="M234 22 L267.2 60.67 L300.4 91.6 L333.6 112.22 L366.8 124.35 L400 130.97" fill="none" stroke="#0072B2" stroke-width="1"/>
+    <circle cx="234" cy="22" r="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="237" y="16" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">1/2</text>
+    <circle cx="267.2" cy="60.67" r="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="270.2" y="54.67" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">1/3</text>
+    <circle cx="300.4" cy="91.6" r="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="303.4" y="85.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">1/5</text>
+    <circle cx="333.6" cy="112.22" r="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="336.6" y="106.22" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">1/9</text>
+    <circle cx="366.8" cy="124.35" r="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="369.8" y="118.35" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">1/17</text>
+    <circle cx="400" cy="130.97" r="2.8" fill="#1A1A1A" stroke="none"/>
+    <text x="403" y="124.97" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">1/33</text>
+  </g>
+</svg>

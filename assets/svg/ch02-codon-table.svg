@@ -1,99 +1,294 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="662" viewBox="0 0 900 662" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-  <title id="t">The standard genetic code</title>
-  <desc id="d">A 4 by 4 table of all 64 mRNA codons. Rows give the first base U, C, A, G. Columns give the second base. Each box lists the four codons that share the first two bases, with their amino acid in one-letter and three-letter code. UAA, UAG and UGA are marked stop with an orange dashed outline and a square. AUG is Met and marked start with a green box and a triangle.</desc>
-  
-<text x="470" y="28" font-size="22" font-weight="700" text-anchor="middle">Second base</text>
-<text transform="rotate(-90 28 330)" x="28" y="330" text-anchor="middle" font-size="22" font-weight="700">First base</text>
-<text x="170" y="70" font-size="26" font-weight="700" text-anchor="middle">U</text>
-<text x="370" y="70" font-size="26" font-weight="700" text-anchor="middle">C</text>
-<text x="570" y="70" font-size="26" font-weight="700" text-anchor="middle">A</text>
-<text x="770" y="70" font-size="26" font-weight="700" text-anchor="middle">G</text>
-<text x="58" y="159" font-size="26" font-weight="700" text-anchor="end">U</text>
-<rect x="70" y="90" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="80" y="117" font-size="18" font-family="Consolas, Menlo, monospace">UUU F Phe</text>
-<text x="80" y="145" font-size="18" font-family="Consolas, Menlo, monospace">UUC F Phe</text>
-<text x="80" y="173" font-size="18" font-family="Consolas, Menlo, monospace">UUA L Leu</text>
-<text x="80" y="201" font-size="18" font-family="Consolas, Menlo, monospace">UUG L Leu</text>
-<rect x="270" y="90" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="280" y="117" font-size="18" font-family="Consolas, Menlo, monospace">UCU S Ser</text>
-<text x="280" y="145" font-size="18" font-family="Consolas, Menlo, monospace">UCC S Ser</text>
-<text x="280" y="173" font-size="18" font-family="Consolas, Menlo, monospace">UCA S Ser</text>
-<text x="280" y="201" font-size="18" font-family="Consolas, Menlo, monospace">UCG S Ser</text>
-<rect x="470" y="90" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="480" y="117" font-size="18" font-family="Consolas, Menlo, monospace">UAU Y Tyr</text>
-<text x="480" y="145" font-size="18" font-family="Consolas, Menlo, monospace">UAC Y Tyr</text>
-<rect x="474" y="153" width="192" height="26" fill="#fbe9dd" stroke="#D55E00" stroke-width="3" stroke-dasharray="6 4"/><text x="480" y="173" font-size="18" font-weight="700" font-family="Consolas, Menlo, monospace">UAA ■ stop</text>
-<rect x="474" y="181" width="192" height="26" fill="#fbe9dd" stroke="#D55E00" stroke-width="3" stroke-dasharray="6 4"/><text x="480" y="201" font-size="18" font-weight="700" font-family="Consolas, Menlo, monospace">UAG ■ stop</text>
-<rect x="670" y="90" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="680" y="117" font-size="18" font-family="Consolas, Menlo, monospace">UGU C Cys</text>
-<text x="680" y="145" font-size="18" font-family="Consolas, Menlo, monospace">UGC C Cys</text>
-<rect x="674" y="153" width="192" height="26" fill="#fbe9dd" stroke="#D55E00" stroke-width="3" stroke-dasharray="6 4"/><text x="680" y="173" font-size="18" font-weight="700" font-family="Consolas, Menlo, monospace">UGA ■ stop</text>
-<text x="680" y="201" font-size="18" font-family="Consolas, Menlo, monospace">UGG W Trp</text>
-<text x="58" y="279" font-size="26" font-weight="700" text-anchor="end">C</text>
-<rect x="70" y="210" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="80" y="237" font-size="18" font-family="Consolas, Menlo, monospace">CUU L Leu</text>
-<text x="80" y="265" font-size="18" font-family="Consolas, Menlo, monospace">CUC L Leu</text>
-<text x="80" y="293" font-size="18" font-family="Consolas, Menlo, monospace">CUA L Leu</text>
-<text x="80" y="321" font-size="18" font-family="Consolas, Menlo, monospace">CUG L Leu</text>
-<rect x="270" y="210" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="280" y="237" font-size="18" font-family="Consolas, Menlo, monospace">CCU P Pro</text>
-<text x="280" y="265" font-size="18" font-family="Consolas, Menlo, monospace">CCC P Pro</text>
-<text x="280" y="293" font-size="18" font-family="Consolas, Menlo, monospace">CCA P Pro</text>
-<text x="280" y="321" font-size="18" font-family="Consolas, Menlo, monospace">CCG P Pro</text>
-<rect x="470" y="210" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="480" y="237" font-size="18" font-family="Consolas, Menlo, monospace">CAU H His</text>
-<text x="480" y="265" font-size="18" font-family="Consolas, Menlo, monospace">CAC H His</text>
-<text x="480" y="293" font-size="18" font-family="Consolas, Menlo, monospace">CAA Q Gln</text>
-<text x="480" y="321" font-size="18" font-family="Consolas, Menlo, monospace">CAG Q Gln</text>
-<rect x="670" y="210" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="680" y="237" font-size="18" font-family="Consolas, Menlo, monospace">CGU R Arg</text>
-<text x="680" y="265" font-size="18" font-family="Consolas, Menlo, monospace">CGC R Arg</text>
-<text x="680" y="293" font-size="18" font-family="Consolas, Menlo, monospace">CGA R Arg</text>
-<text x="680" y="321" font-size="18" font-family="Consolas, Menlo, monospace">CGG R Arg</text>
-<text x="58" y="399" font-size="26" font-weight="700" text-anchor="end">A</text>
-<rect x="70" y="330" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="80" y="357" font-size="18" font-family="Consolas, Menlo, monospace">AUU I Ile</text>
-<text x="80" y="385" font-size="18" font-family="Consolas, Menlo, monospace">AUC I Ile</text>
-<text x="80" y="413" font-size="18" font-family="Consolas, Menlo, monospace">AUA I Ile</text>
-<rect x="74" y="421" width="192" height="26" fill="#e0f4ee" stroke="#009E73" stroke-width="3"/><text x="80" y="441" font-size="18" font-weight="700" font-family="Consolas, Menlo, monospace">AUG M Met start</text>
-<rect x="270" y="330" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="280" y="357" font-size="18" font-family="Consolas, Menlo, monospace">ACU T Thr</text>
-<text x="280" y="385" font-size="18" font-family="Consolas, Menlo, monospace">ACC T Thr</text>
-<text x="280" y="413" font-size="18" font-family="Consolas, Menlo, monospace">ACA T Thr</text>
-<text x="280" y="441" font-size="18" font-family="Consolas, Menlo, monospace">ACG T Thr</text>
-<rect x="470" y="330" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="480" y="357" font-size="18" font-family="Consolas, Menlo, monospace">AAU N Asn</text>
-<text x="480" y="385" font-size="18" font-family="Consolas, Menlo, monospace">AAC N Asn</text>
-<text x="480" y="413" font-size="18" font-family="Consolas, Menlo, monospace">AAA K Lys</text>
-<text x="480" y="441" font-size="18" font-family="Consolas, Menlo, monospace">AAG K Lys</text>
-<rect x="670" y="330" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="680" y="357" font-size="18" font-family="Consolas, Menlo, monospace">AGU S Ser</text>
-<text x="680" y="385" font-size="18" font-family="Consolas, Menlo, monospace">AGC S Ser</text>
-<text x="680" y="413" font-size="18" font-family="Consolas, Menlo, monospace">AGA R Arg</text>
-<text x="680" y="441" font-size="18" font-family="Consolas, Menlo, monospace">AGG R Arg</text>
-<text x="58" y="519" font-size="26" font-weight="700" text-anchor="end">G</text>
-<rect x="70" y="450" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="80" y="477" font-size="18" font-family="Consolas, Menlo, monospace">GUU V Val</text>
-<text x="80" y="505" font-size="18" font-family="Consolas, Menlo, monospace">GUC V Val</text>
-<text x="80" y="533" font-size="18" font-family="Consolas, Menlo, monospace">GUA V Val</text>
-<text x="80" y="561" font-size="18" font-family="Consolas, Menlo, monospace">GUG V Val</text>
-<rect x="270" y="450" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="280" y="477" font-size="18" font-family="Consolas, Menlo, monospace">GCU A Ala</text>
-<text x="280" y="505" font-size="18" font-family="Consolas, Menlo, monospace">GCC A Ala</text>
-<text x="280" y="533" font-size="18" font-family="Consolas, Menlo, monospace">GCA A Ala</text>
-<text x="280" y="561" font-size="18" font-family="Consolas, Menlo, monospace">GCG A Ala</text>
-<rect x="470" y="450" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="480" y="477" font-size="18" font-family="Consolas, Menlo, monospace">GAU D Asp</text>
-<text x="480" y="505" font-size="18" font-family="Consolas, Menlo, monospace">GAC D Asp</text>
-<text x="480" y="533" font-size="18" font-family="Consolas, Menlo, monospace">GAA E Glu</text>
-<text x="480" y="561" font-size="18" font-family="Consolas, Menlo, monospace">GAG E Glu</text>
-<rect x="670" y="450" width="200" height="120" fill="#fff" stroke="#495057" stroke-width="2"/>
-<text x="680" y="477" font-size="18" font-family="Consolas, Menlo, monospace">GGU G Gly</text>
-<text x="680" y="505" font-size="18" font-family="Consolas, Menlo, monospace">GGC G Gly</text>
-<text x="680" y="533" font-size="18" font-family="Consolas, Menlo, monospace">GGA G Gly</text>
-<text x="680" y="561" font-size="18" font-family="Consolas, Menlo, monospace">GGG G Gly</text>
-<rect x="70" y="586" width="36" height="24" fill="#fbe9dd" stroke="#D55E00" stroke-width="3" stroke-dasharray="6 4"/><text x="116" y="606" font-size="18">■ stop codon (UAA, UAG, UGA): ends the protein</text>
-<rect x="70" y="618" width="36" height="24" fill="#e0f4ee" stroke="#009E73" stroke-width="3"/><text x="116" y="638" font-size="18">start codon (AUG): codes for methionine (Met, M) and starts the protein</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 318" width="425.2pt" height="318pt">
+  <text x="216" y="11" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">second base</text>
+  <text x="10" y="154" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold" transform="rotate(-90 10 154.0)">first base</text>
+  <text x="411" y="16" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">third</text>
+  <text x="411" y="26.62" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">base</text>
+  <text x="84" y="27" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">U</text>
+  <text x="172" y="27" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+  <text x="260" y="27" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+  <text x="348" y="27" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+  <text x="30" y="67.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">U</text>
+  <g id="box-UU-1">
+    <text x="50" y="47.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UUU</text>
+    <text x="80" y="47.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">F</text>
+    <text x="89" y="47.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Phe</text>
+    <text x="50" y="61" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UUC</text>
+    <text x="80" y="61" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">F</text>
+    <text x="89" y="61" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Phe</text>
+    <text x="50" y="74.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UUA</text>
+    <text x="80" y="74.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">L</text>
+    <text x="89" y="74.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Leu</text>
+    <text x="50" y="88.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UUG</text>
+    <text x="80" y="88.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">L</text>
+    <text x="89" y="88.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Leu</text>
+  </g>
+  <g id="box-UC-2">
+    <text x="138" y="47.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UCU</text>
+    <text x="168" y="47.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">S</text>
+    <text x="177" y="47.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ser</text>
+    <text x="138" y="61" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UCC</text>
+    <text x="168" y="61" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">S</text>
+    <text x="177" y="61" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ser</text>
+    <text x="138" y="74.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UCA</text>
+    <text x="168" y="74.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">S</text>
+    <text x="177" y="74.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ser</text>
+    <text x="138" y="88.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UCG</text>
+    <text x="168" y="88.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">S</text>
+    <text x="177" y="88.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ser</text>
+  </g>
+  <g id="box-UA-3">
+    <text x="226" y="47.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UAU</text>
+    <text x="256" y="47.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">Y</text>
+    <text x="265" y="47.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Tyr</text>
+    <text x="226" y="61" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UAC</text>
+    <text x="256" y="61" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">Y</text>
+    <text x="265" y="61" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Tyr</text>
+    <rect x="219" y="64.8" width="82" height="12.8" fill="#FBEFE6" stroke="#D55E00" stroke-width="1" stroke-dasharray="3 2" rx="2"/>
+    <text x="226" y="74.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" font-weight="bold">UAA</text>
+    <text x="265" y="74.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" font-weight="bold">stop</text>
+    <rect x="289" y="68.3" width="6" height="6" fill="#1A1A1A" stroke="none"/>
+    <rect x="219" y="78.4" width="82" height="12.8" fill="#FBEFE6" stroke="#D55E00" stroke-width="1" stroke-dasharray="3 2" rx="2"/>
+    <text x="226" y="88.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" font-weight="bold">UAG</text>
+    <text x="265" y="88.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" font-weight="bold">stop</text>
+    <rect x="289" y="81.9" width="6" height="6" fill="#1A1A1A" stroke="none"/>
+  </g>
+  <g id="box-UG-4">
+    <text x="314" y="47.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UGU</text>
+    <text x="344" y="47.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="353" y="47.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Cys</text>
+    <text x="314" y="61" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UGC</text>
+    <text x="344" y="61" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="353" y="61" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Cys</text>
+    <rect x="307" y="64.8" width="82" height="12.8" fill="#FBEFE6" stroke="#D55E00" stroke-width="1" stroke-dasharray="3 2" rx="2"/>
+    <text x="314" y="74.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" font-weight="bold">UGA</text>
+    <text x="353" y="74.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" font-weight="bold">stop</text>
+    <rect x="377" y="68.3" width="6" height="6" fill="#1A1A1A" stroke="none"/>
+    <text x="314" y="88.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">UGG</text>
+    <text x="344" y="88.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">W</text>
+    <text x="353" y="88.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Trp</text>
+  </g>
+  <text x="411" y="47.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">U</text>
+  <text x="411" y="61" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+  <text x="411" y="74.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+  <text x="411" y="88.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+  <text x="30" y="127.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+  <g id="box-CU-5">
+    <text x="50" y="107.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CUU</text>
+    <text x="80" y="107.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">L</text>
+    <text x="89" y="107.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Leu</text>
+    <text x="50" y="121" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CUC</text>
+    <text x="80" y="121" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">L</text>
+    <text x="89" y="121" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Leu</text>
+    <text x="50" y="134.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CUA</text>
+    <text x="80" y="134.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">L</text>
+    <text x="89" y="134.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Leu</text>
+    <text x="50" y="148.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CUG</text>
+    <text x="80" y="148.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">L</text>
+    <text x="89" y="148.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Leu</text>
+  </g>
+  <g id="box-CC-6">
+    <text x="138" y="107.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CCU</text>
+    <text x="168" y="107.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">P</text>
+    <text x="177" y="107.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Pro</text>
+    <text x="138" y="121" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CCC</text>
+    <text x="168" y="121" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">P</text>
+    <text x="177" y="121" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Pro</text>
+    <text x="138" y="134.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CCA</text>
+    <text x="168" y="134.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">P</text>
+    <text x="177" y="134.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Pro</text>
+    <text x="138" y="148.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CCG</text>
+    <text x="168" y="148.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">P</text>
+    <text x="177" y="148.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Pro</text>
+  </g>
+  <g id="box-CA-7">
+    <text x="226" y="107.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CAU</text>
+    <text x="256" y="107.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">H</text>
+    <text x="265" y="107.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">His</text>
+    <text x="226" y="121" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CAC</text>
+    <text x="256" y="121" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">H</text>
+    <text x="265" y="121" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">His</text>
+    <text x="226" y="134.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CAA</text>
+    <text x="256" y="134.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">Q</text>
+    <text x="265" y="134.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Gln</text>
+    <text x="226" y="148.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CAG</text>
+    <text x="256" y="148.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">Q</text>
+    <text x="265" y="148.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Gln</text>
+  </g>
+  <g id="box-CG-8">
+    <rect x="305" y="97.4" width="86" height="13.6" fill="#D6D6D6" stroke="none"/>
+    <text x="314" y="107.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CGU</text>
+    <text x="344" y="107.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">R</text>
+    <text x="353" y="107.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Arg</text>
+    <rect x="305" y="111" width="86" height="13.6" fill="#D6D6D6" stroke="none"/>
+    <text x="314" y="121" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CGC</text>
+    <text x="344" y="121" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">R</text>
+    <text x="353" y="121" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Arg</text>
+    <rect x="305" y="124.6" width="86" height="13.6" fill="#D6D6D6" stroke="none"/>
+    <text x="314" y="134.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CGA</text>
+    <text x="344" y="134.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">R</text>
+    <text x="353" y="134.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Arg</text>
+    <rect x="305" y="138.2" width="86" height="13.6" fill="#D6D6D6" stroke="none"/>
+    <text x="314" y="148.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">CGG</text>
+    <text x="344" y="148.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">R</text>
+    <text x="353" y="148.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Arg</text>
+  </g>
+  <text x="411" y="107.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">U</text>
+  <text x="411" y="121" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+  <text x="411" y="134.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+  <text x="411" y="148.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+  <text x="30" y="187.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+  <g id="box-AU-9">
+    <text x="50" y="167.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">AUU</text>
+    <text x="80" y="167.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">I</text>
+    <text x="89" y="167.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ile</text>
+    <text x="50" y="181" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">AUC</text>
+    <text x="80" y="181" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">I</text>
+    <text x="89" y="181" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ile</text>
+    <text x="50" y="194.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">AUA</text>
+    <text x="80" y="194.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">I</text>
+    <text x="89" y="194.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ile</text>
+    <rect x="43" y="198.4" width="82" height="12.8" fill="#E0F3EE" stroke="#009E73" stroke-width="1.2" rx="2"/>
+    <text x="50" y="208.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" font-weight="bold">AUG</text>
+    <text x="80" y="208.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">M</text>
+    <text x="89" y="208.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" font-weight="bold">Met</text>
+    <path d="M113 201.2 L120 204.9 L113 208.6 Z" fill="#1A1A1A" stroke="none"/>
+  </g>
+  <g id="box-AC-10">
+    <text x="138" y="167.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">ACU</text>
+    <text x="168" y="167.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="177" y="167.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Thr</text>
+    <text x="138" y="181" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">ACC</text>
+    <text x="168" y="181" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="177" y="181" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Thr</text>
+    <text x="138" y="194.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">ACA</text>
+    <text x="168" y="194.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="177" y="194.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Thr</text>
+    <text x="138" y="208.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">ACG</text>
+    <text x="168" y="208.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="177" y="208.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Thr</text>
+  </g>
+  <g id="box-AA-11">
+    <text x="226" y="167.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">AAU</text>
+    <text x="256" y="167.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">N</text>
+    <text x="265" y="167.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Asn</text>
+    <text x="226" y="181" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">AAC</text>
+    <text x="256" y="181" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">N</text>
+    <text x="265" y="181" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Asn</text>
+    <rect x="217" y="184.6" width="86" height="13.6" fill="#D6D6D6" stroke="none"/>
+    <text x="226" y="194.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">AAA</text>
+    <text x="256" y="194.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">K</text>
+    <text x="265" y="194.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Lys</text>
+    <rect x="217" y="198.2" width="86" height="13.6" fill="#D6D6D6" stroke="none"/>
+    <text x="226" y="208.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">AAG</text>
+    <text x="256" y="208.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">K</text>
+    <text x="265" y="208.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Lys</text>
+  </g>
+  <g id="box-AG-12">
+    <text x="314" y="167.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">AGU</text>
+    <text x="344" y="167.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">S</text>
+    <text x="353" y="167.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ser</text>
+    <text x="314" y="181" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">AGC</text>
+    <text x="344" y="181" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">S</text>
+    <text x="353" y="181" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ser</text>
+    <rect x="305" y="184.6" width="86" height="13.6" fill="#D6D6D6" stroke="none"/>
+    <text x="314" y="194.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">AGA</text>
+    <text x="344" y="194.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">R</text>
+    <text x="353" y="194.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Arg</text>
+    <rect x="305" y="198.2" width="86" height="13.6" fill="#D6D6D6" stroke="none"/>
+    <text x="314" y="208.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">AGG</text>
+    <text x="344" y="208.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">R</text>
+    <text x="353" y="208.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Arg</text>
+  </g>
+  <text x="411" y="167.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">U</text>
+  <text x="411" y="181" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+  <text x="411" y="194.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+  <text x="411" y="208.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+  <text x="30" y="247.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+  <g id="box-GU-13">
+    <text x="50" y="227.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GUU</text>
+    <text x="80" y="227.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">V</text>
+    <text x="89" y="227.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Val</text>
+    <text x="50" y="241" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GUC</text>
+    <text x="80" y="241" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">V</text>
+    <text x="89" y="241" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Val</text>
+    <text x="50" y="254.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GUA</text>
+    <text x="80" y="254.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">V</text>
+    <text x="89" y="254.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Val</text>
+    <text x="50" y="268.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GUG</text>
+    <text x="80" y="268.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">V</text>
+    <text x="89" y="268.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Val</text>
+  </g>
+  <g id="box-GC-14">
+    <text x="138" y="227.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GCU</text>
+    <text x="168" y="227.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="177" y="227.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ala</text>
+    <text x="138" y="241" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GCC</text>
+    <text x="168" y="241" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="177" y="241" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ala</text>
+    <text x="138" y="254.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GCA</text>
+    <text x="168" y="254.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="177" y="254.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ala</text>
+    <text x="138" y="268.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GCG</text>
+    <text x="168" y="268.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="177" y="268.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Ala</text>
+  </g>
+  <g id="box-GA-15">
+    <rect x="217" y="217.4" width="86" height="13.6" fill="#D6D6D6" stroke="none"/>
+    <text x="226" y="227.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GAU</text>
+    <text x="256" y="227.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">D</text>
+    <text x="265" y="227.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Asp</text>
+    <rect x="217" y="231" width="86" height="13.6" fill="#D6D6D6" stroke="none"/>
+    <text x="226" y="241" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GAC</text>
+    <text x="256" y="241" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">D</text>
+    <text x="265" y="241" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Asp</text>
+    <rect x="217" y="244.6" width="86" height="13.6" fill="#D6D6D6" stroke="none"/>
+    <text x="226" y="254.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GAA</text>
+    <text x="256" y="254.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">E</text>
+    <text x="265" y="254.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Glu</text>
+    <rect x="217" y="258.2" width="86" height="13.6" fill="#D6D6D6" stroke="none"/>
+    <text x="226" y="268.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GAG</text>
+    <text x="256" y="268.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">E</text>
+    <text x="265" y="268.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Glu</text>
+  </g>
+  <g id="box-GG-16">
+    <text x="314" y="227.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GGU</text>
+    <text x="344" y="227.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="353" y="227.4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Gly</text>
+    <text x="314" y="241" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GGC</text>
+    <text x="344" y="241" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="353" y="241" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Gly</text>
+    <text x="314" y="254.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GGA</text>
+    <text x="344" y="254.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="353" y="254.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Gly</text>
+    <text x="314" y="268.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A">GGG</text>
+    <text x="344" y="268.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="353" y="268.2" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Gly</text>
+  </g>
+  <text x="411" y="227.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">U</text>
+  <text x="411" y="241" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+  <text x="411" y="254.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+  <text x="411" y="268.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+  <g id="grid-17">
+    <line x1="40" y1="34" x2="392" y2="34" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="40" y1="34" x2="40" y2="274" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="40" y1="94" x2="392" y2="94" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="128" y1="34" x2="128" y2="274" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="40" y1="154" x2="392" y2="154" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="216" y1="34" x2="216" y2="274" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="40" y1="214" x2="392" y2="214" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="304" y1="34" x2="304" y2="274" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="40" y1="274" x2="392" y2="274" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="392" y1="34" x2="392" y2="274" stroke="#6E6E6E" stroke-width="0.75"/>
+  </g>
+  <g id="key-18">
+    <rect x="40" y="289" width="22" height="12" fill="#E0F3EE" stroke="#009E73" stroke-width="1.2" rx="2"/>
+    <path d="M48 291.5 L55 295 L48 298.5 Z" fill="#1A1A1A" stroke="none"/>
+    <text x="68" y="298" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">start codon</text>
+    <rect x="146" y="289" width="22" height="12" fill="#FBEFE6" stroke="#D55E00" stroke-width="1" stroke-dasharray="3 2" rx="2"/>
+    <rect x="154" y="292" width="6" height="6" fill="#1A1A1A" stroke="none"/>
+    <text x="174" y="298" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">stop codon</text>
+    <rect x="252" y="289" width="22" height="12" fill="#D6D6D6" stroke="none"/>
+    <text x="280" y="298" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">electrically charged amino acid</text>
+  </g>
 </svg>

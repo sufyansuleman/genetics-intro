@@ -1,0 +1,6 @@
+# Lopez Sanchez et al. 2021, Am J Hum Genet 108:2159, tables 2 and 4; percent, exact 95% CI
+group,who,vision_loss,total,percent,ci_low,ci_high
+all with a variant,men,462,2633,17.5,16.1,19.1
+all with a variant,women,158,2935,5.4,4.6,6.3
+children of affected mothers,sons,49,132,37.1,28.9,46.0
+children of affected mothers,daughters,44,149,29.5,22.3,37.5
