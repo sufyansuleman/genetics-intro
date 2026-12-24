@@ -1,0 +1,5 @@
+# Diagnostic yield in children with suspected genetic disease, clark2018, abstract (doi:10.1038/s41525-018-0053-8). Different studies tested different children.
+test,yield_percent,ci_low,ci_high
+microarray,10,8,12
+exome,36,33,40
+genome,41,34,48

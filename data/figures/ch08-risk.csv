@@ -1,0 +1,6 @@
+# Calculated chance that a pregnancy is affected with beta-thalassemia. Carrier rate 0.12; her brother is affected; seven-variant test sensitivity 0.978 (kountouris2016), no false positives.
+panel,situation,chance,per_1000,squares
+a,before testing,0.020000,20.00,20
+b,she is a carrier,0.030000,30.00,30
+c,both are carriers,0.250000,250.00,250
+d,"she is a carrier, his test is negative",0.000748,0.75,1

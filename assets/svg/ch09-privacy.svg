@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255.1 281" width="255.1pt" height="281pt">
+  <defs>
+    <pattern id="hatch-B55000-45-26-F4D7BF" patternUnits="userSpaceOnUse" width="2.6" height="2.6" patternTransform="rotate(45)"><rect width="2.6" height="2.6" fill="#F4D7BF"/><line x1="0" y1="0" x2="0" y2="2.6" stroke="#B55000" stroke-width="0.9"/></pattern>
+    <pattern id="hatch-1A1A1A-45-30-FFFFFF" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(45)"><rect width="3" height="3" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="3" stroke="#1A1A1A" stroke-width="1"/></pattern>
+  </defs>
+  <text x="3" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <text x="18" y="11" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">surname search</text>
+  <g id="bar-chart-1">
+    <text x="84" y="38" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end">right surname</text>
+    <rect x="90" y="30" width="16.2" height="11" fill="#0072B2" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="110.2" y="38.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">12%</text>
+    <text x="84" y="55" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end">wrong surname</text>
+    <rect x="90" y="47" width="6.75" height="11" fill="url(#hatch-B55000-45-26-F4D7BF)" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="100.75" y="55.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">5%</text>
+    <text x="84" y="72" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end">no answer</text>
+    <rect x="90" y="64" width="112.05" height="11" fill="#D6D6D6" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="206.05" y="72.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">83%</text>
+    <line x1="90" y1="26" x2="90" y2="79" stroke="#6E6E6E" stroke-width="0.5"/>
+  </g>
+  <text x="90" y="91" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">911 test profiles, 521 surnames</text>
+  <text x="3" y="112" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <g id="pedigree-2">
+    <g id="mating-3">
+      <line x1="114" y1="130" x2="136" y2="130" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="125" y1="130" x2="125" y2="149" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="80" y1="149" x2="170" y2="149" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="80" y1="149" x2="80" y2="162" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="170" y1="149" x2="170" y2="162" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="mating-4">
+      <line x1="52" y1="168" x2="74" y2="168" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="63" y1="168" x2="63" y2="187" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="63" y1="187" x2="63" y2="187" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="63" y1="187" x2="63" y2="200" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="mating-5">
+      <line x1="176" y1="168" x2="198" y2="168" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="187" y1="168" x2="187" y2="187" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="187" y1="187" x2="187" y2="187" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="187" y1="187" x2="187" y2="200" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-6">
+      <path d="M102 124 L114 124 L114 136 L102 136 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-7">
+      <path d="M136 130 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-8">
+      <path d="M74 162 L86 162 L86 174 L74 174 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-9">
+      <path d="M40 168 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-10">
+      <path d="M164 162 L176 162 L176 174 L164 174 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-11">
+      <path d="M198 168 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-12">
+      <path d="M57 200 L69 200 L69 212 L57 212 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="arrow-13">
+      <line x1="45.8" y1="215.2" x2="52.28" y2="210.99" stroke="#1A1A1A" stroke-width="0.75"/>
+      <path d="M55.8 208.7 L53.31 212.57 L51.25 209.4 Z" fill="#1A1A1A" stroke="none"/>
+    </g>
+    <g id="person-14">
+      <path d="M181 200 L193 200 L193 212 L181 212 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="never-tested-15">
+      <rect x="181" y="200" width="12" height="12" fill="url(#hatch-1A1A1A-45-30-FFFFFF)" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+  </g>
+  <g id="path-16">
+    <path d="M63 216 C65 218 64.67 225.5 75 228 C85.33 230.5 108.33 231 125 231 C141.67 231 165.26 229.91 175 228 C184.74 226.09 182.05 220.95 183.46 219.54" fill="none" stroke="#C05500" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <path d="M187 216 L185.16 221.23 L181.77 217.84 Z" fill="#C05500" stroke="none"/>
+  </g>
+  <g id="labels-17">
+    <text x="125" y="245" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">4 meioses apart in this example</text>
+    <text x="43" y="214" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end">tested</text>
+    <text x="197" y="209" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">never tested</text>
+  </g>
+  <text x="125" y="264" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">in the study, 2 to 7 meioses apart</text>
+  <text x="125" y="275" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">nearly 50 people in 3 families exposed</text>
+</svg>

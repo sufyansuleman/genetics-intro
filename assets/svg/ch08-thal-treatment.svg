@@ -1,22 +1,134 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
-<title id="t">Treating transfusion-dependent β-thalassemia</title>
-<desc id="d">A three-step flow. Regular blood transfusions lead to iron building up in the body, which leads to iron chelation medicine that removes iron. Separately, a box lists treatments that can end the need for transfusions: a stem cell transplant from a matched donor, and gene therapy using the person’s own cells (Chapter 9).</desc>
-<defs>
-<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker>
-</defs>
-<text x="380" y="30" font-size="22" font-weight="700" text-anchor="middle">Treating β-thalassemia</text>
-<text x="10" y="64" font-size="18" font-weight="700">Ongoing treatment</text>
-<g id="step-1"><rect x="10" y="76" width="200" height="86" rx="6" fill="#e6f1f8" stroke="#000" stroke-width="2"/>
-<text x="110" y="112" font-size="18" font-weight="700" text-anchor="middle">Regular blood</text><text x="110" y="136" font-size="18" font-weight="700" text-anchor="middle">transfusions</text></g>
-<path d="M214 119 H270" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
-<g id="step-2"><rect x="278" y="76" width="200" height="86" rx="6" fill="#fff" stroke="#D55E00" stroke-width="3" stroke-dasharray="8 4"/>
-<text x="378" y="112" font-size="18" font-weight="700" text-anchor="middle">Iron builds up</text><text x="378" y="136" font-size="18" font-weight="700" text-anchor="middle">in the body</text></g>
-<path d="M482 119 H538" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
-<g id="step-3"><rect x="546" y="76" width="204" height="86" rx="6" fill="#e6f1f8" stroke="#000" stroke-width="2"/>
-<text x="648" y="104" font-size="18" font-weight="700" text-anchor="middle">Iron chelation</text><text x="648" y="128" font-size="18" font-weight="700" text-anchor="middle">medicine removes</text><text x="648" y="152" font-size="18" font-weight="700" text-anchor="middle">iron</text></g>
-<text x="10" y="206" font-size="18" font-weight="700">Treatments that can end the need for transfusions</text>
-<g id="cures"><rect x="10" y="218" width="740" height="94" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="40" y="256" font-size="18"><tspan font-weight="700">Stem cell transplant</tspan> from a matched donor</text>
-<text x="40" y="286" font-size="18"><tspan font-weight="700">Gene therapy</tspan> using the person’s own cells (Chapter 9)</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 283.46" width="425.2pt" height="283.46pt">
+  <text x="2" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <g id="blood-bag-1">
+    <path d="M27 26 v-5 q0 -4 5 -4 q5 0 5 4 v5" fill="none" stroke="#6E6E6E" stroke-width="1"/>
+    <rect x="13" y="26" width="38" height="54" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75" rx="8"/>
+    <path d="M16 42 H48 V70 q0 7 -7 7 H23 q-7 0 -7 -7 Z" fill="#C46B62" stroke="none"/>
+    <rect x="22" y="31" width="20" height="7" fill="#F2F2F2" stroke="#6E6E6E" stroke-width="0.5"/>
+    <path d="M32 80 C32 100 52 100 56 84 C60 68 58 63 68 63" fill="none" stroke="#963127" stroke-width="2.4"/>
+    <text x="32" y="112" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">donor blood</text>
+  </g>
+  <g id="blood-vessel-2">
+    <rect x="68" y="50" width="100" height="26" fill="#F7EBEA" stroke="none"/>
+    <line x1="68" y1="50" x2="168" y2="50" stroke="#8D2E25" stroke-width="1.4"/>
+    <line x1="68" y1="76" x2="168" y2="76" stroke="#8D2E25" stroke-width="1.4"/>
+    <circle cx="82" cy="62" r="8" fill="#C8756D" stroke="#7B2920" stroke-width="0.5"/>
+    <circle cx="82" cy="62" r="3.6" fill="#DBA6A1" stroke="none"/>
+    <circle cx="102" cy="66" r="8" fill="#C8756D" stroke="#7B2920" stroke-width="0.5"/>
+    <circle cx="102" cy="66" r="3.6" fill="#DBA6A1" stroke="none"/>
+    <circle cx="120" cy="59" r="8" fill="#C8756D" stroke="#7B2920" stroke-width="0.5"/>
+    <circle cx="120" cy="59" r="3.6" fill="#DBA6A1" stroke="none"/>
+    <circle cx="139" cy="65" r="8" fill="#C8756D" stroke="#7B2920" stroke-width="0.5"/>
+    <circle cx="139" cy="65" r="3.6" fill="#DBA6A1" stroke="none"/>
+    <circle cx="157" cy="60" r="8" fill="#C8756D" stroke="#7B2920" stroke-width="0.5"/>
+    <circle cx="157" cy="60" r="3.6" fill="#DBA6A1" stroke="none"/>
+    <text x="118" y="42" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">red cells in the blood</text>
+    <path d="M170 63 L183 63" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M187 63 L183 64.8 L183 61.2 Z" fill="#1A1A1A" stroke="none"/>
+  </g>
+  <g id="spleen-3">
+    <path d="M190 56 C192 48.17 196.33 37.33 204 33 C211.67 28.67 226.33 27.83 236 30 C245.67 32.17 257.67 38.33 262 46 C266.33 53.67 265.67 67.67 262 76 C258.33 84.33 249.33 93.17 240 96 C230.67 98.83 214 95.67 206 93 C198 90.33 194.67 86.17 192 80 C189.33 73.83 188 63.83 190 56 Z" fill="#F5E4ED" stroke="#854F6D" stroke-width="1"/>
+    <text x="226" y="23" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">spleen</text>
+  </g>
+  <g id="large-cell-4">
+    <path d="M203 50 C206.17 49.5 212.83 57.17 217 56 C221.17 54.83 223.17 44 228 43 C232.83 42 242.17 46.17 246 50 C249.83 53.83 251.33 60.67 251 66 C250.67 71.33 248 78.83 244 82 C240 85.17 231.83 86.67 227 85 C222.17 83.33 219.5 73.33 215 72 C210.5 70.67 201.33 78 200 77 C198.67 76 207.33 69 207 66 C206.67 63 198.67 61.67 198 59 C197.33 56.33 199.83 50.5 203 50 Z" fill="#FFFFFF" stroke="#6E6E6E" stroke-width="1"/>
+    <ellipse cx="236" cy="70" rx="9" ry="8" fill="#B2D5E8" stroke="#005B8E" stroke-width="0.5"/>
+    <path d="M201 62 C201.5 60.33 204 57.5 206 57 C208 56.5 211.67 57.67 213 59 C214.33 60.33 214.67 63.33 214 65 C213.33 66.67 210.83 68.67 209 69 C207.17 69.33 204.33 68.17 203 67 C201.67 65.83 200.5 63.67 201 62 Z" fill="#9E3429" stroke="#612019" stroke-width="0.9"/>
+    <circle cx="229" cy="54" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="237" cy="57" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="233" cy="62" r="2.2" fill="#3A2A20" stroke="none"/>
+    <text x="224" y="110" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">a large cell takes up</text>
+    <text x="224" y="119.44" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">old red cells</text>
+  </g>
+  <g id="released-iron-5">
+    <circle cx="267" cy="62" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="274" cy="57" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="276" cy="67" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="283" cy="61" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="271" cy="71" r="2.2" fill="#3A2A20" stroke="none"/>
+    <text x="274" y="48" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">iron</text>
+    <path d="M284 54 L299.54 45" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M303 43 L300.44 46.56 L298.64 43.45 Z" fill="#1A1A1A" stroke="none"/>
+    <path d="M287 67 L305.1 84.24" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M308 87 L303.86 85.54 L306.34 82.94 Z" fill="#1A1A1A" stroke="none"/>
+  </g>
+  <g id="liver-6">
+    <path d="M306 30 C322 19 362 18 378 27 C381 34 366 47 350 51 C340 53 334 63 321 61 C309 59 302 42 306 30 Z" fill="#D2BCB0" stroke="#6D4B37" stroke-width="1"/>
+    <circle cx="317" cy="36" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="330" cy="30" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="338" cy="40" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="352" cy="32" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="324" cy="49" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="363" cy="29" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="347" cy="43" r="2.2" fill="#3A2A20" stroke="none"/>
+    <text x="385" y="38" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">liver</text>
+  </g>
+  <g id="heart-7">
+    <path d="M331 121 C318 110 308 100 311 89 C314 79 327 79 331 88 C335 79 350 77 353 88 C356 101 343 111 331 121 Z" fill="#DBA6A1" stroke="#72261E" stroke-width="1"/>
+    <circle cx="319" cy="92" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="326" cy="101" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="339" cy="91" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="345" cy="98" r="2.2" fill="#3A2A20" stroke="none"/>
+    <circle cx="333" cy="109" r="2.2" fill="#3A2A20" stroke="none"/>
+    <text x="362" y="96" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">heart</text>
+  </g>
+  <g id="no-route-out-8">
+    <path d="M272 79 V124" fill="none" stroke="#6E6E6E" stroke-width="2"/>
+    <line x1="264" y1="125" x2="280" y2="125" stroke="#6E6E6E" stroke-width="2.4"/>
+    <text x="272" y="137" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" text-anchor="middle" font-weight="bold">no route out</text>
+  </g>
+  <g id="chelator-9">
+    <path d="M339 120 L345.02 130.53" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M347 134 L343.45 131.42 L346.58 129.63 Z" fill="#1A1A1A" stroke="none"/>
+    <path d="M357.14 140.87 A8.0 8.0 0 1 0 357.14 153.13" fill="none" stroke="#00674B" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M357.14 140.87 A8.0 8.0 0 1 0 357.14 153.13" fill="none" stroke="#40B696" stroke-width="3.4" stroke-linecap="round"/>
+    <circle cx="352" cy="147" r="3" fill="#3A2A20" stroke="none"/>
+    <text x="367" y="150" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#00674B" font-weight="bold">chelator</text>
+    <line x1="338" y1="150" x2="237" y2="150" stroke="#1A1A1A" stroke-width="1"/>
+    <path d="M212 150 L182 150" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+    <path d="M178 150 L182 148.2 L182 151.8 Z" fill="#1A1A1A" stroke="none"/>
+    <path d="M229.14 143.87 A8.0 8.0 0 1 0 229.14 156.13" fill="none" stroke="#00674B" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M229.14 143.87 A8.0 8.0 0 1 0 229.14 156.13" fill="none" stroke="#40B696" stroke-width="3.4" stroke-linecap="round"/>
+    <circle cx="224" cy="150" r="3" fill="#3A2A20" stroke="none"/>
+    <text x="246" y="171" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">both leave the body</text>
+  </g>
+  <g id="way-out-10">
+    <path d="M160 140 C163 146 169 150 169 155 C169 160 165 163 160 163 C155 163 151 160 151 155 C151 150 157 146 160 140 Z" fill="#F4D48C" stroke="#966700" stroke-width="1"/>
+    <text x="145" y="155" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">in urine and stool</text>
+  </g>
+  <line x1="2" y1="175" x2="423.2" y2="175" stroke="#D6D6D6" stroke-width="0.5"/>
+  <text x="2" y="188" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <text x="14" y="188" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">estimated chance of having died from heart disease by the age of 20 (%)</text>
+  <g id="axes-11">
+    <line x1="40" y1="198" x2="40" y2="254" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="40" y1="254" x2="415" y2="254" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="37" y1="254" x2="40" y2="254" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="257" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">0</text>
+    <line x1="37" y1="237.12" x2="40" y2="237.12" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="240.12" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">10</text>
+    <line x1="37" y1="220.25" x2="40" y2="220.25" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="223.25" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">20</text>
+    <line x1="37" y1="203.38" x2="40" y2="203.38" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="206.38" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">30</text>
+    <line x1="86.88" y1="254" x2="86.88" y2="257" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="86.88" y="267" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">1960–64</text>
+    <line x1="180.62" y1="254" x2="180.62" y2="257" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="180.62" y="267" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">1965–69</text>
+    <line x1="274.38" y1="254" x2="274.38" y2="257" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="274.38" y="267" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">1970–74</text>
+    <line x1="368.12" y1="254" x2="368.12" y2="257" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="368.12" y="267" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">1975–79</text>
+    <text x="227.5" y="280" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">year of birth</text>
+  </g>
+  <g id="estimates-12">
+    <circle cx="86.88" cy="203.38" r="3.4" fill="#0072B2" stroke="#00446B" stroke-width="0.5"/>
+    <text x="94.88" y="206.38" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">30</text>
+    <circle cx="180.62" cy="220.25" r="3.4" fill="#0072B2" stroke="#00446B" stroke-width="0.5"/>
+    <text x="188.62" y="223.25" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">20</text>
+    <circle cx="274.38" cy="243.37" r="3.4" fill="#0072B2" stroke="#00446B" stroke-width="0.5"/>
+    <text x="282.38" y="246.37" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">6.3</text>
+    <circle cx="368.12" cy="249.78" r="3.4" fill="#0072B2" stroke="#00446B" stroke-width="0.5"/>
+    <text x="376.12" y="252.78" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">2.5</text>
+  </g>
 </svg>

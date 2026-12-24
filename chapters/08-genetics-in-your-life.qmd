@@ -32,19 +32,19 @@ About 12% of people in a population are carriers of a recessive condition. What 
 
 After this chapter, you should be able to:
 
-1. Name the main kinds of genetic test and say what each is for.
-2. Explain the difference between a screening test and a diagnostic test, for example in pregnancy.
+1. Name the main kinds of genetic test, and choose a method that can find a given kind of variant.
+2. Explain the difference between a screening test and a diagnostic test, for example in pregnancy, and calculate a positive predictive value from a table.
 3. Interpret a result as positive, negative or a variant of uncertain significance.
 4. Describe what genetic counselors do.
-5. Calculate a couple's chance of an affected child before and after carrier testing, and explain it using natural frequencies.
+5. Calculate a couple's chance of an affected child before and after carrier testing, including the residual risk after a negative test, and explain it using natural frequencies.
 6. Describe the main treatments for transfusion-dependent β-thalassemia.
 
 ## Kinds of genetic test
 
-Genetic tests answer different questions for different people. These are the main kinds:
+Genetic tests answer different questions for different people (@tbl-ch8-tests).
 
 | Test | Who it is for | The question it answers |
-|---|---|---|
+|:-------------------|:-----------------------------|:-------------------------------------|
 | **Diagnostic** | A person with symptoms | Is a genetic condition the cause? |
 | **Carrier** | A healthy person, often planning a family | Do I carry one copy of a recessive variant? |
 | **Prenatal** | A pregnancy | Is a particular condition likely, or present? |
@@ -53,21 +53,65 @@ Genetic tests answer different questions for different people. These are the mai
 | **Pharmacogenetic** | A person about to take a medicine | Will this medicine work for me, or harm me? |
 | **Direct-to-consumer** | Anyone who buys one | Varies, for example ancestry (Chapter 7), traits, some health risks |
 
+: The main kinds of genetic test. {#tbl-ch8-tests}
+
 A **screening test** checks many people who have no symptoms, to find the few who need a closer look. A **diagnostic test** gives a firm answer for one person. A positive screening result should always be followed by a diagnostic test.
 
-**Pharmacogenetic** tests help to choose a safe medicine. Abacavir, a medicine for HIV, causes a dangerous allergic reaction in a small share of the people who take it. Confirmed reactions happen almost only in people who carry an immune-system allele called *HLA-B\*57:01*, so patients can be tested for it before treatment [@mallal2008].
+**Pharmacogenetic** tests help to choose a safe medicine. Abacavir, a medicine for HIV, causes a dangerous allergic reaction in a small share of the people who take it. Confirmed reactions happen almost only in people who carry an immune-system allele called *HLA-B\*57:01*, so patients can be tested for it before treatment. In a large trial, no patient without the allele had a confirmed reaction. Of the carriers who took the medicine, 48% did [@mallal2008].
+
+## How the tests read DNA
+
+A test finds only what it is built to see. Some methods read one short stretch letter by letter, and others search the whole genome for missing or extra pieces. Part **a** of @fig-ch8-methods shows which DNA each method reads, and @tbl-ch8-methods lists what it can miss.
+
+| Method | What it reads | What it can miss |
+|:------------------|:-----------------------------|:--------------------------------|
+| **Sanger sequencing** | One short stretch at a time | The loss of a whole gene, because the other copy still gives a normal result |
+| **Test for known variants** | A fixed list of variants | Every other variant |
+| **Gene panel** | A chosen set of genes | All other genes |
+| **Exome sequencing** | The coding parts of nearly all genes, about 2% of the genome | Variants deep in introns, many structural variants and repeat expansions |
+| **Genome sequencing, short reads** | Nearly the whole genome, in short pieces | Variants in repeated DNA and complex structural variants |
+| **Genome sequencing, long reads** | Nearly the whole genome, in long pieces | Fewer variants than with short reads, but one can still be found and not understood |
+| **Microarray** | Missing or extra stretches along all chromosomes | Changes of single letters, and exchanges in which no DNA is lost |
+
+: Methods and their limits [@wojcik2024; @steyaert2025; @miller2010]. {#tbl-ch8-methods}
+
+![What each way of reading DNA can find. **a** Five kinds of variant around the *HBB* gene, and the DNA that each method reads. The exons are drawn to scale and the surroundings are not. The circles show what each method can typically find. **b** Share of children with a suspected genetic disease in whom each test found the cause, with 95% confidence intervals [@clark2018].](../assets/svg/ch08-methods.svg){#fig-ch8-methods fig-alt="A drawing of the HBB gene with five numbered variants. They are a letter in an exon, a letter deep in an intron, a grown repeat, a lost stretch with the whole gene, and exchanged chromosome arms. Under it, five tracks show what Sanger sequencing, the exome, short reads, long reads and a microarray read. Circles show that long reads can find all five and the microarray only the lost stretch. A dot plot shows yields of 10 percent for microarray, 36 for exome and 41 for genome."}
+
+The share of tests that find a cause is the **yield**. In studies of children with a suspected genetic disease, a microarray found the cause in about 10 of 100 children, exome sequencing in 36 and genome sequencing in 41 [@clark2018]. The studies did not test the same children, so the difference does not come from the method alone. The yield also depends on who is tested. In families in which other tests had already failed, long reads still found a likely cause in about 12% [@steyaert2025].
 
 ## Testing in pregnancy
 
 Two kinds of test can look for a genetic condition before birth. They answer different questions.
 
-The first is a blood test that reads small pieces of DNA in the mother's blood, called **cell-free DNA**. It is a mix of DNA from her own cells and from the placenta, which usually has the same chromosomes as the baby [@medlineplus_nipt]. The test looks for signs of an extra or missing chromosome (Chapter 3). The most common use is to look for a third copy of chromosome 21, which causes Down syndrome. In a study of almost 16,000 pregnancies, the test found all 38 with this extra chromosome. Yet about 1 in 5 positive results was a false alarm [@norton2015]. It is a screening test, so a positive result still has to be confirmed [@acog_screening].
+The first is a blood test that reads small pieces of DNA in the mother's blood, called **cell-free DNA**. It is a mix of DNA from her own cells and from the placenta, which usually has the same chromosomes as the baby [@medlineplus_nipt]. The test looks for signs of an extra or missing chromosome (Chapter 3). The laboratory counts how many of the pieces come from each chromosome [@fan2008]. Suppose that 10% of the pieces come from the placenta, and that the baby has three copies of chromosome 21. Then about 5% more pieces than usual come from this chromosome (@fig-ch8-cfdna).
+
+The most common use is to look for this third copy, which causes Down syndrome. In a study of 15,841 pregnancies with a result, the test found all 38 with the extra chromosome. Another 488 women, or 3%, got no result, and 3 of them carried a baby with it [@norton2015]. It is a screening test, so a positive result still has to be confirmed [@acog_screening].
+
+![Screening with DNA from the placenta. **a** Short pieces of DNA in the mother's blood, and counted pieces from chromosome 21 when the baby has two or three copies. The drawing is schematic, with 10% of the pieces from the placenta. **b** Share of positive results that are true, by how common an extra chromosome 21 is. The lines are calculated from sensitivity and specificity. The points are observed values with 95% confidence intervals, and the groups overlap [@norton2015].](../assets/svg/ch08-cfdna.svg){#fig-ch8-cfdna fig-alt="A drawing of the placenta reaching into a blood vessel of the mother. About one in ten DNA pieces comes from the placenta. Counts of 100 and 105 pieces compare two and three copies of chromosome 21. A graph shows that the share of true positive results for cell-free DNA rises with how common the condition is, from about 15 percent at 1 in 10,000 to 95 percent at 1 in 100. The older screen stays below 13 percent."}
 
 The second kind is a diagnostic test on a sample of cells. In **chorionic villus sampling**, usually done between weeks 11 and 14, the cells come from the placenta [@nhs_cvs]. In **amniocentesis**, usually done between weeks 15 and 20, they come from the fluid around the baby [@nhs_amnio]. These tests can also look for a variant in a single gene, such as *HBB*. Both carry a small risk of miscarriage, for most pregnancies no more than about 1 in 200 [@nhs_cvs; @nhs_amnio].
 
+## How far can a positive result be trusted?
+
+The study above lets us check the test against what was found later (@tbl-ch8-cfdna).
+
+| | Extra chromosome 21 | Not present | All |
+|:----------------|------:|------:|------:|
+| Positive result | 38 | 9 | 47 |
+| Negative result | 0 | 15,794 | 15,794 |
+| All | 38 | 15,803 | 15,841 |
+
+: The cell-free DNA test in 15,841 pregnancies [@norton2015]. {#tbl-ch8-cfdna}
+
+**Sensitivity** is the share of those *with* the condition whom the test finds, here 38 of 38. **Specificity** is the share of those *without* it whom the test correctly clears, here 15,794 of 15,803, or 99.94%. The **positive predictive value** is the share of positive results that are true. Here it is 38 of 47, or 81%, so about 1 in 5 positive results was a false alarm. An older screen, which combines blood tests with ultrasound, had 30 true results among 884 positive ones in the same pregnancies, or 3.4%.
+
+Sensitivity and specificity describe the test. The predictive value also depends on how common the condition is. Among women whose older screen was negative, only 1 in 1,870 carried a baby with the extra chromosome. Of their 16 positive results, 8 were true, or 50% (@fig-ch8-cfdna). In a group in which a condition is rarer, there are fewer true results to find, while the number of false alarms stays almost the same.
+
+A positive result in **newborn screening** is also a reason to check and not a diagnosis. This screening usually measures chemicals in a drop of blood, not DNA. In California, it found 99% of babies with certain rare metabolic conditions. Exome sequencing of the stored blood samples found 88% and gave more false alarms [@adhikari2020]. Reading the DNA is not always the better test.
+
 ## Reading a test result
 
-A genetic test report usually gives the gene tested and any variant found, written in a standard notation, and how many copies of the variant the person has. It also gives a **classification**, which says how sure the laboratory is that the variant causes disease. The five categories are **pathogenic**, **likely pathogenic**, **uncertain significance**, **likely benign** and **benign** [@richards2015]. @fig-ch8-report shows an example.
+A genetic test report usually gives the gene tested and any variant found, written in a standard notation, and how many copies of the variant the person has. It should also name the reference sequence, the method, and the kinds of variant that the method cannot find. The report gives a **classification**, which says how sure the laboratory is that the variant causes disease. The five categories are **pathogenic**, **likely pathogenic**, **uncertain significance**, **likely benign** and **benign** [@richards2015]. @fig-ch8-report shows an example.
 
 The result is often summed up in one of three ways:
 
@@ -77,9 +121,11 @@ The result is often summed up in one of three ways:
 
 Uncertain variants are often settled later, as more evidence builds up. In a study of one large laboratory's hereditary cancer tests, 7.7% of the uncertain variants it had found were reclassified over about ten years. Of those, 91% turned out to be benign or likely benign [@mersch2018]. Advanced chapter A1 explains how laboratories weigh the evidence.
 
-![A fictional carrier test report, with each part explained.](../assets/fallback/read-report.svg){#fig-ch8-report fig-alt="A fictional report of a carrier test in six parts. Patient and test: a woman whose brother has β-thalassemia, the whole HBB gene read. Result: heterozygous for HBB c.118C>T p.(Gln40Ter). Classification: pathogenic. Interpretation: she is a carrier, and carriers are usually healthy. Limitations: a negative result reduces but does not remove the chance of being a carrier. Recommendation: genetic counseling, and carrier testing of the partner."}
+![A fictional report of a carrier test. The notes in the margin explain each part.](../assets/svg/ch08-report.svg){#fig-ch8-report fig-alt="A fictional laboratory report in six parts, marked for learning. A woman of 29 whose brother has β-thalassemia had the whole HBB gene sequenced, with a check for large deletions. A table gives the result, HBB c.118C>T, p.(Gln40Ter), exon 2, one copy, autosomal recessive, pathogenic. She is a carrier. The report names what the test cannot find and recommends counseling and testing of her partner."}
 
-Health results from direct-to-consumer tests need extra care. Some companies let customers download their raw data. When one clinical laboratory checked variants that 49 people had found in such data, 40% of the variants were not really there [@tandyconnor2018]. This was a small group of people referred for checking, so the share does not apply to all such tests. But no one should act on a result like this until a clinical laboratory has confirmed it.
+Health results from direct-to-consumer tests need extra care. Some companies let customers download their raw data. When one clinical laboratory checked variants that 49 people had found in such data, 40% of the variants were not really there [@tandyconnor2018]. This was a small group of people referred for checking, so the share does not apply to all such tests. In contrast, when a research laboratory checked more than 5,800 of its own sequencing results by a second method, 99.965% were confirmed [@beck2016]. No one should act on a result like this until a clinical laboratory has confirmed it.
+
+Sequencing all genes can also show something that nobody looked for. A **secondary finding** is a disease-causing variant that has nothing to do with the reason for the test, but for which something can be done. Of almost 50,000 people in the UK Biobank, 2% had such a variant [@vanhout2020]. The American College of Medical Genetics and Genomics publishes a list of genes to check. It recommends that people can decide beforehand not to receive these results [@miller2021policy].
 
 ## Genetic counseling
 
@@ -99,13 +145,13 @@ A healthy woman has a brother with β-thalassemia. She and her partner would lik
 
 **Before testing.** The woman has a 2 in 3 chance of being a carrier, as Chapter 4 explained. Her partner's chance is about 0.12. If both are carriers, each pregnancy has a 1 in 4 chance of being affected. The chance for each pregnancy is therefore 2/3 × 0.12 × 1/4 = 0.02.
 
-Numbers like 0.02 are hard to picture. **Natural frequencies** help, because they count people or pregnancies. Out of 1,000 pregnancies of couples like this one, about 20 would be affected and about 980 would not (@fig-ch8-risk).
+Numbers like 0.02 are hard to picture. **Natural frequencies** help, because they count people or pregnancies [@hoffrage2000]. Out of 1,000 pregnancies of couples like this one, about 20 would be affected and about 980 would not (@fig-ch8-risk).
 
 **After her test.** The test shows that she is a carrier. Her chance is no longer 2 in 3 but certain. For each pregnancy, the chance is now 0.12 × 1/4 = 0.03, or about 30 in 1,000.
 
-**After his test.** There are two possibilities. If his test finds a disease-causing variant, both are carriers, and the chance is 1 in 4, or 250 in 1,000. If it finds none, his chance of being a carrier is smaller, but not zero. How small depends on what the test can find. In Cyprus, a test for seven common variants finds about 98% of carriers [@kountouris2016]. Of 1,000 men, about 120 are carriers, and the test misses about 3 of them. The other 880 men also have a negative result. So about 3 of 883 men with a negative result are carriers, or roughly 1 in 300. The chance for each pregnancy then falls to less than 1 in 1,000. The chance that is left after a negative test is called the **residual risk**. Each child still has a 1 in 2 chance of being a carrier like the mother.
+**After his test.** There are two possibilities. If his test finds a disease-causing variant, both are carriers, and the chance is 1 in 4, or 250 in 1,000. If it finds none, his chance of being a carrier is smaller, but not zero. How small depends on what the test can find. In Cyprus, a test for seven common variants finds about 98% of carriers [@kountouris2016]. Of 1,000 men, about 120 are carriers, and the test misses about 3 of them. The other 880 men also have a negative result. So about 3 of 883 men with a negative result are carriers, or roughly 1 in 300. The chance for each pregnancy then falls to less than 1 in 1,000 (@fig-ch8-risk). The chance that is left after a negative test is called the **residual risk**. Each child still has a 1 in 2 chance of being a carrier like the mother.
 
-![Pregnancies affected by β-thalassemia out of 1,000, at three points in the example.](../assets/fallback/risk-icons.svg){#fig-ch8-risk fig-alt="Three grids of 1,000 squares. Before testing, about 20 squares are filled. When the woman is known to be a carrier, about 30 are filled. When both partners are carriers, about 250 are filled."}
+![The chance that a pregnancy is affected, shown as squares among 1,000. **a** Before testing. **b** The woman is a carrier. **c** Both partners are carriers. **d** She is a carrier and his test for seven variants is negative.](../assets/svg/ch08-risk.svg){#fig-ch8-risk fig-alt="Four grids of 1,000 squares. The affected squares number 20 before testing, 30 when she is a carrier, 250 when both are carriers, and about 1 after his negative test."}
 
 Testing replaces an average with facts about this couple. Like all couples, they still have the background chance that any baby has a serious birth defect or genetic condition (Chapter 4).
 
@@ -113,9 +159,9 @@ Testing replaces an average with facts about this couple. Like all couples, they
 
 If both partners are carriers of a recessive condition, each pregnancy has a 1 in 4 chance of an affected child. Couples in this situation have several options:
 
-- **Have children without testing**, accepting the chance.
+- **Have children without testing.**
 - **Testing during pregnancy (prenatal diagnosis)**, with one of the two sampling tests described above. If the baby is affected, the couple can prepare, or they may decide to end the pregnancy.
-- **In vitro fertilization (IVF) with embryo testing.** Embryos are created in a laboratory and tested, and only an unaffected embryo is placed in the womb.
+- **In vitro fertilization (IVF) with embryo testing.** Embryos are created in a laboratory and tested, and an embryo without the condition is placed in the womb.
 - **Donor egg or sperm** from someone who is not a carrier.
 - **Adoption**, or deciding not to have children.
 
@@ -123,13 +169,14 @@ No choice is right for everyone. People's values, religious beliefs, cultures an
 
 ## Living with thalassemia
 
-In the severe form of β-thalassemia, the body cannot make enough working hemoglobin, and a person needs regular **blood transfusions**. This form is called **transfusion-dependent β-thalassemia**. Transfusions bring in iron, which the body cannot get rid of on its own, and over time the iron builds up and damages the heart, liver and other organs. People with thalassemia therefore also take **iron chelation** medicines, which bind the extra iron so the body can remove it. Together, transfusions and chelation have turned severe thalassemia into a long-term condition with a much longer life expectancy [@kattamis2022]. @fig-ch8-treatment gives an overview.
+In the severe form of β-thalassemia, the body cannot make enough working hemoglobin, and a person needs regular **blood transfusions**. This form is called **transfusion-dependent β-thalassemia**. Transfusions bring in iron, which the body cannot get rid of on its own, and over time the iron builds up and damages the heart, liver and other organs. People with thalassemia therefore also take **iron chelation** medicines, which bind the extra iron so the body can remove it. Together, transfusions and chelation have turned severe thalassemia into a long-term condition with a much longer life expectancy [@kattamis2022]. Of 284 patients in Cyprus who were born after 1973, 93% were alive at the age of 30 [@telfer2006]. The main danger, heart disease caused by iron, has become much rarer in people born later (@fig-ch8-treatment).
 
-![Treatment of transfusion-dependent β-thalassemia.](../assets/svg/ch08-thal-treatment.svg){#fig-ch8-treatment fig-alt="A flow of three boxes: regular blood transfusions, then iron builds up in the body, then iron chelation medicine removes iron. A separate box lists treatments that can end the need for transfusions: stem cell transplant from a matched donor, and gene therapy using the person's own cells, see Chapter 9."}
+![Iron from transfused blood. **a** Old red blood cells are broken down, and their iron collects in organs such as the liver and the heart. A chelator binds the iron, and both leave the body [@galanello2010]. **b** Estimated chance of having died from heart disease by the age of 20, by year of birth, in seven Italian centers. Patients born after 1970 began chelation by the age of 10, and other care improved too [@borgnapignatti2004].](../assets/svg/ch08-thal-treatment.svg){#fig-ch8-treatment fig-alt="A drawing that follows iron from a bag of donor blood to red cells, to a large cell in the spleen, and on to the liver and heart. A blocked line shows no route out. A claw-shaped chelator carries iron out in urine and stool. Below, the estimated chance of death from heart disease by age 20 is 30 percent for people born 1960 to 1964, 20 percent for 1965 to 1969, 6.3 percent for 1970 to 1974 and 2.5 percent for 1975 to 1979."}
 
 Two treatments can do more. A **stem cell transplant**, also called a bone marrow transplant, from a matched donor replaces the cells that make blood. It can cure thalassemia, but it needs a suitable donor and carries serious risks [@kattamis2022; @nhs_thalassaemia]. **Gene therapy** adds a working copy of the β-globin gene, or edits the person's own blood stem cells, and then returns the cells to the body. In trials, about 9 in 10 of the patients followed long enough no longer needed regular transfusions [@locatelli2022; @locatelli2024]. Chapter 9 explains how one of them works.
 
 ::: {.content-visible when-format="html"}
+
 ## Interactive model
 :::
 
@@ -159,30 +206,60 @@ riskIcons()
 ```
 :::
 
-## Activity
+## Common misconception
 
-::: {.activity safety="No hazards. Use the cards provided, not your own family's health information."}
-**Draw the risk**
+::: {.callout-warning title="“A negative test means no risk”"}
+A negative result is good news, but it answers only the question that was asked. The test looked at certain genes or variants. It says nothing about the DNA it did not read.
 
-**Materials.** Three 10 × 10 grids on paper, colored pencils, and three cards that say "3 in 100", "5 in 100" and "25 in 100".
-
-1. Shade one grid for each card.
-2. Write each number as a percentage and as a fraction under its grid.
-3. In pairs, decide which form (grid, percentage or fraction) makes each chance easiest to understand.
-4. Imagine that a friend asks, "Is 5 in 100 a big risk?" Write two sentences you could say that are honest and do not frighten or falsely reassure.
+A negative result also means more when the variant in the family is already known. If a relative's variant has been found and the test shows that a person does not have it, that person has not inherited this variant. If nobody in the family has been tested, the cause may lie in a variant or a gene that the test did not cover.
 :::
+
+## In depth
+
+::: {.callout-note title="From a test result to a chance" collapse="true"}
+**Predictive value for any population.** The numbers in @tbl-ch8-cfdna hold for one study. For another group, the positive predictive value (PPV) follows from the sensitivity, the specificity and the prevalence, which is the share of people who have the condition.
+
+PPV = (prevalence × sensitivity) ÷ (prevalence × sensitivity + (1 − prevalence) × (1 − specificity))
+
+The first term counts the true positive results, and the second counts the false ones. If the condition affects 1 in 10,000 people and both sensitivity and specificity are 99%, the PPV is only about 1%.
+
+**The chance after a negative test.** The partner from Cyprus can be placed in a Bayes table like those in Chapter 4 (@tbl-ch8-bayes). His test misses 2.2% of carriers.
+
+| | Carrier | Not a carrier |
+|:------------------------|------:|------:|
+| Prior chance | 0.12 | 0.88 |
+| Chance of a negative test | 0.022 | 1 |
+| Both together | 0.0026 | 0.88 |
+| Chance after the test | 0.3% | 99.7% |
+
+: The partner after a negative test for seven variants. {#tbl-ch8-bayes}
+
+**What the numbers leave out.** "38 of 38" does not prove that the test never misses. The 95% confidence interval for the sensitivity starts at 90.7%, and women without a result are not counted. Only about 1 in 25 pregnancies was checked with a genetic test. For most others, the examination of the newborn was used. The company that makes the test paid for the study [@norton2015].
+:::
+
+## Summary
+
+- Genetic tests answer different questions, for example about a diagnosis, about carriers or about a medicine. A **screening test** finds people who need a closer look, and a **diagnostic test** gives an answer.
+- Each method reads only part of the DNA and misses certain kinds of variant. A report must say what was read.
+- The **positive predictive value** is the share of positive results that are true. It depends on the test and on how common the condition is.
+- Results can be **positive**, **negative** (not always "no risk") or a **variant of uncertain significance**, which should not be treated as harmful.
+- **Genetic counselors** help people understand results and make their own informed choices.
+- The chance that remains after a negative test is the **residual risk**. It can be calculated if the share of variants that the test finds is known.
+- **Natural frequencies**, such as "20 in 1,000", make chances easier to understand. Carrier testing replaces an average with facts about one couple.
+- Carrier couples have several options. Values differ, and there is no single right choice.
+- Transfusion-dependent β-thalassemia is treated with transfusions and iron chelation. A stem cell transplant can cure it, and gene therapies have shown strong results in trials.
 
 ## Self-assessment
 
 ::: {.quiz #q8-3}
-Which test checks a healthy person for one copy of a recessive variant?
+A child has delayed development. The doctor suspects that about 2 million letters are missing from one copy of a chromosome. Which test is designed to find this?
 
-- [ ] A diagnostic test
-  : A diagnostic test looks for the cause of symptoms.
-- [x] A carrier test
-  : Correct. Carriers are healthy, so a test is the only way to know.
-- [ ] A predictive test
-  : A predictive test asks whether a person will develop a condition later, such as Huntington disease.
+- [ ] Sanger sequencing of one gene
+  : It reads one short stretch. The other copy of the chromosome gives a normal result.
+- [x] A microarray
+  : Correct. It compares the amount of DNA along all chromosomes.
+- [ ] A cell-free DNA test of the child's blood
+  : This test is used in pregnancy to look at DNA from the placenta.
 :::
 
 ::: {.quiz #q8-4}
@@ -218,29 +295,166 @@ Which of these is *not* part of a genetic counselor's job?
   : Counselors do this to work out the chance of a condition.
 :::
 
-## Common misconception
+::: {.quiz #q8-7}
+A screening test flags 200 babies, and 20 of them have the condition. What follows?
 
-::: {.callout-warning title="“A negative test means no risk”"}
-A negative result is good news, but it answers only the question that was asked. The test looked at certain genes or variants. It says nothing about the genes it did not read, and it can miss rare variants in those it did.
-
-A negative result also means more when the variant in the family is already known. If a relative's variant has been found and the test shows that a person does not have it, that person has not inherited this variant. If nobody in the family has been tested, the cause may lie in a variant or a gene that the test did not cover.
-
-Everyone also keeps the background chance that any person or any pregnancy has. That is why a report describes the limits of the test as well as the result.
+- [ ] The test is wrong 90% of the time
+  : Most babies without the condition were cleared correctly, and they are not among the 200.
+- [x] A flagged baby has a 1 in 10 chance of having the condition
+  : Correct. This is the positive predictive value.
+- [ ] The sensitivity is 10%
+  : Sensitivity needs the number of affected babies whom the test missed.
 :::
 
-## In depth
+## Concept questions
 
-::: {.callout-note title="When a good test gives mostly false alarms" collapse="true"}
-Two numbers describe how good a test is. **Sensitivity** is the share of people *with* the condition whom the test correctly flags. **Specificity** is the share of people *without* the condition whom the test correctly clears.
+::: {.exercise #cq8-1}
+The exome of a child with a suspected genetic disease showed no cause. The parents ask whether the disease can still be genetic. Give three reasons why it can, and a next step for each.
 
-Imagine a newborn screening test with 99% sensitivity and 99% specificity. The condition affects 1 in 10,000 babies. These numbers are made up to show the idea. Now screen 1,000,000 babies:
+::: answer
+1. The variant lies where an exome does not read, such as deep in an intron, or it is hard to see, such as a repeat expansion. The next step is genome sequencing.
+2. The variant was in the data, but nobody knew that it mattered. The next step is to read the same data again later. In one study, 53% of the diagnoses made after a negative exome could have been found in the old data [@wojcik2024].
+3. The parents were not tested, so a new variant did not stand out. The next step is to test all three. The odds of a diagnosis are then about twice as high [@clark2018].
+:::
+:::
 
-- 100 babies have the condition. The test flags 99 of them.
-- 999,900 babies do not. The test wrongly flags 1% of them, which is 9,999 babies.
+::: {.exercise #cq8-2}
+A company writes, "Our test is 99.9% accurate, so a positive result is 99.9% certain." Find the error. Which numbers would you ask for?
 
-So about 10,098 babies are flagged, but only 99 of them have the condition. The share of positive results that are true, called the **positive predictive value**, is about 1 in 100. When a condition is rare, even an excellent test produces many more false alarms than true cases.
+::: answer
+The claim confuses two questions. One is how often the test is right in people without the condition. The other is how often a positive result is right, and this depends on how common the condition is. If 1 in 10,000 people has it and the specificity is 99.9%, about 10 people without the condition are flagged for each true case. Ask for the sensitivity, the specificity, and the share of positive results confirmed in people like the reader. "Accurate" alone can mean any of these.
+:::
+:::
 
-This is why families are told that a positive screen is "a reason to check", not a diagnosis.
+::: {.exercise #cq8-3}
+A cell-free DNA test suggests an extra chromosome. Chorionic villus sampling shows it in some cells of the placenta. In amniocentesis, the cells do not have it. No laboratory made an error. Explain.
+
+::: answer
+The placenta and the baby grow from the same fertilized egg. An error in cell division can happen later, in a cell whose descendants form only part of the placenta. Both the blood test and the first sample look at the placenta. In a study of 99 pregnancies with a positive blood test and a normal amniocentesis, such a mixture was confirmed in 32 placentas [@rosenblum2024]. This is one reason why the blood test is only a screening test. The cells from amniocentesis come from the baby's side.
+:::
+:::
+
+::: {.exercise #cq8-4}
+A student suggests that newborn screening should drop the chemical test and sequence all babies instead. Use the data in this chapter to answer. What could sequencing add?
+
+::: answer
+In California, sequencing found 88% of the affected babies and the chemical test 99%. Sequencing also raised more false alarms, with a specificity of 98.4% against 99.8% [@adhikari2020]. The chemical test measures the effect itself, while the meaning of a rare variant is often unknown. Sequencing can help as a second step after a positive result. It could also find treatable conditions that leave no chemical trace in the blood.
+:::
+:::
+
+## Problems
+
+::: {.exercise #pr8-1 title="A screening program"}
+In Germany, 250,000 newborns were screened for 23 metabolic conditions. The program found 106 affected babies, and 825 results were false alarms [@schulze2003].
+
+1. What is the positive predictive value?
+2. What is the specificity?
+3. How common are these conditions together?
+4. Which number do you need for the sensitivity, and why is it hard to get?
+
+::: answer
+1. 106 ÷ (106 + 825) = 11.4%.
+2. 1 − 825 ÷ 249,894 = 99.67%.
+3. 250,000 ÷ 106 gives 1 in about 2,360 babies.
+4. The number of affected babies with a normal result. They are found only later, when they fall ill, and some may move away or never receive a diagnosis.
+:::
+:::
+
+::: {.exercise #pr8-2 title="No result"}
+In the study of cell-free DNA, a sample was not used if less than 4% of the DNA came from the placenta [@norton2015].
+
+1. By how many percent does the count for chromosome 21 rise in a baby with three copies, if the placenta gives 20%, 10% or 4% of the DNA?
+2. Why does the laboratory refuse to report a low share?
+3. Of 488 women without a result, 3 carried a baby with the extra chromosome. Compare this with 1 in 417 among the women with a result.
+4. Count these 3 as missed. What share did the test find?
+
+::: answer
+1. By half of the share, which is 10%, 5% and 2%.
+2. A rise of 2% is hard to separate from chance variation, so a normal result could be wrong.
+3. 3 of 488 is 1 in 163, more than twice as common. "No result" is therefore not a reassuring result, and further testing should be offered.
+4. 38 of 41, or 93%.
+:::
+:::
+
+::: {.exercise #pr8-3 title="A second test"}
+The 931 flagged babies of Problem 8.1 could have their exome sequenced before the family is called. Use a sensitivity of 88% and a specificity of 98.4% [@adhikari2020].
+
+1. Make a table like @tbl-ch8-cfdna.
+2. What is the predictive value now?
+3. A flagged baby has a negative exome. What is the chance that the baby is affected?
+4. Would you send this baby home without further tests? Which assumptions lie behind the numbers?
+
+::: answer
+1. Affected babies have 93 positive and 13 negative results. The others have 13 positive and 812 negative results.
+2. 93 ÷ 106 = 88%, up from 11%.
+3. 13 ÷ 825 = 1.6%, or about 1 in 63.
+4. No. This chance is still far above 1 in 2,360, and an untreated condition can do lasting harm. The numbers assume that the two tests make their errors independently, and that the figures from California hold in Germany.
+:::
+:::
+
+::: {.exercise #pr8-4 title="A couple from Cyprus"}
+Both partners come from families in Cyprus, and nobody in either family has β-thalassemia. The carrier rate is 12%. The test for seven variants finds 97.8% of carriers and gives no false positive results.
+
+1. What is the chance for each pregnancy before testing?
+2. What is it if one test is positive and the other negative?
+3. What is it if both are negative?
+4. A couple with one positive and one negative test ask for a further test. Which one would you choose, and what could it find?
+
+::: answer
+1. 0.12 × 0.12 × 1/4 = 0.0036, or 3.6 in 1,000.
+2. The partner with the negative result has a remaining chance of 0.3% (@tbl-ch8-bayes). So 0.003 × 1/4 = 0.75 in 1,000, or about 1 in 1,300.
+3. 0.003 × 0.003 × 1/4, or about 1 in 450,000.
+4. Sequence the whole *HBB* gene of the partner with the negative result, and check it for large deletions. This could find a variant that is not among the seven.
+:::
+:::
+
+## Data interpretation
+
+::: {.exercise #di8-1 title="Which test finds the carriers of Cyprus?"}
+Researchers listed the *HBB* variants of 2,335 unrelated carriers in Cyprus (@tbl-ch8-cyprus) [@kountouris2016].
+
+| Variant | Where it lies | Carriers |
+|:-----------------------------|:-----------------------------------------|------:|
+| c.93-21G>A | Intron 1, 21 letters before exon 2 | 1,845 |
+| c.92+6T>C and c.92+1G>A | Intron 1, within 6 letters of exon 1 | 288 |
+| c.316-106C>G | Intron 2, 106 letters before exon 3 | 96 |
+| c.118C>T | Exon 2 | 42 |
+| c.20A>T (sickle cell) | Exon 1 | 22 |
+| c.-137C>G | Promoter | 12 |
+| Six others | In the coding parts or within 10 letters of them | 20 |
+| Two others | Before the start codon, farther away | 3 |
+| Large deletions | Remove parts of *HBB* | 7 |
+
+: Variants of 2,335 carriers in Cyprus. {#tbl-ch8-cyprus}
+
+1. Test A reads the coding parts and 10 letters on each side of them. What share of the carriers does it find?
+2. A man from this population (carrier rate 12%) has a negative Test A. What is the chance that he is a carrier? Compare it with @tbl-ch8-bayes.
+3. The laboratory in Cyprus first tested for seven known variants, then sequenced the gene if none was found, and then looked for large deletions. Explain the order. What would be missed without the last step?
+4. The next man's family comes from Southeast Asia. May you tell him that the test for seven variants finds 98% of carriers? What else limits this table?
+
+::: answer
+1. 288 + 42 + 22 + 20 = 372 of 2,335, or 16%. The most common variant lies in an intron, just out of reach.
+2. (0.12 × 0.841) ÷ (0.12 × 0.841 + 0.88) = 10%, compared with 0.3%. The test has barely changed his chance. A report must therefore say which parts of the gene were read.
+3. The seven variants cover 98% of carriers, so the quick test settles most cases, and few people need the slower steps. Without the last step, 7 of 2,335 (0.3%) would be missed. Sequencing reads the other, intact copy, and the result looks normal.
+4. No. The share holds only where the same variants are common, and other regions have other variants (Chapter 7). The table also lists people already known to be carriers. A variant that escapes the first blood tests is counted too rarely.
+:::
+:::
+
+## Activity
+
+::: {.activity safety="No hazards. Use the numbers given, not your own family's health information."}
+**What does a positive result mean?**
+
+**Materials.** Paper, a pencil and a ruler. Work takes about 25 minutes.
+
+A test finds every baby with an extra chromosome 21 and gives a false alarm in 6 of 10,000 other pregnancies. Three groups of 100,000 women are tested. The condition is present in 1 in 100, 1 in 417 or 1 in 1,870 pregnancies.
+
+1. **Predict.** Without calculating, write down for each group how many of 100 positive results are true.
+2. **Draw** a tree for each group. It starts with 100,000 women and splits into affected and not affected, then into positive and negative.
+3. **Calculate** the three predictive values and plot them against your predictions.
+4. **Check** the last two against part **b** of @fig-ch8-cfdna. Do your values lie inside the intervals?
+5. **Explain** in two sentences why the same test gives three different values.
+6. **Tell** a woman in the third group, in two sentences, what her positive result means and what can be done next. Swap with a partner. Is the text correct and clear, without alarm and without false comfort?
 :::
 
 ## Practice cases
@@ -269,7 +483,7 @@ A healthy man has a sister with cystic fibrosis, an autosomal recessive conditio
 ::: answer
 1. 2/3 × 1/25 × 1/4 = 2/300 = 1/150. That is about 7 in 1,000 pregnancies.
 2. 1 × 1/25 × 1/4 = 1/100, or 10 in 1,000.
-3. For example, "Your partner is almost certainly not a carrier, so a child with cystic fibrosis is very unlikely. Each child has a 1 in 2 chance of being a carrier like you, which usually does not affect health. A very small chance remains, because no test finds every variant."
+3. For example, "Your partner is now much less likely to be a carrier, so a child with cystic fibrosis is unlikely. Each child has a 1 in 2 chance of being a carrier like you, which usually does not affect health. A very small chance remains, because no test finds every variant."
 :::
 :::
 
@@ -277,25 +491,15 @@ A healthy man has a sister with cystic fibrosis, an autosomal recessive conditio
 Abacavir is a medicine for HIV. In a trial, 1,956 patients in 19 countries were randomly split into two groups. One group was tested for *HLA-B\*57:01* before treatment and given abacavir only if they did not carry it. The other group was treated without testing. Immunologically confirmed allergic reactions occurred in 0% of the tested group and in 2.7% of the untested group [@mallal2008].
 
 1. Is this a test for a disease? What does it test for?
-2. Why did testing prevent the reactions?
-3. About 5.6% of the patients carried *HLA-B\*57:01*. What should happen for them?
+2. How many patients must be tested to prevent one confirmed reaction?
+3. About 5.6% of the patients carried *HLA-B\*57:01*. About half of these carriers would have tolerated the medicine. Is it right to give all of them a different one?
 
 ::: answer
 1. No. It tests for an allele that changes how the immune system reacts to one medicine. This is pharmacogenetics.
-2. Confirmed reactions happen almost only in people who carry the allele. Not giving abacavir to carriers removed nearly all of the people at risk.
-3. They should be given a different HIV medicine.
+2. Testing prevents 2.7 reactions in 100 patients, so 1 ÷ 0.027 = 37 patients must be tested for each reaction prevented.
+3. In most cases, yes. The reaction is dangerous, nobody can tell in advance which carriers will react, and other HIV medicines exist. The low predictive value would matter more if there were no other medicine.
 :::
 :::
-
-## Summary
-
-- Genetic tests include **diagnostic**, **carrier**, **prenatal**, **newborn screening**, **predictive**, **pharmacogenetic** and **direct-to-consumer** tests.
-- A **screening test** finds people who need a closer look. A **diagnostic test** gives an answer. In pregnancy, a blood test screens, and a sample of cells from the placenta or the fluid can give a diagnosis.
-- Results can be **positive**, **negative** (not always "no risk") or a **variant of uncertain significance**, which should not be treated as harmful.
-- **Genetic counselors** help people understand results and make their own informed choices.
-- **Natural frequencies**, such as "20 in 1,000", make chances easier to understand. Carrier testing replaces an average with facts about one couple.
-- Carrier couples have several options. Values differ, and there is no single right choice.
-- Transfusion-dependent β-thalassemia is treated with transfusions and iron chelation. A stem cell transplant can cure it, and gene therapies have shown strong results in trials.
 
 ## Coming next
 

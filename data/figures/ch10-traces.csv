@@ -1,0 +1,48 @@
+# Source: letters 112 to 126 of the HBB coding sequence, NCBI RefSeq NM_000518.5, variant c.118C>T; peak heights are drawn for teaching, not recorded
+trace,position,letter,relative_height
+reference,112,T,1.0
+reference,113,G,1.0
+reference,114,G,1.0
+reference,115,A,1.0
+reference,116,C,1.0
+reference,117,C,1.0
+reference,118,C,1.0
+reference,119,A,1.0
+reference,120,G,1.0
+reference,121,A,1.0
+reference,122,G,1.0
+reference,123,G,1.0
+reference,124,T,1.0
+reference,125,T,1.0
+reference,126,C,1.0
+one copy,112,T,1.0
+one copy,113,G,1.0
+one copy,114,G,1.0
+one copy,115,A,1.0
+one copy,116,C,1.0
+one copy,117,C,1.0
+one copy,118,T,0.5
+one copy,118,C,0.5
+one copy,119,A,1.0
+one copy,120,G,1.0
+one copy,121,A,1.0
+one copy,122,G,1.0
+one copy,123,G,1.0
+one copy,124,T,1.0
+one copy,125,T,1.0
+one copy,126,C,1.0
+two copies,112,T,1.0
+two copies,113,G,1.0
+two copies,114,G,1.0
+two copies,115,A,1.0
+two copies,116,C,1.0
+two copies,117,C,1.0
+two copies,118,T,1.0
+two copies,119,A,1.0
+two copies,120,G,1.0
+two copies,121,A,1.0
+two copies,122,G,1.0
+two copies,123,G,1.0
+two copies,124,T,1.0
+two copies,125,T,1.0
+two copies,126,C,1.0

@@ -22,9 +22,9 @@ Session counts assume sessions of 45 minutes and are suggestions. Shorten them b
 | 5 | Genetic variants and their effects | 2 | Predict, then mutate a real gene |
 | 6 | Complex traits: genes and environment | 2 | Build a trait, then measure its heritability |
 | 7 | Population genetics and human ancestry | 2 | Predict drift, then simulate it |
-| 8 | Genetic testing and counseling | 2 | Draw the risk |
-| 9 | Gene editing, privacy and ethics | 2 | Where do you stand? |
-| 10 | Case study: one family at the genetics clinic | 2 | Counseling role-play |
+| 8 | Genetic testing and counseling | 2 | What does a positive result mean? |
+| 9 | Gene editing, privacy and ethics | 2 | A structured ethical analysis |
+| 10 | Case study: one family at the genetics clinic | 2 | Explain a number |
 | A1 | Rare monogenic disorders | 2 | Count the repeats |
 | A2 | The genetics of common complex disorders | 2 | Sort the cards |
 
@@ -492,26 +492,37 @@ The chance that the allele is lost or fixed after 10 generations is 53% with 10 
 
 ### Objectives
 
-1. Name the main kinds of genetic test and say what each is for.
-2. Explain the difference between a screening test and a diagnostic test, for example in pregnancy.
+1. Name the main kinds of genetic test, and choose a method that can find a given kind of variant.
+2. Explain the difference between a screening test and a diagnostic test, for example in pregnancy, and calculate a positive predictive value from a table.
 3. Interpret a result as positive, negative or a variant of uncertain significance.
 4. Describe what genetic counselors do.
-5. Calculate a couple's chance of an affected child before and after carrier testing, and explain it using natural frequencies.
+5. Calculate a couple's chance of an affected child before and after carrier testing, including the residual risk after a negative test, and explain it using natural frequencies.
 6. Describe the main treatments for transfusion-dependent β-thalassemia.
 
 ### Timing
 
-- Reading: 20 minutes
-- Activity: 15 minutes
+- Reading: 30 minutes
+- Activity: 25 minutes
 - Quiz and practice cases: 15 minutes
+- Concept questions, problems and data interpretation: 60 minutes, or as homework
 
 ### Activity
 
-**Draw the risk.** Materials: three 10 × 10 grids on paper, colored pencils, and three scenario cards ("3 in 100", "5 in 100" and "25 in 100").
+**What does a positive result mean?** Materials: paper, a pencil and a ruler.
 
-Safety: No hazards. Use the cards provided, not your own family's health information.
+Safety: No hazards. Use the numbers given, not your own family's health information.
 
-Students shade one grid per card, write each number as a percentage and a fraction, and in pairs decide which form (grid, percentage or fraction) makes each chance easiest to understand. They then write two honest sentences that answer a friend who asks "Is 5 in 100 a big risk?" without frightening or falsely reassuring. There is no single correct answer to this last step. The numbers are close to three figures from the book. About 3 to 4 in 100 babies of any couple have a major birth defect, and for first cousins it is about 2 to 3 more (Chapter 4). For two carriers of the same recessive condition, 25 in 100 children are affected.
+Students predict, draw and calculate the predictive value of one test in three groups of 100,000 pregnancies.
+
+| How common | True positives | False alarms | Predictive value |
+|---|---|---|---|
+| 1 in 100 | 1,000 | 59 | 94% |
+| 1 in 417 | 240 | 60 | 80% |
+| 1 in 1,870 | 53 | 60 | 47% |
+
+Many people predict values near 99% for all three. The number of false alarms hardly changes, but the number of true cases does. The study found 81% (95% interval 67 to 91) and 50% (25 to 75), so both calculated values lie inside the intervals.
+
+For the last step, one possible answer is "About half of the women in your situation with this result are carrying a baby with an extra chromosome 21, and half are not. A test of cells from the placenta or the fluid can tell you which, if you want to know."
 
 ### Discussion questions
 
@@ -545,26 +556,29 @@ Students shade one grid per card, write each number as a percentage and a fracti
 
 ### Objectives
 
-1. Describe how CRISPR finds and cuts a DNA sequence, and how the cell repairs the cut.
+1. Describe how CRISPR finds a DNA sequence, what limits where it can cut, and how the cell repairs the cut.
 2. Explain the difference between somatic and germline editing, and why it matters.
-3. Describe how an approved CRISPR therapy, exa-cel, works.
+3. Describe how an approved CRISPR therapy, exa-cel, works, and compare the ways in which an editor can reach the cells.
 4. Explain why the 2018 embryo editing was condemned, and what rules now apply.
 5. Describe risks to genetic privacy and the laws that limit genetic discrimination.
-6. Compare arguments from different ethical and religious viewpoints without judging them.
+6. Compare arguments from different ethical and religious viewpoints, and state the reasons behind each one.
 
 ### Timing
 
-- Reading: 20 minutes
-- Activity: 20 minutes
+- Reading: 30 minutes
+- Activity: 45 minutes
 - Quiz and practice cases: 15 minutes
+- Concept questions, problems and data interpretation: 60 minutes, or as homework
 
 ### Activity
 
-**Where do you stand?** Materials: a long open space or a line of tape on the floor, and two signs, "Agree" and "Disagree", one at each end.
+**A structured ethical analysis.** Materials: paper. Groups of four, each with one of the three cases in the chapter.
 
 Safety: No hazards. Nobody has to share personal or family information. Respect every view.
 
-The instructor reads a statement (the chapter's examples are "Parents should be allowed to edit embryos to prevent a serious disease" and "Police should be allowed to search genealogy databases"). Students stand at the point on the line that matches their view, a few people at different points explain their reasons, and anyone whose mind is changed may move and say what moved them. Each student finishes by writing one sentence on the strongest argument they heard that they disagree with. There is no right answer. The chapter notes that the viewpoints it presents overlap in part. Most accept the treatment of disease in body cells, and several are cautious about heritable changes, at least for now.
+Students write down a first answer, separate facts from values, name who is affected, apply three standards quoted in the chapter, write the strongest case against their own view and check whether their view changed. There is no right answer. What counts is that the facts are checked and that the opposing view is stated fairly. The text in step 5 may stay anonymous.
+
+Example for case C. Three facts to check are the estimate that 60% of searches for a US person of European descent would find a third cousin or closer, the nearly 50 people exposed in three families by a surname search, and the state laws that limit such searches. Affected are the suspect, the people who uploaded their data, their untested relatives, and the families of the victims. The first standard does not apply, because nobody is to be born. The second is open, because the databases do not cover all groups equally. The Oviedo rule on descendants does not apply. One defensible conclusion is that the main question is who agreed to the search. A rule that limits searches to serious crimes and requires a judge answers part of the objection.
 
 ### Discussion questions
 
@@ -577,7 +591,7 @@ The instructor reads a statement (the chapter's examples are "Parents should be 
 
 ### Worksheet
 
-1. What are the two parts of the CRISPR system, and what does each do? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+1. What are the two parts of the CRISPR system, what does each do, and what must lie next to the target? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 2. What is the difference between somatic and germline editing? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 3. Can the children of a patient treated with exa-cel inherit the edit? Why or why not? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 4. Give two reasons scientists condemned the 2018 embryo editing. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -587,7 +601,7 @@ The instructor reads a statement (the chapter's examples are "Parents should be 
 ### Worksheet answers
 
 ::: {.callout-note collapse="true" title="Worksheet answers"}
-1. Guide RNA: its bases match the target DNA sequence and lead Cas9 to it. Cas9: a protein that cuts both strands of the DNA.
+1. Guide RNA: its bases match the target DNA sequence and lead Cas9 to it. Cas9: a protein that cuts both strands of the DNA. A PAM must lie next to the target.
 2. Somatic editing changes the body cells of one person and is not passed on. Germline editing changes an egg, a sperm or an early embryo, so the change can be passed to children and later generations.
 3. No. Exa-cel is somatic editing of blood stem cells, so eggs and sperm are not changed.
 4. Any two of these. There was no medical need, because there were already safe ways to stop the father passing on HIV. The risks were unknown, the edits were unexpected, and the babies were mosaics. Consent was flawed, and the work was secret. It went against broad international agreement.
@@ -600,23 +614,30 @@ The instructor reads a statement (the chapter's examples are "Parents should be 
 ### Objectives
 
 1. Draw and read a four-generation family tree that includes a marriage between cousins.
-2. Apply inheritance rules and conditional probability to a family's real questions.
-3. Explain traits in a family using single-gene, many-gene and population ideas.
-4. Explain risks and options clearly and neutrally, as a genetic counselor would.
+2. Interpret a blood count, a ferritin value and a hemoglobin analysis, and explain the order of the tests.
+3. Apply inheritance rules and conditional probability to a family's real questions, including the residual risk after a negative test.
+4. Explain traits in a family using single-gene, many-gene and population ideas.
+5. Explain risks and options clearly and neutrally, as a genetic counselor would.
 
 ### Timing
 
 - Reading (presentation, family history, investigations, letter): 15 minutes
-- Activity: 20 minutes
-- Guided questions (seven steps) and final quiz (10 questions): about 45 minutes, best split across a second session
+- Activity: 35 minutes
+- Guided questions (seven steps) and final quiz (8 questions): about 45 minutes, best split across a second session
+- Concept questions, problems and data interpretation: 60 minutes, or as homework
 
 ### Activity
 
-**Counseling role-play.** Materials: paper for the observer's notes. Students work in groups of three. One is a genetic counselor, one is a parent of the girl, and one is an observer.
+**Explain a number.** Materials: paper. Groups of three, with a counselor, a client (IV-1 or IV-2) and an observer.
 
 Safety: No hazards. Use the case family only. Nobody shares personal or family information.
 
-The counselor explains the girl's result and the chance for another pregnancy, using a natural frequency such as "1 in 4". The parent asks two questions, such as "Did we do something wrong?" or "Should we test our son?" The observer checks whether the counselor used plain words, explained the chance clearly, listed options without pushing one, and checked that the parent understood. The observer gives feedback, and roles are swapped until everyone has played the counselor. This follows the chapter's description of good counseling, which explains risks clearly, often as natural frequencies, lists options without pushing one, and respects each family's values.
+The counselor explains three chances to the client, who then writes them down from memory. Good versions use one form and one denominator, for example about 16, about 63 and less than 1 of 1,000 pregnancies. Changing between "1 in 64" and "1 in 1,200" makes many listeners think that the larger number is the larger chance.
+
+Possible replies to the two questions:
+
+- "So are we safe?" "A child with β-thalassemia is now very unlikely, less than 1 in 1,000. No test can make it zero, and every couple has a background chance of other conditions."
+- "Is this because we are cousins?" "You could both inherit the variant because you share grandparents. The number comes from the known variant in your family, and it is not an average for cousins."
 
 ### Discussion questions
 

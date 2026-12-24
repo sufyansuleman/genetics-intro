@@ -246,6 +246,9 @@
 [evolution]{#gl-evolution}
 : In genetics, change in allele frequencies over generations. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
+[exome sequencing]{#gl-exome-sequencing}
+: Reading the coding parts of nearly all genes, about 2% of the genome. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
 [exon]{#gl-exon}
 : A section of a gene that stays in the RNA after the introns are cut out. The exons are joined to form the final message. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
@@ -259,6 +262,9 @@
 
 [family history]{#gl-family-history}
 : Information about which relatives have had a condition. For a common disease it points to a raised chance, not a certainty, because relatives share both genes and environment. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
+
+[ferritin]{#gl-ferritin}
+: A protein that stores iron. Its level in the blood is low when the iron stores are empty, and it rises during an infection. Introduced in [Chapter 10](../chapters/10-case-study.qmd).
 
 [fertilization]{#gl-fertilization}
 : The joining of an egg and a sperm. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -297,6 +303,9 @@
 
 [gene expression]{#gl-gene-expression}
 : Using a gene. The cell copies the gene into RNA and, if the gene codes for a protein, uses the RNA to make that protein. A gene that is being used is said to be expressed, or switched on. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
+[gene panel]{#gl-gene-panel}
+: A test that reads a chosen set of genes. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [gene pool]{#gl-gene-pool}
 : All the alleles of all the people in a population, taken together. Introduced in [Chapter 7](../chapters/07-populations.qmd).
@@ -366,6 +375,9 @@
 [hemoglobin]{#gl-hemoglobin}
 : The protein in red blood cells that carries oxygen. In adults it is built mainly from two α-globin and two β-globin chains; before birth, fetal hemoglobin uses γ-globin instead of β-globin. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
+[hemoglobin analysis]{#gl-hemoglobin-analysis}
+: A blood test that separates the kinds of hemoglobin and measures the share of each. Introduced in [Chapter 10](../chapters/10-case-study.qmd).
+
 [heredity]{#gl-heredity}
 : The passing of traits from parents to children. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
@@ -395,6 +407,9 @@
 
 [homologous recombination]{#gl-homologous-recombination}
 : A repair pathway that mends a break in both strands of DNA by copying a matching sequence. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+
+[homology-directed repair]{#gl-homology-directed-repair}
+: A pathway that repairs a cut through both DNA strands by copying a matching piece of DNA. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
 
 [homozygous]{#gl-homozygous}
 : Having two identical alleles for a gene (*AA* or *aa*). Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -459,6 +474,9 @@
 [linkage disequilibrium]{#gl-linkage-disequilibrium}
 : The occurrence of alleles at neighboring places together more often than chance predicts. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
+[lipid nanoparticle]{#gl-lipid-nanoparticle}
+: A tiny fat bubble that can carry a gene editor into cells, mainly in the liver. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
+
 [loss of function]{#gl-loss-of-function}
 : An effect in which the altered copy of a gene makes little or no working protein. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
@@ -478,6 +496,9 @@
 
 [messenger RNA]{#gl-messenger-rna}
 : The RNA that carries the instructions for a protein. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+
+[microarray]{#gl-microarray}
+: A test that compares the amount of DNA along all chromosomes. It finds missing or extra stretches, but not changes of single letters. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 [migration]{#gl-migration}
 : The movement of alleles between populations when people move and have children with people from other populations. It is also called gene flow. Introduced in [Chapter 7](../chapters/07-populations.qmd).
@@ -566,6 +587,9 @@
 
 ## P {.unnumbered .unlisted}
 
+[PAM]{#gl-pam}
+: A short signal in the DNA that must follow the target sequence, or Cas9 does not cut. For the most common Cas9, it is any letter followed by GG. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
+
 [pangenome]{#gl-pangenome}
 : A reference that combines the genomes of many people, instead of the sequence of a single genome. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
@@ -622,6 +646,9 @@
 
 [prenatal test]{#gl-prenatal-test}
 : A test during a pregnancy that asks whether the baby has a particular condition. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
+[prime editor]{#gl-prime-editor}
+: A tool that cuts one DNA strand and copies a new sequence from its guide RNA into the DNA. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
 
 [principal component analysis]{#gl-principal-component-analysis}
 : A method that places people in a plot so that those who share more alleles lie closer together. A plot usually shows only a small part of the variation. Introduced in [Chapter 7](../chapters/07-populations.qmd).
@@ -681,8 +708,17 @@
 
 ## S {.unnumbered .unlisted}
 
+[Sanger sequencing]{#gl-sanger-sequencing}
+: A method that reads one short stretch of DNA at a time. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
 [screening test]{#gl-screening-test}
 : A test that checks many people who have no symptoms, to find the few who need a closer look. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
+[secondary finding]{#gl-secondary-finding}
+: A disease-causing variant that has nothing to do with the reason for a test, but for which something can be done. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
+[seed]{#gl-seed}
+: The 10 letters of a guide RNA next to the PAM. A mismatch here usually prevents the cut. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
 
 [segregation]{#gl-segregation}
 : How a variant travels with a condition in a family. If every affected relative has the variant and unaffected relatives mostly do not, the case for the variant gets stronger. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
@@ -846,6 +882,11 @@
 
 [xeroderma pigmentosum]{#gl-xeroderma-pigmentosum}
 : A recessive condition in which cells cannot remove the DNA damage that sunlight causes. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+
+## Y {.unnumbered .unlisted}
+
+[yield]{#gl-yield}
+: The share of tests that find a cause. It depends on the method and on who is tested. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
 ## Β {.unnumbered .unlisted}
 

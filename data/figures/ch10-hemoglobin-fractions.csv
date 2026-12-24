@@ -1,0 +1,5 @@
+# Sources: percent of hemoglobin; no variant and carrier HbF and HbA2 from Gorakshakar 2009 (HbA by subtraction); girl IV-4 illustrative values of an invented case
+group,hbf,hba,hba2
+no variant,1.0,96.4,2.6
+carrier,1.2,93.8,5.0
+"girl IV-4, illustrative",95,0,5

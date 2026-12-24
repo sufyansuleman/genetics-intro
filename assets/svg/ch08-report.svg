@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 368.5" width="425.2pt" height="368.5pt">
+  <g id="banner-1">
+    <rect x="8" y="3" width="283" height="17" fill="#F9E7D9" stroke="#D55E00" stroke-width="0.5"/>
+    <text x="149.5" y="15" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">FICTIONAL – FOR LEARNING</text>
+  </g>
+  <g id="document-2">
+    <rect x="8" y="3" width="283" height="362" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="30" y="31" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">Example Genetics Laboratory (fictional)</text>
+    <text x="30" y="44" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">Carrier screening report</text>
+    <text x="283" y="44" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">Woman, age 29 (fictional)</text>
+    <line x1="30" y1="49" x2="283" y2="49" stroke="#1A1A1A" stroke-width="0.75"/>
+  </g>
+  <g id="part-test-3">
+    <text x="14" y="61" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+    <text x="30" y="61" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">Patient and test</text>
+    <line x1="291" y1="58" x2="299" y2="58" stroke="#6E6E6E" stroke-width="0.5" stroke-dasharray="2 1.5"/>
+    <text x="303" y="61" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">She was tested</text>
+    <text x="303" y="71" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">because her brother</text>
+    <text x="303" y="81" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">has β-thalassemia.</text>
+    <text x="30" y="72" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">Carrier screening</text>
+    <text x="30" y="82" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">Sequencing of the whole <tspan font-style="italic">HBB</tspan> gene, including introns</text>
+    <text x="30" y="92" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">and promoter, and a check for large deletions</text>
+  </g>
+  <line x1="30" y1="97" x2="283" y2="97" stroke="#D6D6D6" stroke-width="0.5"/>
+  <g id="part-result-4">
+    <text x="14" y="109" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+    <text x="30" y="109" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">Result</text>
+    <line x1="291" y1="106" x2="299" y2="106" stroke="#6E6E6E" stroke-width="0.5" stroke-dasharray="2 1.5"/>
+    <text x="303" y="109" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">The standard name of</text>
+    <text x="303" y="119" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">the variant. She has</text>
+    <text x="303" y="129" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">one changed copy and</text>
+    <text x="303" y="139" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">one usual copy.</text>
+    <g id="result-table-5">
+      <rect x="30" y="114" width="107" height="97.2" fill="#F2F2F2" stroke="none"/>
+      <rect x="30" y="114" width="253" height="97.2" fill="none" stroke="#A8A8A8" stroke-width="0.5"/>
+      <line x1="137" y1="114" x2="137" y2="211.2" stroke="#A8A8A8" stroke-width="0.5"/>
+      <text x="35" y="122.3" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">gene</text>
+      <text x="143" y="122.3" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve"><tspan font-style="italic">HBB</tspan></text>
+      <line x1="30" y1="124.8" x2="283" y2="124.8" stroke="#D6D6D6" stroke-width="0.5"/>
+      <text x="35" y="133.1" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">reference sequence</text>
+      <text x="143" y="133.1" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">NM_000518.5</text>
+      <line x1="30" y1="135.6" x2="283" y2="135.6" stroke="#D6D6D6" stroke-width="0.5"/>
+      <text x="35" y="143.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">variant in the DNA</text>
+      <text x="143" y="143.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">c.118C&gt;T</text>
+      <line x1="30" y1="146.4" x2="283" y2="146.4" stroke="#D6D6D6" stroke-width="0.5"/>
+      <text x="35" y="154.7" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">change in the protein</text>
+      <text x="143" y="154.7" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">p.(Gln40Ter)</text>
+      <line x1="30" y1="157.2" x2="283" y2="157.2" stroke="#D6D6D6" stroke-width="0.5"/>
+      <text x="35" y="165.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">exon</text>
+      <text x="143" y="165.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">2</text>
+      <line x1="30" y1="168" x2="283" y2="168" stroke="#D6D6D6" stroke-width="0.5"/>
+      <text x="35" y="176.3" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">copies</text>
+      <text x="143" y="176.3" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">one (heterozygous)</text>
+      <line x1="30" y1="178.8" x2="283" y2="178.8" stroke="#D6D6D6" stroke-width="0.5"/>
+      <text x="35" y="187.1" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">condition</text>
+      <text x="143" y="187.1" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">β-thalassemia</text>
+      <line x1="30" y1="189.6" x2="283" y2="189.6" stroke="#D6D6D6" stroke-width="0.5"/>
+      <text x="35" y="197.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">inheritance</text>
+      <text x="143" y="197.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">autosomal recessive</text>
+      <line x1="30" y1="200.4" x2="283" y2="200.4" stroke="#D6D6D6" stroke-width="0.5"/>
+      <text x="35" y="208.7" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">class</text>
+      <text x="143" y="208.7" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">pathogenic</text>
+    </g>
+  </g>
+  <g id="part-class-6">
+    <text x="14" y="225" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">c</text>
+    <text x="30" y="225" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">Classification</text>
+    <line x1="291" y1="222" x2="299" y2="222" stroke="#6E6E6E" stroke-width="0.5" stroke-dasharray="2 1.5"/>
+    <text x="303" y="225" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">One of five classes,</text>
+    <text x="303" y="235" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">pathogenic to benign</text>
+    <text x="30" y="236" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">Pathogenic. The evidence that it causes disease is strong.</text>
+  </g>
+  <line x1="30" y1="242" x2="283" y2="242" stroke="#D6D6D6" stroke-width="0.5"/>
+  <g id="part-interpretation-7">
+    <text x="14" y="254" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">d</text>
+    <text x="30" y="254" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">Interpretation</text>
+    <line x1="291" y1="251" x2="299" y2="251" stroke="#6E6E6E" stroke-width="0.5" stroke-dasharray="2 1.5"/>
+    <text x="303" y="254" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">What the result</text>
+    <text x="303" y="264" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">means for her</text>
+    <text x="30" y="265" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">This individual is a carrier of β-thalassemia.</text>
+    <text x="30" y="275" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">Carriers are usually healthy.</text>
+  </g>
+  <line x1="30" y1="280" x2="283" y2="280" stroke="#D6D6D6" stroke-width="0.5"/>
+  <g id="part-limitations-8">
+    <text x="14" y="292" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">e</text>
+    <text x="30" y="292" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">Limitations</text>
+    <line x1="291" y1="289" x2="299" y2="289" stroke="#6E6E6E" stroke-width="0.5" stroke-dasharray="2 1.5"/>
+    <text x="303" y="292" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">What the method</text>
+    <text x="303" y="302" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">cannot find, and</text>
+    <text x="303" y="312" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">what that means</text>
+    <text x="30" y="303" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">This test does not read other genes or distant control regions.</text>
+    <text x="30" y="313" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">It can miss some rearranged DNA. A negative result reduces</text>
+    <text x="30" y="323" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">but does not remove the chance of being a carrier.</text>
+  </g>
+  <line x1="30" y1="328" x2="283" y2="328" stroke="#D6D6D6" stroke-width="0.5"/>
+  <g id="part-recommendation-9">
+    <text x="14" y="340" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">f</text>
+    <text x="30" y="340" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">Recommendation</text>
+    <line x1="291" y1="337" x2="299" y2="337" stroke="#6E6E6E" stroke-width="0.5" stroke-dasharray="2 1.5"/>
+    <text x="303" y="340" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">A counselor explains</text>
+    <text x="303" y="350" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">the choices and does</text>
+    <text x="303" y="360" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" xml:space="preserve">not make them</text>
+    <text x="30" y="351" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">Genetic counseling is recommended.</text>
+    <text x="30" y="361" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" xml:space="preserve">Carrier testing of the partner is recommended.</text>
+  </g>
+</svg>

@@ -471,7 +471,7 @@ export const strings =
       {
         "id": "test",
         "label": "Patient and test",
-        "line": "Carrier screening, HBB gene, sequencing of the whole gene",
+        "line": "Carrier screening, HBB gene, sequencing of the whole gene and a check for large deletions",
         "explain": "She was tested because her brother has β-thalassemia, so the family history suggests she might carry a variant. A carrier screen looks in a healthy person for one copy of a variant that causes a recessive condition. The test reads the whole HBB gene, which holds the instructions for β-globin. It includes the introns and the promoter, because variants there can also cause disease."
       },
       {

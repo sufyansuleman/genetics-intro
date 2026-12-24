@@ -1,0 +1,6 @@
+# Cell-free DNA and older screen for an extra chromosome 21, norton2015 (doi:10.1056/NEJMoa1407349), Figure 1 and results. ppv and exact (Clopper-Pearson) 95% interval in percent, recomputed.
+group,true_positive,all_positive,one_in,ppv,ci_low,ci_high
+cfdna-all,38,47,417,80.9,66.7,90.9
+cfdna-under35,19,25,631,76.0,54.9,90.6
+cfdna-screen-negative,8,16,1870,50.0,24.7,75.3
+older-screen-all,30,884,417,3.4,2.3,4.8

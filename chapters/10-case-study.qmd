@@ -13,15 +13,16 @@ As in Chapter 4, people are identified by their place in the family tree. The gi
 After this chapter, you should be able to:
 
 1. Draw and read a four-generation family tree that includes a marriage between cousins.
-2. Apply inheritance rules and conditional probability to a family's real questions.
-3. Explain traits in a family using single-gene, many-gene and population ideas.
-4. Explain risks and options clearly and neutrally, as a genetic counselor would.
+2. Interpret a blood count, a ferritin value and a hemoglobin analysis, and explain the order of the tests.
+3. Apply inheritance rules and conditional probability to a family's real questions, including the residual risk after a negative test.
+4. Explain traits in a family using single-gene, many-gene and population ideas.
+5. Explain risks and options clearly and neutrally, as a genetic counselor would.
 
 ## Presentation
 
 The girl (IV-4) is 8 months old when her parents bring her to their family doctor. Over the last few months she has become paler and more tired. She feeds poorly, and she is not gaining weight as expected.
 
-These signs are typical of severe β-thalassemia, which usually appears between 6 and 24 months of age [@galanello2010]. Chapter 2 explained why it starts then. Before birth, red blood cells make fetal hemoglobin, which does not need β-globin. In the months after birth, the cells switch to adult hemoglobin, which does. A baby who cannot make β-globin is healthy at birth and becomes ill as the switch happens.
+These signs are typical of severe β-thalassemia, which usually appears between 6 and 24 months of age [@galanello2010]. Chapter 2 explained why it starts then. In the months after birth, red blood cells switch from fetal hemoglobin to adult hemoglobin, which needs β-globin. A baby who cannot make β-globin is healthy at birth and becomes ill as the switch happens.
 
 ## Family history
 
@@ -41,7 +42,7 @@ casePedigree()
 :::
 
 ::: {.content-visible unless-format="html"}
-![The finished family tree, with the affected girl (IV-4), her parents (III-5 and III-6), and the test results of two cousins (IV-1 and IV-2).](../assets/fallback/ch10-case-pedigree.svg){#fig-ch10-pedigree fig-alt="A four-generation pedigree. I-1 and I-2, both dead, have two sons, II-2 and II-3. II-1 and II-2 have three children, III-2, III-3 and III-5. II-3 and II-4 have two, III-6 and III-7. III-5 and III-6, both carriers, are joined by a double line and have a son, IV-3, and an affected daughter, IV-4, marked as the proband. IV-1, son of III-1 and III-2, is labeled tested, no variant. IV-2, daughter of III-3 and III-4, has the left half of her symbol filled, as a carrier. A double line labeled engaged joins IV-1 and IV-2. IV-5 and IV-6 are children of III-7 and III-8. III-8 and IV-5 are labeled early diabetes."}
+![The family over four generations. A double line joins partners who are relatives.](../assets/svg/ch10-pedigree.svg){#fig-ch10-pedigree fig-alt="A four-generation pedigree. I-1 and I-2, both deceased, have two sons, II-2 and II-3. II-1 and II-2 have three children, III-2, III-3 and III-5. II-3 and II-4 have two, III-6 and III-7. III-5 and III-6 are joined by a double line and have a son, IV-3, and an affected daughter, IV-4, marked as the proband. III-1 and III-2 have a son, IV-1, labeled no HBB variant found. III-3 and III-4 have a daughter, IV-2. A double line labeled engaged joins IV-1 and IV-2. III-5, III-6 and IV-2 are carriers, shown with the left half of the symbol filled. III-7 and III-8 have two children, IV-5 and IV-6. III-8 and IV-5 are labeled early diabetes."}
 :::
 
 The counselor also notes some details that are not about thalassemia:
@@ -53,16 +54,28 @@ The counselor also notes some details that are not about thalassemia:
 
 ## Investigations
 
-The doctors order three kinds of test for the girl, and carrier tests for her parents.
+The doctor starts with a blood count. The girl has little hemoglobin, and her red blood cells are small. Two common causes of small, pale red cells are a lack of iron and thalassemia [@balcazar2024], so the next step is to separate them.
 
-| Test | Result | What it means |
-|---|---|---|
-| Blood count | Severe anemia, with small and pale red blood cells | She has too little hemoglobin, and each red cell carries less of it |
-| Hemoglobin analysis | No adult hemoglobin (HbA). Almost all is fetal hemoglobin (HbF) | Her cells cannot make β-globin, so they cannot make adult hemoglobin |
-| DNA test of *HBB* | `c.118C>T p.(Gln40Ter)` on both copies (homozygous) | Both copies of *HBB* carry a nonsense variant |
-| Carrier tests for her parents | Each has one copy of `c.118C>T` (heterozygous) | Both parents are carriers |
+**Ferritin** is a protein that stores iron, and its level in the blood is low when the stores are empty. The girl's level is not low. But ferritin also rises during an infection, so this value alone does not exclude a lack of iron [@galanello2010]. The **hemoglobin analysis** decides. It separates the kinds of hemoglobin and measures the share of each. The girl has no adult hemoglobin (HbA), and a lack of iron cannot explain this. The sample is taken before the first transfusion, because donated red cells contain HbA [@traeger2015].
 
-A variant that allows no β-globin at all is called a β⁰ variant. In babies with two such copies, adult hemoglobin is absent, and fetal hemoglobin makes up about 92 to 95% of the total [@galanello2010]. The girl is diagnosed with **transfusion-dependent β-thalassemia** and starts regular blood transfusions (Chapter 8).
+| Test | Result | Published values | What it means |
+|:------------------|:----------------------|:-----------------------------|:---------------------|
+| Hemoglobin | 5.8 g/dL | 10.0 to 13.1 at 7 to 9 months. Below 7 in severe β-thalassemia | Severe anemia |
+| Mean cell volume (MCV) | 62 fL | 71 to 84 at 7 to 9 months. 50 to 70 in severe β-thalassemia | Small red cells |
+| Ferritin | 95 µg/L | Below 12 when a young child lacks iron | Iron stores are not empty |
+| Hemoglobin analysis | HbA 0%, HbF 95%, HbA~2~ 5% | No HbA and 92 to 95% HbF with two β⁰ variants | No β-globin is made |
+| HbA~2~ of her parents | III-5 5.1%, III-6 4.9% | 2.0 to 3.3%. Above 3.5% suggests a carrier | Both are probably carriers |
+| DNA test of *HBB* | `c.118C>T p.(Gln40Ter)`, two copies. Her parents have one copy each | | Confirms the diagnosis and the carriers |
+
+: Test results. The values of the family are invented for this case. The published values come from several studies [@hamid2021; @galanello2010; @mei2023; @traeger2015]. {#tbl-ch10-tests}
+
+HbA~2~ in @tbl-ch10-tests is a minor hemoglobin of adults, with δ-globin in place of β-globin. Its share is higher in carriers, because they make less β-globin. The MCV alone does not separate a carrier from a patient, but together with the hemoglobin it does (@fig-ch10-diagnosis).
+
+![From blood test to DNA. **a** Hemoglobin and mean cell volume. The gray box is the reference interval for infants aged 7 to 9 months [@hamid2021], and the hatched box shows values in severe β-thalassemia [@galanello2010]. The open circle is the mean of carriers aged 3 to 58 years, with lines of one standard deviation [@gorakshakar2009]. **b** Share of each hemoglobin. A healthy baby of 8 months still has several percent of HbF, more than the person without a variant shown here. **c** Letters 112 to 126 of the *HBB* coding sequence in the reference, with one copy and with two copies of `c.118C>T`. The traces are drawn for teaching.](../assets/svg/ch10-diagnosis.svg){#fig-ch10-diagnosis fig-alt="Three panels. Panel a plots hemoglobin against mean cell volume. The reference interval for infants spans 71 to 84 fL and 10.0 to 13.1 g/dL. Carriers average 62.8 fL and 11.6 g/dL. The girl, at 62 fL and 5.8 g/dL, lies in the area of severe β-thalassemia, below 7 g/dL and between 50 and 70 fL. Panel b shows three bars. Without a variant, HbF is 1.0 percent, HbA 96.4 percent and HbA2 2.6 percent. In a carrier they are 1.2, 93.8 and 5.0 percent. In the girl, HbF is 95 percent, HbA2 5 percent and there is no HbA. Panel c shows three sequence traces. At position 118 the reference has a C, one copy of the variant has a C and a T peak of about half height, and two copies have a single T. The codon CAG becomes TAG, a stop."}
+
+Sequencing reads both copies of the gene at once. Where the two copies differ, two peaks lie at one position. At position 118 the girl has only a T, while each parent has a C and a T. The database ClinVar lists this variant as pathogenic, and the laboratories that reported it agree [@clinvar_hbb].
+
+A variant that allows no β-globin at all is a β⁰ variant, and the girl has two copies of one. She is diagnosed with **transfusion-dependent β-thalassemia** and starts regular blood transfusions (Chapter 8).
 
 ## Two engaged cousins
 
@@ -70,16 +83,17 @@ The girl's diagnosis matters to other relatives too. Her mother has a niece (IV-
 
 The counselor starts from what is known. The girl's mother (III-5) is a carrier, so one of her own parents (II-1 or II-2) must almost certainly be a carrier too. Each of her brothers and sisters then had a 1 in 2 chance of inheriting the variant. That includes the young woman's father (III-3) and the young man's mother (III-2). A parent who has the variant passes it to a child in 1 of 2 cases. The chance of being a carrier is therefore 1/2 × 1/2 = 1/4 for each of the two cousins.
 
-This assumes that only one of the grandparents is a carrier, and that the parents who married into the family (III-1 and III-4) are not. The chance that both cousins are carriers is 1/4 × 1/4 = 1/16. If both are, each pregnancy has a 1 in 4 chance of being affected.
+This assumes that only one of the grandparents is a carrier, and that the parents who married into the family (III-1 and III-4) are not. If they came from a region where 12% of people are carriers, the first number in the table below would be about 20 in 1,000 instead of 16. The counselor therefore asks where their families come from. The chance that both cousins are carriers is 1/4 × 1/4 = 1/16. If both are, each pregnancy has a 1 in 4 chance of being affected.
 
 | Step | Chance for each pregnancy | In 1,000 pregnancies |
-|-----------------|------------|---------|
+|:-----------------------------|:---------------------|:---------------|
 | Before testing | 1/4 × 1/4 × 1/4 = 1/64 | about 16 |
 | Her test shows that she is a carrier | 1 × 1/4 × 1/4 = 1/16 | about 63 |
+| His test finds no variant | 1/301 × 1/4 = 1/1,204 | less than 1 |
 
-These numbers belong to this couple. Their chance is raised because a known variant runs in the family and both of them could have inherited it. It is not an average for cousins.
+These numbers belong to this couple. Their chance is raised because a known variant runs in the family and both of them could have inherited it. It is not an average for cousins. Two unrelated people from families with the same variant could have the same chance.
 
-The young man is tested as well, and his test finds no variant. Practice case 10.6 asks what that means. Both of them have agreed that the clinic may add their results to the family tree.
+Before the young woman was tested, the counselor explained that her result could also say something about her parents. The young man is tested as well, and his test finds no variant. Suppose that a test for a known variant misses it in 1 of 100 people who have it. This number is an assumption, and a cautious one. His chance of carrying the family variant then falls from 1 in 4 to 1 in 301 (In depth). What is left is the residual risk (Chapter 8). His report should say that the chance is much smaller but not zero, and which parts of the gene were read. Practice case 10.6 asks how to explain this. Both of them have agreed that the clinic may add their results to the family tree.
 
 ## Guided questions
 
@@ -92,10 +106,12 @@ Use *B* for the typical *HBB* allele and *b* for the family variant.
 
 1. What are the genotypes of the girl and her parents?
 2. Her parents are thinking about having another child. What is the chance that the child will have β-thalassemia? What is the chance that the child will be a carrier?
+3. Why does the blood of a carrier look different, although the carrier is healthy?
 
 ::: answer
 1. The girl is *bb*. Both her parents are *Bb*.
 2. For each pregnancy, the chances are 1 in 4 affected (*bb*), 1 in 2 a carrier (*Bb*) and 1 in 4 not a carrier (*BB*). They are the same each time, whatever happened before.
+3. One working copy makes less β-globin than two, so each red cell holds less hemoglobin and is smaller. The share of HbA~2~ rises. The body makes more red cells, so the anemia is mild or absent.
 :::
 :::
 
@@ -120,11 +136,11 @@ The girl's father (III-6) has a sister (III-7). She has a son (IV-5) and a daugh
 
 The girl's DNA report says `HBB c.118C>T p.(Gln40Ter)`.
 
-1. Explain each part of the name.
+1. In part **c** of @fig-ch10-diagnosis, which trace belongs to the girl, and which to her mother? What would you see in a child with two *different* β⁰ variants?
 2. Why does this variant mean that no β-globin is made?
 
 ::: answer
-1. *HBB* is the gene. `c.118C>T` means that letter 118 of the coding DNA is T, where the reference sequence has C. `p.(Gln40Ter)` describes the expected effect on the protein. Amino acid 40, glutamine, is replaced by a stop signal.
+1. The girl's trace has only a T at position 118, and her mother's has a C and a T. A child with two different variants has two peaks at two places, one for each variant. The child is still affected, because neither copy works. The trace does not show that the variants lie on different copies. Testing the parents does.
 2. The codon CAG becomes TAG, a stop codon. Most of the faulty mRNA is destroyed by nonsense-mediated decay, and any protein that is made ends too early to work. This makes it a β⁰ variant.
 :::
 :::
@@ -134,11 +150,11 @@ The girl's DNA report says `HBB c.118C>T p.(Gln40Ter)`.
 
 The girl's parents have brown eyes, and their son has blue eyes. They ask the counselor what their next child might look like.
 
-1. Using the simple one-gene model, what is the chance that the next child will have blue eyes?
+1. The eye color variant lies on chromosome 15 and *HBB* on chromosome 11. In the simple one-gene model for eye color, what is the chance that the next child has blue eyes and does not have β-thalassemia?
 2. Could the counselor predict how tall the child will be in the same way? Use the cousins IV-5 and IV-6 in your answer.
 
 ::: answer
-1. 1 in 4. Their son has two blue-associated alleles, so each parent must carry one. Other genes also affect eye color, so this is a simplification.
+1. Their son has two blue-associated alleles, so each parent must carry one, and the chance of blue eyes is 1/4. The chance of not having β-thalassemia is 3/4. The genes lie on different chromosomes, so the chances are multiplied, 1/4 × 3/4 = 3/16, or about 19%. Eye color says nothing about the disease. Other genes also affect eye color, so this is a simplification.
 2. No. Thousands of variants affect height, and each child gets a different mix of them. That is how parents of average height can have a tall son and a short daughter. Food and health during childhood also matter.
 :::
 :::
@@ -166,11 +182,11 @@ Compare people with one copy and two copies.
 
 The young woman (IV-2) is a carrier. The young man's test (IV-1) finds no variant in *HBB*.
 
-1. What can the counselor tell them about their chance of a child with β-thalassemia?
+1. What could the counselor say to them about a child with β-thalassemia, in two or three sentences and with one number?
 2. What does his negative result *not* rule out?
 
 ::: answer
-1. A child with β-thalassemia is now very unlikely. The variant that runs in the family is known, and his test did not find it. A very small chance remains, because no test finds every variant. Each child still has a 1 in 2 chance of being a carrier like the mother.
+1. For example, "A child with β-thalassemia is now very unlikely. The variant that runs in the family is known, and his test did not find it. A small chance remains, less than 1 in 1,000 for each pregnancy, because no test finds every variant." Each child still has a 1 in 2 chance of being a carrier like the mother.
 2. It says nothing about other conditions. Like every couple, they have a background chance that a baby has a serious birth defect or genetic condition. As first cousins, they also have some extra chance from other recessive variants that both may carry (Chapter 4).
 :::
 :::
@@ -193,6 +209,20 @@ For question 3, decide whether exa-cel is somatic or germline editing.
 :::
 :::
 
+## Testing the relatives
+
+The girl's result matters to more people than the two cousins (@tbl-ch10-relatives). Offering tests to the relatives of a person with a known variant is **cascade testing**.
+
+| Relative | Chance of being a carrier |
+|:-----------------------------------------------|:------------|
+| Her brother (IV-3) | 2/3 |
+| Her aunts and uncle (III-2, III-3 and III-7) | 1/2 each |
+| Her cousins (IV-1, IV-2, IV-5 and IV-6) | 1/4 each |
+
+: Chances before any relative was tested. {#tbl-ch10-relatives}
+
+Cascade testing finds carriers with few tests. In Mumbai, 691 relatives of affected children from 44 families were tested, and 151 of them, or 22%, were carriers. The authors estimated that they would have had to test about 5,600 schoolchildren to find as many [@gorakshakar2009]. A clinic usually starts with the closest adult relatives. If an aunt does not carry the variant, her children do not need a test for it.
+
 ## Discussion
 
 After the appointment, a genetic counselor usually sums up the discussion in a letter, in plain words. A real letter would use names.
@@ -202,7 +232,7 @@ Dear parents,
 
 Thank you for coming to the genetics clinic with your daughter. Here is a summary of our talk.
 
-**Your daughter's diagnosis.** Your daughter has transfusion-dependent β-thalassemia. Her DNA test found the same variant in both copies of her *HBB* gene, `c.118C>T p.(Gln40Ter)`. Because of it, her body cannot make β-globin, which is needed for adult hemoglobin. She will have regular blood transfusions, and later medicine to remove the extra iron that transfusions bring. A stem cell transplant from a matched donor can cure the condition. A gene-editing treatment, exa-cel, is approved in some countries, but not for children as young as she is. Her care team will discuss these options with you.
+**Your daughter's diagnosis.** Your daughter has transfusion-dependent β-thalassemia. Her DNA test found the same variant in both copies of her *HBB* gene, `c.118C>T p.(Gln40Ter)`. Because of it, her body cannot make β-globin, which is needed for adult hemoglobin. She will have regular blood transfusions, and later medicine to remove the extra iron that transfusions bring. A stem cell transplant from a matched donor can cure the condition, but it has serious risks. A gene-editing treatment, exa-cel, is approved in some countries, but not for children as young as she is. Her care team will discuss these options with you.
 
 **How it was inherited.** You are both carriers of this variant. Carriers are usually healthy. You are first cousins, and you probably both inherited the variant from the grandparents you share. Your daughter inherited one copy from each of you. Nothing you did caused this.
 
@@ -221,35 +251,36 @@ Your genetic counselor
 
 European guidelines discourage carrier tests until a child is mature enough to understand and consent. They add that a test might be considered when another child in the family has the condition [@eshg2009]. In cascade testing, a clinic can prepare a letter for the family to pass on. Relatives then learn that a test may be useful, but not who has which result [@jcgm2019; @eshg2025].
 
-## Activity
+## In depth
 
-::: {.activity safety="No hazards. Use the case family only. Nobody shares personal or family information."}
-**Counseling role-play**
+::: {.callout-note title="One Bayes table, two uses" collapse="true"}
+**After his negative test.** Before the test, the young man has a 1 in 4 chance of carrying the family variant. The test is assumed to miss it in 1 of 100 carriers (@tbl-ch10-bayes).
 
-Work in groups of three. One person is the **genetic counselor**, one is a **parent** of the girl, and one is the **observer**.
+| | Carrier | Not a carrier |
+|:------------------------|------:|------:|
+| Prior chance | 1/4 | 3/4 |
+| Chance of a negative test | 1/100 | 1 |
+| Both together | 1/400 | 3/4 |
+| Chance after the test | 1/301 | 300/301 |
 
-1. The counselor explains the girl's result and the chance for another pregnancy.
-2. The parent asks two questions, such as "Did we do something wrong?" or "Should we test our son?"
-3. The observer answers four questions. Did the counselor use plain words? Explain the chance clearly? List options without pushing one? Check that the parent understood?
-4. The observer gives feedback. Then swap roles until everyone has played the counselor.
+: The young man after a negative test for the family variant. {#tbl-ch10-bayes}
+
+**The other direction.** A result also changes what is known about relatives who were not tested. The same table can be used for a mother after her son's test, as Problem 10.1 shows.
+
+**When no number can be given.** The American College of Medical Genetics and Genomics points out that the residual risk is never zero [@gregg2021]. For many genes, nobody knows what share of the variants a test finds. The laboratory should then say so, and give its detection rate where it is known.
 :::
+
+## Summary
+
+- Tests are ordered so that each one narrows the question. A blood count, ferritin and a hemoglobin analysis point to β-thalassemia, and the DNA test confirms it.
+- When a variant is known in a family, the chance for each relative can be worked out step by step, and a test can replace the estimate. A negative test leaves a residual risk, and the report must say what was read.
+- Good genetic counseling explains risks clearly, often as natural frequencies. It lists options without pushing one, and it protects each person's results.
 
 ## Final quiz
 
-Each of these ten questions combines ideas from at least two chapters.
+Each of these eight questions combines ideas from at least two chapters.
 
 ::: {.quiz #q10-1}
-The template strand of a gene contains the letters 3′-TAC-5′. Which codon does the mRNA have at this place?
-
-- [ ] 5′-UAC-3′
-  : The mRNA pairs with the template strand. It does not copy it.
-- [x] 5′-AUG-3′
-  : Correct. A pairs with T, U with A and G with C, and the strands run in opposite directions (Chapters 1 and 2).
-- [ ] 5′-ATG-3′
-  : This is DNA. RNA uses U in place of T.
-:::
-
-::: {.quiz #q10-2}
 A person inherits a nonsense variant that is present in every cell of the body, but only their sight is affected. What is the most likely reason?
 
 - [ ] The variant is found only in the cells of the eye
@@ -260,7 +291,7 @@ A person inherits a nonsense variant that is present in every cell of the body, 
   : Repair fixes damage before it becomes permanent. It does not remove inherited variants.
 :::
 
-::: {.quiz #q10-3}
+::: {.quiz #q10-2}
 A child has an autosomal dominant condition that always shows in people with the variant. Neither parent has the condition. What is the most likely explanation?
 
 - [ ] Both parents are carriers
@@ -271,7 +302,7 @@ A child has an autosomal dominant condition that always shows in people with the
   : Correct. This is a de novo variant (Chapters 4 and 5).
 :::
 
-::: {.quiz #q10-4}
+::: {.quiz #q10-3}
 A man has an autosomal dominant condition, with one variant copy. His partner does not have it. What is the chance that neither of their two children inherits the variant?
 
 - [x] 1 in 4
@@ -282,7 +313,7 @@ A man has an autosomal dominant condition, with one variant copy. His partner do
   : This is the chance that at least one of the two children inherits it.
 :::
 
-::: {.quiz #q10-5}
+::: {.quiz #q10-4}
 In a population, an X-linked recessive allele has a frequency of 0.1. About what share of the men have the trait?
 
 - [ ] 1%
@@ -293,18 +324,7 @@ In a population, an X-linked recessive allele has a frequency of 0.1. About what
   : A man has only one copy of the X chromosome, so the frequency is not doubled.
 :::
 
-::: {.quiz #q10-6}
-A company sells a DNA test that promises to tell parents exactly how tall their baby will become. Why should they doubt it?
-
-- [ ] Height is not inherited
-  : Height is highly heritable (Chapter 6).
-- [ ] A baby's DNA sequence changes completely as the child grows
-  : The DNA sequence stays almost the same throughout life.
-- [x] Height depends on thousands of variants with small effects, and on the environment
-  : Correct. A test like this can give a rough estimate at best (Chapters 6 and 8).
-:::
-
-::: {.quiz #q10-7}
+::: {.quiz #q10-5}
 In a population, 10% of people are carriers of a recessive condition. A program tests 1,000 couples who are not related. In about how many couples are both partners carriers?
 
 - [x] 10
@@ -315,29 +335,29 @@ In a population, 10% of people are carriers of a recessive condition. A program 
   : The two chances are multiplied, not added.
 :::
 
-::: {.quiz #q10-8}
+::: {.quiz #q10-6}
 A carrier test reads all the coding parts of *HBB* and finds nothing. The person is still a carrier of β-thalassemia. How is this possible?
 
 - [ ] Carriers have no variant in their DNA
   : A carrier has one copy of a disease-causing variant.
-- [x] The variant may lie in a part that the test did not read, such as the promoter
+- [x] The variant may lie in a part that the test did not read, such as an intron or the promoter
   : Correct. Variants outside the coding parts can also lower how much protein is made (Chapters 5 and 8).
 - [ ] The test should have been done on another tissue
   : An inherited variant is present in every tissue.
 :::
 
-::: {.quiz #q10-9}
+::: {.quiz #q10-7}
 In a dominant condition, one copy of a gene makes a harmful protein. The other copy works, and one working copy is enough. How could CRISPR help without a supplied template?
 
 - [ ] By writing the typical sequence into the harmful copy
   : Writing in a chosen sequence needs a template.
 - [ ] By adding a third copy of the gene
   : Cas9 cuts DNA. It does not add genes.
-- [x] By cutting the harmful copy, so that a quick repair stops it from working
-  : Correct. A quick repair often breaks a gene (Chapters 5 and 9).
+- [x] By cutting the harmful copy, so that end joining stops it from working
+  : Correct. End joining often breaks a gene (Chapters 5 and 9).
 :::
 
-::: {.quiz #q10-10}
+::: {.quiz #q10-8}
 An embryo is edited after its cells have begun to divide, and only some of the cells are changed. Years later, the person has a child without the edit. Why?
 
 - [x] The egg or sperm may have come from cells that were not edited
@@ -348,11 +368,140 @@ An embryo is edited after its cells have begun to divide, and only some of the c
   : They can be passed on, if they are present in the egg or sperm cells.
 :::
 
-## Summary
+## Concept questions
 
-- When a variant is known in a family, the chance for each relative can be worked out step by step, and a test can replace the estimate.
-- Good genetic counseling explains risks clearly, often as natural frequencies. It lists options without pushing one, and it protects each person's results.
+::: {.exercise #cq10-1}
+A baby of 8 months is pale and has small red cells. A colleague suggests giving iron for three months and testing again. Use @tbl-ch10-tests to argue against this for IV-4. When could a normal ferritin value mislead?
+
+::: answer
+Her hemoglobin is far below the range for her age, so she cannot wait. Her ferritin is not low, and a lack of iron does not make HbA disappear. Extra iron would not help, and it would add to the iron that later transfusions bring. Ferritin rises with infection or inflammation. A child who lacks iron and has a fever can therefore have a normal value.
+:::
+:::
+
+::: {.exercise #cq10-2}
+A week after her first transfusion, a second hemoglobin analysis shows 60% HbA. Was the diagnosis wrong? Which other test would the transfusion disturb?
+
+::: answer
+No. The HbA comes from the donor's red cells. The blood count would also mislead, because it measures a mixture of her cells and the donor's. This is why laboratories ask about transfusions in the last four months [@traeger2015]. The parents' tests help here, because they do not depend on the transfusion.
+:::
+:::
+
+::: {.exercise #cq10-3}
+A laboratory writes "No *HBB* variant detected" and nothing else. List what a reader needs to know before using this sentence for a couple.
+
+::: answer
+- Which method was used, and which parts of the gene it read.
+- Whether it looked for the family's variant, and whether it can find large deletions.
+- What share of carriers it misses.
+- Why the person was tested. The same negative result leaves a higher chance in someone with a family history.
+:::
+:::
+
+## Problems
+
+::: {.exercise #pr10-1 title="What one result says about others"}
+Assume that II-2 is a carrier and that III-1 and III-4 are not.
+
+1. IV-2 is a carrier. What does this say about her father (III-3)?
+2. IV-1 does not have the variant. What is the chance now that his mother (III-2) is a carrier? Use a Bayes table and treat his test as certain.
+3. III-3 has never asked for a test. What follows for the way in which the clinic uses his daughter's result?
+
+::: answer
+1. He must be a carrier, because she can have the variant only from him. His chance rises from 1/2 to 1.
+2. If she is a carrier, the prior chance is 1/2 and the chance that her son does not have the variant is 1/2, together 1/4. If she is not, the values are 1/2 and 1, together 1/2. The chance after the test is 1/4 ÷ 3/4 = 1/3.
+3. A result can reveal the status of a person who did not agree to a test. The counselor should discuss this with IV-2 before her test. In her father's own record, he should not be marked as a carrier without his agreement.
+:::
+:::
+
+::: {.exercise #pr10-2 title="Planning the tests"}
+Nobody has been tested except the girl and her parents.
+
+1. A student says that the chance that at least one of IV-5 and IV-6 is a carrier is 1 − (3/4)² = 7/16. Find the error and the right value.
+2. Plan A tests both of them. Plan B tests their mother (III-7) first, and the children only if she is a carrier. Compare the average number of tests, and give two reasons to prefer plan B.
+3. How many carriers do you expect among the eight relatives in @tbl-ch10-relatives?
+4. In Mumbai, the share was 22%. Compare, and give two reasons for the difference.
+
+::: answer
+1. The two are not independent, because both depend on their mother. If she is a carrier (1/2), at least one child has the variant with a chance of 3/4. The value is 1/2 × 3/4 = 3/8.
+2. Plan A needs 2 tests. Plan B needs 1 + 1/2 × 2 = 2 tests on average. But in half of all cases, plan B spares two young people a test, and III-7 is an adult who can decide for herself.
+3. 2/3 + 3 × 1/2 + 4 × 1/4 = 19/6, or about 3.2 of 8. Averages can be added even when people are not independent.
+4. This is 40%, against 22%. That study may have gone further into the families, where the chance halves with each step. Relatives who already knew their status, and relatives by marriage, may also have been counted differently.
+:::
+:::
+
+::: {.exercise #pr10-3 title="Brothers and sisters"}
+In the Mumbai study, 25 healthy brothers and sisters of affected children were tested, and 10 were carriers [@gorakshakar2009].
+
+1. How many do you expect?
+2. Test the difference with a chi-square test (Chapter 3). The limit is 3.84.
+3. Suggest three explanations, and say how you would check one.
+4. Does the result change what the counselor says about IV-3?
+
+::: answer
+1. 2/3 × 25 = 16.7.
+2. (10 − 16.7)² ÷ 16.7 + (15 − 8.3)² ÷ 8.3 = 2.67 + 5.33 = 8.0, above 3.84 (P = 0.005).
+3. The study used blood values and not DNA, and these can miss carriers. Brothers and sisters who already knew that they were carriers may not have been counted. It may also be chance, because this is one of many numbers in the paper. DNA tests of the other 15 would check the first explanation.
+4. No. The 2/3 follows from the inheritance itself. A surprising count in a small group is a reason to examine the count.
+:::
+:::
+
+::: {.exercise #pr10-4 title="What did the test read?"}
+Now remove the assumption about the parents who married in. Suppose that III-1 and III-4 each come from a population in which 12% of people are carriers.
+
+1. IV-2 can receive the family variant from III-3 and another variant from III-4. Both cousins are healthy. Show that the chance that IV-2 is a carrier is 28%.
+2. Find the chance for each pregnancy of the couple.
+3. IV-2 is now known to be a carrier. A laboratory tests IV-1 only for the family variant and does not find it. What is the chance for each pregnancy? Compare it with the chance before any test.
+4. Repeat the last step for a population in which 1.5% are carriers. What should the laboratory do?
+
+::: answer
+1. The chance is 1/2 × 1/2 = 0.25 from III-3 and 0.12 × 1/2 = 0.06 from III-4. Exactly one variant has a chance of 0.25 × 0.94 + 0.75 × 0.06 = 0.28. Two variants would mean the disease, with a chance of 0.25 × 0.06 = 0.015. She is healthy, so 0.28 ÷ 0.985 = 0.284.
+2. 0.284² × 1/4 = 0.020, or 20 in 1,000. It is 16 if the partners carry nothing.
+3. He can still have another variant from his father, with a chance of 0.06. So 0.06 × 1/4 = 0.015, or 15 in 1,000. This is close to the value before any test, although he has "tested negative".
+4. 0.0075 × 1/4 = 0.0019, or about 2 in 1,000. The laboratory should read the whole gene and look for deletions, and the report must say what was read.
+:::
+:::
+
+## Data interpretation
+
+::: {.exercise #di10-1 title="Iron or thalassemia?"}
+Researchers in Chile compared 51 carriers of β-thalassemia with 131 people who lacked iron (@tbl-ch10-iron) [@balcazar2024]. Both groups have small, pale red cells.
+
+| | Carriers (51) | Lack of iron (131) |
+|:-----------------------------------|------------:|------------:|
+| Red cells (million per µL) | 5.92 ± 0.61 | 4.56 ± 0.49 |
+| Hemoglobin (g/dL) | 12.1 ± 1.2 | 10.7 ± 0.9 |
+| MCV (fL) | 65.0 ± 3.2 | 76.4 ± 7.1 |
+| Hemoglobin per cell (pg) | 20.6 ± 1.1 | 23.7 ± 2.8 |
+| MCV ÷ red cell count below 13 | 46 of 51 | 16 of 131 |
+
+: Blood counts, mean ± standard deviation. {#tbl-ch10-iron}
+
+1. Carriers have the smaller cells but more hemoglobin in the blood. How is this possible? Check it with a calculation.
+2. Calculate MCV ÷ red cell count from the two means. Which group has the lower value, and why?
+3. Find the sensitivity and specificity of the limit of 13. In a clinic, 20 people lack iron for each carrier. What share of those below 13 are carriers?
+4. Would you use this index to decide whether to offer IV-1 a DNA test? Name one group of people that the study leaves out.
+
+::: answer
+1. Carriers make more red cells. Hemoglobin is the red cell count times the hemoglobin per cell. This gives 5.92 × 20.6 ÷ 10 = 12.2 and 4.56 × 23.7 ÷ 10 = 10.8 g/dL, close to the measured means.
+2. 11.0 for carriers and 16.8 for a lack of iron. Without iron, the bone marrow makes fewer cells. The marrow of a carrier makes many small ones.
+3. 46 ÷ 51 = 90% and 115 ÷ 131 = 88%. Of 1,000 people without iron and 50 carriers, 122 and 45 fall below 13. So 45 of 167, or 27%, are carriers (Chapter 8).
+4. No. The family variant is known, so a DNA test answers the question directly, and the index misses 1 carrier in 10. The study leaves out people who are carriers and also lack iron, and healthy people.
+:::
+:::
+
+## Activity
+
+::: {.activity safety="No hazards. Use the case family only. Nobody shares personal or family information."}
+**Explain a number**
+
+**Materials.** Paper. Work in groups of three, for about 35 minutes. One person is the **genetic counselor**, one is a **client** (IV-1 or IV-2), and one is the **observer**.
+
+1. **Predict.** Alone, write how you would tell the couple about three situations. They are before testing (1/64), after her test (1/16) and after his test (about 1/1,200). Which one will be hardest to explain?
+2. **Explain.** The counselor explains all three in four minutes. The client may ask, "So are we safe?" or "Is this because we are cousins?" The observer writes down every number exactly as it was said.
+3. **Check.** Without notes, the client writes down the three chances in their own words. The observer compares them with what was said. Did the counselor use plain words, explain the chances clearly, list options without pushing one, and check that the client understood?
+4. **Swap** roles until everyone has been the counselor. Which form was repeated correctly most often, a fraction, "in 1,000" or "1 in"?
+:::
 
 ## Where to go from here
 
-You have completed the core chapters. [Further reading and next steps](where-next.qmd) suggests free resources. The optional advanced chapters look at rare and common diseases, and Practice case A2.1 explains the early diabetes in this family.
+[Further reading and next steps](where-next.qmd) suggests free resources. The optional advanced chapters look at rare and common diseases, and Practice case A2.1 explains the early diabetes in this family.

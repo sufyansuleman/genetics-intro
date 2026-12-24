@@ -1,0 +1,7 @@
+# Schematic judgment for Figure 8.1a, from Table 8.2 of docs/upgrade/ch08.md. 2 found, 1 sometimes, 0 missed.
+method,exon_letter,deep_intron_letter,grown_repeat,lost_gene,exchanged_arms
+Sanger,2,0,0,0,0
+exome,2,0,0,1,0
+short,2,2,1,2,1
+long,2,2,2,2,2
+microarray,0,0,0,2,0

@@ -32,12 +32,12 @@ Which cells pass DNA on to a person's children?
 
 After this chapter, you should be able to:
 
-1. Describe how CRISPR finds and cuts a DNA sequence, and how the cell repairs the cut.
+1. Describe how CRISPR finds a DNA sequence, what limits where it can cut, and how the cell repairs the cut.
 2. Explain the difference between somatic and germline editing, and why it matters.
-3. Describe how an approved CRISPR therapy, exa-cel, works.
+3. Describe how an approved CRISPR therapy, exa-cel, works, and compare the ways in which an editor can reach the cells.
 4. Explain why the 2018 embryo editing was condemned, and what rules now apply.
 5. Describe risks to genetic privacy and the laws that limit genetic discrimination.
-6. Compare arguments from different ethical and religious viewpoints without judging them.
+6. Compare arguments from different ethical and religious viewpoints, and state the reasons behind each one.
 
 ## How CRISPR edits DNA
 
@@ -50,11 +50,15 @@ The system has two parts:
 - A **guide RNA**, a short piece of RNA whose bases match the target DNA sequence. It pairs with the DNA by the usual base-pairing rules, with U in place of T (Chapter 2).
 - **Cas9**, a protein that acts like molecular scissors. The guide leads Cas9 to the matching sequence, and Cas9 cuts both strands of the DNA there (@fig-ch09-crispr-steps).
 
-A cut DNA molecule is dangerous for a cell, so the cell repairs it. A quick repair often adds or removes a few letters at the cut. This usually breaks the gene, so it no longer makes a working protein. If scientists also supply a piece of DNA with the sequence they want, the cell can sometimes copy it into the gap. In this way, a new sequence can be written in.
+A guide matches 20 letters, but it cannot be placed just anywhere. Cas9 cuts only where these letters are followed by a short signal in the DNA, the **PAM**. For the most common Cas9, the PAM is any letter followed by GG. The 10 guide letters next to the PAM are the **seed**. A mismatch in the seed usually prevents the cut, while mismatches at the far end are often tolerated [@pacesa2022].
 
-CRISPR is not perfect. Cas9 can also cut at a place that only resembles the target. Changes at the wrong place are called **off-target** changes, and they could damage an important gene. In an early study of human cells, four of the six guides tested caused such changes [@fu2013]. The risk cannot be ruled out even for an approved treatment [@fda_casgevy_insert].
+A cut through both strands is dangerous for a cell, so the cell repairs it. Two of the pathways from Chapter 5 matter here. **End joining** puts the two ends back together. It works at any time and is the usual outcome [@scully2019]. It often adds or removes a few letters, and this usually breaks the gene. In **homology-directed repair**, the cell copies a matching piece of DNA into the gap. If scientists supply a piece with the sequence they want, a new sequence can be written in.
 
-![How CRISPR edits DNA. The drawing is simplified, because a real guide matches about 20 letters.](../assets/svg/ch09-crispr-steps.svg){#fig-ch09-crispr-steps fig-alt="Three steps shown on a DNA sequence. Find: Cas9 holds the DNA open, and the guide RNA pairs with one strand, with U in place of T. Cut: both strands are cut at the same place. Repair has two outcomes. In a quick repair, two letters are lost, and the gene usually stops working. In a repair with a supplied template, four new letters are written in."}
+Breaking a sequence is easier than writing one. Homology-directed repair works mainly in cells that are copying their DNA or have just copied it [@scully2019]. In blood stem cells, one study wrote a new sequence into 19% of the *HBB* copies [@dever2016]. The approved therapy described below relies on end joining, and it changed about 80% of the copies of its target [@fda_exacel_bla].
+
+CRISPR is not perfect. Cas9 can also cut at a place that only resembles the target. Changes at the wrong place are **off-target** changes, and they could damage an important gene. In an early study of human cells, four of the six guides tested caused such changes [@fu2013]. Guides are now tested before use. A computer lists the places in the genome that resemble the target, and an experiment shows which places are really cut in cells. Each candidate is then sequenced. For the approved therapy, 223 candidate regions were read more than 15,000 times each, which can reveal a change in 2 of 1,000 copies. None was found [@fda_exacel_bla]. Even so, the risk cannot be ruled out [@fda_casgevy_insert]. Genomes differ, and a later study found a variant in some people that creates a new PAM. In cells with this variant, the same guide led Cas9 to cut there too. This variant is found mainly in people of African ancestry. The authors advise particular attention to it when sickle cell disease is treated, and tests should use genomes from many populations [@cancellieri2023].
+
+![How Cas9 finds, cuts and leaves a target. **a** A guide RNA pairs with a site of 20 letters in the *BCL11A* enhancer, next to the PAM [@cancellieri2023]. **b** Both strands are cut 3 letters from the PAM, inside the GATA1 site. **c** Two ways of repair. The lost and the new letters are examples, and the two shares come from different sites [@fda_exacel_bla; @dever2016].](../assets/svg/ch09-crispr-steps.svg){#fig-ch09-crispr-steps fig-alt="Three panels. In a, a DNA double strand is held open inside a Cas9 protein. An orange guide RNA is paired with the lower strand, the 10 paired letters nearest the PAM are shaded as the seed, and the letters AGG are boxed as the PAM. In b, the same DNA is cut into two blunt pieces, 3 letters from the PAM, with the GATA1 site marked. In c, end joining loses 2 letters, with about 80 percent of copies edited at this site. Homology-directed repair copies new letters from a template, with 19 percent of copies measured at HBB."}
 
 ## Editing body cells or reproductive cells
 
@@ -62,25 +66,31 @@ CRISPR is not perfect. Cas9 can also cut at a place that only resembles the targ
 
 **Germline editing** changes an egg, a sperm or an early embryo. Every cell that grows from an edited embryo can carry the change, including the cells that become eggs or sperm. The change can then be passed to the person's children, and through them to later generations (@fig-ch9-somatic-germline). None of those future people can agree to the change before it is made.
 
-![Somatic editing changes one person and is not passed on. Germline editing can be passed on to future generations.](../assets/svg/ch09-somatic-germline.svg){#fig-ch9-somatic-germline fig-alt="Two family trees side by side. Left, somatic editing: one person in the middle generation is marked as edited, and their children are not edited. Right, germline editing: an edited embryo grows into a person, and the edit is passed to that person's children and to one of the two grandchildren."}
+![Who carries an edit. **a** Somatic editing of one woman. **b** Germline editing, in a woman who was edited as an embryo and carries the change in one of her two copies. Both families are invented.](../assets/svg/ch09-somatic-germline.svg){#fig-ch9-somatic-germline fig-alt="Two three-generation family trees. In a, only one person in the middle generation has a hatched symbol, and neither of her children does. In b, the woman in the first generation is hatched, as are both her children and one of her two grandchildren."}
 
 ## The first approved CRISPR therapy
 
 Before birth, a baby makes **fetal hemoglobin**, which uses γ-globin instead of β-globin (Chapter 2). After birth, a gene called *BCL11A* helps switch fetal hemoglobin off. People with sickle cell disease or β-thalassemia have problems only with β-globin, so if their red blood cells kept making fetal hemoglobin, the disease would be much milder.
 
-**Exa-cel** (exagamglogene autotemcel, brand name Casgevy) does exactly this. Blood stem cells are collected from the patient. In a lab, CRISPR cuts a small "switch" region inside *BCL11A* that works only in developing red blood cells, so *BCL11A* is turned down there [@frangoul2024]. The patient then has strong chemotherapy to clear out the old bone marrow, and the edited cells are put back (@fig-ch9-exacel). This is somatic editing. It treats one person, and the children cannot inherit the edit.
+**Exa-cel** (exagamglogene autotemcel, brand name Casgevy) does exactly this. Blood stem cells are collected from the patient. In a lab, CRISPR cuts an enhancer (Chapter 2) inside *BCL11A* that works only in developing red blood cells. The cut destroys a short site where a protein, GATA1, binds to switch the gene on, so *BCL11A* is turned down there [@frangoul2024; @fda_exacel_bla]. The patient then has strong chemotherapy to clear out the old bone marrow, and the edited cells are put back (@fig-ch9-exacel). This is somatic editing. It treats one person, and the children cannot inherit the edit.
 
-In the main trial for sickle cell disease, 29 of the 30 patients followed long enough had no severe pain crises for at least 12 months in a row [@frangoul2024]. In the trial for transfusion-dependent β-thalassemia, 32 of 35 no longer needed regular transfusions [@locatelli2024]. 
+In the main trial for sickle cell disease, 29 of the 30 patients followed long enough had no severe pain crises for at least 12 months in a row [@frangoul2024]. In the trial for transfusion-dependent β-thalassemia, 32 of 35 no longer needed regular transfusions [@locatelli2024].
 
-The UK approved exa-cel in November 2023, and the US followed in December 2023 and January 2024. It was first approved for people aged 12 and over with severe sickle cell disease (with repeated pain crises) or transfusion-dependent β-thalassemia [@mhra2023; @fda2023casgevy; @fda2024casgevy]. In 2026, the US extended it to children from age 2 [@fda2026casgevy], and the UK to children from age 5 [@mhra2026]. The trials did not include children under 5. For them, the US decision relies on results from older patients.
+The blood shows the change within months. In patients with sickle cell disease, the mean fetal hemoglobin rose from 0.5 g/dL before treatment to about 5.5 g/dL after four months. Total hemoglobin rose from 9.1 to about 12.5 g/dL (@fig-ch9-exacel) [@fda_exacel_bla].
+
+The UK and the US approved exa-cel in late 2023 and early 2024, first for people aged 12 and over with severe sickle cell disease or transfusion-dependent β-thalassemia [@mhra2023; @fda2023casgevy; @fda2024casgevy]. In 2026, the US extended it to children from age 2 [@fda2026casgevy], and the UK to children from age 5 [@mhra2026]. The trials did not include children under 5. For them, the US decision relies on results from older patients.
 
 Not everyone who could benefit can get the treatment. Its list price in the US is 2.2 million dollars [@exacelprice2025], and it needs a specialized hospital. In 2010, about three in four of all babies born with two copies of the sickle cell variant were born in sub-Saharan Africa [@piel2013hbs].
 
-![How exa-cel works. The patient's own blood stem cells are edited outside the body and returned.](../assets/svg/ch09-exacel.svg){#fig-ch9-exacel fig-alt="Five steps in a line. Blood stem cells are collected from the patient. In a laboratory, CRISPR cuts the switch region inside BCL11A. Chemotherapy clears the old bone marrow. The edited cells are put back. New red blood cells make fetal hemoglobin. Only body cells are changed, so the change is not passed on to children."}
+![How exa-cel works. **a** A developing red blood cell before and after the edit. Sickle β-globin is still made after treatment. **b** Mean total and fetal hemoglobin after one infusion, with standard errors, in patients with severe sickle cell disease. BL is the value before treatment, and the first six months are stretched. From month 36 on, the points stand for only one or two patients. Redrawn from the document submitted for approval [@fda_exacel_bla].](../assets/svg/ch09-exacel.svg){#fig-ch9-exacel fig-alt="In a, two cells are drawn side by side. Before treatment, GATA1 sits on the enhancer, BCL11A protein sits on the closed HBG2 and HBG1 genes, HBB is read, and the cell holds sickle hemoglobin. After treatment, the GATA1 site is disrupted, HBG2, HBG1 and HBB are all read, and the cell holds fetal and sickle hemoglobin. In b, a line graph shows that total hemoglobin rises from 9.1 to about 12.5 grams per deciliter by month 4 and stays near 13. Fetal hemoglobin rises from 0.5 to about 5.5. Patient numbers fall from 43 to 1."}
+
+## Reaching the right cells
+
+An editor helps only if it reaches enough of the right cells. Three routes have been used in patients. The first is to edit the cells outside the body, as with exa-cel. The second is to pack the editor into tiny fat bubbles, or **lipid nanoparticles**, and give them by infusion. They go mainly to the liver, and the In depth box describes a child who was treated in this way [@musunuru2025]. The third is to let a virus that has been made harmless carry the editor into one organ. In a trial for an inherited loss of vision, 14 people received CRISPR by injection under the retina. No serious side effects of the treatment were seen [@pierce2024]. Reaching the cells of the brain or the heart is much harder.
 
 ## The 2018 gene-edited babies
 
-He Jiankui edited embryos so that they would lack working *CCR5*, a gene that HIV uses to enter cells. Some people naturally carry a 32-letter deletion in *CCR5* that protects them, but the edits in the twins were different from this natural deletion. The babies were also **mosaics**, which means that some of their cells were edited and others were not [@greely2019]. According to news reports, the court also said that a third edited child had been born [@pbs2019].
+He Jiankui edited embryos so that they would lack working *CCR5*, a gene that HIV uses to enter cells. Some people naturally carry a 32-letter deletion in *CCR5* that protects them, but the edits in the twins were different from this natural deletion. In one of the girls, one copy of the gene was unchanged. The other had lost 15 letters, which removes five amino acids from the protein. Nobody knows whether this protects against HIV [@wang2019]. The babies were also **mosaics**, which means that some of their cells were edited and others were not [@greely2019]. This was a known problem. Of 19 edited embryos from the project, 12 still contained unedited *CCR5* [@wang2019]. According to news reports, the court also said that a third edited child had been born [@pbs2019].
 
 Scientists condemned the work for these reasons [@greely2019]:
 
@@ -89,19 +99,23 @@ Scientists condemned the work for these reasons [@greely2019]:
 - **Consent and secrecy.** The consent process was flawed, it was unclear who had approved the work, and it was kept secret.
 - **Against the consensus.** International groups of experts had broadly agreed that it was too early to use edited embryos to start a pregnancy.
 
-In 2023, the international summit of scientists on gene editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. Many European countries have ratified (formally accepted) the Oviedo Convention. It allows changes to the human genome only for health purposes, and only if they do not aim "to introduce any modification in the genome of any descendants" [@oviedo1997].
+In 2023, the international summit of scientists on gene editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. Many European countries have ratified (formally accepted) the Oviedo Convention. It allows changes to the human genome only for health purposes, and only if they do not aim "to introduce any modification in the genome of any descendants" [@oviedo1997]. A review of 106 countries found that 96 had relevant policies. Of these, 75 forbid the use of an edited embryo to start a pregnancy, 5 of them with exceptions. No country explicitly permits it [@baylis2020].
 
 The debate has not ended. In 2025, three professional groups for cell and gene therapy called for a ten-year global moratorium, or pause, on heritable gene editing [@arm2025]. In 2026, a research team tried a newer method, base editing, in human embryos in the laboratory. Under some conditions it changed every copy of a target gene. But it also caused unwanted changes, and the authors concluded that these rule out its use in reproduction for now [@jerabek2026].
 
 ## Who can see your DNA? Genetic privacy
 
-Millions of people have sent saliva to **direct-to-consumer** companies to learn about their ancestry (Chapter 8). Some then upload their results to genealogy websites to find relatives. But you have inherited some of the same DNA as your relatives. It is about half for a parent or a sibling, and less for a cousin (Chapter 4). So when you share your DNA, you also share information about people who never agreed to it.
+Millions of people have sent saliva to **direct-to-consumer** companies to learn about their ancestry (Chapter 8). Some then upload their results to genealogy websites to find relatives. But relatives share DNA (Chapter 4). So when you share yours, you also share information about people who never agreed to it.
 
 In April 2018, police in California arrested a suspect in the "Golden State Killer" cases, crimes that had gone unsolved for decades. A free online genealogy database had led them to him, although he had never used it [@guerrini2018]. This is called **forensic genealogy** (see Practice case 9.2).
 
 In a database of 1.28 million people, about 60% of searches for a US person of European descent would find a third cousin or closer, according to one estimate [@erlich2018]. Since then, some genealogy sites have changed their rules, and some US states, such as Maryland, have passed laws that limit how police can search genealogy databases [@ram2021].
 
-A company that holds DNA data can also change hands. In March 2025, the testing company 23andMe, with about 13 million customers, filed for bankruptcy. In June, a court approved the sale of its assets, including the genetic data, to a nonprofit organization led by a founder of the company [@moeb2025]. Customers can still have their data deleted [@caag2026]. Data can also be stolen. In 2023, intruders had reached information about almost 7 million of the same company's customers [@opc2025].
+Even data without a name can lead to a person. A son inherits the Y chromosome from his father, and in many countries also the surname. In 2013, researchers compared repeats on the Y chromosome with two free genealogy databases, which held about 135,000 records. They estimated that this gives the right surname for about 12% of US men of European descent, a wrong one for 5%, and no answer for 83%. Together with the year of birth and the state, surnames exposed the identity of nearly 50 people in three families who had taken part in research [@gymrek2013] (@fig-ch9-privacy).
+
+![Who can be found. **a** Estimated results of a surname search with repeats on the Y chromosome [@gymrek2013]. **b** A tested man can lead to a male-line relative who never took a test. The family is an invented example.](../assets/svg/ch09-privacy.svg){#fig-ch9-privacy width=9cm fig-alt="In a, a bar chart shows the right surname for 12 percent, a wrong surname for 5 percent and no answer for 83 percent. In b, a family tree has a tested man marked by an arrow and his male-line first cousin, who was never tested, 4 meioses away. In the study the distance was 2 to 7 meioses, and nearly 50 people in 3 families were exposed."}
+
+A company that holds DNA data can also change hands. In 2025, the testing company 23andMe, with about 13 million customers, went bankrupt, and its data were sold to a nonprofit organization led by a founder of the company [@moeb2025]. Customers can still have their data deleted [@caag2026]. Data can also be stolen. In 2023, intruders had reached information about almost 7 million of the same company's customers [@opc2025].
 
 ## Genetic discrimination laws
 
@@ -135,6 +149,7 @@ People reach different answers about gene editing because they start from differ
 These views overlap in part. Most of them accept the treatment of disease in body cells, and several are cautious about changes that can be inherited, at least for now. They differ on *why*, and on what might change their minds.
 
 ::: {.content-visible when-format="html"}
+
 ## Interactive model
 :::
 
@@ -151,31 +166,50 @@ youDecide()
 ```
 :::
 
-## Activity
+## Common misconception
 
-::: {.activity safety="No hazards. Nobody has to share personal or family information. Respect every view."}
-**Where do you stand?**
-
-**Materials.** A line of tape on the floor, with the sign "Agree" at one end and "Disagree" at the other.
-
-1. Your teacher reads a statement, for example, "Parents should be allowed to edit embryos to prevent a serious disease," or "Police should be allowed to search genealogy databases."
-2. Stand at the point on the line that matches your view.
-3. A few people at different points explain their reasons.
-4. If someone's reason changes your mind, move. Afterward, say what moved you.
-5. Write one sentence on the strongest argument you heard that you disagree with.
+::: {.callout-warning title="“Gene editing can fix any genetic condition”"}
+CRISPR is a powerful tool, but it has limits. Many traits and diseases depend on thousands of variants plus the environment (Chapter 6), so there is no single gene to fix. The edit must also reach the right cells, and writing in an exact sequence still works in only a part of them.
 :::
+
+## In depth
+
+::: {.callout-note title="Base editing and prime editing" collapse="true"}
+Cutting both DNA strands can cause unwanted changes at the cut. Two newer tools avoid this (@fig-ch9-editors).
+
+A **base editor** is a Cas9 that no longer cuts both strands, joined to an enzyme that changes one base into another. It works in a window of about five letters. In the first study, it changed 15 to 75% of the DNA in human and mouse cells, and small insertions and deletions stayed at about 1% or below [@komor2016]. Base editors can make transitions, such as C to T, but not transversions (Chapter 5) [@anzalone2019].
+
+A **prime editor** joins a Cas9 that cuts one strand to an enzyme that copies RNA into DNA. Its guide RNA is longer, because it also carries the new sequence. It can make all 12 single-letter changes and small insertions and deletions. In one human cell line, it typically reached 20 to 50% of the copies, with 1 to 10% unwanted insertions and deletions [@anzalone2019].
+
+**One child, one editor.** A baby boy was born with severe carbamoyl-phosphate synthetase 1 (CPS1) deficiency. In this rare condition, the body cannot clear ammonia, a toxic waste made when protein is broken down. About half of babies with the severe form die in early infancy. Doctors and scientists designed a base editor for his variant in about six months, while he was still a baby [@musunuru2025].
+
+The editor was given in lipid nanoparticles by infusion, so the editing happened inside his body, mainly in the liver. He received two doses, at about 7 and 8 months of age. In the 7 weeks after the first dose, he could eat more protein and needed only half his starting dose of medicine. No serious side effects occurred [@musunuru2025]. The hospital later reported a third dose, and a year after the first one the child was still improving [@chop2026]. These later results have not been published in a scientific journal. One child cannot show how well a method works in others.
+:::
+
+![Three ways to change DNA, shown on the same stretch. **a** Cas9 cuts both strands, and repair follows. **b** A base editor changes one letter inside a short window. **c** A prime editor copies new letters from a tail on its guide. The edits are examples. The chart shows ranges from different cells and sites, so it is not a direct comparison. Indels are small insertions and deletions [@fda_exacel_bla; @dever2016; @komor2016; @anzalone2019].](../assets/svg/ch09-editors.svg){#fig-ch9-editors fig-alt="Three drawings of one DNA stretch and a bar chart. Cas9 cuts both strands and gives either 2 lost letters or 4 copied letters. The base editor turns one C into T. The prime editor writes 4 new letters from its guide with reverse transcriptase. The chart shows intended edits of about 80 percent for end joining, 19 percent for template copy, 15 to 75 percent for the base editor with indels up to 1 percent, and 20 to 50 percent for the prime editor with indels of 1 to 10 percent."}
+
+## Summary
+
+- **CRISPR** uses a **guide RNA** to find a DNA sequence and **Cas9** to cut it, but only next to a **PAM**. **End joining** usually breaks the sequence. **Homology-directed repair** can write in a new one, but works less often. **Off-target** changes are a risk.
+- **Base editors** and **prime editors** change single letters without cutting both strands. Every editor must also reach enough of the right cells.
+- **Somatic editing** treats one person. **Germline editing** changes eggs, sperm or embryos and can be passed to future generations.
+- **Exa-cel** edits a patient's own blood stem cells so that they make fetal hemoglobin. It is approved for severe sickle cell disease (with repeated pain crises) and transfusion-dependent β-thalassemia.
+- The 2018 embryo editing was condemned. An international summit of scientists has stated that heritable gene editing is unacceptable at present.
+- Sharing your DNA also shares information about your relatives. **Forensic genealogy** uses this to identify suspects.
+- Laws such as GINA limit **genetic discrimination**, but they have gaps that differ between countries. Companies that hold DNA data can be sold or attacked.
+- People reason differently about gene editing, depending on their values and their own experience. Several views share caution about heritable changes.
 
 ## Self-assessment
 
 ::: {.quiz #q9-3}
-What does the guide RNA do in CRISPR editing?
+A guide RNA matches 20 letters of a gene perfectly, but Cas9 does not cut there. What is the most likely reason?
 
-- [x] It finds the matching DNA sequence
-  : Correct. Its bases pair with the target sequence and lead Cas9 there.
-- [ ] It cuts the DNA
-  : Cutting is Cas9's job. The guide shows Cas9 where to cut.
-- [ ] It repairs the cut
-  : The cell's own repair systems fix the cut.
+- [ ] The matching letters lie on the other strand
+  : A guide can be made for either strand.
+- [x] The letters are not followed by a PAM
+  : Correct. Without this short signal next to the target, Cas9 does not cut.
+- [ ] A guide must match the whole gene
+  : About 20 letters are enough to find one place in the genome.
 :::
 
 ::: {.quiz #q9-4}
@@ -196,8 +230,8 @@ Which of these was **not** a reason scientists gave for condemning the 2018 embr
   : This was a reason. There was no medical need.
 - [ ] The edits were unexpected, and the babies were mosaics
   : This was a reason. The risks were unknown.
-- [x] CRISPR cannot cut human DNA
-  : Correct, this was not a reason. CRISPR can cut human DNA, which is why the work was possible.
+- [x] The edits copied the natural 32-letter deletion
+  : Correct, this was not a reason. The edits were new alleles, and nobody knew what they would do.
 :::
 
 ::: {.quiz #q9-6}
@@ -211,22 +245,149 @@ In the US, does GINA stop a life insurance company from using your genetic test 
   : Correct. GINA covers health insurance and employment, but not life, disability or long-term care insurance.
 :::
 
-## Common misconception
+## Concept questions
 
-::: {.callout-warning title="“Gene editing can fix any genetic condition”"}
-CRISPR is a powerful tool, but it has limits. Many traits and diseases depend on thousands of variants plus the environment (Chapter 6), so there is no single gene to fix. The edit must also reach the right cells. Blood stem cells can be taken out and returned, but this is much harder for the brain or heart.
+::: {.exercise #cq9-1}
+Exa-cel does not touch *HBB*, the gene that carries the sickle cell variant. Explain how it helps anyway, and name one kind of patient whom it could not help.
+
+::: answer
+The cut falls in an enhancer inside *BCL11A* that works only in developing red blood cells. Without the GATA1 site, little BCL11A is made there, and the genes for γ-globin stay on. The cells make fetal hemoglobin, which does not need β-globin and does not sickle. A patient whose problem lies in the genes for α-globin would not be helped, because fetal hemoglobin also contains α-globin.
+:::
 :::
 
-## In depth
+::: {.exercise #cq9-2}
+A colleague says that exa-cel "rewrites" the enhancer. Why is the word wrong, and why did the designers choose this approach?
 
-::: {.callout-note title="Base editing, a method without a double cut" collapse="true"}
-Cutting both DNA strands can cause unwanted changes at the cut. **Base editors** are newer tools that change a single DNA letter, for example C to T, without cutting both strands.
+::: answer
+No sequence was supplied, and none was written in. End joining removed or added a few letters at the cut, and this is enough to destroy a short binding site. Writing a sequence needs homology-directed repair. It works mainly in cells that copy their DNA, and it reached 19% of the copies in one study of blood stem cells, compared with about 80% for exa-cel. Breaking something small is easier than writing something exact.
+:::
+:::
 
-A baby boy was born with severe carbamoyl-phosphate synthetase 1 (CPS1) deficiency. In this rare condition, the body cannot clear ammonia, a toxic waste made when protein is broken down. About half of babies with the severe form die in early infancy. Doctors and scientists designed a base editor to correct his specific variant. The whole therapy was developed in about six months, while he was still a baby [@musunuru2025].
+::: {.exercise #cq9-3}
+In one embryo of the 2018 experiment, all the DNA that was sequenced carried edited *CCR5*. The child was still called a mosaic. Explain how both can be true.
 
-The editor was packed into tiny fat bubbles called lipid nanoparticles and given by infusion, so the editing happened inside his body, mainly in the liver. He received two doses, at about 7 and 8 months of age. In the 7 weeks after the first dose, he could eat more protein and needed only half his starting dose of medicine. No serious side effects occurred [@musunuru2025]. The hospital later reported a third dose, and a year after the first one the child was still improving [@chop2026]. These later results have not been published in a scientific journal.
+::: answer
+The test reads a few cells taken from one part of the embryo. The editor can act after the first cell divisions, so different cells can carry different edits, or none. A sample in which every copy is edited does not show what the other cells carry. In the same project, 12 of 19 edited embryos still contained unedited *CCR5* [@wang2019].
+:::
+:::
 
-This was somatic editing. It suggests that a treatment could one day be designed for one person's own variant.
+::: {.exercise #cq9-4}
+"Genetic privacy is a personal choice, because only your own data are released when you take a test." Find the error.
+
+::: answer
+Relatives share DNA, so a release is never only personal. A Y chromosome passes down a male line, and its repeats can lead to a man who was never tested. In one study, surnames exposed nearly 50 people in three families [@gymrek2013]. One person decides, and many are affected.
+:::
+:::
+
+## Problems
+
+::: {.exercise #pr9-1 title="How unique is a guide?"}
+A guide matches 20 letters and needs an NGG next to them, where N is any letter. Treat the genome as 3.1 billion letters of random sequence that can be read on both strands.
+
+1. How many sites are expected to match all 20 letters and carry an NGG?
+2. How many different 20-letter sequences differ from the guide in at most 3 places?
+3. How many such sites with an NGG are expected in the genome?
+4. The screen for exa-cel allowed up to 5 differences and eight kinds of PAM, and it found 5,007 regions [@fda_exacel_bla]. The random model predicts about 11,800. Suggest two reasons for the difference.
+
+::: answer
+1. 2 × 3.1 × 10⁹ × (1/4)²⁰ × 1/16 = 3.5 × 10⁻⁴. A perfect match elsewhere is very unlikely.
+2. For each number of differences, choose the places and one of three other letters for each. This gives 1 + 60 + 1,710 + 30,780 = 32,551.
+3. 32,551 × 3.5 × 10⁻⁴ = 11.5, or about a dozen.
+4. The genome is not random. Its letters are not equally common, and it contains many repeats. The real search also left out places that cannot be told apart. The simple model still gives the right order of magnitude, and it shows why a screen looks at many more places than the target.
+:::
+:::
+
+::: {.exercise #pr9-2 title="Reading the plateau"}
+Six months after exa-cel, the mean total hemoglobin was 12.5 g/dL and the mean fetal hemoglobin 5.5 g/dL. Before treatment, they were 9.1 and 0.5 g/dL (@fig-ch9-exacel).
+
+1. What share of the hemoglobin was fetal at each time?
+2. How much of the hemoglobin was not fetal at each time?
+3. The patients still carry two sickle cell alleles. How does the second answer fit with the fact that most had no more pain crises?
+4. The values for month 6 were read from a published graph. The document prints 5.4% as the fetal share before treatment. What does a comparison with your first answer test?
+
+::: answer
+1. 0.5 ÷ 9.1 = 5.5% before treatment, and 5.5 ÷ 12.5 = 44% at month 6.
+2. 8.6 g/dL before treatment and 7.0 g/dL at month 6.
+3. Sickle hemoglobin has not gone away, and there is only a little less of it. But the cells now also hold much fetal hemoglobin. It does not join the fibers of sickle hemoglobin, so the cells sickle far less often.
+4. It tests whether the values fit together. They agree to 0.1 percentage points. A check against a printed number is the best way to find errors in values read from a graph.
+:::
+:::
+
+::: {.exercise #pr9-3 title="A detection limit"}
+The off-target screen for exa-cel read each candidate region more than 15,000 times. It reported an edit when edited and unedited samples differed by at least 0.2%.
+
+1. How many copies in 1,000 is 0.2%?
+2. How many of 15,000 reads would show such an edit?
+3. Why is "none found" not the same as "none exists"?
+4. Another screen reads each region 2,500 times and reports differences from 1%. Which screen would miss an edit that is present in 3 of 1,000 copies, and why?
+
+::: answer
+1. 2 copies.
+2. 0.002 × 15,000 = 30 reads, enough to stand out from errors of the sequencing.
+3. The screen looks only at the candidate regions, and it sees only edits above its limit. An edit elsewhere, or in 1 of 10,000 copies, would not appear.
+4. The second screen. An edit in 0.3% of the copies lies below its limit of 1%, and 0.003 × 2,500 gives only about 8 reads.
+:::
+:::
+
+::: {.exercise #pr9-4 title="Passing it on"}
+Suppose that a person carries one unchanged *CCR5* and one copy that has lost 15 letters, in every cell.
+
+1. How many amino acids are missing from the protein?
+2. What is the chance that a child inherits the edited copy?
+3. Now suppose that the person is a mosaic, and that only 60% of the cells that form eggs carry the edit. What is the chance now?
+4. Why would it be hard to test whether this person is protected against HIV? What would you need to measure?
+
+::: answer
+1. 15 ÷ 3 = 5.
+2. 1/2.
+3. 0.60 × 1/2 = 0.30.
+4. In a mosaic, a sample from one tissue does not show what other cells carry. You would need to measure the edit in the immune cells that HIV enters. You would also need evidence that this new allele blocks the virus, and there is none.
+:::
+:::
+
+## Data interpretation
+
+::: {.exercise #di9-1 title="Hemoglobin after a single infusion"}
+The table shows mean values of patients with severe sickle cell disease (@tbl-ch9-hb) [@fda_exacel_bla]. All of them are plotted in part **b** of @fig-ch9-exacel.
+
+| Months after the infusion | 0 | 1 | 3 | 6 | 12 | 24 | 36 | 48 |
+|:-------------------------|----:|----:|----:|----:|----:|----:|----:|----:|
+| Total hemoglobin (g/dL) | 9.1 | 9.6 | 11.9 | 12.5 | 13.0 | 13.1 | 11.1 | 11.8 |
+| Fetal hemoglobin (g/dL) | 0.5 | 0.4 | 4.5 | 5.5 | 5.6 | 5.5 | 4.7 | 5.0 |
+| Patients | 43 | 42 | 43 | 38 | 31 | 17 | 2 | 1 |
+
+: Hemoglobin after exa-cel. Values after month 0 were read from a graph. {#tbl-ch9-hb}
+
+1. Why does the fetal hemoglobin take about four months to reach its level, and not a week?
+2. The number of patients falls from 43 to 17 in two years. What do you need to know before you compare month 24 with month 1?
+3. The line falls at month 36. Is this a loss of effect?
+4. Name one thing that this table cannot tell you about whether the treatment works.
+
+::: answer
+1. The edit is in blood stem cells. They must first settle in the bone marrow, divide and produce red blood cells. A red blood cell lives for about four months, so it takes about that long to replace the old ones.
+2. Why the others are missing. If they were treated later and have not reached month 24 yet, the comparison is fair. If they left the study because the treatment failed, the mean at month 24 is too good.
+3. The data cannot show this. Only two patients had reached month 36, and one had reached month 48. The evidence lies in the part up to month 24, with 17 patients or more.
+4. Whether the patients feel better or live longer. Hemoglobin is a laboratory value. The trial also counted pain crises, and survival needs a much longer follow-up.
+:::
+:::
+
+## Activity
+
+::: {.activity safety="No hazards. Nobody has to share personal or family information. Respect every view."}
+**A structured ethical analysis**
+
+**Materials.** Paper. Work in groups of four, for about 45 minutes. Each group takes one case.
+
+- **Case A.** Editing an embryo so that a child will not have a severe recessive disease, when no unaffected embryo is available.
+- **Case B.** A national decision on whether public money should pay for exa-cel.
+- **Case C.** Police searching a genealogy database for a suspect in an unsolved killing.
+
+1. **Predict.** Before any discussion, write down your own answer and one reason. Fold the paper.
+2. **Separate facts from values.** List the facts on which the case depends, and check three of them in this chapter.
+3. **Name who is affected**, including those who cannot speak for themselves.
+4. **Apply three standards** from this chapter. They are the welfare of the person who may be born, the risk of more disadvantage or discrimination, and the rule of the Oviedo Convention. Does the case pass, fail or remain open for each?
+5. **Write the strongest case against your own answer** in three sentences, as a person who holds that view would put it. This text may stay anonymous. Another group says whether it is fair.
+6. **Check.** Unfold the paper. Which step changed your view, or why did none?
 :::
 
 ## Practice cases
@@ -262,26 +423,16 @@ In the Golden State Killer cases, investigators uploaded DNA from the crime scen
 ::: {.practice-case #pc9-3 tag="Hypothetical"}
 Two partners are both carriers of a β-thalassemia variant. Their first child has transfusion-dependent β-thalassemia, and they would like another child. A friend suggests editing the variant in an embryo.
 
-1. What is the chance that each new pregnancy will be affected?
+1. Would editing reach every cell of the embryo?
 2. Would editing offer this couple anything that embryo testing (Chapter 8) does not?
 3. What would stand in the way of editing an embryo?
 
 ::: answer
-1. 1 in 4. The first child does not change the chance for the next one (Chapter 3).
+1. Not for certain. In the 2018 experiment, many embryos and both babies were mosaics, and a test of a few cells cannot show what the others carry.
 2. Very little. On average, 3 in 4 embryos are unaffected, so testing can usually find one. Editing could add something only for the rare couples whose embryos would all be affected, for example when both partners have β-thalassemia themselves.
 3. Its safety is unknown, and the change could be passed on to later generations. The 2023 summit called it unacceptable at this time [@summit2023]. It is also ruled out in countries that have ratified the Oviedo Convention [@oviedo1997].
 :::
 :::
-
-## Summary
-
-- **CRISPR** uses a **guide RNA** to find a DNA sequence and **Cas9** to cut it. The cell's repair can break a gene or write in a new sequence. **Off-target** changes are a risk.
-- **Somatic editing** treats one person. **Germline editing** changes eggs, sperm or embryos and can be passed to future generations.
-- **Exa-cel** edits a patient's own blood stem cells so that they make fetal hemoglobin. It is approved for severe sickle cell disease (with repeated pain crises) and transfusion-dependent β-thalassemia.
-- The 2018 embryo editing was condemned. An international summit of scientists has stated that heritable gene editing is unacceptable at present.
-- Sharing your DNA also shares information about your relatives. **Forensic genealogy** uses this to identify suspects.
-- Laws such as GINA limit **genetic discrimination**, but they have gaps that differ between countries. Companies that hold DNA data can be sold or attacked.
-- People reason differently about gene editing, depending on their values and their own experience. Several views share caution about heritable changes.
 
 ## Coming next
 

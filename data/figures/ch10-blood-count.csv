@@ -1,0 +1,6 @@
+# Sources: reference interval (2.5th to 97.5th percentile, 7 to 9 months) Hamid 2021 table 3; severe beta-thalassemia limits Galanello 2010; carriers mean and SD, age 3 to 58 years, Gorakshakar 2009; girl IV-4 illustrative value of an invented case
+group,mcv,mcv_low,mcv_high,hb,hb_low,hb_high
+reference,,71.2,84.4,,10.0,13.1
+severe,,50,70,,,7
+carriers,62.84,57.02,68.66,11.6,9.85,13.35
+girl,62,,,5.8,,

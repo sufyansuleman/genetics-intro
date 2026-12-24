@@ -1,0 +1,4 @@
+# Calculated predictive value from sensitivity and specificity (norton2015 counts).
+test,sensitivity,specificity
+cell-free DNA,1.0000,0.99943
+older screen,0.7895,0.9460

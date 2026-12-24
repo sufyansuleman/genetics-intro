@@ -1,24 +1,114 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="524" viewBox="0 0 760 524" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
-<title id="t">Somatic editing and germline editing compared</title>
-<desc id="d">Two small three-generation family trees. Circles are females and squares are males. Left, somatic editing: one person in the middle generation is edited, shown with a solid fill and the word edited. Their children are not edited. Right, germline editing: a person who was edited as an embryo, their two children and one of their two grandchildren inherit the edit, shown with solid fills and the word edited. Each child inherits only one of each parent’s two copies, so not every descendant inherits it. Partners who joined the family are not edited.</desc>
-<rect id="background" width="760" height="524" fill="#fff"/>
-<g id="somatic" transform="translate(0 0)">
-<text x="180" y="34" font-size="20" font-weight="700" text-anchor="middle">Somatic editing</text>
-<g id="somatic-lines"><line x1="130" y1="140" x2="230" y2="140" stroke="#000" stroke-width="2"/><line x1="180" y1="140" x2="180" y2="190" stroke="#000" stroke-width="2"/><line x1="130" y1="190" x2="180" y2="190" stroke="#000" stroke-width="2"/><line x1="130" y1="190" x2="130" y2="230" stroke="#000" stroke-width="2"/><line x1="150" y1="250" x2="230" y2="250" stroke="#000" stroke-width="2"/><line x1="190" y1="250" x2="190" y2="310" stroke="#000" stroke-width="2"/><line x1="150" y1="310" x2="230" y2="310" stroke="#000" stroke-width="2"/><line x1="150" y1="310" x2="150" y2="340" stroke="#000" stroke-width="2"/><line x1="230" y1="310" x2="230" y2="340" stroke="#000" stroke-width="2"/></g>
-<g id="somatic-people"><g id="l-g1-m"><rect x="90" y="120" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g><g id="l-g1-f"><circle cx="250" cy="140" r="20" fill="#fff" stroke="#000" stroke-width="2"/></g><g id="l-g2-edited"><circle cx="130" cy="250" r="20" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="130" y="290" font-size="16" font-weight="700" text-anchor="middle">edited</text></g><g id="l-g2-partner"><rect x="230" y="230" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g><g id="l-g3-a"><circle cx="150" cy="360" r="20" fill="#fff" stroke="#000" stroke-width="2"/></g><g id="l-g3-b"><rect x="210" y="340" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g></g>
-
-<text x="180" y="434" font-size="16" text-anchor="middle">Changes body cells of one person.</text>
-<text x="180" y="456" font-size="16" text-anchor="middle">Not passed on.</text>
-</g>
-<line id="divider" x1="380" y1="20" x2="380" y2="466" stroke="#6c757d" stroke-width="1.5"/>
-<g id="germline" transform="translate(380 0)">
-<text x="180" y="34" font-size="20" font-weight="700" text-anchor="middle">Germline editing</text>
-<g id="germline-lines"><line x1="130" y1="140" x2="230" y2="140" stroke="#000" stroke-width="2"/><line x1="180" y1="140" x2="180" y2="190" stroke="#000" stroke-width="2"/><line x1="70" y1="190" x2="180" y2="190" stroke="#000" stroke-width="2"/><line x1="70" y1="190" x2="70" y2="230" stroke="#000" stroke-width="2"/><line x1="160" y1="190" x2="160" y2="230" stroke="#000" stroke-width="2"/><line x1="180" y1="250" x2="250" y2="250" stroke="#000" stroke-width="2"/><line x1="215" y1="250" x2="215" y2="310" stroke="#000" stroke-width="2"/><line x1="175" y1="310" x2="255" y2="310" stroke="#000" stroke-width="2"/><line x1="175" y1="310" x2="175" y2="340" stroke="#000" stroke-width="2"/><line x1="255" y1="310" x2="255" y2="340" stroke="#000" stroke-width="2"/></g>
-<g id="germline-people"><g id="r-g1-edited"><circle cx="110" cy="140" r="20" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="110" y="180" font-size="16" font-weight="700" text-anchor="middle">edited</text></g><g id="r-g1-partner"><rect x="230" y="120" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g><g id="r-g2-a"><rect x="50" y="230" width="40" height="40" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="70" y="290" font-size="16" font-weight="700" text-anchor="middle">edited</text></g><g id="r-g2-b"><circle cx="160" cy="250" r="20" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="160" y="290" font-size="16" font-weight="700" text-anchor="middle">edited</text></g><g id="r-g2-partner"><rect x="250" y="230" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g><g id="r-g3-a"><circle cx="175" cy="360" r="20" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="175" y="400" font-size="16" font-weight="700" text-anchor="middle">edited</text></g><g id="r-g3-b"><rect x="235" y="340" width="40" height="40" fill="#fff" stroke="#000" stroke-width="2"/></g></g>
-<text id="r-embryo-note" x="110" y="96" font-size="16" text-anchor="middle">edited as an embryo</text>
-<text x="180" y="434" font-size="16" text-anchor="middle">Changes egg, sperm or embryo.</text>
-<text x="180" y="456" font-size="16" text-anchor="middle">Can be passed on to future generations.</text>
-</g>
-<g id="key"><rect x="20" y="482" width="26" height="26" fill="#0072B2" stroke="#000" stroke-width="2"/><text x="54" y="501" font-size="16">Filled = edited</text><rect x="210" y="482" width="26" height="26" fill="#fff" stroke="#000" stroke-width="2"/><text x="244" y="501" font-size="16">Open = not edited</text><text x="740" y="501" font-size="16" text-anchor="end">Circle: female. Square: male.</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 222" width="425.2pt" height="222pt">
+  <defs>
+    <pattern id="hatch-1A1A1A-45-32-59A3CD" patternUnits="userSpaceOnUse" width="3.2" height="3.2" patternTransform="rotate(45)"><rect width="3.2" height="3.2" fill="#59A3CD"/><line x1="0" y1="0" x2="0" y2="3.2" stroke="#1A1A1A" stroke-width="1.1"/></pattern>
+  </defs>
+  <text x="3" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <text x="216" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <text x="18" y="11" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">somatic editing</text>
+  <text x="231" y="11" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">germline editing</text>
+  <text x="2" y="51.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">I</text>
+  <text x="2" y="115.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">II</text>
+  <text x="2" y="179.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">III</text>
+  <g id="somatic-1">
+    <g id="mating-2">
+      <line x1="75.09" y1="48" x2="120.91" y2="48" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="98" y1="48" x2="98" y2="80" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="68" y1="80" x2="98" y2="80" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="68" y1="80" x2="68" y2="104.91" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="mating-3">
+      <line x1="75.09" y1="112" x2="124.91" y2="112" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="100" y1="112" x2="100" y2="144" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="76" y1="144" x2="124" y2="144" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="76" y1="144" x2="76" y2="168.91" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="124" y1="144" x2="124" y2="168.91" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-4">
+      <path d="M60.91 40.91 L75.09 40.91 L75.09 55.09 L60.91 55.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-5">
+      <path d="M120.91 48 a7.09 7.09 0 1 0 14.17 0 a7.09 7.09 0 1 0 -14.17 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-6">
+      <path d="M60.91 112 a7.09 7.09 0 1 0 14.17 0 a7.09 7.09 0 1 0 -14.17 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="edited-7">
+      <circle cx="68" cy="112" r="7.09" fill="url(#hatch-1A1A1A-45-32-59A3CD)" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-8">
+      <path d="M124.91 104.91 L139.09 104.91 L139.09 119.09 L124.91 119.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-9">
+      <path d="M68.91 176 a7.09 7.09 0 1 0 14.17 0 a7.09 7.09 0 1 0 -14.17 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-10">
+      <path d="M116.91 168.91 L131.09 168.91 L131.09 183.09 L116.91 183.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+  </g>
+  <g id="germline-11">
+    <g id="mating-12">
+      <line x1="286.09" y1="48" x2="331.91" y2="48" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="309" y1="48" x2="309" y2="80" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="253" y1="80" x2="313" y2="80" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="253" y1="80" x2="253" y2="104.91" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="313" y1="80" x2="313" y2="104.91" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="mating-13">
+      <line x1="320.09" y1="112" x2="365.91" y2="112" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="343" y1="112" x2="343" y2="144" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="319" y1="144" x2="367" y2="144" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="319" y1="144" x2="319" y2="168.91" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="367" y1="144" x2="367" y2="168.91" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-14">
+      <path d="M271.91 48 a7.09 7.09 0 1 0 14.17 0 a7.09 7.09 0 1 0 -14.17 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="edited-15">
+      <circle cx="279" cy="48" r="7.09" fill="url(#hatch-1A1A1A-45-32-59A3CD)" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-16">
+      <path d="M331.91 40.91 L346.09 40.91 L346.09 55.09 L331.91 55.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-17">
+      <path d="M245.91 104.91 L260.09 104.91 L260.09 119.09 L245.91 119.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="edited-18">
+      <rect x="245.91" y="104.91" width="14.17" height="14.17" fill="url(#hatch-1A1A1A-45-32-59A3CD)" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-19">
+      <path d="M305.91 112 a7.09 7.09 0 1 0 14.17 0 a7.09 7.09 0 1 0 -14.17 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="edited-20">
+      <circle cx="313" cy="112" r="7.09" fill="url(#hatch-1A1A1A-45-32-59A3CD)" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-21">
+      <path d="M365.91 104.91 L380.09 104.91 L380.09 119.09 L365.91 119.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-22">
+      <path d="M311.91 176 a7.09 7.09 0 1 0 14.17 0 a7.09 7.09 0 1 0 -14.17 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="edited-23">
+      <circle cx="319" cy="176" r="7.09" fill="url(#hatch-1A1A1A-45-32-59A3CD)" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-24">
+      <path d="M359.91 168.91 L374.09 168.91 L374.09 183.09 L359.91 183.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="279" y="33" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">edited as an embryo</text>
+  </g>
+  <line x1="212" y1="24" x2="212" y2="190" stroke="#D6D6D6" stroke-width="0.5"/>
+  <g id="key-25">
+    <g id="person-26">
+      <path d="M102.91 199.91 L117.09 199.91 L117.09 214.09 L102.91 214.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="edited-27">
+      <rect x="102.91" y="199.91" width="14.17" height="14.17" fill="url(#hatch-1A1A1A-45-32-59A3CD)" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="122" y="210" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">carries the edit</text>
+    <g id="person-28">
+      <path d="M216.91 199.91 L231.09 199.91 L231.09 214.09 L216.91 214.09 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="236" y="210" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">does not carry it</text>
+    <text x="421.2" y="210" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#6E6E6E" text-anchor="end" font-style="italic">schematic</text>
+  </g>
 </svg>

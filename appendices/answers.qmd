@@ -1921,9 +1921,9 @@ No. If the two always occur together, everybody has both or neither, however man
 ]
 ```
 
-- A. A diagnostic test. A diagnostic test looks for the cause of symptoms.
-- B. A carrier test. Correct. Carriers are healthy, so a test is the only way to know.
-- C. A predictive test. A predictive test asks whether a person will develop a condition later, such as Huntington disease.
+- A. Sanger sequencing of one gene. It reads one short stretch. The other copy of the chromosome gives a normal result.
+- B. A microarray. Correct. It compares the amount of DNA along all chromosomes.
+- C. A cell-free DNA test of the child's blood. This test is used in pregnancy to look at DNA from the placenta.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -1971,6 +1971,145 @@ No. If the two always occur together, everybody has both or neither, however man
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
+**Question 8.7.** Answer B.
+
+```{=typst}
+]
+```
+
+- A. The test is wrong 90% of the time. Most babies without the condition were cleared correctly, and they are not among the 200.
+- B. A flagged baby has a 1 in 10 chance of having the condition. Correct. This is the positive predictive value.
+- C. The sensitivity is 10%. Sensitivity needs the number of affected babies whom the test missed.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Concept 8.1.**
+
+```{=typst}
+]
+```
+
+1. The variant lies where an exome does not read, such as deep in an intron, or it is hard to see, such as a repeat expansion. The next step is genome sequencing.
+2. The variant was in the data, but nobody knew that it mattered. The next step is to read the same data again later. In one study, 53% of the diagnoses made after a negative exome could have been found in the old data [@wojcik2024].
+3. The parents were not tested, so a new variant did not stand out. The next step is to test all three. The odds of a diagnosis are then about twice as high [@clark2018].
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 8.2.** The claim confuses two questions. One is how often the test is right in people without the condition. The other is how often a positive result is right, and this depends on how common the condition is. If 1 in 10,000 people has it and the specificity is 99.9%, about 10 people without the condition are flagged for each true case. Ask for the sensitivity, the specificity, and the share of positive results confirmed in people like the reader. "Accurate" alone can mean any of these.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 8.3.** The placenta and the baby grow from the same fertilized egg. An error in cell division can happen later, in a cell whose descendants form only part of the placenta. Both the blood test and the first sample look at the placenta. In a study of 99 pregnancies with a positive blood test and a normal amniocentesis, such a mixture was confirmed in 32 placentas [@rosenblum2024]. This is one reason why the blood test is only a screening test. The cells from amniocentesis come from the baby's side.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 8.4.** In California, sequencing found 88% of the affected babies and the chemical test 99%. Sequencing also raised more false alarms, with a specificity of 98.4% against 99.8% [@adhikari2020]. The chemical test measures the effect itself, while the meaning of a rare variant is often unknown. Sequencing can help as a second step after a positive result. It could also find treatable conditions that leave no chemical trace in the blood.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 8.1.** (A screening program)
+
+```{=typst}
+]
+```
+
+1. 106 ÷ (106 + 825) = 11.4%.
+2. 1 − 825 ÷ 249,894 = 99.67%.
+3. 250,000 ÷ 106 gives 1 in about 2,360 babies.
+4. The number of affected babies with a normal result. They are found only later, when they fall ill, and some may move away or never receive a diagnosis.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 8.2.** (No result)
+
+```{=typst}
+]
+```
+
+1. By half of the share, which is 10%, 5% and 2%.
+2. A rise of 2% is hard to separate from chance variation, so a normal result could be wrong.
+3. 3 of 488 is 1 in 163, more than twice as common. "No result" is therefore not a reassuring result, and further testing should be offered.
+4. 38 of 41, or 93%.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 8.3.** (A second test)
+
+```{=typst}
+]
+```
+
+1. Affected babies have 93 positive and 13 negative results. The others have 13 positive and 812 negative results.
+2. 93 ÷ 106 = 88%, up from 11%.
+3. 13 ÷ 825 = 1.6%, or about 1 in 63.
+4. No. This chance is still far above 1 in 2,360, and an untreated condition can do lasting harm. The numbers assume that the two tests make their errors independently, and that the figures from California hold in Germany.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 8.4.** (A couple from Cyprus)
+
+```{=typst}
+]
+```
+
+1. 0.12 × 0.12 × 1/4 = 0.0036, or 3.6 in 1,000.
+2. The partner with the negative result has a remaining chance of 0.3% (@tbl-ch8-bayes). So 0.003 × 1/4 = 0.75 in 1,000, or about 1 in 1,300.
+3. 0.003 × 0.003 × 1/4, or about 1 in 450,000.
+4. Sequence the whole *HBB* gene of the partner with the negative result, and check it for large deletions. This could find a variant that is not among the seven.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Data 8.1.** (Which test finds the carriers of Cyprus?)
+
+```{=typst}
+]
+```
+
+1. 288 + 42 + 22 + 20 = 372 of 2,335, or 16%. The most common variant lies in an intron, just out of reach.
+2. (0.12 × 0.841) ÷ (0.12 × 0.841 + 0.88) = 10%, compared with 0.3%. The test has barely changed his chance. A report must therefore say which parts of the gene were read.
+3. The seven variants cover 98% of carriers, so the quick test settles most cases, and few people need the slower steps. Without the last step, 7 of 2,335 (0.3%) would be missed. Sequencing reads the other, intact copy, and the result looks normal.
+4. No. The share holds only where the same variants are common, and other regions have other variants (Chapter 7). The table also lists people already known to be carriers. A variant that escapes the first blood tests is counted too rarely.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
 **Case 8.1** (In 1979, the prevention program in Cyprus was six years old. That...)
 
 ```{=typst}
@@ -1993,7 +2132,7 @@ No. If the two always occur together, everybody has both or neither, however man
 
 1. 2/3 × 1/25 × 1/4 = 2/300 = 1/150. That is about 7 in 1,000 pregnancies.
 2. 1 × 1/25 × 1/4 = 1/100, or 10 in 1,000.
-3. For example, "Your partner is almost certainly not a carrier, so a child with cystic fibrosis is very unlikely. Each child has a 1 in 2 chance of being a carrier like you, which usually does not affect health. A very small chance remains, because no test finds every variant."
+3. For example, "Your partner is now much less likely to be a carrier, so a child with cystic fibrosis is unlikely. Each child has a 1 in 2 chance of being a carrier like you, which usually does not affect health. A very small chance remains, because no test finds every variant."
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -2006,8 +2145,8 @@ No. If the two always occur together, everybody has both or neither, however man
 ```
 
 1. No. It tests for an allele that changes how the immune system reacts to one medicine. This is pharmacogenetics.
-2. Confirmed reactions happen almost only in people who carry the allele. Not giving abacavir to carriers removed nearly all of the people at risk.
-3. They should be given a different HIV medicine.
+2. Testing prevents 2.7 reactions in 100 patients, so 1 ÷ 0.027 = 37 patients must be tested for each reaction prevented.
+3. In most cases, yes. The reaction is dangerous, nobody can tell in advance which carriers will react, and other HIV medicines exist. The low predictive value would matter more if there were no other medicine.
 
 ## Gene editing, privacy and ethics {.unnumbered}
 
@@ -2043,15 +2182,15 @@ No. If the two always occur together, everybody has both or neither, however man
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question 9.3.** Answer A.
+**Question 9.3.** Answer B.
 
 ```{=typst}
 ]
 ```
 
-- A. It finds the matching DNA sequence. Correct. Its bases pair with the target sequence and lead Cas9 there.
-- B. It cuts the DNA. Cutting is Cas9's job. The guide shows Cas9 where to cut.
-- C. It repairs the cut. The cell's own repair systems fix the cut.
+- A. The matching letters lie on the other strand. A guide can be made for either strand.
+- B. The letters are not followed by a PAM. Correct. Without this short signal next to the target, Cas9 does not cut.
+- C. A guide must match the whole gene. About 20 letters are enough to find one place in the genome.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -2079,7 +2218,7 @@ No. If the two always occur together, everybody has both or neither, however man
 
 - A. There were already safe ways to stop the father passing on HIV. This was a reason. There was no medical need.
 - B. The edits were unexpected, and the babies were mosaics. This was a reason. The risks were unknown.
-- C. CRISPR cannot cut human DNA. Correct, this was not a reason. CRISPR can cut human DNA, which is why the work was possible.
+- C. The edits copied the natural 32-letter deletion. Correct, this was not a reason. The edits were new alleles, and nobody knew what they would do.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -2094,6 +2233,129 @@ No. If the two always occur together, everybody has both or neither, however man
 - A. Yes, GINA covers all insurance. GINA covers health insurance, not every kind.
 - B. Only if the test was done by a doctor. Who ordered the test does not change what GINA covers.
 - C. No, GINA does not cover life insurance. Correct. GINA covers health insurance and employment, but not life, disability or long-term care insurance.
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 9.1.** The cut falls in an enhancer inside *BCL11A* that works only in developing red blood cells. Without the GATA1 site, little BCL11A is made there, and the genes for γ-globin stay on. The cells make fetal hemoglobin, which does not need β-globin and does not sickle. A patient whose problem lies in the genes for α-globin would not be helped, because fetal hemoglobin also contains α-globin.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 9.2.** No sequence was supplied, and none was written in. End joining removed or added a few letters at the cut, and this is enough to destroy a short binding site. Writing a sequence needs homology-directed repair. It works mainly in cells that copy their DNA, and it reached 19% of the copies in one study of blood stem cells, compared with about 80% for exa-cel. Breaking something small is easier than writing something exact.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 9.3.** The test reads a few cells taken from one part of the embryo. The editor can act after the first cell divisions, so different cells can carry different edits, or none. A sample in which every copy is edited does not show what the other cells carry. In the same project, 12 of 19 edited embryos still contained unedited *CCR5* [@wang2019].
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 9.4.** Relatives share DNA, so a release is never only personal. A Y chromosome passes down a male line, and its repeats can lead to a man who was never tested. In one study, surnames exposed nearly 50 people in three families [@gymrek2013]. One person decides, and many are affected.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 9.1.** (How unique is a guide?)
+
+```{=typst}
+]
+```
+
+1. 2 × 3.1 × 10⁹ × (1/4)²⁰ × 1/16 = 3.5 × 10⁻⁴. A perfect match elsewhere is very unlikely.
+2. For each number of differences, choose the places and one of three other letters for each. This gives 1 + 60 + 1,710 + 30,780 = 32,551.
+3. 32,551 × 3.5 × 10⁻⁴ = 11.5, or about a dozen.
+4. The genome is not random. Its letters are not equally common, and it contains many repeats. The real search also left out places that cannot be told apart. The simple model still gives the right order of magnitude, and it shows why a screen looks at many more places than the target.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 9.2.** (Reading the plateau)
+
+```{=typst}
+]
+```
+
+1. 0.5 ÷ 9.1 = 5.5% before treatment, and 5.5 ÷ 12.5 = 44% at month 6.
+2. 8.6 g/dL before treatment and 7.0 g/dL at month 6.
+3. Sickle hemoglobin has not gone away, and there is only a little less of it. But the cells now also hold much fetal hemoglobin. It does not join the fibers of sickle hemoglobin, so the cells sickle far less often.
+4. It tests whether the values fit together. They agree to 0.1 percentage points. A check against a printed number is the best way to find errors in values read from a graph.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 9.3.** (A detection limit)
+
+```{=typst}
+]
+```
+
+1. 2 copies.
+2. 0.002 × 15,000 = 30 reads, enough to stand out from errors of the sequencing.
+3. The screen looks only at the candidate regions, and it sees only edits above its limit. An edit elsewhere, or in 1 of 10,000 copies, would not appear.
+4. The second screen. An edit in 0.3% of the copies lies below its limit of 1%, and 0.003 × 2,500 gives only about 8 reads.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 9.4.** (Passing it on)
+
+```{=typst}
+]
+```
+
+1. 15 ÷ 3 = 5.
+2. 1/2.
+3. 0.60 × 1/2 = 0.30.
+4. In a mosaic, a sample from one tissue does not show what other cells carry. You would need to measure the edit in the immune cells that HIV enters. You would also need evidence that this new allele blocks the virus, and there is none.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Data 9.1.** (Hemoglobin after a single infusion)
+
+```{=typst}
+]
+```
+
+1. The edit is in blood stem cells. They must first settle in the bone marrow, divide and produce red blood cells. A red blood cell lives for about four months, so it takes about that long to replace the old ones.
+2. Why the others are missing. If they were treated later and have not reached month 24 yet, the comparison is fair. If they left the study because the treatment failed, the mean at month 24 is too good.
+3. The data cannot show this. Only two patients had reached month 36, and one had reached month 48. The evidence lies in the part up to month 24, with 17 patients or more.
+4. Whether the patients feel better or live longer. Hemoglobin is a laboratory value. The trial also counted pain crises, and survival needs a much longer follow-up.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -2133,7 +2395,7 @@ No. If the two always occur together, everybody has both or neither, however man
 ]
 ```
 
-1. 1 in 4. The first child does not change the chance for the next one (Chapter 3).
+1. Not for certain. In the 2018 experiment, many embryos and both babies were mosaics, and a test of a few cells cannot show what the others carry.
 2. Very little. On average, 3 in 4 embryos are unaffected, so testing can usually find one. Editing could add something only for the rare couples whose embryos would all be affected, for example when both partners have β-thalassemia themselves.
 3. Its safety is unknown, and the change could be passed on to later generations. The 2023 summit called it unacceptable at this time [@summit2023]. It is also ruled out in countries that have ratified the Oviedo Convention [@oviedo1997].
 
@@ -2149,20 +2411,6 @@ No. If the two always occur together, everybody has both or neither, however man
 ]
 ```
 
-- A. 5′-UAC-3′. The mRNA pairs with the template strand. It does not copy it.
-- B. 5′-AUG-3′. Correct. A pairs with T, U with A and G with C, and the strands run in opposite directions (Chapters 1 and 2).
-- C. 5′-ATG-3′. This is DNA. RNA uses U in place of T.
-
-```{=typst}
-#block(width: 100%, above: 1em, sticky: true)[
-```
-
-**Question 10.2.** Answer B.
-
-```{=typst}
-]
-```
-
 - A. The variant is found only in the cells of the eye. An inherited variant is in every cell, because all cells come from one fertilized egg.
 - B. The gene is used mainly in the eye, so its loss matters most there. Correct. All cells have the same genes, but each cell type uses only some of them (Chapters 2 and 5).
 - C. The other cells have repaired the variant. Repair fixes damage before it becomes permanent. It does not remove inherited variants.
@@ -2171,7 +2419,7 @@ No. If the two always occur together, everybody has both or neither, however man
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question 10.3.** Answer C.
+**Question 10.2.** Answer C.
 
 ```{=typst}
 ]
@@ -2185,7 +2433,7 @@ No. If the two always occur together, everybody has both or neither, however man
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question 10.4.** Answer A.
+**Question 10.3.** Answer A.
 
 ```{=typst}
 ]
@@ -2199,7 +2447,7 @@ No. If the two always occur together, everybody has both or neither, however man
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question 10.5.** Answer B.
+**Question 10.4.** Answer B.
 
 ```{=typst}
 ]
@@ -2213,21 +2461,7 @@ No. If the two always occur together, everybody has both or neither, however man
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question 10.6.** Answer C.
-
-```{=typst}
-]
-```
-
-- A. Height is not inherited. Height is highly heritable (Chapter 6).
-- B. A baby's DNA sequence changes completely as the child grows. The DNA sequence stays almost the same throughout life.
-- C. Height depends on thousands of variants with small effects, and on the environment. Correct. A test like this can give a rough estimate at best (Chapters 6 and 8).
-
-```{=typst}
-#block(width: 100%, above: 1em, sticky: true)[
-```
-
-**Question 10.7.** Answer A.
+**Question 10.5.** Answer A.
 
 ```{=typst}
 ]
@@ -2241,21 +2475,21 @@ No. If the two always occur together, everybody has both or neither, however man
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question 10.8.** Answer B.
+**Question 10.6.** Answer B.
 
 ```{=typst}
 ]
 ```
 
 - A. Carriers have no variant in their DNA. A carrier has one copy of a disease-causing variant.
-- B. The variant may lie in a part that the test did not read, such as the promoter. Correct. Variants outside the coding parts can also lower how much protein is made (Chapters 5 and 8).
+- B. The variant may lie in a part that the test did not read, such as an intron or the promoter. Correct. Variants outside the coding parts can also lower how much protein is made (Chapters 5 and 8).
 - C. The test should have been done on another tissue. An inherited variant is present in every tissue.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question 10.9.** Answer C.
+**Question 10.7.** Answer C.
 
 ```{=typst}
 ]
@@ -2263,13 +2497,13 @@ No. If the two always occur together, everybody has both or neither, however man
 
 - A. By writing the typical sequence into the harmful copy. Writing in a chosen sequence needs a template.
 - B. By adding a third copy of the gene. Cas9 cuts DNA. It does not add genes.
-- C. By cutting the harmful copy, so that a quick repair stops it from working. Correct. A quick repair often breaks a gene (Chapters 5 and 9).
+- C. By cutting the harmful copy, so that end joining stops it from working. Correct. End joining often breaks a gene (Chapters 5 and 9).
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question 10.10.** Answer A.
+**Question 10.8.** Answer A.
 
 ```{=typst}
 ]
@@ -2278,6 +2512,119 @@ No. If the two always occur together, everybody has both or neither, however man
 - A. The egg or sperm may have come from cells that were not edited. Correct. The person is a mosaic, and each child develops from a single egg and a single sperm (Chapters 3 and 9).
 - B. An edit disappears after a few cell divisions. A change in the DNA sequence is copied each time a cell divides.
 - C. Edits in embryos are never passed on. They can be passed on, if they are present in the egg or sperm cells.
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 10.1.** Her hemoglobin is far below the range for her age, so she cannot wait. Her ferritin is not low, and a lack of iron does not make HbA disappear. Extra iron would not help, and it would add to the iron that later transfusions bring. Ferritin rises with infection or inflammation. A child who lacks iron and has a fever can therefore have a normal value.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Concept 10.2.**
+
+```{=typst}
+]
+```
+
+No. The HbA comes from the donor's red cells. The blood count would also mislead, because it measures a mixture of her cells and the donor's. This is why laboratories ask about transfusions in the last four months [@traeger2015]. The parents' tests help here, because they do not depend on the transfusion.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Concept 10.3.**
+
+```{=typst}
+]
+```
+
+- Which method was used, and which parts of the gene it read.
+- Whether it looked for the family's variant, and whether it can find large deletions.
+- What share of carriers it misses.
+- Why the person was tested. The same negative result leaves a higher chance in someone with a family history.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 10.1.** (What one result says about others)
+
+```{=typst}
+]
+```
+
+1. He must be a carrier, because she can have the variant only from him. His chance rises from 1/2 to 1.
+2. If she is a carrier, the prior chance is 1/2 and the chance that her son does not have the variant is 1/2, together 1/4. If she is not, the values are 1/2 and 1, together 1/2. The chance after the test is 1/4 ÷ 3/4 = 1/3.
+3. A result can reveal the status of a person who did not agree to a test. The counselor should discuss this with IV-2 before her test. In her father's own record, he should not be marked as a carrier without his agreement.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 10.2.** (Planning the tests)
+
+```{=typst}
+]
+```
+
+1. The two are not independent, because both depend on their mother. If she is a carrier (1/2), at least one child has the variant with a chance of 3/4. The value is 1/2 × 3/4 = 3/8.
+2. Plan A needs 2 tests. Plan B needs 1 + 1/2 × 2 = 2 tests on average. But in half of all cases, plan B spares two young people a test, and III-7 is an adult who can decide for herself.
+3. 2/3 + 3 × 1/2 + 4 × 1/4 = 19/6, or about 3.2 of 8. Averages can be added even when people are not independent.
+4. This is 40%, against 22%. That study may have gone further into the families, where the chance halves with each step. Relatives who already knew their status, and relatives by marriage, may also have been counted differently.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 10.3.** (Brothers and sisters)
+
+```{=typst}
+]
+```
+
+1. 2/3 × 25 = 16.7.
+2. (10 − 16.7)² ÷ 16.7 + (15 − 8.3)² ÷ 8.3 = 2.67 + 5.33 = 8.0, above 3.84 (P = 0.005).
+3. The study used blood values and not DNA, and these can miss carriers. Brothers and sisters who already knew that they were carriers may not have been counted. It may also be chance, because this is one of many numbers in the paper. DNA tests of the other 15 would check the first explanation.
+4. No. The 2/3 follows from the inheritance itself. A surprising count in a small group is a reason to examine the count.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 10.4.** (What did the test read?)
+
+```{=typst}
+]
+```
+
+1. The chance is 1/2 × 1/2 = 0.25 from III-3 and 0.12 × 1/2 = 0.06 from III-4. Exactly one variant has a chance of 0.25 × 0.94 + 0.75 × 0.06 = 0.28. Two variants would mean the disease, with a chance of 0.25 × 0.06 = 0.015. She is healthy, so 0.28 ÷ 0.985 = 0.284.
+2. 0.284² × 1/4 = 0.020, or 20 in 1,000. It is 16 if the partners carry nothing.
+3. He can still have another variant from his father, with a chance of 0.06. So 0.06 × 1/4 = 0.015, or 15 in 1,000. This is close to the value before any test, although he has "tested negative".
+4. 0.0075 × 1/4 = 0.0019, or about 2 in 1,000. The laboratory should read the whole gene and look for deletions, and the report must say what was read.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Data 10.1.** (Iron or thalassemia?)
+
+```{=typst}
+]
+```
+
+1. Carriers make more red cells. Hemoglobin is the red cell count times the hemoglobin per cell. This gives 5.92 × 20.6 ÷ 10 = 12.2 and 4.56 × 23.7 ÷ 10 = 10.8 g/dL, close to the measured means.
+2. 11.0 for carriers and 16.8 for a lack of iron. Without iron, the bone marrow makes fewer cells. The marrow of a carrier makes many small ones.
+3. 46 ÷ 51 = 90% and 115 ÷ 131 = 88%. Of 1,000 people without iron and 50 carriers, 122 and 45 fall below 13. So 45 of 167, or 27%, are carriers (Chapter 8).
+4. No. The family variant is known, so a DNA test answers the question directly, and the index misses 1 carrier in 10. The study leaves out people who are carriers and also lack iron, and healthy people.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -2291,6 +2638,7 @@ No. If the two always occur together, everybody has both or neither, however man
 
 1. The girl is *bb*. Both her parents are *Bb*.
 2. For each pregnancy, the chances are 1 in 4 affected (*bb*), 1 in 2 a carrier (*Bb*) and 1 in 4 not a carrier (*BB*). They are the same each time, whatever happened before.
+3. One working copy makes less β-globin than two, so each red cell holds less hemoglobin and is smaller. The share of HbA~2~ rises. The body makes more red cells, so the anemia is mild or absent.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -2316,7 +2664,7 @@ No. If the two always occur together, everybody has both or neither, however man
 ]
 ```
 
-1. *HBB* is the gene. `c.118C>T` means that letter 118 of the coding DNA is T, where the reference sequence has C. `p.(Gln40Ter)` describes the expected effect on the protein. Amino acid 40, glutamine, is replaced by a stop signal.
+1. The girl's trace has only a T at position 118, and her mother's has a C and a T. A child with two different variants has two peaks at two places, one for each variant. The child is still affected, because neither copy works. The trace does not show that the variants lie on different copies. Testing the parents does.
 2. The codon CAG becomes TAG, a stop codon. Most of the faulty mRNA is destroyed by nonsense-mediated decay, and any protein that is made ends too early to work. This makes it a β⁰ variant.
 
 ```{=typst}
@@ -2329,7 +2677,7 @@ No. If the two always occur together, everybody has both or neither, however man
 ]
 ```
 
-1. 1 in 4. Their son has two blue-associated alleles, so each parent must carry one. Other genes also affect eye color, so this is a simplification.
+1. Their son has two blue-associated alleles, so each parent must carry one, and the chance of blue eyes is 1/4. The chance of not having β-thalassemia is 3/4. The genes lie on different chromosomes, so the chances are multiplied, 1/4 × 3/4 = 3/16, or about 19%. Eye color says nothing about the disease. Other genes also affect eye color, so this is a simplification.
 2. No. Thousands of variants affect height, and each child gets a different mix of them. That is how parents of average height can have a tall son and a short daughter. Food and health during childhood also matter.
 
 ```{=typst}
@@ -2355,7 +2703,7 @@ No. If the two always occur together, everybody has both or neither, however man
 ]
 ```
 
-1. A child with β-thalassemia is now very unlikely. The variant that runs in the family is known, and his test did not find it. A very small chance remains, because no test finds every variant. Each child still has a 1 in 2 chance of being a carrier like the mother.
+1. For example, "A child with β-thalassemia is now very unlikely. The variant that runs in the family is known, and his test did not find it. A small chance remains, less than 1 in 1,000 for each pregnancy, because no test finds every variant." Each child still has a 1 in 2 chance of being a carrier like the mother.
 2. It says nothing about other conditions. Like every couple, they have a background chance that a baby has a serious birth defect or genetic condition. As first cousins, they also have some extra chance from other recessive variants that both may carry (Chapter 4).
 
 ```{=typst}

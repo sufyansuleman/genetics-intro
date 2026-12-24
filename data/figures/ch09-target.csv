@@ -1,0 +1,6 @@
+# Guide sgRNA-1617 (Cancellieri 2023, doi 10.1038/s41588-022-01257-y) placed on GRCh38 with Ensembl REST, read 2026-12-24; strand is that of the chromosome
+feature,chromosome,start,end,strand,sequence
+protospacer,2,60495264,60495283,-1,CTAACAGTTGCTTTTATCAC
+PAM,2,60495261,60495263,-1,AGG
+cut between,2,60495266,60495267,-1,
+GATA1 motif TGATAA,2,60495265,60495270,1,TGATAA

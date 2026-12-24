@@ -1,63 +1,532 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="456" viewBox="0 0 760 456" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
-<title id="t">How CRISPR edits DNA</title>
-<desc id="d">Three panels. Find: a double-stranded DNA stretch is opened at the target, the guide RNA pairs with one strand, and Cas9 surrounds them. Cut: both DNA strands are cut at the same place. Repair: a quick repair loses or adds a few letters and the gene usually stops working, or a repair with a supplied template writes in a new sequence.</desc>
-<rect width="760" height="456" fill="#fff"/>
-<g id="find">
-<text x="10" y="26" font-size="19" font-weight="700" text-anchor="start">1  Find</text>
-<ellipse cx="346" cy="108" rx="170" ry="90" fill="#e6f1f8" stroke="#0072B2" stroke-width="2"/>
-<text x="346" y="40" font-size="17" font-weight="700" text-anchor="middle">Cas9</text>
-<path d="M85 82H186L204 54H488L506 82H659" fill="none" stroke="#000" stroke-width="3"/>
-<path d="M85 137H186L204 161H488L506 137H659" fill="none" stroke="#000" stroke-width="3"/>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="94" y="100">A</text><text x="118" y="100">T</text><text x="142" y="100">G</text><text x="166" y="100">C</text><text x="190" y="100">A</text></g>
-<path d="M94 105V113M118 105V113M142 105V113M166 105V113M190 105V113" stroke="#6c757d" stroke-width="2"/>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="94" y="130">T</text><text x="118" y="130">A</text><text x="142" y="130">C</text><text x="166" y="130">G</text><text x="190" y="130">T</text></g>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="530" y="100">G</text><text x="554" y="100">A</text><text x="578" y="100">T</text><text x="602" y="100">T</text><text x="626" y="100">C</text><text x="650" y="100">A</text></g>
-<path d="M530 105V113M554 105V113M578 105V113M602 105V113M626 105V113M650 105V113" stroke="#6c757d" stroke-width="2"/>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="530" y="130">C</text><text x="554" y="130">T</text><text x="578" y="130">A</text><text x="602" y="130">A</text><text x="626" y="130">G</text><text x="650" y="130">T</text></g>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="214" y="73">G</text><text x="238" y="73">T</text><text x="262" y="73">C</text><text x="286" y="73">C</text><text x="310" y="73">T</text><text x="334" y="73">G</text><text x="358" y="73">A</text><text x="382" y="73">A</text><text x="406" y="73">G</text><text x="430" y="73">T</text><text x="454" y="73">A</text><text x="478" y="73">C</text></g>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="214" y="154">C</text><text x="238" y="154">A</text><text x="262" y="154">G</text><text x="286" y="154">G</text><text x="310" y="154">A</text><text x="334" y="154">C</text><text x="358" y="154">T</text><text x="382" y="154">T</text><text x="406" y="154">C</text><text x="430" y="154">A</text><text x="454" y="154">T</text><text x="478" y="154">G</text></g>
-<path d="M205 105H487C524 105 512 52 556 50" fill="none" stroke="#D55E00" stroke-width="4"/>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#a84800" text-anchor="middle"><text x="214" y="124">G</text><text x="238" y="124">U</text><text x="262" y="124">C</text><text x="286" y="124">C</text><text x="310" y="124">U</text><text x="334" y="124">G</text><text x="358" y="124">A</text><text x="382" y="124">A</text><text x="406" y="124">G</text><text x="430" y="124">U</text><text x="454" y="124">A</text><text x="478" y="124">C</text></g>
-<path d="M214 129V139M238 129V139M262 129V139M286 129V139M310 129V139M334 129V139M358 129V139M382 129V139M406 129V139M430 129V139M454 129V139M478 129V139" stroke="#6c757d" stroke-width="2"/>
-<text x="562" y="56" font-size="17" font-weight="700" text-anchor="start" fill="#a84800">Guide RNA</text>
-<text x="12" y="185" font-size="17" font-weight="700" text-anchor="start">Target DNA</text>
-<path d="M70 169L108 139" fill="none" stroke="#000" stroke-width="1.5"/>
-</g>
-<g id="cut">
-<text x="10" y="228" font-size="19" font-weight="700" text-anchor="start">2  Cut</text>
-<path d="M81 238H411" fill="none" stroke="#000" stroke-width="3"/>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="90" y="256">A</text><text x="114" y="256">T</text><text x="138" y="256">G</text><text x="162" y="256">C</text><text x="186" y="256">A</text><text x="210" y="256">G</text><text x="234" y="256">T</text><text x="258" y="256">C</text><text x="282" y="256">C</text><text x="306" y="256">T</text><text x="330" y="256">G</text><text x="354" y="256">A</text><text x="378" y="256">A</text><text x="402" y="256">G</text></g>
-<path d="M90 261V269M114 261V269M138 261V269M162 261V269M186 261V269M210 261V269M234 261V269M258 261V269M282 261V269M306 261V269M330 261V269M354 261V269M378 261V269M402 261V269" stroke="#6c757d" stroke-width="2"/>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="90" y="286">T</text><text x="114" y="286">A</text><text x="138" y="286">C</text><text x="162" y="286">G</text><text x="186" y="286">T</text><text x="210" y="286">C</text><text x="234" y="286">A</text><text x="258" y="286">G</text><text x="282" y="286">G</text><text x="306" y="286">A</text><text x="330" y="286">C</text><text x="354" y="286">T</text><text x="378" y="286">T</text><text x="402" y="286">C</text></g>
-<path d="M81 293H411" fill="none" stroke="#000" stroke-width="3"/>
-<path d="M445 238H655" fill="none" stroke="#000" stroke-width="3"/>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="454" y="256">T</text><text x="478" y="256">A</text><text x="502" y="256">C</text><text x="526" y="256">G</text><text x="550" y="256">A</text><text x="574" y="256">T</text><text x="598" y="256">T</text><text x="622" y="256">C</text><text x="646" y="256">A</text></g>
-<path d="M454 261V269M478 261V269M502 261V269M526 261V269M550 261V269M574 261V269M598 261V269M622 261V269M646 261V269" stroke="#6c757d" stroke-width="2"/>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="454" y="286">A</text><text x="478" y="286">T</text><text x="502" y="286">G</text><text x="526" y="286">C</text><text x="550" y="286">T</text><text x="574" y="286">A</text><text x="598" y="286">A</text><text x="622" y="286">G</text><text x="646" y="286">T</text></g>
-<path d="M445 293H655" fill="none" stroke="#000" stroke-width="3"/>
-<path d="M428 232V299" fill="none" stroke="#D55E00" stroke-width="2.5" stroke-dasharray="6 4"/>
-<text x="428" y="225" font-size="17" font-weight="700" text-anchor="middle">Cut</text>
-</g>
-<g id="repair">
-<text x="10" y="322" font-size="19" font-weight="700" text-anchor="start">3  Repair</text>
-<path d="M350 328V450" fill="none" stroke="#6c757d" stroke-width="1.5"/>
-<text x="175" y="342" font-size="17" font-weight="700" text-anchor="middle">Quick repair</text>
-<path d="M85 356H265" fill="none" stroke="#000" stroke-width="3"/>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="94" y="374">C</text><text x="112" y="374">T</text><text x="130" y="374">G</text><text x="148" y="374">A</text><text x="166" y="374">T</text><text x="184" y="374">A</text><text x="202" y="374">C</text><text x="220" y="374">G</text><text x="238" y="374">A</text><text x="256" y="374">T</text></g>
-<path d="M94 379V387M112 379V387M130 379V387M148 379V387M166 379V387M184 379V387M202 379V387M220 379V387M238 379V387M256 379V387" stroke="#6c757d" stroke-width="2"/>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="94" y="404">G</text><text x="112" y="404">A</text><text x="130" y="404">C</text><text x="148" y="404">T</text><text x="166" y="404">A</text><text x="184" y="404">T</text><text x="202" y="404">G</text><text x="220" y="404">C</text><text x="238" y="404">T</text><text x="256" y="404">A</text></g>
-<path d="M85 411H265" fill="none" stroke="#000" stroke-width="3"/>
-<path d="M157 349V415" fill="none" stroke="#D55E00" stroke-width="2" stroke-dasharray="4 3"/>
-<text x="175" y="431" font-size="16" text-anchor="middle">A few letters lost or added.</text>
-<text x="175" y="450" font-size="16" text-anchor="middle">The gene usually stops working.</text>
-<text x="555" y="342" font-size="17" font-weight="700" text-anchor="middle">Repair with a supplied template</text>
-<rect x="516.5" y="353" width="77" height="62" rx="4" fill="#cdebe0" stroke="#009E73" stroke-width="2.5"/>
-<path d="M403.5 356H706.5" fill="none" stroke="#000" stroke-width="3"/>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="412.5" y="374">C</text><text x="431.5" y="374">T</text><text x="450.5" y="374">G</text><text x="469.5" y="374">A</text><text x="488.5" y="374">A</text><text x="507.5" y="374">G</text><text x="526.5" y="374">G</text><text x="545.5" y="374">C</text><text x="564.5" y="374">T</text><text x="583.5" y="374">C</text><text x="602.5" y="374">T</text><text x="621.5" y="374">A</text><text x="640.5" y="374">C</text><text x="659.5" y="374">G</text><text x="678.5" y="374">A</text><text x="697.5" y="374">T</text></g>
-<path d="M412.5 379V387M431.5 379V387M450.5 379V387M469.5 379V387M488.5 379V387M507.5 379V387M526.5 379V387M545.5 379V387M564.5 379V387M583.5 379V387M602.5 379V387M621.5 379V387M640.5 379V387M659.5 379V387M678.5 379V387M697.5 379V387" stroke="#6c757d" stroke-width="2"/>
-<g font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle"><text x="412.5" y="404">G</text><text x="431.5" y="404">A</text><text x="450.5" y="404">C</text><text x="469.5" y="404">T</text><text x="488.5" y="404">T</text><text x="507.5" y="404">C</text><text x="526.5" y="404">C</text><text x="545.5" y="404">G</text><text x="564.5" y="404">A</text><text x="583.5" y="404">G</text><text x="602.5" y="404">A</text><text x="621.5" y="404">T</text><text x="640.5" y="404">G</text><text x="659.5" y="404">C</text><text x="678.5" y="404">T</text><text x="697.5" y="404">A</text></g>
-<path d="M403.5 411H706.5" fill="none" stroke="#000" stroke-width="3"/>
-<text x="555" y="440" font-size="16" text-anchor="middle">A new sequence is written in (boxed)</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 374" width="425.2pt" height="374pt">
+  <text x="3" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <g id="cas9-1">
+    <path d="M56.2 56 C56.2 26 116.2 14 210.33 14 C302.6 14 352.6 30 352.6 56 L352.6 98 C352.6 128 292.6 135 204.4 136 C116.2 136 56.2 128 56.2 98 Z" fill="#E6F5F1" stroke="#00674B" stroke-width="1.1"/>
+  </g>
+  <g id="seed-2">
+    <rect x="193" y="75" width="114" height="33" fill="#D6D6D6" stroke="none" rx="2"/>
+  </g>
+  <g id="strand-3">
+    <path d="M21.7 64 L71 64 L87 39 L301 39 L310 64 L398.5 64" fill="none" stroke="#00507D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M21.7 64 L71 64 L87 39 L301 39 L310 64 L398.5 64" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="strand-4">
+    <path d="M21.7 109 L398.5 109" fill="none" stroke="#00507D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M21.7 109 L398.5 109" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="guide-rna-5">
+    <path d="M79 78.0 L303.5 78.0 C309.5 78.0 306.5 112 306.5 122 C306.5 133 328.5 127 336.5 140 C346.5 156 364.5 140 351.5 132 C342.5 127 364.5 116 372.5 128" fill="none" stroke="#954200" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M79 78.0 L303.5 78.0 C309.5 78.0 306.5 112 306.5 122 C306.5 133 328.5 127 336.5 140 C346.5 156 364.5 140 351.5 132 C342.5 127 364.5 116 372.5 128" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="sequence-6">
+    <text x="84.7" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="96.1" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="107.5" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="118.9" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="130.3" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="141.7" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="153.1" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="164.5" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="175.9" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="187.3" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="198.7" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="210.1" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="221.5" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="232.9" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="244.3" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="255.7" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="267.1" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="278.5" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="289.9" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="301.3" y="49" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+  </g>
+  <g id="sequence-7">
+    <text x="27.7" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+  </g>
+  <g id="sequence-8">
+    <text x="39.1" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+  </g>
+  <g id="sequence-9">
+    <text x="50.5" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+  </g>
+  <g id="sequence-10">
+    <text x="61.9" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+  </g>
+  <g id="sequence-11">
+    <text x="73.3" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+  </g>
+  <g id="sequence-12">
+    <text x="312.7" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+  </g>
+  <g id="sequence-13">
+    <text x="324.1" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+  </g>
+  <g id="sequence-14">
+    <text x="335.5" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+  </g>
+  <g id="sequence-15">
+    <text x="346.9" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+  </g>
+  <g id="sequence-16">
+    <text x="358.3" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+  </g>
+  <g id="sequence-17">
+    <text x="369.7" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+  </g>
+  <g id="sequence-18">
+    <text x="381.1" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+  </g>
+  <g id="sequence-19">
+    <text x="392.5" y="74" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+  </g>
+  <g id="sequence-20">
+    <text x="84.7" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">C</text>
+    <text x="96.1" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">U</text>
+    <text x="107.5" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">A</text>
+    <text x="118.9" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">A</text>
+    <text x="130.3" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">C</text>
+    <text x="141.7" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">A</text>
+    <text x="153.1" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">G</text>
+    <text x="164.5" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">U</text>
+    <text x="175.9" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">U</text>
+    <text x="187.3" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">G</text>
+    <text x="198.7" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">C</text>
+    <text x="210.1" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">U</text>
+    <text x="221.5" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">U</text>
+    <text x="232.9" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">U</text>
+    <text x="244.3" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">U</text>
+    <text x="255.7" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">A</text>
+    <text x="267.1" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">U</text>
+    <text x="278.5" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">C</text>
+    <text x="289.9" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">A</text>
+    <text x="301.3" y="86" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#8A3D00" text-anchor="middle">C</text>
+  </g>
+  <g id="sequence-21">
+    <text x="27.7" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="39.1" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="50.5" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="61.9" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="73.3" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="84.7" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="96.1" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="107.5" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="118.9" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="130.3" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="141.7" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="153.1" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="164.5" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="175.9" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="187.3" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="198.7" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="210.1" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="221.5" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="232.9" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="244.3" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="255.7" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="267.1" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="278.5" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="289.9" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="301.3" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="312.7" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="324.1" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="335.5" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="346.9" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="358.3" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="369.7" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="381.1" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="392.5" y="104" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+  </g>
+  <g id="base-pairs-22">
+    <line x1="84.7" y1="88.5" x2="84.7" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="96.1" y1="88.5" x2="96.1" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="107.5" y1="88.5" x2="107.5" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="118.9" y1="88.5" x2="118.9" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="130.3" y1="88.5" x2="130.3" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="141.7" y1="88.5" x2="141.7" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="153.1" y1="88.5" x2="153.1" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="164.5" y1="88.5" x2="164.5" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="175.9" y1="88.5" x2="175.9" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="187.3" y1="88.5" x2="187.3" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="198.7" y1="88.5" x2="198.7" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="210.1" y1="88.5" x2="210.1" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="221.5" y1="88.5" x2="221.5" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="232.9" y1="88.5" x2="232.9" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="244.3" y1="88.5" x2="244.3" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="255.7" y1="88.5" x2="255.7" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="267.1" y1="88.5" x2="267.1" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="278.5" y1="88.5" x2="278.5" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="289.9" y1="88.5" x2="289.9" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+    <line x1="301.3" y1="88.5" x2="301.3" y2="95.5" stroke="#6E6E6E" stroke-width="0.75"/>
+  </g>
+  <g id="base-pairs-23">
+    <line x1="27.7" y1="78" x2="27.7" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="39.1" y1="78" x2="39.1" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="50.5" y1="78" x2="50.5" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="61.9" y1="78" x2="61.9" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="73.3" y1="78" x2="73.3" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="312.7" y1="78" x2="312.7" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="324.1" y1="78" x2="324.1" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="335.5" y1="78" x2="335.5" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="346.9" y1="78" x2="346.9" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="358.3" y1="78" x2="358.3" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="369.7" y1="78" x2="369.7" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="381.1" y1="78" x2="381.1" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="392.5" y1="78" x2="392.5" y2="94" stroke="#A8A8A8" stroke-width="0.75"/>
+  </g>
+  <g id="pam-box-24">
+    <rect x="307" y="66" width="34.2" height="10.5" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+  </g>
+  <g id="labels-25">
+    <text x="16.7" y="77" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end">5′</text>
+    <text x="403.5" y="77" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">3′</text>
+    <text x="16.7" y="107" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end">3′</text>
+    <text x="403.5" y="107" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">5′</text>
+    <text x="158.7" y="30" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">Cas9 protein</text>
+    <text x="324.1" y="62" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">PAM</text>
+    <text x="250" y="122" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">seed</text>
+    <text x="298.5" y="150" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end">guide RNA</text>
+  </g>
+  <text x="3" y="172" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <g id="strand-26">
+    <path d="M12 187 L263.8 187" fill="none" stroke="#00507D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 187 L263.8 187" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="strand-27">
+    <path d="M12 219 L263.8 219" fill="none" stroke="#00507D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 219 L263.8 219" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="strand-28">
+    <path d="M281.8 187 L407.2 187" fill="none" stroke="#00507D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M281.8 187 L407.2 187" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="strand-29">
+    <path d="M281.8 219 L407.2 219" fill="none" stroke="#00507D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M281.8 219 L407.2 219" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="sequence-30">
+    <text x="18.7" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="30.1" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="41.5" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="52.9" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="64.3" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="75.7" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="87.1" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="98.5" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="109.9" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="121.3" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="132.7" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="144.1" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="155.5" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="166.9" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="178.3" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="189.7" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="201.1" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="212.5" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="223.9" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="235.3" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="246.7" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="258.1" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="287.5" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="298.9" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="310.3" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="321.7" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="333.1" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="344.5" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="355.9" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="367.3" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="378.7" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="390.1" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="401.5" y="197" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+  </g>
+  <g id="sequence-31">
+    <text x="18.7" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="30.1" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="41.5" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="52.9" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="64.3" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="75.7" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="87.1" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="98.5" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="109.9" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="121.3" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="132.7" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="144.1" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="155.5" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="166.9" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="178.3" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="189.7" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="201.1" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="212.5" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="223.9" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="235.3" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="246.7" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="258.1" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="287.5" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="298.9" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="310.3" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="321.7" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="333.1" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="344.5" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="355.9" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="367.3" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="378.7" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="390.1" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="401.5" y="214" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+  </g>
+  <g id="base-pairs-32">
+    <line x1="18.7" y1="200" x2="18.7" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="30.1" y1="200" x2="30.1" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="41.5" y1="200" x2="41.5" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="52.9" y1="200" x2="52.9" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="64.3" y1="200" x2="64.3" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="75.7" y1="200" x2="75.7" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="87.1" y1="200" x2="87.1" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="98.5" y1="200" x2="98.5" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="109.9" y1="200" x2="109.9" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="121.3" y1="200" x2="121.3" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="132.7" y1="200" x2="132.7" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="144.1" y1="200" x2="144.1" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="155.5" y1="200" x2="155.5" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="166.9" y1="200" x2="166.9" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="178.3" y1="200" x2="178.3" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="189.7" y1="200" x2="189.7" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="201.1" y1="200" x2="201.1" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="212.5" y1="200" x2="212.5" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="223.9" y1="200" x2="223.9" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="235.3" y1="200" x2="235.3" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="246.7" y1="200" x2="246.7" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="258.1" y1="200" x2="258.1" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="287.5" y1="200" x2="287.5" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="298.9" y1="200" x2="298.9" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="310.3" y1="200" x2="310.3" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="321.7" y1="200" x2="321.7" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="333.1" y1="200" x2="333.1" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="344.5" y1="200" x2="344.5" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="355.9" y1="200" x2="355.9" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="367.3" y1="200" x2="367.3" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="378.7" y1="200" x2="378.7" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="390.1" y1="200" x2="390.1" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+    <line x1="401.5" y1="200" x2="401.5" y2="205" stroke="#A8A8A8" stroke-width="0.75"/>
+  </g>
+  <g id="cut-marks-33">
+    <path d="M268.8 178 L276.8 178 L272.8 186 Z" fill="#1A1A1A" stroke="none"/>
+  </g>
+  <g id="labels-34">
+    <text x="272.8" y="170" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">cut</text>
+    <rect x="316" y="189" width="34.2" height="11" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+    <text x="333.1" y="233" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">PAM</text>
+    <line x1="282.8" y1="182" x2="315" y2="182" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="282.8" y1="179" x2="282.8" y2="185" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="315" y1="179" x2="315" y2="185" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="301.9" y="175" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">3 letters</text>
+    <path d="M219.2 223 L219.2 226 L303.6 226 L303.6 223" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="261.4" y="237" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">GATA1 site</text>
+  </g>
+  <text x="3" y="261" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">c</text>
+  <g id="end-joining-35">
+    <text x="22" y="255" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">end joining</text>
+    <text x="22" y="267" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">2 letters lost</text>
+    <g id="strand-36">
+      <path d="M21 294 L182.6 294" fill="none" stroke="#00507D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M21 294 L182.6 294" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="strand-37">
+      <path d="M21 324 L182.6 324" fill="none" stroke="#00507D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M21 324 L182.6 324" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="sequence-38">
+      <text x="27.7" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+      <text x="39.1" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+      <text x="50.5" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+      <text x="61.9" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+      <text x="73.3" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+      <text x="84.7" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+      <text x="96.1" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+      <g id="changed-letter-39">
+        <rect x="103" y="296.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+        <text x="107.5" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">–</text>
+      </g>
+      <g id="changed-letter-40">
+        <rect x="114.4" y="296.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+        <text x="118.9" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">–</text>
+      </g>
+      <text x="130.3" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+      <text x="141.7" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+      <text x="153.1" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+      <text x="164.5" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+      <text x="175.9" y="304" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    </g>
+    <g id="sequence-41">
+      <text x="27.7" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+      <text x="39.1" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+      <text x="50.5" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+      <text x="61.9" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+      <text x="73.3" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+      <text x="84.7" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+      <text x="96.1" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+      <g id="changed-letter-42">
+        <rect x="103" y="311.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+        <text x="107.5" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">–</text>
+      </g>
+      <g id="changed-letter-43">
+        <rect x="114.4" y="311.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+        <text x="118.9" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">–</text>
+      </g>
+      <text x="130.3" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+      <text x="141.7" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+      <text x="153.1" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+      <text x="164.5" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+      <text x="175.9" y="319" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    </g>
+    <g id="base-pairs-44">
+      <line x1="27.7" y1="307" x2="27.7" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="39.1" y1="307" x2="39.1" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="50.5" y1="307" x2="50.5" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="61.9" y1="307" x2="61.9" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="73.3" y1="307" x2="73.3" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="84.7" y1="307" x2="84.7" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="96.1" y1="307" x2="96.1" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="107.5" y1="307" x2="107.5" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="118.9" y1="307" x2="118.9" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="130.3" y1="307" x2="130.3" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="141.7" y1="307" x2="141.7" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="153.1" y1="307" x2="153.1" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="164.5" y1="307" x2="164.5" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="175.9" y1="307" x2="175.9" y2="311" stroke="#A8A8A8" stroke-width="0.75"/>
+    </g>
+    <g id="share-bar-45">
+      <rect x="22" y="340" width="120" height="7" fill="#F2F2F2" stroke="#6E6E6E" stroke-width="0.5"/>
+      <rect x="22" y="340" width="96" height="7" fill="#6E6E6E" stroke="none"/>
+      <text x="148" y="346.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" font-weight="bold">about 80%</text>
+    </g>
+    <text x="22" y="359" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">of alleles edited at this site</text>
+  </g>
+  <g id="homology-directed-repair-46">
+    <text x="219" y="255" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">homology-directed repair</text>
+    <text x="219" y="267" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">new letters copied from a template</text>
+    <g id="template-47">
+      <g id="strand-48">
+        <path d="M218 276 L379.6 276" fill="none" stroke="#00507D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M218 276 L379.6 276" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="sequence-49">
+        <text x="224.7" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+        <text x="236.1" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+        <text x="247.5" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+        <text x="258.9" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+        <text x="270.3" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+        <text x="281.7" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+        <g id="changed-letter-50">
+          <rect x="288.6" y="279.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+          <text x="293.1" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+        </g>
+        <g id="changed-letter-51">
+          <rect x="300" y="279.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+          <text x="304.5" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+        </g>
+        <g id="changed-letter-52">
+          <rect x="311.4" y="279.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+          <text x="315.9" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+        </g>
+        <g id="changed-letter-53">
+          <rect x="322.8" y="279.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+          <text x="327.3" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+        </g>
+        <text x="338.7" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+        <text x="350.1" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+        <text x="361.5" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+        <text x="372.9" y="287" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+      </g>
+    </g>
+    <g id="strand-54">
+      <path d="M218 304 L379.6 304" fill="none" stroke="#00507D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M218 304 L379.6 304" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="strand-55">
+      <path d="M218 334 L379.6 334" fill="none" stroke="#00507D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M218 334 L379.6 334" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="sequence-56">
+      <text x="224.7" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+      <text x="236.1" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+      <text x="247.5" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+      <text x="258.9" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+      <text x="270.3" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+      <text x="281.7" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+      <g id="changed-letter-57">
+        <rect x="288.6" y="306.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+        <text x="293.1" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+      </g>
+      <g id="changed-letter-58">
+        <rect x="300" y="306.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+        <text x="304.5" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+      </g>
+      <g id="changed-letter-59">
+        <rect x="311.4" y="306.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+        <text x="315.9" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+      </g>
+      <g id="changed-letter-60">
+        <rect x="322.8" y="306.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+        <text x="327.3" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+      </g>
+      <text x="338.7" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+      <text x="350.1" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+      <text x="361.5" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+      <text x="372.9" y="314" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+    </g>
+    <g id="sequence-61">
+      <text x="224.7" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+      <text x="236.1" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+      <text x="247.5" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+      <text x="258.9" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+      <text x="270.3" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+      <text x="281.7" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">A</text>
+      <g id="changed-letter-62">
+        <rect x="288.6" y="321.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+        <text x="293.1" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+      </g>
+      <g id="changed-letter-63">
+        <rect x="300" y="321.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+        <text x="304.5" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+      </g>
+      <g id="changed-letter-64">
+        <rect x="311.4" y="321.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+        <text x="315.9" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+      </g>
+      <g id="changed-letter-65">
+        <rect x="322.8" y="321.69" width="9" height="9.52" fill="#ECB78C" stroke="#1A1A1A" stroke-width="0.75"/>
+        <text x="327.3" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+      </g>
+      <text x="338.7" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">G</text>
+      <text x="350.1" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">T</text>
+      <text x="361.5" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+      <text x="372.9" y="329" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle">C</text>
+    </g>
+    <g id="base-pairs-66">
+      <line x1="224.7" y1="317" x2="224.7" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="236.1" y1="317" x2="236.1" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="247.5" y1="317" x2="247.5" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="258.9" y1="317" x2="258.9" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="270.3" y1="317" x2="270.3" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="281.7" y1="317" x2="281.7" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="293.1" y1="317" x2="293.1" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="304.5" y1="317" x2="304.5" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="315.9" y1="317" x2="315.9" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="327.3" y1="317" x2="327.3" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="338.7" y1="317" x2="338.7" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="350.1" y1="317" x2="350.1" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="361.5" y1="317" x2="361.5" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+      <line x1="372.9" y1="317" x2="372.9" y2="321" stroke="#A8A8A8" stroke-width="0.75"/>
+    </g>
+    <path d="M310.2 291 L310.2 298" fill="none" stroke="#6E6E6E" stroke-width="1.1"/>
+    <path d="M310.2 302 L308.28 298 L312.12 298 Z" fill="#6E6E6E" stroke="none"/>
+    <text x="384.6" y="287" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">template</text>
+    <g id="share-bar-67">
+      <rect x="219" y="344" width="120" height="7" fill="#F2F2F2" stroke="#6E6E6E" stroke-width="0.5"/>
+      <rect x="219" y="344" width="22.8" height="7" fill="#6E6E6E" stroke="none"/>
+      <text x="345" y="350.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" font-weight="bold">19%</text>
+    </g>
+    <text x="219" y="363" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" xml:space="preserve">of alleles, measured at <tspan font-style="italic">HBB</tspan></text>
+  </g>
 </svg>

@@ -1,0 +1,6 @@
+# percent of alleles or cellular DNA from fda_exacel_bla (80), dever2016 (19), komor2016 and anzalone2019, as listed in docs/upgrade/ch09.md; different cells and sites
+editor,intended_low,intended_high,indels_low,indels_high
+"Cas9 end joining, BCL11A site",80,80,,
+"Cas9 template copy, HBB",19,19,,
+"base editor, four cell lines",15,75,0,1
+"prime editor, HEK293T cells",20,50,1,10
