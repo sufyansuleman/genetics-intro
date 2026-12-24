@@ -5,6 +5,7 @@ CLAUDE.md
 
 # Planning notes — local only
 course-build-spec.md
+docs/
 _book/
 .quarto/
 _freeze/
