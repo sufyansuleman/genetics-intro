@@ -12,8 +12,8 @@
 <circle cx="36" cy="156" r="15" fill="#fff" stroke="#000" stroke-width="2"/>
 <text x="36" y="162" font-size="18" font-weight="700" text-anchor="middle">a</text>
 <text x="64" y="155" font-size="16" font-weight="700" letter-spacing="0.5">PATIENT AND TEST</text>
-<text x="64" y="176" font-size="16" font-weight="700">Carrier screening, <tspan font-style="italic">HBB</tspan> gene, sequencing of all coding regions</text>
-<text x="64" y="201" font-size="16">Tested because her brother has β-thalassemia. The test reads all coding parts of <tspan font-style="italic">HBB</tspan>.</text>
+<text x="64" y="176" font-size="16" font-weight="700">Carrier screening, <tspan font-style="italic">HBB</tspan> gene, sequencing of the whole gene</text>
+<text x="64" y="201" font-size="16">Tested because her brother has β-thalassemia. It reads the coding parts, the introns and the promoter.</text>
 </g>
 <g id="callout-b">
 <rect x="10" y="219" width="740" height="101" fill="#f1f3f5" stroke="#6c757d" stroke-width="1.5"/>

@@ -15,7 +15,7 @@ Session counts assume sessions of 45 minutes and are suggestions. Shorten them b
 | Chapter | Title | Suggested sessions | Activity |
 |:--|:----------------------|:--:|:------------------|
 | 0 | Introduction: similar yet different | 1 | Guess, then calculate |
-| 1 | DNA, chromosomes and the genome | 2 | Extract DNA from strawberries |
+| 1 | DNA, chromosomes and the genome | 2 | Test three models of DNA copying |
 | 2 | From gene to protein | 2 | Translate on paper |
 | 3 | Principles of inheritance | 2 | Coin babies |
 | 4 | Family trees and patterns of inheritance | 2 | Draw a family tree |
@@ -83,26 +83,52 @@ Students write down, without discussing it, what percentage of DNA letters they 
 
 1. Trace the levels of organization from the body to cells, the nucleus, chromosomes, DNA and base pairs.
 2. Describe the structure of DNA: four bases, two strands, and the base-pairing rules.
-3. State that most human cells carry 46 chromosomes in 23 pairs, one set inherited from each parent.
+3. Describe the human chromosome set and how DNA is packed into chromosomes.
 4. Explain why the bases pair as they do, and how this allows DNA to be copied accurately.
 5. Describe how mitochondrial DNA differs from the DNA in the nucleus.
 6. Explain why nearly every cell carries the same genome, and name the exceptions.
+7. Describe two experiments that identified DNA as the genetic material, and one that showed how it is copied.
+8. Explain why the last parts of the human genome were hard to read, and what a pangenome is.
 
 ### Timing
 
-- Reading: 20 minutes
-- Activity: 20 minutes
+- Reading: 30 minutes
+- Activity: 25 minutes
 - Quiz and practice cases: 15 minutes
+- Concept questions, problems and data interpretation: about 60 minutes, best set as homework or for a second session
+- Optional laboratory activity: 20 minutes
 
 ### Activity
 
-**Extract DNA from strawberries.**
+**Test three models of DNA copying.** Materials: paper and two colored pens.
+
+Safety: No hazards.
+
+Students draw what each model predicts before they look at the results of the Meselson–Stahl experiment. Ask them to keep that figure covered until step 3.
+
+Answer key (shares of the DNA in each band):
+
+| Model | After 1 generation | After 2 generations | After 3 generations |
+|---|---|---|---|
+| Conservative | 1/2 heavy, 1/2 light | 1/4 heavy, 3/4 light | 1/8 heavy, 7/8 light |
+| Semiconservative | All intermediate | 1/2 intermediate, 1/2 light | 1/4 intermediate, 3/4 light |
+| Dispersive | One band, half heavy nitrogen | One band, 1/4 heavy nitrogen | One band, 1/8 heavy nitrogen |
+
+Step 3: The single intermediate band after one generation excludes the conservative model. The dispersive model fits until the second generation, when two separate bands appear. Step 4: Each intermediate molecule has one heavy and one light strand, and both are paired with a new heavy strand. Half of the DNA is therefore heavy and half is intermediate.
+
+**Optional laboratory activity: extract DNA from strawberries.** This activity is adapted from teaching protocols published by the National Human Genome Research Institute and the US Department of Agriculture [@nhgri_strawberry; @usda_strawberry].
 
 Materials: 2–3 strawberries; a sealable plastic bag; 2 teaspoons (10 mL) of dish detergent; 1 teaspoon (5 g) of salt; ½ cup (about 120 mL) of water; a coffee filter; a clear glass or cup; about 100 mL of rubbing alcohol (isopropyl alcohol, 70% or stronger), chilled in the freezer beforehand; a wooden skewer or toothpick.
 
 Safety: Rubbing alcohol (isopropyl alcohol) is flammable and poisonous if swallowed. Keep it away from flames, do not drink it, and have an adult handle it when children take part.
 
-Students should see white, cloudy strands form where the alcohol and the strawberry liquid meet. The chapter explains that the detergent breaks open the cell and nuclear membranes, the salt helps the DNA molecules clump together, and DNA does not dissolve in alcohol. Each strand is a tangle of millions of DNA molecules mixed with other cell material, not a single molecule.
+1. Mix the water, detergent and salt. This is the extraction solution.
+2. Put the strawberries in the bag, add 2 tablespoons (30 mL) of the solution, seal the bag and mash the fruit thoroughly for a minute or two.
+3. Pour the mash through the coffee filter into the glass.
+4. Slowly pour an equal volume of cold rubbing alcohol down the side of the glass so that it forms a layer on top. Do not stir.
+5. Wait a few minutes. White, cloudy strands form where the two layers meet. Lift them out with the skewer.
+
+The detergent breaks open the cell and nuclear membranes. The salt helps the DNA molecules clump together. DNA does not dissolve in alcohol, so it comes out of solution at the boundary. Each strand is a tangle of millions of DNA molecules mixed with other cell material, not a single molecule.
 
 ### Discussion questions
 
@@ -113,7 +139,7 @@ Students should see white, cloudy strands form where the alcohol and the strawbe
 ### Worksheet
 
 1. Most human cells have ______ chromosomes, arranged in ______ pairs. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-2. Write the partner strand for the template strand ATGCCGTA. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. Write the partner strand for the template strand 5′-ATGCCGTA-3′, and label its ends. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 3. Put these in order from largest to smallest: nucleus, body, base pair, cell, chromosome, organ, DNA double helix. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 4. Explain how base pairing makes it possible to copy DNA. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 5. Name one exception to the rule that every cell carries the same genome. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -122,7 +148,7 @@ Students should see white, cloudy strands form where the alcohol and the strawbe
 
 ::: {.callout-note collapse="true" title="Worksheet answers"}
 1. 46 chromosomes, in 23 pairs.
-2. TACGGCAT (A pairs with T, and G pairs with C).
+2. 3′-TACGGCAT-5′ (A pairs with T, and G pairs with C).
 3. Body, organ, cell, nucleus, chromosome, DNA double helix, base pair.
 4. The two strands separate and each serves as a template. Enzymes place the matching base opposite each letter (A opposite T, G opposite C), so each new molecule has the same sequence as the original.
 5. Any one of these: mature red blood cells lose their nucleus and carry no nuclear DNA, eggs and sperm carry 23 chromosomes instead of 46, or small changes arise in individual cells during life.
@@ -256,7 +282,7 @@ Materials: paper, a pencil and a ruler.
 
 Safety: No hazards. Use the hypothetical family in the chapter rather than your own, because family trees can reveal private information, such as adoption or unknown relatives.
 
-Students read the description that the mother of the affected girl gives at the clinic. They draw the family with the standard symbols, starting with the oldest generation at the top. They number the generations and the people, mark the proband and add a dot to the people who must be carriers. They write "2/3" next to the brother of the affected girl and say which other people might be carriers. They then compare their drawing with the full family tree in the "When parents are related: consanguinity" section. Only the girl's two parents must be carriers. Each of them received the allele from a parent, most likely from the two brothers, who could have inherited it from the same ancestor. The parents' brothers and sisters, and their children, might also be carriers.
+Students read the description that the mother of the affected girl gives at the clinic. They draw the family with the standard symbols, starting with the oldest generation at the top. They number the generations and the people, mark the proband and fill the left half of the symbols of the people who must be carriers. They write "2/3" next to the brother of the affected girl and say which other people might be carriers. They then compare their drawing with the full family tree in the "When parents are related" section. Only the girl's two parents must be carriers. Each of them received the allele from a parent, most likely from the two brothers, who could have inherited it from the same ancestor. The parents' brothers and sisters, and their children, might also be carriers.
 
 ### Discussion questions
 

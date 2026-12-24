@@ -9,12 +9,13 @@ local repeated = {
   ["Introduction"] = true, ["Recap"] = true, ["Learning objectives"] = true, ["Activity"] = true,
   ["Self-assessment"] = true, ["Common misconception"] = true, ["Common misconceptions"] = true,
   ["In depth"] = true, ["Practice cases"] = true, ["Summary"] = true,
+  ["Concept questions"] = true, ["Problems"] = true, ["Data interpretation"] = true,
 }
 
 local function Header(el)
   if el.level ~= 2 then return nil end
   local title = pandoc.utils.stringify(el.content)
-  if repeated[title] or title:match("^Next:") or title == "Where to go from here" then
+  if repeated[title] or title == "Coming next" or title == "Where to go from here" then
     for _, c in ipairs({ "unnumbered", "unlisted" }) do
       if not el.classes:includes(c) then el.classes:insert(c) end
     end

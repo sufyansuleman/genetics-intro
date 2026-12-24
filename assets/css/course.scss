@@ -72,6 +72,14 @@ figcaption, .figure-caption { color: #555f69; }
   .case-real { color: $oi-blue; }
   .case-hypothetical { color: #a34700; // darkened vermillion, 4.5:1 on tinted box
     border-style: dashed; }
+}
+// Exercises: no box and no frame.
+.exercise {
+  margin: 1.5rem 0;
+  > :last-child { margin-bottom: 0; }
+}
+// Collapsed answers in practice cases and exercises.
+.practice-case, .exercise {
   details.answer {
     margin-top: .75rem;
     border-top: 1px solid #adb5bd;

@@ -55,7 +55,8 @@ export function affectedCount(u, pct) {
 
 export function familyMarkup(u, pct) {
   const aff = new Set(CARRIER_IDS.filter((id, k) => u[k] < pct / 100));
-  const people = FAMILY.map((p) => ({ ...p, affected: aff.has(p.id) }));
+  // Dominant variant: no half fill. A vertical line marks a person with the variant but no symptoms.
+  const people = FAMILY.map((p) => ({ ...p, carrier: false, noSymptoms: p.carrier, affected: aff.has(p.id) }));
   const d = pedigreeSvg(people, LAYOUT);
   const a = aff.size;
   const desc = T.chartDesc.replace("{carriers}", String(a));

@@ -47,8 +47,8 @@ After this chapter, you should be able to:
 
 The system has two parts:
 
-- A **guide RNA**: a short piece of RNA whose bases match the target DNA sequence. It pairs with the DNA by the usual base-pairing rules, with U in place of T (Chapter 2).
-- **Cas9**: a protein that acts like molecular scissors. The guide leads Cas9 to the matching sequence, and Cas9 cuts both strands of the DNA there (@fig-ch09-crispr-steps).
+- A **guide RNA**, a short piece of RNA whose bases match the target DNA sequence. It pairs with the DNA by the usual base-pairing rules, with U in place of T (Chapter 2).
+- **Cas9**, a protein that acts like molecular scissors. The guide leads Cas9 to the matching sequence, and Cas9 cuts both strands of the DNA there (@fig-ch09-crispr-steps).
 
 A cut DNA molecule is dangerous for a cell, so the cell repairs it. A quick repair often adds or removes a few letters at the cut. This usually breaks the gene, so it no longer makes a working protein. If scientists also supply a piece of DNA with the sequence they want, the cell can sometimes copy it into the gap. In this way, a new sequence can be written in.
 
@@ -56,7 +56,7 @@ CRISPR is not perfect. Cas9 can also cut at a place that only resembles the targ
 
 ![How CRISPR edits DNA. The drawing is simplified, because a real guide matches about 20 letters.](../assets/svg/ch09-crispr-steps.svg){#fig-ch09-crispr-steps fig-alt="Three steps shown on a DNA sequence. Find: Cas9 holds the DNA open, and the guide RNA pairs with one strand, with U in place of T. Cut: both strands are cut at the same place. Repair has two outcomes. In a quick repair, two letters are lost, and the gene usually stops working. In a repair with a supplied template, four new letters are written in."}
 
-## Body cells or reproductive cells: somatic and germline editing
+## Editing body cells or reproductive cells
 
 **Somatic editing** changes **somatic cells**, the body cells of one person, such as blood or liver cells. The change can treat that person, but it is not passed on, because their eggs or sperm are not changed.
 
@@ -64,7 +64,7 @@ CRISPR is not perfect. Cas9 can also cut at a place that only resembles the targ
 
 ![Somatic editing changes one person and is not passed on. Germline editing can be passed on to future generations.](../assets/svg/ch09-somatic-germline.svg){#fig-ch9-somatic-germline fig-alt="Two family trees side by side. Left, somatic editing: one person in the middle generation is marked as edited, and their children are not edited. Right, germline editing: an edited embryo grows into a person, and the edit is passed to that person's children and to one of the two grandchildren."}
 
-## Editing blood cells: the first approved CRISPR therapy
+## The first approved CRISPR therapy
 
 Before birth, a baby makes **fetal hemoglobin**, which uses γ-globin instead of β-globin (Chapter 2). After birth, a gene called *BCL11A* helps switch fetal hemoglobin off. People with sickle cell disease or β-thalassemia have problems only with β-globin, so if their red blood cells kept making fetal hemoglobin, the disease would be much milder.
 
@@ -76,7 +76,7 @@ The UK approved exa-cel in November 2023, and the US followed in December 2023 a
 
 Not everyone who could benefit can get the treatment. Its list price in the US is 2.2 million dollars [@exacelprice2025], and it needs a specialized hospital. In 2010, about three in four of all babies born with two copies of the sickle cell variant were born in sub-Saharan Africa [@piel2013hbs].
 
-![How exa-cel works: the patient's own blood stem cells are edited outside the body and returned.](../assets/svg/ch09-exacel.svg){#fig-ch9-exacel fig-alt="Five steps in a line. Blood stem cells are collected from the patient. In a laboratory, CRISPR cuts the switch region inside BCL11A. Chemotherapy clears the old bone marrow. The edited cells are put back. New red blood cells make fetal hemoglobin. Only body cells are changed, so the change is not passed on to children."}
+![How exa-cel works. The patient's own blood stem cells are edited outside the body and returned.](../assets/svg/ch09-exacel.svg){#fig-ch9-exacel fig-alt="Five steps in a line. Blood stem cells are collected from the patient. In a laboratory, CRISPR cuts the switch region inside BCL11A. Chemotherapy clears the old bone marrow. The edited cells are put back. New red blood cells make fetal hemoglobin. Only body cells are changed, so the change is not passed on to children."}
 
 ## The 2018 gene-edited babies
 
@@ -156,9 +156,9 @@ youDecide()
 ::: {.activity safety="No hazards. Nobody has to share personal or family information. Respect every view."}
 **Where do you stand?**
 
-**Materials:** a line of tape on the floor, with the sign "Agree" at one end and "Disagree" at the other.
+**Materials.** A line of tape on the floor, with the sign "Agree" at one end and "Disagree" at the other.
 
-1. Your teacher reads a statement, for example: "Parents should be allowed to edit embryos to prevent a serious disease," or "Police should be allowed to search genealogy databases."
+1. Your teacher reads a statement, for example, "Parents should be allowed to edit embryos to prevent a serious disease," or "Police should be allowed to search genealogy databases."
 2. Stand at the point on the line that matches your view.
 3. A few people at different points explain their reasons.
 4. If someone's reason changes your mind, move. Afterward, say what moved you.
@@ -213,13 +213,13 @@ In the US, does GINA stop a life insurance company from using your genetic test 
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception: “Gene editing can fix any genetic condition”"}
+::: {.callout-warning title="“Gene editing can fix any genetic condition”"}
 CRISPR is a powerful tool, but it has limits. Many traits and diseases depend on thousands of variants plus the environment (Chapter 6), so there is no single gene to fix. The edit must also reach the right cells. Blood stem cells can be taken out and returned, but this is much harder for the brain or heart.
 :::
 
 ## In depth
 
-::: {.callout-note title="In depth: base editing, a method without a double cut" collapse="true"}
+::: {.callout-note title="Base editing, a method without a double cut" collapse="true"}
 Cutting both DNA strands can cause unwanted changes at the cut. **Base editors** are newer tools that change a single DNA letter, for example C to T, without cutting both strands.
 
 A baby boy was born with severe carbamoyl-phosphate synthetase 1 (CPS1) deficiency. In this rare condition, the body cannot clear ammonia, a toxic waste made when protein is broken down. About half of babies with the severe form die in early infancy. Doctors and scientists designed a base editor to correct his specific variant. The whole therapy was developed in about six months, while he was still a baby [@musunuru2025].
@@ -283,6 +283,6 @@ Two partners are both carriers of a β-thalassemia variant. Their first child ha
 - Laws such as GINA limit **genetic discrimination**, but they have gaps that differ between countries. Companies that hold DNA data can be sold or attacked.
 - People reason differently about gene editing, depending on their values and their own experience. Several views share caution about heritable changes.
 
-## Next: One family at the genetics clinic
+## Coming next
 
-You now have all the tools of this book: DNA, genes, inheritance, family trees, variants, many genes, populations, testing and editing. In Chapter 10, you will use them all to follow one family from their first questions to their answers.
+You now have all the tools of this book, from DNA, genes, inheritance, family trees, variants, many genes, populations, testing and editing. In Chapter 10, you will use them all to follow one family from their first questions to their answers.

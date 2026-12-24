@@ -55,9 +55,10 @@ format:
       - assets/pdf-button.html
     toc: true
     number-sections: false
+    csl: assets/ieee.csl
   typst:
     toc: true
-    bibliographystyle: chicago-author-date
+    bibliographystyle: ieee
     include-in-header:
       text: |
         #show outline: none

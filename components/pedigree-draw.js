@@ -1,8 +1,9 @@
 // Shared pedigree drawing helper (NSGC conventions). Pure functions that return SVG markup
 // strings, so it works in the browser widgets and in Node scripts that make the static figures.
-//   square = male, circle = female; black fill = affected; central dot = carrier;
+//   square = male, circle = female; black fill = affected; left half black = carrier (recessive);
+//   vertical line = has a dominant variant, no symptoms;
 //   slash = deceased; double line = partners who are blood relatives.
-// Names: "|" marks a line break. People: { id, sex: "m"|"f", gen (0-based), x (slot units), affected, carrier, deceased,
+// Names: "|" marks a line break. People: { id, sex: "m"|"f", gen (0-based), x (slot units), affected, carrier, noSymptoms, deceased,
 //           parents: [id, id], partner: id, consanguineous, name, proband }
 
 export const INK = "#000";
@@ -10,13 +11,18 @@ export const ROMAN = ["I", "II", "III", "IV", "V", "VI"];
 
 const n = (v) => Math.round(v * 10) / 10;
 
-export function symbolSvg({ x, y, sex, affected = false, carrier = false, deceased = false, size = 36 }) {
+export function symbolSvg({ x, y, sex, affected = false, carrier = false, noSymptoms = false, deceased = false, size = 36 }) {
   const r = size / 2;
   const fill = affected ? INK : "#fff";
   let s = sex === "m"
     ? `<rect x="${n(x - r)}" y="${n(y - r)}" width="${size}" height="${size}" fill="${fill}" stroke="${INK}" stroke-width="2"/>`
     : `<circle cx="${n(x)}" cy="${n(y)}" r="${r}" fill="${fill}" stroke="${INK}" stroke-width="2"/>`;
-  if (carrier) s += `<circle cx="${n(x)}" cy="${n(y)}" r="${n(size * 0.12)}" fill="${INK}"/>`;
+  if (carrier && !affected) {
+    s += sex === "m"
+      ? `<rect x="${n(x - r)}" y="${n(y - r)}" width="${n(r)}" height="${size}" fill="${INK}"/>`
+      : `<path d="M${n(x)},${n(y - r)} A${r},${r} 0 0 0 ${n(x)},${n(y + r)} Z" fill="${INK}"/>`;
+  }
+  if (noSymptoms && !affected) s += lineSvg(x, y - r, x, y + r);
   if (deceased) {
     s += `<line x1="${n(x - r - 5)}" y1="${n(y + r + 5)}" x2="${n(x + r + 5)}" y2="${n(y - r - 5)}" stroke="${INK}" stroke-width="2"/>`;
   }
@@ -79,7 +85,7 @@ export function pedigreeSvg(people, o = {}) {
     const dash = c.dashed ? `stroke-dasharray="6 4"` : "";
     if (c.double) coupleSvg += lineSvg(x1, y - 3, x2, y - 3) + lineSvg(x1, y + 3, x2, y + 3);
     else coupleSvg += lineSvg(x1, y, x2, y, dash);
-    if (c.label) labelSvg += `<text x="${n(mx)}" y="${n(y - 8)}" font-size="${fs}" text-anchor="middle" font-style="italic">${c.label}</text>`;
+    if (c.label) labelSvg += `<text x="${n(mx)}" y="${n(y - (c.double ? 11 : 8))}" font-size="${fs}" text-anchor="middle" font-style="italic">${c.label}</text>`;
     const kids = people.filter((p) => p.parents && key(p.parents[0], p.parents[1]) === k);
     const barY = Y(L.gen + 1) - r - 16;
     info.couples[k] = { mx, y, barY, kids: kids.map((p) => p.id), a: c.a, b: c.b };
@@ -94,7 +100,7 @@ export function pedigreeSvg(people, o = {}) {
   let symSvg = "", nameSvg = "";
   people.forEach((p) => {
     const x = X(p.x), y = Y(p.gen);
-    symSvg += `<g id="${p.id}">` + symbolSvg({ x, y, sex: p.sex, affected: p.affected, carrier: p.carrier, deceased: p.deceased, size });
+    symSvg += `<g id="${p.id}">` + symbolSvg({ x, y, sex: p.sex, affected: p.affected, carrier: p.carrier, noSymptoms: p.noSymptoms, deceased: p.deceased, size });
     if (p.proband) symSvg += probandSvg({ x, y, sex: p.sex, size, fontSize: fs });
     symSvg += `</g>`;
     if (names && p.name) {   // "|" in a name starts a new line

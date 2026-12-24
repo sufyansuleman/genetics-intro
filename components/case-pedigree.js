@@ -38,7 +38,7 @@ const FAMILY = [
   { ...person("iv5", "IV-5|" + NOTE_DIABETES, "m", 3, 6, ["iii7", "iii8"]), step: 4 },
   { ...person("iv6", "IV-6", "f", 3, 7, ["iii7", "iii8"]), step: 4 },
 ];
-const CARRIERS = { iii5: 5, iii6: 5, iv2: 6 };         // id -> step that adds the carrier dot
+const CARRIERS = { iii5: 5, iii6: 5, iv2: 6 };         // id -> step that adds the carrier half fill
 const TESTED_NOTE = { iv1: 6 };                        // id -> step that adds the "tested" note
 const LAYOUT = { size: 40, unit: 92, pitch: 128, left: 50, fontSize: 16, names: true, right: 16 };
 
@@ -55,7 +55,7 @@ export function pedigreeAt(stage) {
   });
   if (!people.length) return { body: "", width: full.width, height: full.height };
   const minX = Math.min(...people.map((p) => p.x));
-  const extra = ids.has("iv1") && ids.has("iv2") ? [{ a: "iv1", b: "iv2", dashed: true, label: T.engaged }] : [];
+  const extra = ids.has("iv1") && ids.has("iv2") ? [{ a: "iv1", b: "iv2", double: true, label: T.engaged }] : [];
   const d = pedigreeSvg(people, { ...LAYOUT, left: LAYOUT.left + minX * LAYOUT.unit, extraCouples: extra });
   return { body: d.body, width: full.width, height: full.height };
 }

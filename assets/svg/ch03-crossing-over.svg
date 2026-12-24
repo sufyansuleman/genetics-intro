@@ -1,34 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="456" viewBox="0 0 900 456" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-<title id="t">Crossing over in one person’s chromosome pair</title>
-<desc id="d">One person’s chromosome pair. Before: a plain blue chromosome from this person’s mother and a hatched yellow chromosome from this person’s father lie side by side. Crossing over: their ends cross and matching pieces are swapped. After: one chromosome is blue with a yellow end and the other yellow with a blue end, each a new combination.</desc>
-<defs><pattern id="hatchO" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#E69F00"/><rect width="2.5" height="8" fill="#6b4a00"/></pattern></defs>
-<g id="headings" font-size="22" font-weight="700" fill="#111">
-<text x="10" y="28">Before</text><text x="10" y="176">Crossing over</text><text x="10" y="340">After</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425 246" width="850" height="492" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Crossing over between copied chromosomes</title>
+<desc id="d">a: a pair of chromosomes after copying, the mother’s in blue and the father’s in hatched amber, each with two sister chromatids joined at the centromere. b: one chromatid of each chromosome crosses with the other. c: the four resulting chromatids, two unchanged and two recombinant.</desc>
+<defs><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#E69F00"/><rect width="1.4" height="5" fill="#6b4a00"/></pattern></defs>
+<g id="panel-letters" font-size="11" font-weight="700" fill="#111"><text x="4" y="14">a</text><text x="152" y="14">b</text><text x="286" y="14">c</text></g>
+<g id="panel-a" fill="none"><path d="M33.5,34 L33.5,70 C33.5,82 37.5,84 37.5,92 C37.5,100 33.5,102 33.5,114 L33.5,184" stroke="#111" stroke-width="9.5" stroke-linecap="round"/><path d="M33.5,34 L33.5,70 C33.5,82 37.5,84 37.5,92 C37.5,100 33.5,102 33.5,114 L33.5,184" stroke="#0072B2" stroke-width="8" stroke-linecap="round"/><path d="M50.5,34 L50.5,70 C50.5,82 46.5,84 46.5,92 C46.5,100 50.5,102 50.5,114 L50.5,184" stroke="#111" stroke-width="9.5" stroke-linecap="round"/><path d="M50.5,34 L50.5,70 C50.5,82 46.5,84 46.5,92 C46.5,100 50.5,102 50.5,114 L50.5,184" stroke="#0072B2" stroke-width="8" stroke-linecap="round"/><path d="M85.5,34 L85.5,70 C85.5,82 89.5,84 89.5,92 C89.5,100 85.5,102 85.5,114 L85.5,184" stroke="#111" stroke-width="9.5" stroke-linecap="round"/><path d="M85.5,34 L85.5,70 C85.5,82 89.5,84 89.5,92 C89.5,100 85.5,102 85.5,114 L85.5,184" stroke="url(#hatch)" stroke-width="8" stroke-linecap="round"/><path d="M102.5,34 L102.5,70 C102.5,82 98.5,84 98.5,92 C98.5,100 102.5,102 102.5,114 L102.5,184" stroke="#111" stroke-width="9.5" stroke-linecap="round"/><path d="M102.5,34 L102.5,70 C102.5,82 98.5,84 98.5,92 C98.5,100 102.5,102 102.5,114 L102.5,184" stroke="url(#hatch)" stroke-width="8" stroke-linecap="round"/><ellipse cx="42" cy="92" rx="10" ry="4" fill="#444" stroke="#111" stroke-width="0.75"/><ellipse cx="94" cy="92" rx="10" ry="4" fill="#444" stroke="#111" stroke-width="0.75"/></g>
+<g id="labels-a" font-size="9" fill="#111">
+<path d="M33.5,29 V23 H50.5 V29" fill="none" stroke="#777" stroke-width="0.5"/>
+<text x="24" y="14">sister chromatids</text>
+<line x1="104" y1="92" x2="111" y2="92" stroke="#777" stroke-width="0.5"/>
+<text x="113" y="95">centromere</text>
+<text x="42" y="199" text-anchor="middle">mother’s</text><text x="94" y="199" text-anchor="middle">father’s</text>
 </g>
-<g id="before" stroke="#111" stroke-width="2">
-<rect x="290" y="40" width="420" height="28" rx="14" fill="#0072B2"/>
-<rect x="290" y="86" width="420" height="28" rx="14" fill="#E69F00" stroke="none"/><rect x="290" y="86" width="420" height="28" rx="14" fill="url(#hatchO)"/>
+<g id="panel-b" fill="none"><path d="M177.5,34 L177.5,70 C177.5,82 181.5,84 181.5,92 C181.5,100 177.5,102 177.5,114 L177.5,184" stroke="#111" stroke-width="9.5" stroke-linecap="round"/><path d="M177.5,34 L177.5,70 C177.5,82 181.5,84 181.5,92 C181.5,100 177.5,102 177.5,114 L177.5,184" stroke="#0072B2" stroke-width="8" stroke-linecap="round"/><path d="M240.5,34 L240.5,70 C240.5,82 236.5,84 236.5,92 C236.5,100 240.5,102 240.5,114 L240.5,184" stroke="#111" stroke-width="9.5" stroke-linecap="round"/><path d="M240.5,34 L240.5,70 C240.5,82 236.5,84 236.5,92 C236.5,100 240.5,102 240.5,114 L240.5,184" stroke="url(#hatch)" stroke-width="8" stroke-linecap="round"/><path d="M223.5,34 L223.5,70 C223.5,82 227.5,84 227.5,92 C227.5,100 223.5,102 223.5,114 L223.5,128 C223.5,146 194.5,142 194.5,160 L194.5,184" stroke="#111" stroke-width="9.5" stroke-linecap="round"/><path d="M223.5,34 L223.5,70 C223.5,82 227.5,84 227.5,92 C227.5,100 223.5,102 223.5,114 L223.5,128 C223.5,146 194.5,142 194.5,160 L194.5,184" stroke="url(#hatch)" stroke-width="8" stroke-linecap="round"/><path d="M194.5,34 L194.5,70 C194.5,82 190.5,84 190.5,92 C190.5,100 194.5,102 194.5,114 L194.5,128 C194.5,146 223.5,142 223.5,160 L223.5,184" stroke="#111" stroke-width="9.5" stroke-linecap="round"/><path d="M194.5,34 L194.5,70 C194.5,82 190.5,84 190.5,92 C190.5,100 194.5,102 194.5,114 L194.5,128 C194.5,146 223.5,142 223.5,160 L223.5,184" stroke="#0072B2" stroke-width="8" stroke-linecap="round"/><ellipse cx="186" cy="92" rx="10" ry="4" fill="#444" stroke="#111" stroke-width="0.75"/><ellipse cx="232" cy="92" rx="10" ry="4" fill="#444" stroke="#111" stroke-width="0.75"/></g>
+<g id="labels-b" font-size="9" fill="#111">
+<line x1="209" y1="151" x2="209" y2="197" stroke="#777" stroke-width="0.5"/>
+<text x="209" y="208" text-anchor="middle">crossing over</text>
 </g>
-<g font-size="20" fill="#111">
-<text x="10" y="61">from this person’s mother</text>
-<text x="10" y="107">from this person’s father</text>
+<g id="panel-c" fill="none"><path d="M306,34 L306,184" stroke="#111" stroke-width="9.5" stroke-linecap="round"/><path d="M306,34 L306,184" stroke="#0072B2" stroke-width="8" stroke-linecap="round"/><ellipse cx="306" cy="92" rx="6" ry="4" fill="#444" stroke="#111" stroke-width="0.75"/><path d="M328,34 L328,184" stroke="#111" stroke-width="9.5" stroke-linecap="round"/><path d="M328,34 L328,184" stroke="url(#hatch)" stroke-width="8" stroke-linecap="round"/><ellipse cx="328" cy="92" rx="6" ry="4" fill="#444" stroke="#111" stroke-width="0.75"/><path d="M376,34 L376,184" stroke="#111" stroke-width="9.5" stroke-linecap="round"/><path d="M376,34 L376,144" stroke="#0072B2" stroke-width="8" stroke-linecap="butt"/><circle cx="376" cy="34" r="4" fill="#0072B2"/><path d="M376,144 L376,184" stroke="url(#hatch)" stroke-width="8" stroke-linecap="butt"/><circle cx="376" cy="184" r="4" fill="url(#hatch)"/><ellipse cx="376" cy="92" rx="6" ry="4" fill="#444" stroke="#111" stroke-width="0.75"/><path d="M398,34 L398,184" stroke="#111" stroke-width="9.5" stroke-linecap="round"/><path d="M398,34 L398,144" stroke="url(#hatch)" stroke-width="8" stroke-linecap="butt"/><circle cx="398" cy="34" r="4" fill="url(#hatch)"/><path d="M398,144 L398,184" stroke="#0072B2" stroke-width="8" stroke-linecap="butt"/><circle cx="398" cy="184" r="4" fill="#0072B2"/><ellipse cx="398" cy="92" rx="6" ry="4" fill="#444" stroke="#111" stroke-width="0.75"/></g>
+<g id="labels-c" font-size="9" fill="#111">
+<path d="M302,192 V197 H332 V192 M372,192 V197 H402 V192" fill="none" stroke="#777" stroke-width="0.5"/>
+<text x="317" y="208" text-anchor="middle">unchanged</text><text x="387" y="208" text-anchor="middle">recombinant</text>
 </g>
-<line x1="500" y1="126" x2="500" y2="150" stroke="#333" stroke-width="2.5"/>
-<path d="M500 160 L493 147 L507 147 Z" fill="#333"/>
-<g id="during" stroke="#111" stroke-width="2" stroke-linejoin="round">
-<path d="M304 188 L520 188 L580 234 L696 234 A14 14 0 0 1 696 262 L570 262 L510 216 L304 216 A14 14 0 0 1 304 188 Z" fill="#0072B2"/>
-<path d="M304 234 L510 234 L570 188 L696 188 A14 14 0 0 1 696 216 L580 216 L520 262 L304 262 A14 14 0 0 1 304 234 Z" fill="#E69F00" stroke="none"/>
-<path d="M304 234 L510 234 L570 188 L696 188 A14 14 0 0 1 696 216 L580 216 L520 262 L304 262 A14 14 0 0 1 304 234 Z" fill="url(#hatchO)"/>
+<g id="key" font-size="9" fill="#111">
+<rect x="24" y="227" width="18" height="9" fill="#0072B2" stroke="#111" stroke-width="0.75"/><text x="47" y="235">from this person’s mother</text>
+<rect x="196" y="227" width="18" height="9" fill="url(#hatch)" stroke="#111" stroke-width="0.75"/><text x="219" y="235">from this person’s father</text>
 </g>
-<text x="500" y="292" font-size="20" text-anchor="middle" fill="#111">matching pieces are swapped</text>
-<line x1="500" y1="304" x2="500" y2="328" stroke="#333" stroke-width="2.5"/>
-<path d="M500 338 L493 325 L507 325 Z" fill="#333"/>
-<g id="after" stroke="#111" stroke-width="2">
-<path d="M304 362 L545 362 L545 390 L304 390 A14 14 0 0 1 304 362 Z" fill="#0072B2"/>
-<path d="M545 362 L696 362 A14 14 0 0 1 696 390 L545 390 Z" fill="#E69F00" stroke="none"/><path d="M545 362 L696 362 A14 14 0 0 1 696 390 L545 390 Z" fill="url(#hatchO)"/>
-<path d="M304 418 L545 418 L545 446 L304 446 A14 14 0 0 1 304 418 Z" fill="#E69F00" stroke="none"/><path d="M304 418 L545 418 L545 446 L304 446 A14 14 0 0 1 304 418 Z" fill="url(#hatchO)"/>
-<path d="M545 418 L696 418 A14 14 0 0 1 696 446 L545 446 Z" fill="#0072B2"/>
-</g>
-<g font-size="20" fill="#111"><text x="730" y="383">new combination</text><text x="730" y="439">new combination</text></g>
 </svg>

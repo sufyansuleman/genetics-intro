@@ -87,7 +87,10 @@ export const strings =
     "practiceCase": "Practice case",
     "real": "Real",
     "hypothetical": "Hypothetical",
-    "answer": "Answer"
+    "answer": "Answer",
+    "conceptQuestion": "Concept question",
+    "problem": "Problem",
+    "dataInterpretation": "Data interpretation"
   },
   "punnett": {
     "title": "Punnett square builder",
@@ -127,11 +130,11 @@ export const strings =
     "toggleLegend": "Choose which figure to explore",
     "optSingle": "99.9% (single letters)",
     "optLarger": "99.6% (larger variants too)",
-    "calcSingle": "0.1% of about 3 billion letters is about 3 million letters.",
+    "calcSingle": "About 1 letter in 1,300 differs. In a genome of about 3 billion letters, that is more than 2 million letters.",
     "calcLarger": "0.4% of about 3 billion letters is about 12 million letters.",
-    "perThousandSingle": "1 in 1,000 letters differs",
+    "perThousandSingle": "Fewer than 1 in 1,000 letters differ (0.1% is rounded)",
     "perThousandLarger": "4 in 1,000 letters differ",
-    "bigNumSingle": "About 3 million",
+    "bigNumSingle": "More than 2 million",
     "bigNumLarger": "About 12 million",
     "bigNumUnit": "letters differ between two people",
     "gridCaption": "A block of 1,000 letters. Large squares with a dark outline are letters that differ. Small gray dots are letters that match.",
@@ -468,8 +471,8 @@ export const strings =
       {
         "id": "test",
         "label": "Patient and test",
-        "line": "Carrier screening, HBB gene, sequencing of all coding regions",
-        "explain": "She was tested because her brother has β-thalassemia, so the family history suggests she might carry a variant. A carrier screen looks in a healthy person for one copy of a variant that causes a recessive condition. The test reads the HBB gene, which holds the instructions for β-globin, and checks every part of it that codes for protein."
+        "line": "Carrier screening, HBB gene, sequencing of the whole gene",
+        "explain": "She was tested because her brother has β-thalassemia, so the family history suggests she might carry a variant. A carrier screen looks in a healthy person for one copy of a variant that causes a recessive condition. The test reads the whole HBB gene, which holds the instructions for β-globin. It includes the introns and the promoter, because variants there can also cause disease."
       },
       {
         "id": "result",
@@ -492,7 +495,7 @@ export const strings =
       {
         "id": "limits",
         "label": "Limitations",
-        "line": "This test does not detect all possible variants; a negative result reduces but does not remove the chance of being a carrier.",
+        "line": "This test does not detect all possible variants. A negative result reduces but does not remove the chance of being a carrier.",
         "explain": "No test finds everything. If this test had found nothing, the chance of being a carrier would be lower but not zero. That leftover chance is called the residual risk. The same is true for her partner, because a negative result would lower his chance but not erase it."
       },
       {
@@ -801,7 +804,7 @@ export const strings =
           {
             "label": "A dashed line",
             "correct": false,
-            "feedback": "In this family tree, a dashed line shows an engagement."
+            "feedback": "A dashed line does not show that partners are related. Use a double line."
           }
         ],
         "alt": "Generation IV now has IV-3, a healthy boy, and IV-4. Their parents, III-5 and III-6, are in generation III, joined by a double line because they are first cousins."
@@ -850,12 +853,12 @@ export const strings =
             "feedback": "II-3 is the father of III-7, not of III-8."
           }
         ],
-        "alt": "The tree now has four generations. Generation III also has III-1 and III-2, III-3 and III-4, and III-7 and III-8. Generation IV also has IV-1, IV-2, IV-5 and IV-6. IV-1 and IV-2 are joined by a dashed line labeled engaged. The notes \"early diabetes\" are under III-8 and IV-5."
+        "alt": "The tree now has four generations. Generation III also has III-1 and III-2, III-3 and III-4, and III-7 and III-8. Generation IV also has IV-1, IV-2, IV-5 and IV-6. IV-1 and IV-2 are joined by a double line labeled engaged. The notes \"early diabetes\" are under III-8 and IV-5."
       },
       {
         "text": "The girl (IV-4) has two copies of the thalassemia variant.",
         "question": "From this family tree alone, who MUST be a carrier?",
-        "added": "carrier dots on her parents (III-5 and III-6)",
+        "added": "carrier symbols for her parents (III-5 and III-6)",
         "options": [
           {
             "label": "Her parents (III-5 and III-6)",
@@ -873,17 +876,17 @@ export const strings =
             "feedback": "III-2, III-3 and III-7 each have a 1 in 2 chance, but none must be a carrier."
           }
         ],
-        "alt": "III-5 and III-6 now have a dot in the middle of their symbols to show that they are carriers."
+        "alt": "The left half of the symbols for III-5 and III-6 is now filled to show that they are carriers."
       },
       {
         "text": "The two engaged cousins (IV-1 and IV-2) had carrier tests, which are explained later in this chapter. IV-2 is a carrier. IV-1's test found no variant. Both agreed to share their results with the clinic for the family tree.",
         "question": "How do we show IV-2's result?",
-        "added": "a carrier dot on IV-2 and the note \"tested: no variant\" under IV-1",
+        "added": "a carrier symbol for IV-2 and the note \"tested: no variant\" under IV-1",
         "options": [
           {
-            "label": "A dot in the middle of her symbol",
+            "label": "Fill the left half of her symbol",
             "correct": true,
-            "feedback": "Yes. A dot in the middle of a symbol marks a carrier, a healthy person with one copy of the variant."
+            "feedback": "Yes. A half-filled symbol marks a carrier, a healthy person with one copy of the variant."
           },
           {
             "label": "Fill her symbol",
@@ -896,7 +899,7 @@ export const strings =
             "feedback": "Her test result is useful information for the family tree."
           }
         ],
-        "alt": "The finished tree. IV-2 has a carrier dot and the note \"tested: no variant\" is under IV-1."
+        "alt": "The finished tree. The left half of the symbol for IV-2 is filled, and the note \"tested: no variant\" is under IV-1."
       }
     ]
   },
@@ -1082,14 +1085,14 @@ export const strings =
     "sliderValue": "{p}%",
     "newFamily": "New family",
     "chartTitle": "Three-generation family with a dominant variant",
-    "chartDesc": "Family tree with 13 people in three generations. The variant is passed down from the founder in generation I. Seven people carry it: {carriers} of them have the condition (filled symbols), the others carry it without the condition (dot in the middle). Six people do not carry it (plain symbols).",
-    "key": "Filled: carrier with the condition. Dot: carrier without the condition. Plain: no variant.",
+    "chartDesc": "Family tree with 13 people in three generations. The variant is passed down from the founder in generation I. Seven people carry it: {carriers} of them have the condition (filled symbols), the others carry it without the condition (vertical line through the symbol). Six people do not carry it (plain symbols).",
+    "key": "Filled: carrier with the condition. A vertical line marks a person who has the variant but no symptoms. Plain: no variant.",
     "live": "Penetrance {p}%: {a} of {n} carriers in this family have the condition.",
     "liveNew": "New family. Penetrance {p}%: {a} of {n} carriers in this family have the condition.",
     "note": "Penetrance is the share of people with a variant who develop the condition. In a single family the count varies by chance.",
     "fallback": {
       "title": "Penetrance at 50 percent: one example family",
-      "desc": "Family tree with 13 people in three generations. Seven carry an autosomal dominant variant. At 50 percent penetrance, {a} of the 7 carriers have the condition (filled symbols) and the others are carriers without it (dot)."
+      "desc": "Family tree with 13 people in three generations. Seven carry an autosomal dominant variant. At 50 percent penetrance, {a} of the 7 carriers have the condition (filled symbols) and a vertical line marks a person who has the variant but no symptoms."
     }
   },
   "freqEffectMap": {

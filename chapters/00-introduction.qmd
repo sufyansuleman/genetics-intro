@@ -31,13 +31,13 @@ The genome is often compared to an instruction book. The comparison is useful bu
 
 How similar two people are depends on what is counted. The figure of 99.9% counts only the places where one letter is replaced by another. Other differences are larger, because whole stretches of DNA can be missing, added or repeated. When these are counted as well, two people are still about 99.6% identical [@nhgri_variation].
 
-The remaining 0.4% may seem trivial (@fig-ch0-alike). Because the genome is so long, however, 0.4% of about 3 billion letters is about 12 million letters. Even the narrower figure of 0.1% amounts to about 3 million.
+The remaining 0.4% may seem trivial (@fig-ch0-alike). Because the genome is so long, however, 0.4% of about 3 billion letters is about 12 million letters. Even the narrower count of single letters, about 1 difference in every 1,300 [@snpmap2001], amounts to more than 2 million.
 
 A place in the genome where people differ is called a **variant**. You will also meet the word **mutation**. Geneticists use it for a change in DNA, but in everyday speech it suggests something harmful, so this book uses *variant* as the neutral term. Most variants have no noticeable effect. Some influence harmless traits such as eye color, and a small number change how the body works and can contribute to disease.
 
 Variants also explain part of the difference between siblings. Each parent carries two copies of the genome, but an egg or sperm cell receives only one, and that copy is a new mixture of the parent's two. Each child therefore inherits a different combination of variants, and only identical twins receive the same one. Chapter 3 shows how this mixing works. Genes are not the whole explanation, because siblings also differ in what they eat, which illnesses they catch, and many chance events during development.
 
-![Two people share most of their genome. The small fraction that differs is still millions of letters long.](../assets/svg/ch00-alike-different.svg){#fig-ch0-alike fig-alt="A long horizontal bar labeled 'shared, about 99.6 to 99.9 percent' with a thin slice at the end labeled 'different'. A magnified view of the slice reads 'about 3 to 12 million letters'."}
+![Two people share most of their genome. The small fraction that differs is still millions of letters long.](../assets/svg/ch00-alike-different.svg){#fig-ch0-alike fig-alt="A long horizontal bar labeled 'shared, about 99.6 to 99.9 percent' with a thin slice at the end labeled 'different'. A magnified view of the slice reads 'about 2 to 12 million letters'."}
 
 ## Genes and environment
 
@@ -124,16 +124,16 @@ Some people carry variants that stop the *PCSK9* gene from working. Why was this
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception: “Genes are destiny”"}
+::: {.callout-warning title="“Genes are destiny”"}
 Headlines often announce “a gene for” intelligence, obesity or happiness. The phrase suggests that genes fix the outcome, which for most traits and common diseases is wrong. Many genes each shift the probability slightly, and the environment shifts it further. Even for conditions caused mainly by one gene, treatment and care can change the course of a person's life. A genetic influence is better understood as a change in probability than as a fixed destiny.
 :::
 
 ## In depth
 
-::: {.callout-note title="In depth: what the 99.6% figure counts" collapse="true"}
+::: {.callout-note title="What the 99.6% figure counts" collapse="true"}
 The 99.9% estimate counts only **single-nucleotide variants** (SNVs), positions where one letter, or nucleotide, is replaced by another. The 99.6% estimate also counts small insertions and deletions, and **structural variants**. These are stretches of 50 letters or more that are inserted, deleted, duplicated, inverted or moved [@chaisson2019].
 
-Compared with the reference sequence, a typical person has about 5 million SNVs [@nhgri_variation] but only about 25,000 to 30,000 structural variants [@chaisson2019]. Each structural variant spans many letters, however, so together they cover more than 20 million letters [@nhgri_variation]. These counts include both copies of the genome, about 6 billion letters in all. So 5 million SNVs is about 0.1% of the total, and adding 20 million more letters brings it to about 0.4%.
+Compared with the reference sequence, a typical person has about 5 million SNVs and 600,000 small insertions and deletions [@nhgri_variation], but only about 25,000 to 30,000 structural variants [@chaisson2019]. The SNVs involve about 5 million letters and the small insertions and deletions about 2 million. The structural variants involve more than 20 million, because each one spans many letters [@nhgri_variation]. Together this is about 27 million of the 6 billion letters in both copies of the genome, or a little more than 0.4%.
 
 These figures are averages. Estimates also depend on the reference sequence, the sequencing method and how inserted or deleted stretches are counted, which is why the simple sum above does not give exactly 99.6%. The first complete, gap-free sequence of a human genome was published only in 2022 [@nurk2022].
 :::
@@ -174,6 +174,6 @@ Two brothers grew up in the same home. As adults, one is 15 cm taller than the o
 - Traits range from mostly genetic (β-thalassemia) through many genes plus environment (height) to mostly environmental (first language). Genes change probabilities, but they rarely fix outcomes.
 - Variants can point to new drug targets, as with *PCSK9*, and help to explain why the same dose works in one patient and harms another.
 
-## Next: DNA, chromosomes and the genome
+## Coming next
 
 Most of your cells hold about 2 meters of DNA, yet the nucleus that contains it is too small to see without a microscope. Chapter 1 shows how that is possible.

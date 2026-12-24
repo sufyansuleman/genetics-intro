@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255.1 198" width="255.1pt" height="198pt">
+  <g id="axes-1">
+    <line x1="36" y1="10" x2="36" y2="166" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="36" y1="166" x2="245" y2="166" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="33" y1="166" x2="36" y2="166" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="31" y="169" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">0</text>
+    <line x1="33" y1="140" x2="36" y2="140" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="31" y="143" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">20</text>
+    <line x1="33" y1="114" x2="36" y2="114" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="31" y="117" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">40</text>
+    <line x1="33" y1="88" x2="36" y2="88" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="31" y="91" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">60</text>
+    <line x1="33" y1="62" x2="36" y2="62" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="31" y="65" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">80</text>
+    <line x1="33" y1="36" x2="36" y2="36" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="31" y="39" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">100</text>
+    <line x1="33" y1="10" x2="36" y2="10" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="31" y="13" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">120</text>
+    <line x1="42" y1="166" x2="42" y2="169" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="42" y="178" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">0</text>
+    <line x1="67.38" y1="166" x2="67.38" y2="169" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="67.38" y="178" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">1</text>
+    <line x1="92.75" y1="166" x2="92.75" y2="169" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="92.75" y="178" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">2</text>
+    <line x1="118.12" y1="166" x2="118.12" y2="169" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="118.12" y="178" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">3</text>
+    <line x1="143.5" y1="166" x2="143.5" y2="169" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="143.5" y="178" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">4</text>
+    <line x1="168.88" y1="166" x2="168.88" y2="169" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="168.88" y="178" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">5</text>
+    <line x1="194.25" y1="166" x2="194.25" y2="169" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="194.25" y="178" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">6</text>
+    <line x1="219.62" y1="166" x2="219.62" y2="169" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="219.62" y="178" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">7</text>
+    <line x1="245" y1="166" x2="245" y2="169" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="245" y="178" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">8</text>
+    <text x="140.5" y="191" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">minutes in the blender</text>
+    <text x="11" y="88" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 11 88.0)">percent</text>
+  </g>
+  <g id="series-2">
+    <path d="M42 159.5 L50.37 111.4 L59 90.6 L80.06 72.4 L92.75 67.2 L143.5 64.6 L245 62" fill="none" stroke="#009E73" stroke-width="1"/>
+    <circle cx="42" cy="159.5" r="2.8" fill="#009E73" stroke="#009E73" stroke-width="1"/>
+    <circle cx="50.37" cy="111.4" r="2.8" fill="#009E73" stroke="#009E73" stroke-width="1"/>
+    <circle cx="59" cy="90.6" r="2.8" fill="#009E73" stroke="#009E73" stroke-width="1"/>
+    <circle cx="80.06" cy="72.4" r="2.8" fill="#009E73" stroke="#009E73" stroke-width="1"/>
+    <circle cx="92.75" cy="67.2" r="2.8" fill="#009E73" stroke="#009E73" stroke-width="1"/>
+    <circle cx="143.5" cy="64.6" r="2.8" fill="#009E73" stroke="#009E73" stroke-width="1"/>
+    <circle cx="245" cy="62" r="2.8" fill="#009E73" stroke="#009E73" stroke-width="1"/>
+  </g>
+  <g id="series-3">
+    <path d="M42 146.5 L92.75 128.3 L143.5 123.1 L245 120.5" fill="none" stroke="#0072B2" stroke-width="1"/>
+    <circle cx="42" cy="146.5" r="2.8" fill="#FFFFFF" stroke="#0072B2" stroke-width="1"/>
+    <circle cx="92.75" cy="128.3" r="2.8" fill="#FFFFFF" stroke="#0072B2" stroke-width="1"/>
+    <circle cx="143.5" cy="123.1" r="2.8" fill="#FFFFFF" stroke="#0072B2" stroke-width="1"/>
+    <circle cx="245" cy="120.5" r="2.8" fill="#FFFFFF" stroke="#0072B2" stroke-width="1"/>
+  </g>
+  <g id="series-4">
+    <path d="M42 36 L50.37 25.6 L59 37.3 L80.06 21.7 L92.75 54.2 L143.5 43.8 L245 43.8" fill="none" stroke="#6E6E6E" stroke-width="1" stroke-dasharray="4 2.5"/>
+    <rect x="39.4" y="33.4" width="5.2" height="5.2" fill="#6E6E6E" stroke="none"/>
+    <rect x="47.77" y="23" width="5.2" height="5.2" fill="#6E6E6E" stroke="none"/>
+    <rect x="56.4" y="34.7" width="5.2" height="5.2" fill="#6E6E6E" stroke="none"/>
+    <rect x="77.46" y="19.1" width="5.2" height="5.2" fill="#6E6E6E" stroke="none"/>
+    <rect x="90.15" y="51.6" width="5.2" height="5.2" fill="#6E6E6E" stroke="none"/>
+    <rect x="140.9" y="41.2" width="5.2" height="5.2" fill="#6E6E6E" stroke="none"/>
+    <rect x="242.4" y="41.2" width="5.2" height="5.2" fill="#6E6E6E" stroke="none"/>
+  </g>
+  <g id="labels-5">
+    <text x="245" y="13" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">infected bacteria still producing phages</text>
+    <text x="118.125" y="78.9" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#007656"><tspan font-size="6" dy="-3">35</tspan><tspan dy="3">S (protein) outside cells</tspan></text>
+    <text x="118.125" y="140.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#0072B2"><tspan font-size="6" dy="-3">32</tspan><tspan dy="3">P (DNA) outside cells</tspan></text>
+  </g>
+</svg>

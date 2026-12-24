@@ -43,6 +43,9 @@
 })
 #show bibliography: it => { show heading: set heading(numbering: none); it }
 
+// "Figure 1.1." and not "Figure 1.1:"
+#set figure.caption(separator: [. ])
+
 // ---- Chapter opening ----
 #show heading.where(level: 1): it => if not is-divider(it) {
   if start-right { pagebreak(to: "odd", weak: true) } else { pagebreak(weak: true) }

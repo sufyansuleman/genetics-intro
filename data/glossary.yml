@@ -78,6 +78,11 @@
   aliases: []
   def: "The chain formed when sugars and phosphates link up. The bases project from it like the teeth of a comb."
   chapter: chapters/01-dna.qmd
+- term: bacteriophage
+  slug: bacteriophage
+  aliases: [bacteriophages, phage, phages]
+  def: "A virus that infects bacteria."
+  chapter: chapters/01-dna.qmd
 - term: base
   slug: base
   aliases: [bases]
@@ -143,6 +148,11 @@
   aliases: []
   def: "Erwin Chargaff's finding that DNA contains roughly equal amounts of A and T, and roughly equal amounts of G and C."
   chapter: chapters/01-dna.qmd
+- term: centromere
+  slug: centromere
+  aliases: [centromeres]
+  def: "The narrow region of a chromosome where it is held when the cell divides. After copying, it also joins the two chromatids."
+  chapter: chapters/01-dna.qmd
 - term: chi-square test
   slug: chi-square-test
   aliases: []
@@ -153,6 +163,11 @@
   aliases: []
   def: "A diagnostic test in pregnancy, usually done between weeks 11 and 14. It examines cells from the placenta."
   chapter: chapters/08-genetics-in-your-life.qmd
+- term: chromatid
+  slug: chromatid
+  aliases: [chromatids]
+  def: "One of the two identical copies of a chromosome that stay joined at the centromere after the DNA has been copied."
+  chapter: chapters/03-inheritance.qmd
 - term: chromatin
   slug: chromatin
   aliases: []
@@ -713,6 +728,11 @@
   aliases: []
   def: "A quality-control system in cells that recognizes many mRNAs with an early stop codon and destroys them before much protein is made."
   chapter: chapters/05-variants.qmd
+- term: nucleosome
+  slug: nucleosome
+  aliases: [nucleosomes]
+  def: "A group of histone proteins with 147 base pairs of DNA wrapped around it. It is the basic unit of chromatin."
+  chapter: chapters/01-dna.qmd
 - term: nucleotide
   slug: nucleotide
   aliases: [nucleotides]
@@ -732,6 +752,16 @@
   slug: okazaki-fragment
   aliases: [Okazaki fragments]
   def: "One of the short pieces in which the lagging strand is built. The pieces are later joined."
+  chapter: chapters/01-dna.qmd
+- term: origin of replication
+  slug: origin-of-replication
+  aliases: [origins of replication]
+  def: "A place on a chromosome where the copying of DNA starts."
+  chapter: chapters/01-dna.qmd
+- term: pangenome
+  slug: pangenome
+  aliases: [pangenomes]
+  def: "A reference that combines the genomes of many people, instead of the sequence of a single genome."
   chapter: chapters/01-dna.qmd
 - term: pathogenic
   slug: pathogenic
@@ -868,6 +898,11 @@
   aliases: [repeat expansions]
   def: "A short sequence repeated many times that can grow longer from one generation to the next."
   chapter: advanced/a1-rare-monogenic.qmd
+- term: residual risk
+  slug: residual-risk
+  aliases: []
+  def: "The chance that remains after a negative test, because no test finds every variant."
+  chapter: chapters/08-genetics-in-your-life.qmd
 - term: ribosome
   slug: ribosome
   aliases: [ribosomes]
@@ -993,6 +1028,16 @@
   aliases: [structural variants]
   def: "A stretch of 50 or more DNA letters that is inserted, deleted, duplicated, inverted or moved."
   chapter: chapters/00-introduction.qmd
+- term: telomerase
+  slug: telomerase
+  aliases: []
+  def: "An enzyme that adds repeats to the ends of chromosomes."
+  chapter: chapters/01-dna.qmd
+- term: telomere
+  slug: telomere
+  aliases: [telomeres]
+  def: "The end of a chromosome. In humans it consists of the sequence TTAGGG repeated many times."
+  chapter: chapters/01-dna.qmd
 - term: template
   slug: template
   aliases: []

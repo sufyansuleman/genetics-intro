@@ -45,12 +45,12 @@
 </g>
 <g id="III-5">
 <circle cx="215" cy="166" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
-<circle cx="215" cy="166" r="4.3" fill="#000"/>
+<path d="M215,149 A17,17 0 0 0 215,183 Z" fill="#000"/>
 <text x="215" y="199" font-size="14" text-anchor="middle">III-5</text>
 </g>
 <g id="III-6">
 <rect x="288" y="149" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
-<circle cx="305" cy="166" r="4.3" fill="#000"/>
+<rect x="288" y="149" width="17" height="34" fill="#000"/>
 <text x="305" y="199" font-size="14" text-anchor="middle">III-6</text>
 </g>
 <g id="IV-3">

@@ -70,7 +70,7 @@ Many countries now test newborn babies for PKU with a drop of blood from the hee
 
 So "Is it genes or environment?" is usually the wrong question. For most traits, the answer is both, working together.
 
-## Common diseases: many genes and the environment
+## Common diseases, many genes and the environment
 
 Type 2 diabetes shows how this works in medicine. In this condition, blood sugar stays too high because the body makes too little insulin or responds to it poorly. A study of more than 2.5 million people found about 1,300 genetic signals for it, typically with very small effects [@suzuki2024]. No single one of them decides who becomes ill.
 
@@ -105,7 +105,7 @@ This one variant predicts eye color well, but not perfectly. In a study of peopl
 
 Other "classic" single-gene traits fare worse. A study of nearly 75,000 people found 49 regions of the genome linked to whether earlobes are attached [@shaffer2017]. A 1975 study found no evidence for a genetic basis of tongue rolling [@martin1975].
 
-## Epigenetics: chemical marks that switch genes on and off
+## Epigenetic marks that switch genes on and off
 
 Almost every cell in your body has the same DNA. Yet a liver cell and a skin cell use very different sets of genes (Chapter 2). Part of what keeps each cell type using the right genes is a set of chemical marks attached to the DNA and to the proteins it is wrapped around. These marks are called **epigenetic** marks ("epi" means "on top of"). They do not change the letters of the DNA, only which genes a cell uses.
 
@@ -135,7 +135,7 @@ heightSim({genes: 1})
 ::: {.activity safety="No hazards."}
 **Dice heights**
 
-**Materials:** five ordinary dice per group, paper and a pen.
+**Materials.** Five ordinary dice per group, paper and a pen.
 
 1. Roll one die 20 times. Make a tally of how often each number (1 to 6) comes up.
 2. Now roll all five dice together 20 times. Each time, add up the five numbers and tally the total (it will be between 5 and 30).
@@ -192,7 +192,7 @@ What do epigenetic marks change?
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception: “There is a gene for X”"}
+::: {.callout-warning title="“There is a gene for X”"}
 Headlines often announce "the gene for" height, intelligence or a common disease. For most traits, no such gene exists. Height is shaped by thousands of variants, each with only a tiny effect, and many change height by less than a millimeter [@wood2014]. A study of 5.4 million people found more than 12,000 of them [@yengo2022].
 
 "Gene for" thinking also makes traits seem fixed and set at birth. Psychologists call this **genetic essentialism**, and it leads people to overrate genetic explanations even when the evidence is weak [@darnimrod2011].
@@ -202,8 +202,8 @@ When you read "scientists find the gene for X", it usually means "scientists fin
 
 ## In depth
 
-::: {.callout-note title="In depth: genome-wide association studies and polygenic scores" collapse="true"}
-**Finding many small effects: GWAS**
+::: {.callout-note title="Genome-wide association studies and polygenic scores" collapse="true"}
+**Finding many small effects with GWAS**
 
 How do scientists find thousands of variants that each change height by only a tiny amount? They use a **genome-wide association study (GWAS)**. It reads the DNA of many people at hundreds of thousands to millions of SNPs (Chapter 5). At each one, it asks whether one allele is more common in taller people. Results are shown in a **Manhattan plot**, with one dot per SNP (@fig-ch6-gwas). Tall peaks mark regions linked to the trait.
 
@@ -221,15 +221,15 @@ Adding up a person's many small-effect alleles gives a **polygenic score**. The 
 ## Practice cases
 
 ::: {.practice-case #pc6-1 tag="Real"}
-A study pooled 30,111 pairs of twins from eight wealthy countries [@silventoinen2003]. Average height was greatest in the Netherlands (184 cm in men, 171 cm in women) and least in Italy (177 cm in men, 163 cm in women). The heritability of height was 0.87 to 0.93 in men and 0.68 to 0.84 in women.
+A study pooled 30,111 pairs of twins from eight wealthy countries [@silventoinen2003]. Average height was greatest in the Netherlands (184 cm in men, 171 cm in women) and least in Italy (177 cm in men, 163 cm in women). The researchers estimated heritability with two models. Model 1 allows for a shared family environment. It gave 0.70 to 0.87 in men and 0.68 to 0.85 in women. Model 2 leaves the shared environment out. It gave 0.87 to 0.94 in men and 0.84 to 0.93 in women.
 
-1. Heritability was lower in women, because the shared family environment mattered more for them. Suggest one part of a family's environment that could affect a girl's height.
-2. Does this result show that heritability is a fixed property of a trait?
+1. The summary of the study gives model 2 for men and model 1 for women. Why does this not show that heritability is lower in women?
+2. Within each model, the estimates differ between countries. Is heritability a fixed property of a trait?
 3. Dutch men were on average 7 cm taller than Italian men. Does the high heritability show that this difference is genetic?
 
 ::: answer
-1. Any reasonable answer, for example how well children are fed, how often they are ill, or family income.
-2. No. The same trait had a different heritability in men and in women, and in women it also differed more between countries. Heritability depends on the group and its environment.
+1. The two numbers come from different models. When men and women are compared with the same model, the ranges are nearly the same. The model decides whether the effect of a shared home is counted separately or as part of the genes.
+2. No. Heritability depends on the group and its environment, and the estimate also depends on the model.
 3. No. Heritability describes differences *within* a group. It says nothing about the cause of differences *between* groups, which could come from genes, the environment or both. The Dutch rise over 150 years shows how much the environment can change average height.
 :::
 :::
@@ -272,6 +272,6 @@ Two parents with brown eyes have a son with blue eyes. Use the simple model in w
 - Eye color, earlobes and tongue rolling are not simple single-gene traits. In eye color, an enhancer that lies inside *HERC2* controls the gene *OCA2*.
 - **Epigenetic** marks change which genes a cell uses, not the DNA letters. Evidence that they carry experiences across generations in humans is weak.
 
-## Next: Population genetics and human ancestry
+## Coming next
 
 Some adults drink milk every day without trouble. Many others cannot digest milk sugar well. Why does this differ so much between parts of the world? Chapter 7 looks at how genetic variation is shared among human populations, and why "race" is a poor guide to it.

@@ -15,7 +15,7 @@
   <g id="zoom">
     <rect x="420" y="140" width="260" height="36" fill="#D55E00" stroke="#000" stroke-width="1"/>
     <text x="550" y="164" font-size="15" text-anchor="middle" fill="#fff">Different: 0.1–0.4%</text>
-    <text x="550" y="200" font-size="15" text-anchor="middle" fill="#000">≈ 3 million to 12 million letters</text>
+    <text x="550" y="200" font-size="15" text-anchor="middle" fill="#000">about 2 to 12 million letters</text>
     <text x="550" y="222" font-size="12" text-anchor="middle" fill="#333">(magnified)</text>
   </g>
   <text x="40" y="250" font-size="11" fill="#555">Source: NHGRI, Human Genomic Variation fact sheet.</text>

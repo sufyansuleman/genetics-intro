@@ -60,6 +60,9 @@
 [backbone]{#gl-backbone}
 : The chain formed when sugars and phosphates link up. The bases project from it like the teeth of a comb. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
+[bacteriophage]{#gl-bacteriophage}
+: A virus that infects bacteria. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
 [base]{#gl-base}
 : One of the chemical units, A, T, G and C, that pair up to form the rungs of the DNA ladder. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
@@ -98,6 +101,9 @@
 [cell-free DNA]{#gl-cell-free-dna}
 : Small pieces of DNA that float in the blood outside cells. In pregnancy, some of it comes from the placenta, so a sample of the mother's blood can be used to screen for some chromosome conditions. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
+[centromere]{#gl-centromere}
+: The narrow region of a chromosome where it is held when the cell divides. After copying, it also joins the two chromatids. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
 [Chargaff's rules]{#gl-chargaffs-rules}
 : Erwin Chargaff's finding that DNA contains roughly equal amounts of A and T, and roughly equal amounts of G and C. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
@@ -106,6 +112,9 @@
 
 [chorionic villus sampling]{#gl-chorionic-villus-sampling}
 : A diagnostic test in pregnancy, usually done between weeks 11 and 14. It examines cells from the placenta. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
+[chromatid]{#gl-chromatid}
+: One of the two identical copies of a chromosome that stay joined at the centromere after the DNA has been copied. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
 [chromatin]{#gl-chromatin}
 : DNA together with the proteins it is wrapped around, packed so it fits inside the nucleus. Introduced in [Chapter 1](../chapters/01-dna.qmd).
@@ -463,6 +472,9 @@
 [nonsense-mediated decay]{#gl-nonsense-mediated-decay}
 : A quality-control system in cells that recognizes many mRNAs with an early stop codon and destroys them before much protein is made. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
+[nucleosome]{#gl-nucleosome}
+: A group of histone proteins with 147 base pairs of DNA wrapped around it. It is the basic unit of chromatin. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
 [nucleotide]{#gl-nucleotide}
 : A building block of a DNA strand. Each strand is a chain of nucleotides. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
@@ -477,7 +489,13 @@
 [Okazaki fragment]{#gl-okazaki-fragment}
 : One of the short pieces in which the lagging strand is built. The pieces are later joined. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
+[origin of replication]{#gl-origin-of-replication}
+: A place on a chromosome where the copying of DNA starts. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
 ## P {.unnumbered .unlisted}
+
+[pangenome]{#gl-pangenome}
+: A reference that combines the genomes of many people, instead of the sequence of a single genome. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
 [pathogenic]{#gl-pathogenic}
 : A classification meaning the variant can cause disease. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
@@ -562,6 +580,9 @@
 [repeat expansion]{#gl-repeat-expansion}
 : A short sequence repeated many times that can grow longer from one generation to the next. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
+[residual risk]{#gl-residual-risk}
+: The chance that remains after a negative test, because no test finds every variant. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
 [ribosome]{#gl-ribosome}
 : A molecular machine made of RNA and protein, where translation takes place. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
@@ -640,6 +661,12 @@
 : A stretch of 50 or more DNA letters that is inserted, deleted, duplicated, inverted or moved. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 ## T {.unnumbered .unlisted}
+
+[telomerase]{#gl-telomerase}
+: An enzyme that adds repeats to the ends of chromosomes. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
+[telomere]{#gl-telomere}
+: The end of a chromosome. In humans it consists of the sequence TTAGGG repeated many times. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
 [template]{#gl-template}
 : A separated DNA strand that is used as the pattern for building a new partner strand. Introduced in [Chapter 1](../chapters/01-dna.qmd).

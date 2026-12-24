@@ -41,7 +41,7 @@ casePedigree()
 :::
 
 ::: {.content-visible unless-format="html"}
-![The finished family tree, with the affected girl (IV-4), her parents (III-5 and III-6), and the test results of two cousins (IV-1 and IV-2).](../assets/fallback/ch10-case-pedigree.svg){#fig-ch10-pedigree fig-alt="A four-generation pedigree. I-1 and I-2, both dead, have two sons, II-2 and II-3. II-1 and II-2 have three children, III-2, III-3 and III-5. II-3 and II-4 have two, III-6 and III-7. III-5 and III-6, both carriers, are joined by a double line and have a son, IV-3, and an affected daughter, IV-4, marked as the proband. IV-1, son of III-1 and III-2, is labeled tested, no variant. IV-2, daughter of III-3 and III-4, has a carrier dot. A dashed line shows that they are engaged. IV-5 and IV-6 are children of III-7 and III-8. III-8 and IV-5 are labeled early diabetes."}
+![The finished family tree, with the affected girl (IV-4), her parents (III-5 and III-6), and the test results of two cousins (IV-1 and IV-2).](../assets/fallback/ch10-case-pedigree.svg){#fig-ch10-pedigree fig-alt="A four-generation pedigree. I-1 and I-2, both dead, have two sons, II-2 and II-3. II-1 and II-2 have three children, III-2, III-3 and III-5. II-3 and II-4 have two, III-6 and III-7. III-5 and III-6, both carriers, are joined by a double line and have a son, IV-3, and an affected daughter, IV-4, marked as the proband. IV-1, son of III-1 and III-2, is labeled tested, no variant. IV-2, daughter of III-3 and III-4, has the left half of her symbol filled, as a carrier. A double line labeled engaged joins IV-1 and IV-2. IV-5 and IV-6 are children of III-7 and III-8. III-8 and IV-5 are labeled early diabetes."}
 :::
 
 The counselor also notes some details that are not about thalassemia:
@@ -86,7 +86,7 @@ The young man is tested as well, and his test finds no variant. Practice case 10
 [Try each one before you open the hint or the answer.]{.content-visible when-format="html"}[The answers are in the Answers appendix.]{.content-visible unless-format="html"}
 
 ::: {.practice-case #pc10-1 tag="Hypothetical"}
-**Step 1: How did the girl inherit thalassemia?** *(Chapter 3)*
+**Step 1. How did the girl inherit thalassemia?** *(Chapter 3)*
 
 Use *B* for the typical *HBB* allele and *b* for the family variant.
 
@@ -100,7 +100,7 @@ Use *B* for the typical *HBB* allele and *b* for the family variant.
 :::
 
 ::: {.practice-case #pc10-2 tag="Hypothetical"}
-**Step 2: Who else might be a carrier?** *(Chapters 3 and 4)*
+**Step 2. Who else might be a carrier?** *(Chapters 3 and 4)*
 
 The girl's father (III-6) has a sister (III-7). She has a son (IV-5) and a daughter (IV-6). None of them has been tested.
 
@@ -116,7 +116,7 @@ The girl's father (III-6) has a sister (III-7). She has a son (IV-5) and a daugh
 :::
 
 ::: {.practice-case #pc10-3 tag="Hypothetical"}
-**Step 3: What does the variant do?** *(Chapters 2 and 5)*
+**Step 3. What does the variant do?** *(Chapters 2 and 5)*
 
 The girl's DNA report says `HBB c.118C>T p.(Gln40Ter)`.
 
@@ -130,7 +130,7 @@ The girl's DNA report says `HBB c.118C>T p.(Gln40Ter)`.
 :::
 
 ::: {.practice-case #pc10-4 tag="Hypothetical"}
-**Step 4: Eyes and height** *(Chapter 6)*
+**Step 4. Eyes and height** *(Chapter 6)*
 
 The girl's parents have brown eyes, and their son has blue eyes. They ask the counselor what their next child might look like.
 
@@ -144,7 +144,7 @@ The girl's parents have brown eyes, and their son has blue eyes. They ask the co
 :::
 
 ::: {.practice-case #pc10-5 tag="Hypothetical"}
-**Step 5: Milk and malaria** *(Chapter 7)*
+**Step 5. Milk and malaria** *(Chapter 7)*
 
 The girl's grandfather (II-3) carries the −13910T variant and can digest milk as an adult. The *HBB* variant in the family is found mostly around the Mediterranean, where malaria was once widespread.
 
@@ -162,7 +162,7 @@ Compare people with one copy and two copies.
 :::
 
 ::: {.practice-case #pc10-6 tag="Hypothetical"}
-**Step 6: The two cousins after testing** *(Chapter 8)*
+**Step 6. The two cousins after testing** *(Chapter 8)*
 
 The young woman (IV-2) is a carrier. The young man's test (IV-1) finds no variant in *HBB*.
 
@@ -176,7 +176,7 @@ The young woman (IV-2) is a carrier. The young man's test (IV-1) finds no varian
 :::
 
 ::: {.practice-case #pc10-7 tag="Hypothetical"}
-**Step 7: Choices** *(Chapters 8 and 9)*
+**Step 7. Choices** *(Chapters 8 and 9)*
 
 1. The girl's parents are considering another pregnancy. Choose three of the options in Chapter 8, and name one thing they may want to weigh for each.
 2. The parents ask whether exa-cel could treat their daughter. What could you tell them?
@@ -230,7 +230,7 @@ Work in groups of three. One person is the **genetic counselor**, one is a **par
 
 1. The counselor explains the girl's result and the chance for another pregnancy.
 2. The parent asks two questions, such as "Did we do something wrong?" or "Should we test our son?"
-3. The observer uses this checklist: Did the counselor use plain words? Explain the chance clearly? List options without pushing one? Check that the parent understood?
+3. The observer answers four questions. Did the counselor use plain words? Explain the chance clearly? List options without pushing one? Check that the parent understood?
 4. The observer gives feedback. Then swap roles until everyone has played the counselor.
 :::
 

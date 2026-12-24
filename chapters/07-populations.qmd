@@ -61,7 +61,7 @@ What changes allele frequencies? Geneticists describe four main forces.
 
 The next sections look at selection, drift and migration in human populations. They start with one of the clearest examples of natural selection in humans, the ability to digest milk.
 
-## Natural selection: digesting milk as an adult
+## Natural selection and the digestion of milk
 
 The lactase enzyme is made from the gene *LCT*. Being able to digest milk as an adult is called **lactase persistence**. In Europe, it is mostly caused by one variant, known as −13910T. The name gives its position, 13,910 DNA letters before the start of *LCT*, and the new letter, T. The variant lies in an enhancer, like the eye color variant in Chapter 6, and helps to keep *LCT* switched on in adults [@lewinsky2005]. Lactase persistence is dominant, so one copy is enough [@itan2010].
 
@@ -87,7 +87,7 @@ This helps to explain why β-thalassemia is common in Sardinia, an island in the
 
 ![A model of the sickle cell allele (S) over 100 generations, with and without malaria.](../assets/fallback/malaria-sim.svg){#fig-ch7-malaria fig-alt="A line chart of the frequency of allele S over 100 generations. With malaria, the line rises from 0.01 and levels off near 0.13, marked as the balance. Without malaria, the line stays near zero and slowly falls. A note says that the fitness values are illustrative, not measured."}
 
-## Chance: genetic drift and founder effects
+## Chance, genetic drift and founder effects
 
 In every generation, each parent passes on one of their two alleles at random (Chapter 3). Over a whole population, these coin tosses mostly balance out, but not exactly. By luck alone, one allele may be passed on a little more often than the other. Over many generations, these small chance changes add up. This is **genetic drift**.
 
@@ -146,7 +146,7 @@ malariaSim()
 ::: {.activity safety="Beads are a choking hazard for young children. Use paper slips instead if needed."}
 **Bag of alleles**
 
-**Materials:** a paper bag per group, and beads or paper slips in two colors (10 of each color, or 50 of each for the larger run in step 5).
+**Materials.** A paper bag per group, and beads or paper slips in two colors (10 of each color, or 50 of each for the larger run in step 5).
 
 1. Put 5 beads of each color in the bag. This is a population of 5 people with 10 copies of a gene. The frequency of each allele is 0.5.
 2. Without looking, draw one bead, note its color and put it back. Do this 10 times. These 10 draws are the next generation.
@@ -165,7 +165,7 @@ In a group of 50 people, 10 of the 100 copies of a gene are one particular allel
 - [ ] 0.2
   : Count copies, not people. 50 people have 100 copies of the gene.
 - [ ] 10
-  : 10 is the number of copies. The frequency is the share of all copies: 10 out of 100.
+  : 10 is the number of copies. The frequency is the share of all copies, which is 10 out of 100.
 :::
 
 ::: {.quiz #q7-4}
@@ -203,7 +203,7 @@ Where does most human genetic variation lie?
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception: “Races are separate genetic groups”"}
+::: {.callout-warning title="“Races are separate genetic groups”"}
 Many people believe that humans fall into a few races with clear genetic differences between them. Genetics does not support this. Allele frequencies change gradually across the world, with no sharp borders, and most variation lies within populations, not between them [@rosenberg2002].
 
 The race categories people use every day are social and historical. They are real in their effects on people's lives, but they are a poor guide to anyone's genes. In 2018, the American Society of Human Genetics publicly rejected attempts to use genetics to support racial supremacy [@ashg2018]. Researchers have argued that accurate teaching about human genetic variation could reduce racial bias [@donovan2019].
@@ -211,7 +211,7 @@ The race categories people use every day are social and historical. They are rea
 
 ## In depth
 
-::: {.callout-note title="In depth: the Hardy–Weinberg principle and runs of homozygosity" collapse="true"}
+::: {.callout-note title="The Hardy–Weinberg principle and runs of homozygosity" collapse="true"}
 **From carriers to affected births**
 
 In Cyprus, about 12% of people carry a β-thalassemia variant [@kountouris2016]. If two people have children without knowing their carrier status, the chance that both are carriers is 0.12 × 0.12 = 0.0144. Since a child of two carriers has a 1 in 4 chance of being affected (Chapter 3), the chance of an affected birth would be about 0.0144 × 0.25 = 0.0036. That is about 1 in 280.
@@ -251,7 +251,7 @@ Variegate porphyria is a rare inherited condition that can cause skin blisters i
 ::: answer
 1. Drift, in the form of a **founder effect**. The founder arrived by migration, but it was chance that one founder carried the variant and that their descendants became a large part of the population.
 2. In the large Dutch population, one person's variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
-3. They are distant relatives who all inherited the variant from the same ancestor, rather than each family having a different new variant.
+3. Nearly all of them are distant relatives who inherited the variant from the same ancestor. A later study supports this. In 14 of 15 families, the variant lay among the same neighboring markers. In the last family, it probably arose separately [@groenewald1998].
 :::
 :::
 
@@ -272,12 +272,12 @@ A man carries the lactase persistence variant −13910T and can digest milk as a
 ## Summary
 
 - **Allele frequency** is the share of all copies of a gene in a population that are one allele. **Evolution** is change in allele frequencies over generations.
-- Four forces change allele frequencies: **mutation**, **natural selection**, **genetic drift** and **migration**.
+- Allele frequencies change through **mutation**, **natural selection**, **genetic drift** and **migration**.
 - Lactase persistence spread by natural selection in herding populations, and different variants arose separately in different regions (**convergent evolution**).
 - **Heterozygote advantage** against malaria explains why sickle cell and thalassemia variants are common in former malaria regions.
 - Drift is strongest in small populations. A **founder effect** can make a rare variant common in a new population.
 - Human variation changes gradually across geography. Most variation lies within populations. Ancestry tests give estimates, not exact facts.
 
-## Next: Genetic testing and counseling
+## Coming next
 
 A couple plan to have children, and one of them has a brother with β-thalassemia. Should they be tested, and what would the results mean? Chapter 8 looks at genetic tests, at how to read them, and at the choices people face.

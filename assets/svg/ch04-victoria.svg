@@ -50,14 +50,14 @@
 </g>
 <g id="victoria">
 <circle cx="447" cy="27" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
-<circle cx="447" cy="27" r="4.1" fill="#000"/>
+<path d="M447,10 A17,17 0 0 0 447,44 Z" fill="#000"/>
 </g>
 <g id="louis">
 <rect x="52" y="130" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
 </g>
 <g id="alice">
 <circle cx="153" cy="147" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
-<circle cx="153" cy="147" r="4.1" fill="#000"/>
+<path d="M153,130 A17,17 0 0 0 153,164 Z" fill="#000"/>
 </g>
 <g id="leopold">
 <rect x="304" y="130" width="34" height="34" fill="#000" stroke="#000" stroke-width="2"/>
@@ -70,21 +70,21 @@
 </g>
 <g id="beatrice">
 <circle cx="657" cy="147" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
-<circle cx="657" cy="147" r="4.1" fill="#000"/>
+<path d="M657,130 A17,17 0 0 0 657,164 Z" fill="#000"/>
 </g>
 <g id="friedrich">
 <rect x="52" y="250" width="34" height="34" fill="#000" stroke="#000" stroke-width="2"/>
 </g>
 <g id="alix">
 <circle cx="153" cy="267" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
-<circle cx="153" cy="267" r="4.1" fill="#000"/>
+<path d="M153,250 A17,17 0 0 0 153,284 Z" fill="#000"/>
 </g>
 <g id="nicholas">
 <rect x="220" y="250" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
 </g>
 <g id="aoa">
 <circle cx="363" cy="267" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
-<circle cx="363" cy="267" r="4.1" fill="#000"/>
+<path d="M363,250 A17,17 0 0 0 363,284 Z" fill="#000"/>
 </g>
 <g id="alexander">
 <rect x="430" y="250" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
@@ -94,7 +94,7 @@
 </g>
 <g id="ve">
 <circle cx="657" cy="267" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
-<circle cx="657" cy="267" r="4.1" fill="#000"/>
+<path d="M657,250 A17,17 0 0 0 657,284 Z" fill="#000"/>
 </g>
 <g id="alfonso">
 <rect x="724" y="250" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>

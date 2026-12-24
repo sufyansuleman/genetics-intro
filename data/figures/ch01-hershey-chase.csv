@@ -1,0 +1,19 @@
+series,minutes,percent
+35S outside cells,0,5
+35S outside cells,0.33,42
+35S outside cells,0.67,58
+35S outside cells,1.5,72
+35S outside cells,2,76
+35S outside cells,4,78
+35S outside cells,8,80
+32P outside cells,0,15
+32P outside cells,2,29
+32P outside cells,4,33
+32P outside cells,8,35
+infected bacteria able to yield phage,0,100
+infected bacteria able to yield phage,0.33,108
+infected bacteria able to yield phage,0.67,99
+infected bacteria able to yield phage,1.5,111
+infected bacteria able to yield phage,2,86
+infected bacteria able to yield phage,4,94
+infected bacteria able to yield phage,8,94

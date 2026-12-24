@@ -38,7 +38,7 @@ After this chapter, you should be able to:
 4. Explain why siblings differ, using independent assortment and crossing over.
 5. Use a Punnett square and simple probability to predict the children of a couple, and explain why each pregnancy is independent.
 
-## Genes come in pairs: alleles
+## Genes come in pairs
 
 Your blood group is A, B, AB or O. Which one you have depends on a single gene, called *ABO*, and on the versions of it that you received from your mother and your father.
 
@@ -50,7 +50,7 @@ The trait that we can see or measure is the **phenotype**. Examples are the shap
 
 ![A pair of chromosomes, one from each parent. The same gene sits at the same position on both, but the two copies can be different alleles.](../assets/svg/ch03-alleles.svg){#fig-ch3-alleles fig-alt="Two matching chromosomes, one from the mother with allele A and one from the father with allele a at the same position. Below, three genotypes: AA homozygous, Aa heterozygous, aa homozygous."}
 
-## Mendel's peas: dominant and recessive alleles
+## Dominant and recessive alleles in Mendel's peas
 
 Mendel began with pea plants that were **true-breeding**. Plants with round seeds produced only round seeds, and plants with wrinkled seeds produced only wrinkled seeds.
 
@@ -66,7 +66,7 @@ Not all alleles are simply dominant or recessive. When both alleles show their e
 
 ![Mendel's seed-shape crosses. The wrinkled trait disappears in the first generation and returns in about a quarter of the second.](../assets/svg/ch03-mendel-cross.svg){#fig-ch03-mendel-cross fig-alt="Three rows of drawn seeds. Parents: round RR and wrinkled rr. First generation: all round, Rr. Second generation, after self-pollination: three round seeds, RR, Rr and Rr, to one wrinkled, rr."}
 
-## Making eggs and sperm: meiosis
+## Meiosis and the making of eggs and sperm
 
 If an egg and a sperm each carried 46 chromosomes, a child would have 92. Instead, eggs and sperm, together called **gametes**, carry 23 chromosomes, one from each pair. They are made by a special kind of cell division called **meiosis**. It has three steps (@fig-ch3-meiosis):
 
@@ -84,19 +84,19 @@ Meiosis sometimes goes wrong. If chromosomes fail to separate, an error called *
 
 ![Meiosis, simplified to one chromosome pair. The two chromosomes of the pair are separated so that each egg or sperm carries one. Fertilization restores the pair.](../assets/svg/ch03-meiosis.svg){#fig-ch3-meiosis fig-alt="A cell with one chromosome pair goes through three numbered steps: the DNA is copied, the pair separates, the copies separate. Four cells result, each with one chromosome. An egg and a sperm then join to give a cell with a pair."}
 
-## Why siblings differ: shuffling and crossing over
+## Why siblings differ
 
 Brothers and sisters have the same parents, yet apart from identical twins they are genetically different. Two steps of meiosis explain why.
 
 The first is **independent assortment**. When the chromosome pairs separate, each pair does so on its own. Whether a gamete receives the mother's or the father's copy of chromosome 1 says nothing about which copy of chromosome 2 it receives. With 23 pairs, this gives 2^23^, or about 8.4 million, possible combinations from each parent. Mendel saw the same effect in peas, where seed shape and seed color were inherited independently of each other.
 
-The second is **crossing over**, also called **recombination** (@fig-ch3-crossing-over). Before the pairs separate, the two chromosomes of each pair line up side by side and swap matching pieces. A chromosome that goes into a gamete is therefore usually a new mixture of the two that the parent carried. The egg you came from carried pieces of the chromosomes of both your maternal grandparents.
+The second is **crossing over**, also called **recombination** (@fig-ch3-crossing-over). It happens after the DNA has been copied, so each chromosome now consists of two identical copies, called **chromatids**, joined at the centromere. Before the pairs separate, the two chromosomes of each pair line up side by side. One chromatid of one chromosome then swaps matching pieces with one chromatid of the other. This gives two new chromatids and two unchanged ones. A chromosome that goes into a gamete is therefore often a new mixture of the two that the parent carried. The egg you came from carried pieces of the chromosomes of both your maternal grandparents.
 
 Together, these two processes make practically every egg and sperm unique. For any stretch of DNA, two siblings may or may not have received the same copy from a parent. On average, they received the same copy about half of the time. In a study of 4,401 pairs of siblings, this share ranged from about 37% to 62% [@visscher2006]. It does not mean that siblings differ in the other half of their DNA, because most of the sequence is the same in all people.
 
-![Crossing over in one person. The chromosomes that came from this person's mother and father swap matching pieces, which gives new combinations to pass on.](../assets/svg/ch03-crossing-over.svg){#fig-ch3-crossing-over fig-alt="Before: two chromosomes side by side, one plain blue from the person's mother and one hatched yellow from the person's father. After crossing over, each is part blue and part yellow."}
+![Crossing over in one person. **a** A pair of chromosomes after copying, each with two sister chromatids. **b** One chromatid of each chromosome crosses with the other. **c** Of the four resulting chromatids, two are unchanged and two are recombinant.](../assets/svg/ch03-crossing-over.svg){#fig-ch3-crossing-over fig-alt="Three panels. a: a blue chromosome from the mother and a hatched amber chromosome from the father, each made of two sister chromatids joined at the centromere. b: below the centromeres, one blue and one amber chromatid cross. c: four chromatids. The two unchanged ones are all blue or all amber. In the two recombinant ones, the lower ends have changed places."}
 
-## Predicting chances: Punnett squares
+## Predicting chances with Punnett squares
 
 A **Punnett square** is a grid for working out the possible children of a couple.
 
@@ -207,7 +207,7 @@ Why are two siblings who are not identical twins genetically different?
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception: “Dominant means stronger or more common”"}
+::: {.callout-warning title="“Dominant means stronger or more common”"}
 Dominance describes how two alleles of one gene act together in one person. It says nothing about how common an allele is, or whether it is helpful.
 
 Huntington disease is caused by a dominant allele, yet it affects only about 6 in every 100,000 people in Europe, North America and Australia [@pringsheim2012]. The O allele of the ABO blood group gene is recessive, yet blood group O is the most common group in most populations [@dean2005].
@@ -217,7 +217,7 @@ About 1,000 Japanese junior high school students were surveyed after they had st
 
 ## In depth
 
-::: {.callout-note title="In depth: Mendel's wrinkled pea, and how close is close enough" collapse="true"}
+::: {.callout-note title="Mendel's wrinkled pea, and how close is close enough" collapse="true"}
 **Mendel's wrinkled pea, explained.** In 1990, a team in England identified the gene behind his round and wrinkled seeds [@bhattacharyya1990]. The gene encodes an enzyme that helps the developing seed build starch. In the wrinkled allele, the gene is interrupted by a piece of DNA that resembles a **transposon**, a stretch of DNA that can move within the genome. No working enzyme is made. The seed then makes less starch and keeps more sugar, which draws in extra water. When the seed dries, it loses that water and its skin wrinkles. A seed with one working allele (*Rr*) makes enough enzyme to stay round.
 
 **How close is close enough?** Mendel counted 5,474 round and 1,850 wrinkled seeds. With 7,324 seeds, a perfect 3:1 ratio would give 5,493 round and 1,831 wrinkled. Each count is off by 19. Is that a real difference, or just chance? A **chi-square test** answers this. It squares each difference from the expected count, divides by the expected count and adds the results (19²/5,493 + 19²/1,831 ≈ 0.26). A value this large or larger would arise by chance alone in about 6 out of 10 such experiments. Mendel's counts therefore fit a 3:1 ratio well.
@@ -281,6 +281,6 @@ Two healthy parents have a baby with β-thalassemia, a recessive condition. The 
 - **Independent assortment** and **crossing over** give every egg and sperm a different mix, which is why siblings differ.
 - A **Punnett square** gives the chance of each genotype. The chance applies to each pregnancy separately.
 
-## Next: Family trees and patterns of inheritance
+## Coming next
 
 When a child is diagnosed with a recessive condition, who else in the family may carry the allele? Chapter 4 shows how geneticists read the answer from family trees, beginning with a royal family whose sons kept bleeding.

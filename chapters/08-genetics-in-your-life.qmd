@@ -51,7 +51,7 @@ Genetic tests answer different questions for different people. These are the mai
 | **Newborn screening** | Every newborn baby | Could this baby have a treatable condition, like PKU (Chapter 6)? |
 | **Predictive** | A healthy person with a family history | Will I develop a condition later in life, like Huntington disease (Chapter 4)? |
 | **Pharmacogenetic** | A person about to take a medicine | Will this medicine work for me, or harm me? |
-| **Direct-to-consumer** | Anyone who buys one | Varies: ancestry (Chapter 7), traits, some health risks |
+| **Direct-to-consumer** | Anyone who buys one | Varies, for example ancestry (Chapter 7), traits, some health risks |
 
 A **screening test** checks many people who have no symptoms, to find the few who need a closer look. A **diagnostic test** gives a firm answer for one person. A positive screening result should always be followed by a diagnostic test.
 
@@ -71,13 +71,13 @@ A genetic test report usually gives the gene tested and any variant found, writt
 
 The result is often summed up in one of three ways:
 
-- **Positive:** a variant that causes disease (pathogenic or likely pathogenic) was found.
-- **Negative:** no such variant was found. This does not always mean "no risk". No test finds every possible variant, and a test looks only at the genes it was designed to check.
-- **Variant of uncertain significance (VUS):** a variant was found, but there is not yet enough evidence to say whether it causes disease. A VUS should not be treated as if it were harmful.
+- **Positive.** A variant that causes disease (pathogenic or likely pathogenic) was found.
+- **Negative.** No such variant was found. This does not always mean "no risk". No test finds every possible variant, and a test looks only at the genes it was designed to check.
+- **Variant of uncertain significance (VUS).** A variant was found, but there is not yet enough evidence to say whether it causes disease. A VUS should not be treated as if it were harmful.
 
 Uncertain variants are often settled later, as more evidence builds up. In a study of one large laboratory's hereditary cancer tests, 7.7% of the uncertain variants it had found were reclassified over about ten years. Of those, 91% turned out to be benign or likely benign [@mersch2018]. Advanced chapter A1 explains how laboratories weigh the evidence.
 
-![A fictional carrier test report, with each part explained.](../assets/fallback/read-report.svg){#fig-ch8-report fig-alt="A fictional report of a carrier test in six parts. Patient and test: a woman whose brother has β-thalassemia, all coding parts of HBB read. Result: heterozygous for HBB c.118C>T p.(Gln40Ter). Classification: pathogenic. Interpretation: she is a carrier, and carriers are usually healthy. Limitations: a negative result reduces but does not remove the chance of being a carrier. Recommendation: genetic counseling, and carrier testing of the partner."}
+![A fictional carrier test report, with each part explained.](../assets/fallback/read-report.svg){#fig-ch8-report fig-alt="A fictional report of a carrier test in six parts. Patient and test: a woman whose brother has β-thalassemia, the whole HBB gene read. Result: heterozygous for HBB c.118C>T p.(Gln40Ter). Classification: pathogenic. Interpretation: she is a carrier, and carriers are usually healthy. Limitations: a negative result reduces but does not remove the chance of being a carrier. Recommendation: genetic counseling, and carrier testing of the partner."}
 
 Health results from direct-to-consumer tests need extra care. Some companies let customers download their raw data. When one clinical laboratory checked variants that 49 people had found in such data, 40% of the variants were not really there [@tandyconnor2018]. This was a small group of people referred for checking, so the share does not apply to all such tests. But no one should act on a result like this until a clinical laboratory has confirmed it.
 
@@ -93,7 +93,7 @@ A counselor usually does three things [@resta2006]:
 
 Genetic counselors do not tell people what to decide, but make sure they understand their options and can choose what fits their own values and circumstances.
 
-## Carrier testing: a worked example
+## A worked example of carrier testing
 
 A healthy woman has a brother with β-thalassemia. She and her partner would like to have children. Her partner's family comes from Cyprus, where about 12% of people are carriers (Chapter 7). What is the chance that a pregnancy is affected?
 
@@ -103,7 +103,7 @@ Numbers like 0.02 are hard to picture. **Natural frequencies** help, because the
 
 **After her test.** The test shows that she is a carrier. Her chance is no longer 2 in 3 but certain. For each pregnancy, the chance is now 0.12 × 1/4 = 0.03, or about 30 in 1,000.
 
-**After his test.** There are two possibilities. If his test finds a disease-causing variant, both are carriers, and the chance is 1 in 4, or 250 in 1,000. If it finds none, he is almost certainly not a carrier, and an affected child is very unlikely. A very small chance remains, because no test finds every variant. Each child still has a 1 in 2 chance of being a carrier like the mother.
+**After his test.** There are two possibilities. If his test finds a disease-causing variant, both are carriers, and the chance is 1 in 4, or 250 in 1,000. If it finds none, his chance of being a carrier is smaller, but not zero. How small depends on what the test can find. In Cyprus, a test for seven common variants finds about 98% of carriers [@kountouris2016]. Of 1,000 men, about 120 are carriers, and the test misses about 3 of them. The other 880 men also have a negative result. So about 3 of 883 men with a negative result are carriers, or roughly 1 in 300. The chance for each pregnancy then falls to less than 1 in 1,000. The chance that is left after a negative test is called the **residual risk**. Each child still has a 1 in 2 chance of being a carrier like the mother.
 
 ![Pregnancies affected by β-thalassemia out of 1,000, at three points in the example.](../assets/fallback/risk-icons.svg){#fig-ch8-risk fig-alt="Three grids of 1,000 squares. Before testing, about 20 squares are filled. When the woman is known to be a carrier, about 30 are filled. When both partners are carriers, about 250 are filled."}
 
@@ -164,7 +164,7 @@ riskIcons()
 ::: {.activity safety="No hazards. Use the cards provided, not your own family's health information."}
 **Draw the risk**
 
-**Materials:** three 10 × 10 grids on paper, colored pencils, and three cards that say "3 in 100", "5 in 100" and "25 in 100".
+**Materials.** Three 10 × 10 grids on paper, colored pencils, and three cards that say "3 in 100", "5 in 100" and "25 in 100".
 
 1. Shade one grid for each card.
 2. Write each number as a percentage and as a fraction under its grid.
@@ -220,7 +220,7 @@ Which of these is *not* part of a genetic counselor's job?
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception: “A negative test means no risk”"}
+::: {.callout-warning title="“A negative test means no risk”"}
 A negative result is good news, but it answers only the question that was asked. The test looked at certain genes or variants. It says nothing about the genes it did not read, and it can miss rare variants in those it did.
 
 A negative result also means more when the variant in the family is already known. If a relative's variant has been found and the test shows that a person does not have it, that person has not inherited this variant. If nobody in the family has been tested, the cause may lie in a variant or a gene that the test did not cover.
@@ -230,7 +230,7 @@ Everyone also keeps the background chance that any person or any pregnancy has. 
 
 ## In depth
 
-::: {.callout-note title="In depth: when a good test gives mostly false alarms" collapse="true"}
+::: {.callout-note title="When a good test gives mostly false alarms" collapse="true"}
 Two numbers describe how good a test is. **Sensitivity** is the share of people *with* the condition whom the test correctly flags. **Specificity** is the share of people *without* the condition whom the test correctly clears.
 
 Imagine a newborn screening test with 99% sensitivity and 99% specificity. The condition affects 1 in 10,000 babies. These numbers are made up to show the idea. Now screen 1,000,000 babies:
@@ -269,7 +269,7 @@ A healthy man has a sister with cystic fibrosis, an autosomal recessive conditio
 ::: answer
 1. 2/3 × 1/25 × 1/4 = 2/300 = 1/150. That is about 7 in 1,000 pregnancies.
 2. 1 × 1/25 × 1/4 = 1/100, or 10 in 1,000.
-3. For example: "Your partner is almost certainly not a carrier, so a child with cystic fibrosis is very unlikely. Each child has a 1 in 2 chance of being a carrier like you, which usually does not affect health. A very small chance remains, because no test finds every variant."
+3. For example, "Your partner is almost certainly not a carrier, so a child with cystic fibrosis is very unlikely. Each child has a 1 in 2 chance of being a carrier like you, which usually does not affect health. A very small chance remains, because no test finds every variant."
 :::
 :::
 
@@ -297,6 +297,6 @@ Abacavir is a medicine for HIV. In a trial, 1,956 patients in 19 countries were 
 - Carrier couples have several options. Values differ, and there is no single right choice.
 - Transfusion-dependent β-thalassemia is treated with transfusions and iron chelation. A stem cell transplant can cure it, and gene therapies have shown strong results in trials.
 
-## Next: Gene editing, privacy and ethics
+## Coming next
 
 Gene therapy for thalassemia already exists, and one form uses CRISPR to edit a patient's own blood stem cells. In 2018, a researcher went much further. He edited human embryos, and babies were born. Chapter 9 looks at how gene editing works, and at the questions it raises.

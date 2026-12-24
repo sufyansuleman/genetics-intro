@@ -55,9 +55,9 @@ Whether a variant matters depends on where it is and what it changes. The next s
 
 A gene is read three letters at a time, in codons, so a change in one letter alters one codon. That can have three different results.
 
-- **Silent:** the new codon codes for the same amino acid. The protein is unchanged.
-- **Missense:** the new codon codes for a different amino acid. The protein has one amino acid swapped for another. The effect can be anything from none to severe, depending on where the change is and how different the new amino acid is.
-- **Nonsense:** the new codon is a stop codon. Translation ends early, and the protein is cut short. The shortened protein usually does not work, and often hardly any of it is made (see the In depth box).
+- **Silent.** The new codon codes for the same amino acid. The protein is usually unchanged. A few silent variants still do harm, because they disturb splicing [@goldsmith1983].
+- **Missense.** The new codon codes for a different amino acid. The protein has one amino acid swapped for another. The effect can be anything from none to severe, depending on where the change is and how different the new amino acid is.
+- **Nonsense.** The new codon is a stop codon. Translation ends early, and the protein is cut short. The shortened protein usually does not work, and often hardly any of it is made (see the In depth box).
 
 A sentence made of three-letter words shows the idea (@fig-ch5-analogy). Take "THE CAT ATE THE RAT". Changing one letter can turn RAT into HAT, which is like a missense change. One word is different, but the sentence is still readable. A nonsense change is like a word that turns into a period, so that the sentence is cut short.
 
@@ -109,9 +109,9 @@ Cells have teams of **repair enzymes** that find and fix most errors and damage.
 
 ![Most DNA damage and copying errors are repaired. Those that escape repair become variants.](../assets/svg/ch05-repair.svg){#fig-ch05-repair fig-alt="A copying error or DNA damage leads to a question: is it repaired? If yes, as in most cases, the original sequence is restored. If no, the change is copied when the cell divides and becomes a new variant."}
 
-New variants arise in every generation. A study of Icelandic families found that each child carries, on average, about 60 new single-letter variants that are present in neither parent [@kong2012]. Most of them arose in the father's sperm. The number of new variants rises by about 1.5 for each extra year of the father's age, compared with about 0.4 for each year of the mother's age [@jonsson2017]. Sperm are made by cells that keep dividing throughout a man's life, and every division is another chance for a copying error.
+New variants arise in every generation. A study of Icelandic families found that each child carries, on average, about 60 new single-letter variants that are present in neither parent [@kong2012]. Most of them arose in the father's sperm. The number of new variants rises by about 1.5 for each extra year of the father's age, compared with about 0.4 for each year of the mother's age [@jonsson2017]. The usual explanation is that sperm-producing cells keep dividing throughout a man's life, and each division can add a copying error. This cannot be the whole story. Even young fathers pass on about three times as many new variants as young mothers, and this ratio hardly changes with age [@gao2019]. DNA damage that builds up over time must also matter.
 
-## When and where a variant arises: inherited, de novo or somatic
+## When and where a variant arises
 
 Where a variant arises decides who carries it and whether it can be passed on (@fig-ch5-origins).
 
@@ -147,7 +147,7 @@ editGene()
 ::: {.activity safety="No hazards."}
 **Mutate a message**
 
-**Materials:** paper, a pen and six small cards. Write "change one letter" on two cards, "add one letter" on two and "delete one letter" on two.
+**Materials.** Paper, a pen and six small cards. Write "change one letter" on two cards, "add one letter" on two and "delete one letter" on two.
 
 1. Write a sentence of five three-letter words, for example THE DOG SAW THE CAT. Do not show it to your partner yet.
 2. Your partner draws a card. Apply it to one letter of your sentence.
@@ -204,7 +204,7 @@ A variant in the promoter of *HBB* lowers how often the gene is copied into RNA.
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception: “All mutations are bad”"}
+::: {.callout-warning title="“All mutations are bad”"}
 Most variants have no effect at all. Each of us carries millions of them. Some are harmful, and a few are helpful.
 
 The sickle cell variant shows that the same variant can be both. Two copies cause sickle cell anemia. One copy, the carrier state called **sickle cell trait**, protects strongly against severe malaria. Across many studies, carriers had about one-tenth the odds of severe malaria compared with non-carriers [@taylor2012]. That is why the variant is common where malaria has long been widespread, as Chapter 7 explains.
@@ -212,7 +212,7 @@ The sickle cell variant shows that the same variant can be both. Two copies caus
 
 ## In depth
 
-::: {.callout-note title="In depth: what happens to an early stop, and how variants are numbered" collapse="true"}
+::: {.callout-note title="What happens to an early stop, and how variants are numbered" collapse="true"}
 **What happens to a message with an early stop?**
 
 A nonsense variant does not stop transcription. The gene is still copied into mRNA, and the problem appears only when the mRNA is translated. You might expect the ribosome to make a short protein. But cells have a quality-control system, **nonsense-mediated decay**, that recognizes many mRNAs with an early stop codon and destroys them. Cells with the codon 39 variant contain much less β-globin mRNA than normal [@baserga1988; @inacio2004]. So the variant leads to almost no β-globin, not to a short one.
@@ -263,7 +263,7 @@ Achondroplasia is a condition that causes short stature, with short arms and leg
 
 ::: answer
 1. De novo. It arose in the egg or sperm that formed the child, so it is in every cell of the child's body, but not in the parents.
-2. Sperm-producing cells keep dividing throughout a man's life. The older the father, the more divisions, and the more chances for a new variant to arise. For *FGFR3* there is a second reason. Sperm-producing cells that carry the variant multiply slightly faster than their neighbors, so their share grows as a man ages [@goriely2012].
+2. Sperm-producing cells keep dividing and keep collecting DNA damage throughout a man's life, so the number of new variants rises with his age. For *FGFR3* there is a second reason. Sperm-producing cells that carry the variant multiply slightly faster than their neighbors, so their share grows as a man ages [@goriely2012].
 3. 1 in 2. A de novo variant is in every cell of the child, including the cells that will make eggs or sperm. As with any dominant condition, each child of an affected parent has a 1 in 2 chance of inheriting it.
 :::
 :::
@@ -278,6 +278,6 @@ Achondroplasia is a condition that causes short stature, with short arms and leg
 - New variants come from copying errors and DNA damage that escape repair.
 - **Inherited** and **de novo** variants are usually in every cell and can be passed on. **Somatic** variants are not passed on, but they can lead to cancer.
 
-## Next: Complex traits: genes and environment
+## Coming next
 
 Sickle cell anemia and β-thalassemia each depend on a single gene. Most human traits do not. In about 150 years, the Dutch became one of the tallest nations in the world, far too fast for their genes to have changed much. Chapter 6 asks what did.

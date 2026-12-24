@@ -2,7 +2,7 @@
 
 ## Introduction
 
-In October 1982, the US Food and Drug Administration approved a new kind of medicine, human insulin made by bacteria [@junod2007; @johnson1983]. Scientists had given the bacterium *Escherichia coli* synthetic copies of the instructions for the two chains of human insulin. The bacteria made each chain, and the two chains were then joined to form human insulin [@goeddel1979]. Until then, people with diabetes had mostly injected insulin extracted from pigs and cattle. Bacteria and humans are about as distantly related as two living things can be. Yet a bacterium can read human instructions and build the correct protein chains. How does a cell turn a sequence of letters into a working protein, and why can such different organisms read the same sequence?
+In October 1982, the US Food and Drug Administration approved a new kind of medicine, human insulin made by bacteria [@junod2007; @johnson1983]. Scientists had built two short genes in the laboratory. They worked backward from the amino acid sequence of the two insulin chains to a DNA sequence that encodes them [@crea1978], and put these genes into the bacterium *Escherichia coli*. The bacteria made each chain, and the two chains were then joined to form human insulin [@goeddel1979]. Until then, people with diabetes had mostly injected insulin extracted from pigs and cattle. Bacteria and humans are about as distantly related as two living things can be. Yet a bacterium can read human instructions and build the correct protein chains. How does a cell turn a sequence of letters into a working protein, and why can such different organisms read the same sequence?
 
 ## Recap
 
@@ -54,7 +54,7 @@ The human genome contains about 20,000 protein-coding genes [@amaral2023]. Yet t
 
 ![The parts of a gene, and how they are used. The whole gene after the promoter is copied into RNA. The introns are then cut out, and the exons are joined to form the mRNA.](../assets/svg/ch02-gene-parts.svg){#fig-ch2-gene-parts fig-alt="Three rows. Top: a gene in DNA, with a promoter, three exons and two introns between them. Middle: the first RNA copy, with exons and introns but no promoter. Bottom: the mRNA, with only the three exons, joined."}
 
-## From DNA to RNA: transcription
+## Transcription, from DNA to RNA
 
 The chromosomes stay inside the nucleus, but proteins are built outside it. The cell therefore makes a working copy of a gene that can leave the nucleus. The copy is made of **RNA** (ribonucleic acid).
 
@@ -73,7 +73,7 @@ In human cells, this first copy is processed before it leaves the nucleus. The i
 
 Splicing does not always give the same result. Most human genes with several exons can be spliced in more than one way, for example by leaving out an exon [@wang2008]. This is called **alternative splicing**. It produces different mRNAs from the same gene, so one gene can give more than one protein.
 
-## From RNA to protein: translation
+## Translation, from RNA to protein
 
 Translation takes place on **ribosomes**, molecular machines made of RNA and protein. Ribosomes work in the cytoplasm, the part of the cell outside the nucleus. A ribosome reads the mRNA three bases at a time. Each group of three bases is a **codon**, and each codon specifies one amino acid or a signal to stop.
 
@@ -109,9 +109,9 @@ The result is the chain Met–Gly–Glu–Asn, the one being built in @fig-ch2-t
 
 Most amino acids are encoded by more than one codon. Glutamate, for example, is encoded by both GAA and GAG. This feature is called the **redundancy** of the code. Codons for the same amino acid usually differ only in their third base, so a change in that position often leaves the protein unchanged.
 
-Bacteria, plants, fungi and animals all use the same code, with only minor exceptions [@knight2001]. One exception is found in the mitochondria. In those of vertebrates (animals with a backbone), four codons are read differently [@ncbi_geneticcodes]. Because the code is so nearly universal, a bacterium reads a human insulin gene the same way a human cell does.
+Bacteria, plants, fungi and animals all use the same code, with only minor exceptions [@knight2001]. One exception is found in the mitochondria. In those of vertebrates (animals with a backbone), four codons are read differently [@ncbi_geneticcodes]. Because the code is so nearly universal, a bacterium reads the codons for human insulin in the same way as a human cell does.
 
-## Switching genes on and off: gene regulation
+## How genes are switched on and off
 
 Nearly every cell in your body carries the insulin gene, but insulin is made by the beta cells of the pancreas. The difference lies in **gene regulation**, the control over which genes are expressed, when, and how much.
 
@@ -121,7 +121,7 @@ Each cell type has its own combination of transcription factors, so each switche
 
 Regulation also changes over a lifetime. **Hemoglobin** is built from four protein chains, called globins. Adults mainly use two kinds, α-globin (alpha) and β-globin (beta). Before birth, developing red blood cells mainly use the γ-globin (gamma-globin) genes in place of the β-globin gene, *HBB*, and produce **fetal hemoglobin**. Around birth and over the first months of life, they gradually switch to *HBB* and produce adult hemoglobin [@thom2013]. In adults, more than 95% of hemoglobin is normally the adult form [@sankaran2013]. This switch matters in medicine. Chapter 9 describes a treatment for sickle cell disease and β-thalassemia that works by switching fetal hemoglobin back on.
 
-![Gene regulation. Left: three cell types carry the same genes but switch on different ones. Right: around birth and over the first months of life, developing red blood cells gradually switch from fetal γ-globin to adult β-globin.](../assets/svg/ch02-regulation.svg){#fig-ch2-regulation fig-alt="Left: a red blood cell precursor, a pancreatic beta cell and a rod cell, each with the same strip of five genes. ACTB is on in all three, and one other gene is on in each. Right: a timeline from before birth to after birth in which a falling dashed line for gamma-globin crosses a rising solid line for beta-globin soon after birth."}
+![Gene regulation. On the left, three cell types carry the same genes but switch on different ones. On the right, around birth and over the first months of life, developing red blood cells gradually switch from fetal γ-globin to adult β-globin.](../assets/svg/ch02-regulation.svg){#fig-ch2-regulation fig-alt="Left: a red blood cell precursor, a pancreatic beta cell and a rod cell, each with the same strip of five genes. ACTB is on in all three, and one other gene is on in each. Right: a timeline from before birth to after birth in which a falling dashed line for gamma-globin crosses a rising solid line for beta-globin soon after birth."}
 
 ::: {.content-visible when-format="html"}
 ## Interactive model
@@ -158,7 +158,7 @@ switchGenes()
 ::: {.activity safety="No hazards."}
 **Translate on paper.** Work alone, or race in pairs.
 
-**Materials:** a printed copy of the codon table (@fig-ch2-codon-table), paper and a pencil.
+**Materials.** A printed copy of the codon table (@fig-ch2-codon-table), paper and a pencil.
 
 1. Write down this coding-strand DNA sequence, in groups of three: **ATG CAT GAA CTG CCT TAA**.
 2. Transcribe it into mRNA by replacing every T with U.
@@ -215,13 +215,13 @@ A pancreatic beta cell makes insulin, but a rod cell in the retina does not. Why
 
 ## Common misconception
 
-::: {.callout-warning title="Common misconception: “Every gene is about a disease”"}
+::: {.callout-warning title="“Every gene is about a disease”"}
 News stories often mention genes only in connection with illness, and many genes are even named after diseases. *CFTR* stands for “cystic fibrosis transmembrane conductance regulator”, and *BRCA1* for “breast cancer 1”. These names record how the genes were discovered, not what they are for. *CFTR* makes a channel that moves chloride, one of the components of salt, in and out of cells, and *BRCA1* helps repair damaged DNA. Every gene has a normal job, and disease can result when a variant disrupts it.
 :::
 
 ## In depth
 
-::: {.callout-note title="In depth: reading the first codon, and proteins that differ but do the same job" collapse="true"}
+::: {.callout-note title="Reading the first codon, and proteins that differ but do the same job" collapse="true"}
 **The first word of the code.** In 1961, Marshall Nirenberg and Heinrich Matthaei prepared an extract of *E. coli* that contained no living cells but could still make protein. They added an artificial RNA made only of U. The extract produced a protein-like chain of a single amino acid, phenylalanine [@nirenberg1961]. A run of U's therefore stood for phenylalanine, which agrees with the entry UUU in @fig-ch2-codon-table. The experiment did not show how many bases form one word, and the authors said so. It did show a way to decipher the code, by supplying a known RNA and seeing which amino acids were used.
 
 **Proteins with the same job can differ in sequence.** Insulin consists of two chains, A and B. Pig insulin and human insulin differ at a single position. The 30th amino acid of the B chain is alanine in pigs and threonine in humans [@morihara1979]. Despite this difference, pig insulin lowered blood sugar effectively in people with diabetes for decades. Only some positions are critical for a protein's shape and function, and changes elsewhere can be tolerated.
@@ -237,7 +237,7 @@ Adult hemoglobin is made of two α-globin chains and two β-globin chains. Two g
 3. Where in the cell is *HBB* transcribed, and where is its mRNA translated?
 
 ::: answer
-1. Three: *HBA1*, *HBA2* and *HBB*.
+1. Three, *HBA1*, *HBA2* and *HBB*.
 2. Before birth, their red blood cells mainly make fetal hemoglobin, which uses γ-globin instead of β-globin. The lack of β-globin shows only as the γ-globin genes are switched off over the first months of life.
 3. It is transcribed in the nucleus, and the mRNA is translated on ribosomes outside the nucleus.
 :::
@@ -277,7 +277,7 @@ The first human insulin made in bacteria came from chemically synthesized genes 
 - The **genetic code** has 64 codons, of which 61 specify the 20 amino acids and 3 are stop signals. It is redundant and nearly universal across life.
 - **Gene regulation** decides which genes each cell uses, and when. It depends on open chromatin and on transcription factors, which bind to promoters and enhancers.
 
-## Next: Principles of inheritance
+## Coming next
 
 How are genes passed from parents to children? In the 1860s, a monk counting thousands of pea plants worked out the rules of inheritance, long before anyone knew what a gene was. Chapter 3 begins with his experiments.
 

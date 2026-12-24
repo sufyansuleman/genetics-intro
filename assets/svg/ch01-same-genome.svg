@@ -1,44 +1,213 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="430" viewBox="0 0 780 430" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-  <title id="t">Every cell has the same DNA but uses different genes</title>
-  <desc id="d">Three cells side by side: a skin cell, a heart muscle cell and a cell in the eye. Each contains the same DNA icon. Under each cell is a row of four gene boxes; different boxes are filled with a bold outline to show genes in use.</desc>
-  <text x="390" y="28" font-size="16" font-weight="700" text-anchor="middle">Same DNA in every cell</text>
-  <g id="cell-1">
-    <rect x="50" y="60" width="180" height="120" rx="14" fill="#e6f1f8" stroke="#000" stroke-width="2"/>
-    <circle cx="140" cy="120" r="34" fill="#fff" stroke="#000" stroke-width="2"/>
-    <path d="M118 120.0L120 125.4L122 129.1L124 129.9L126 127.6L128 122.8L130 117.2L132 112.4L134 110.1L136 110.9L138 114.6L140 120.0L142 125.4L144 129.1L146 129.9L148 127.6L150 122.8L152 117.2L154 112.4L156 110.1L158 110.9L160 114.6L162 120.0" fill="none" stroke="#0072B2" stroke-width="3"/><path d="M118 120.0L120 114.6L122 110.9L124 110.1L126 112.4L128 117.2L130 122.8L132 127.6L134 129.9L136 129.1L138 125.4L140 120.0L142 114.6L144 110.9L146 110.1L148 112.4L150 117.2L152 122.8L154 127.6L156 129.9L158 129.1L160 125.4L162 120.0" fill="none" stroke="#D55E00" stroke-width="3"/><line x1="118" y1="120.0" x2="118" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="129" y1="120.0" x2="129" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="140" y1="120.0" x2="140" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="151" y1="120.0" x2="151" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="162" y1="120.0" x2="162" y2="120.0" stroke="#000" stroke-width="1.5"/>
-    <text x="140" y="206" font-size="16" font-weight="700" text-anchor="middle">Skin cell</text>
-    <g><rect x="48" y="230" width="40" height="36" fill="#009E73" stroke="#000" stroke-width="4"/><text x="68" y="254" font-size="14" font-weight="700" text-anchor="middle" fill="#000">1</text></g>
-    <g><rect x="96" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="116" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">2</text></g>
-    <g><rect x="144" y="230" width="40" height="36" fill="#009E73" stroke="#000" stroke-width="4"/><text x="164" y="254" font-size="14" font-weight="700" text-anchor="middle" fill="#000">3</text></g>
-    <g><rect x="192" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="212" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">4</text></g>
-    <text x="140" y="290" font-size="13" text-anchor="middle">genes in use: 1 and 3</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 228" width="425.2pt" height="228pt">
+  <defs>
+    <clipPath id="clip-4"><path d="M150.6 56 L192.6 52 C210.6 50 226.6 46 242.6 34 L258.6 40 L255.6 46 L262.6 49 C254.6 54 252.6 58 256.6 61 L274.6 62 L270.6 69 L276.6 75 L271.6 81 L274.6 87 C242.6 90 192.6 88 152.6 92 L155.6 83 L148.6 77 L154.6 69 L147.6 63 Z"/></clipPath>
+  </defs>
+  <g id="keratinocyte-1">
+    <line x1="108" y1="66" x2="118" y2="66" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="107.19" y1="72.86" x2="116.97" y2="74.94" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="104.8" y1="79.42" x2="113.94" y2="83.49" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="100.93" y1="85.4" x2="109.02" y2="91.27" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="95.76" y1="90.52" x2="102.45" y2="97.96" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="89.5" y1="94.58" x2="94.5" y2="103.24" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="82.43" y1="97.38" x2="85.52" y2="106.9" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="74.87" y1="98.82" x2="75.91" y2="108.76" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="67.13" y1="98.82" x2="66.09" y2="108.76" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="59.57" y1="97.38" x2="56.48" y2="106.9" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="52.5" y1="94.58" x2="47.5" y2="103.24" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="46.24" y1="90.52" x2="39.55" y2="97.96" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="41.07" y1="85.4" x2="32.98" y2="91.27" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="37.2" y1="79.42" x2="28.06" y2="83.49" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="34.81" y1="72.86" x2="25.03" y2="74.94" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="34" y1="66" x2="24" y2="66" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="34.81" y1="59.14" x2="25.03" y2="57.06" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="37.2" y1="52.58" x2="28.06" y2="48.51" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="41.07" y1="46.6" x2="32.98" y2="40.73" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="46.24" y1="41.48" x2="39.55" y2="34.04" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="52.5" y1="37.42" x2="47.5" y2="28.76" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="59.57" y1="34.62" x2="56.48" y2="25.1" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="67.13" y1="33.18" x2="66.09" y2="23.24" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="74.87" y1="33.18" x2="75.91" y2="23.24" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="82.43" y1="34.62" x2="85.52" y2="25.1" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="89.5" y1="37.42" x2="94.5" y2="28.76" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="95.76" y1="41.48" x2="102.45" y2="34.04" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="100.93" y1="46.6" x2="109.02" y2="40.73" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="104.8" y1="52.58" x2="113.94" y2="48.51" stroke="#977F68" stroke-width="1.3"/>
+    <line x1="107.19" y1="59.14" x2="116.97" y2="57.06" stroke="#977F68" stroke-width="1.3"/>
+    <path d="M110.43 66 C110.3 73.45 107.96 82.66 103.54 88.11 C99.12 93.57 91.29 96.21 83.9 98.71 C76.52 101.21 66.72 105.1 59.23 103.11 C51.75 101.13 44.37 93 39 86.81 C33.63 80.63 27.49 73.08 27.03 66 C26.56 58.92 31.02 49.87 36.2 44.34 C41.37 38.8 50.12 35.41 58.07 32.8 C66.03 30.2 76.22 26.94 83.92 28.71 C91.62 30.48 99.86 37.19 104.28 43.4 C108.7 49.62 110.55 58.55 110.43 66 Z" fill="#F7F1EA" stroke="#977F68" stroke-width="1.1"/>
+    <path d="M90.99 66.62 C92.28 65.93 96.08 62.12 98.73 62.48 C101.37 62.84 105.51 67.73 106.87 68.78" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M90.08 71.39 C91.45 71.42 95.61 71.38 98.3 71.61 C100.99 71.83 104.89 72.56 106.21 72.75" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M86.99 76.81 C88.09 77.5 91.6 79.29 93.57 80.92 C95.54 82.54 97.94 85.63 98.81 86.58" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M82.92 80.46 C83.38 81.62 84.53 85.27 85.7 87.45 C86.87 89.63 89.23 92.54 89.94 93.55" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M79.69 82.21 C79.75 83.49 78.83 87.71 80.05 89.85 C81.27 91.98 85.84 94.16 87 95.03" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M72.11 83.97 C71.48 85.16 67.69 88.73 68.32 91.08 C68.95 93.44 74.63 96.93 75.89 98.1" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M69.6 83.96 C70.04 85.16 72.95 88.84 72.21 91.18 C71.47 93.51 66.33 96.84 65.15 97.97" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M62.92 82.47 C62.17 83.47 59.27 86.23 58.41 88.51 C57.56 90.79 57.89 94.87 57.79 96.14" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M57.88 79.59 C57.17 80.61 55.23 83.84 53.62 85.76 C52 87.67 49.11 90.19 48.21 91.08" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M53.99 75.47 C52.78 75.98 49.21 77.65 46.71 78.53 C44.2 79.41 40.25 80.4 38.96 80.77" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M51.62 70.44 C50.2 70.03 45.76 67.74 43.08 67.95 C40.41 68.17 36.82 71.1 35.57 71.73" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M51.1 64.24 C49.81 63.83 46.07 61.69 43.39 61.82 C40.71 61.95 36.41 64.47 35.02 65" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M52.27 59.7 C51.39 58.58 49.35 54.21 47.04 52.97 C44.73 51.72 39.85 52.36 38.41 52.24" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M54.33 56.06 C53.45 55.11 51.47 51.4 49.06 50.34 C46.66 49.28 41.42 49.8 39.89 49.7" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M58.93 51.65 C58.24 50.62 56.58 47.23 54.77 45.46 C52.96 43.69 49.18 41.77 48.07 41.03" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M61.14 50.34 C61.08 49.04 61.56 44.87 60.77 42.54 C59.98 40.22 57.12 37.41 56.39 36.39" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M66.54 48.45 C66.79 47.2 68.77 43.26 68.07 40.94 C67.37 38.62 63.29 35.62 62.34 34.55" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M72.46 48.05 C72.17 46.84 70.22 43.17 70.73 40.8 C71.25 38.44 74.75 35.02 75.55 33.86" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M80.64 50.23 C80.5 48.87 78.42 44.13 79.82 42.08 C81.23 40.04 87.53 38.66 89.07 37.98" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M82.67 51.38 C83.77 50.63 87.87 48.95 89.26 46.9 C90.65 44.84 90.71 40.37 91 39.06" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M88.6 57.45 C90.12 57.62 95.38 59.62 97.73 58.49 C100.08 57.35 101.87 51.95 102.7 50.64" fill="none" stroke="#008E68" stroke-width="0.9"/>
+    <path d="M90.66 62.67 C91.89 62.14 95.54 60.36 98.04 59.47 C100.55 58.58 104.42 57.7 105.69 57.34" fill="none" stroke="#008E68" stroke-width="0.9"/>
   </g>
-  <g id="cell-2">
-    <rect x="290" y="75" width="200" height="90" rx="30" fill="#fbe9dd" stroke="#000" stroke-width="2"/><line x1="310" y1="82" x2="310" y2="158" stroke="#000" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="330" y1="82" x2="330" y2="158" stroke="#000" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="450" y1="82" x2="450" y2="158" stroke="#000" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="470" y1="82" x2="470" y2="158" stroke="#000" stroke-width="1.5" stroke-dasharray="4 3"/>
-    <circle cx="390" cy="120" r="34" fill="#fff" stroke="#000" stroke-width="2"/>
-    <path d="M368 120.0L370 125.4L372 129.1L374 129.9L376 127.6L378 122.8L380 117.2L382 112.4L384 110.1L386 110.9L388 114.6L390 120.0L392 125.4L394 129.1L396 129.9L398 127.6L400 122.8L402 117.2L404 112.4L406 110.1L408 110.9L410 114.6L412 120.0" fill="none" stroke="#0072B2" stroke-width="3"/><path d="M368 120.0L370 114.6L372 110.9L374 110.1L376 112.4L378 117.2L380 122.8L382 127.6L384 129.9L386 129.1L388 125.4L390 120.0L392 114.6L394 110.9L396 110.1L398 112.4L400 117.2L402 122.8L404 127.6L406 129.9L408 129.1L410 125.4L412 120.0" fill="none" stroke="#D55E00" stroke-width="3"/><line x1="368" y1="120.0" x2="368" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="379" y1="120.0" x2="379" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="390" y1="120.0" x2="390" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="401" y1="120.0" x2="401" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="412" y1="120.0" x2="412" y2="120.0" stroke="#000" stroke-width="1.5"/>
-    <text x="390" y="206" font-size="16" font-weight="700" text-anchor="middle">Heart muscle cell</text>
-    <g><rect x="298" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="318" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">1</text></g>
-    <g><rect x="346" y="230" width="40" height="36" fill="#009E73" stroke="#000" stroke-width="4"/><text x="366" y="254" font-size="14" font-weight="700" text-anchor="middle" fill="#000">2</text></g>
-    <g><rect x="394" y="230" width="40" height="36" fill="#009E73" stroke="#000" stroke-width="4"/><text x="414" y="254" font-size="14" font-weight="700" text-anchor="middle" fill="#000">3</text></g>
-    <g><rect x="442" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="462" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">4</text></g>
-    <text x="390" y="290" font-size="13" text-anchor="middle">genes in use: 2 and 3</text>
+  <g id="nucleus-2" transform="translate(71 66) rotate(0)">
+    <ellipse cx="0" cy="0" rx="18" ry="15" fill="#DBEBF4" stroke="#005B8E" stroke-width="1"/>
+    <path d="M-1.29 2.15 C-1.02 1.51 0.01 -0.85 0.34 -1.7 C0.68 -2.54 1.46 -2.71 0.73 -2.9 C0 -3.1 -2.42 -2.75 -4.04 -2.84 C-5.67 -2.93 -8.21 -3.34 -9.04 -3.44" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M2.22 0.87 C2.08 1.36 2.22 3.73 1.41 3.81 C0.59 3.89 -2.21 1.06 -2.66 1.32 C-3.11 1.58 -1.65 4.83 -1.28 5.35 C-0.91 5.87 -0.59 4.57 -0.45 4.42" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M2.11 -0.27 C2.76 -0.59 5.98 -1.27 5.98 -2.16 C5.99 -3.05 3.13 -5.5 2.14 -5.6 C1.16 -5.7 0.99 -3.35 0.07 -2.76 C-0.85 -2.16 -2.8 -2.15 -3.38 -2.02" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M-2.89 -2.86 C-2.8 -3.51 -1.66 -5.69 -2.37 -6.79 C-3.08 -7.89 -6.66 -8.89 -7.13 -9.44 C-7.6 -9.99 -5.17 -10.11 -5.18 -10.09 C-5.19 -10.07 -6.85 -9.45 -7.19 -9.32" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M-3.79 0.96 C-3.26 1.26 -0.68 2.34 -0.61 2.75 C-0.54 3.16 -2.96 2.75 -3.37 3.42 C-3.79 4.1 -3.56 6.55 -3.1 6.8 C-2.64 7.04 -1.03 5.21 -0.62 4.89" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M2.63 -0.28 C2.48 0.1 2.52 1.66 1.74 2.03 C0.97 2.4 -0.56 1.7 -2.01 1.93 C-3.47 2.17 -6.64 3.09 -6.99 3.45 C-7.34 3.81 -4.61 4 -4.13 4.1" fill="none" stroke="#0072B2" stroke-width="0.8"/>
   </g>
-  <g id="cell-3">
-    <ellipse cx="640" cy="120" rx="85" ry="62" fill="#e0f4ee" stroke="#000" stroke-width="2"/>
-    <circle cx="640" cy="120" r="34" fill="#fff" stroke="#000" stroke-width="2"/>
-    <path d="M618 120.0L620 125.4L622 129.1L624 129.9L626 127.6L628 122.8L630 117.2L632 112.4L634 110.1L636 110.9L638 114.6L640 120.0L642 125.4L644 129.1L646 129.9L648 127.6L650 122.8L652 117.2L654 112.4L656 110.1L658 110.9L660 114.6L662 120.0" fill="none" stroke="#0072B2" stroke-width="3"/><path d="M618 120.0L620 114.6L622 110.9L624 110.1L626 112.4L628 117.2L630 122.8L632 127.6L634 129.9L636 129.1L638 125.4L640 120.0L642 114.6L644 110.9L646 110.1L648 112.4L650 117.2L652 122.8L654 127.6L656 129.9L658 129.1L660 125.4L662 120.0" fill="none" stroke="#D55E00" stroke-width="3"/><line x1="618" y1="120.0" x2="618" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="629" y1="120.0" x2="629" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="640" y1="120.0" x2="640" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="651" y1="120.0" x2="651" y2="120.0" stroke="#000" stroke-width="1.5"/><line x1="662" y1="120.0" x2="662" y2="120.0" stroke="#000" stroke-width="1.5"/>
-    <text x="640" y="206" font-size="16" font-weight="700" text-anchor="middle">Cell in the eye</text>
-    <g><rect x="548" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="568" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">1</text></g>
-    <g><rect x="596" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="616" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">2</text></g>
-    <g><rect x="644" y="230" width="40" height="36" fill="#fff" stroke="#000" stroke-width="1"/><text x="664" y="254" font-size="14" font-weight="400" text-anchor="middle" fill="#000">3</text></g>
-    <g><rect x="692" y="230" width="40" height="36" fill="#009E73" stroke="#000" stroke-width="4"/><text x="712" y="254" font-size="14" font-weight="700" text-anchor="middle" fill="#000">4</text></g>
-    <text x="640" y="290" font-size="13" text-anchor="middle">genes in use: 4</text>
+  <g id="heart-muscle-cell-3">
+    <path d="M150.6 56 L192.6 52 C210.6 50 226.6 46 242.6 34 L258.6 40 L255.6 46 L262.6 49 C254.6 54 252.6 58 256.6 61 L274.6 62 L270.6 69 L276.6 75 L271.6 81 L274.6 87 C242.6 90 192.6 88 152.6 92 L155.6 83 L148.6 77 L154.6 69 L147.6 63 Z" fill="#F4E2EC" stroke="none"/>
+    <g id="striations-5" clip-path="url(#clip-4)">
+      <line x1="146.6" y1="30" x2="278.6" y2="32" stroke="#FFFFFF" stroke-width="0.8"/>
+      <line x1="146.6" y1="37" x2="278.6" y2="39" stroke="#FFFFFF" stroke-width="0.8"/>
+      <line x1="146.6" y1="44" x2="278.6" y2="46" stroke="#FFFFFF" stroke-width="0.8"/>
+      <line x1="146.6" y1="51" x2="278.6" y2="53" stroke="#FFFFFF" stroke-width="0.8"/>
+      <line x1="146.6" y1="58" x2="278.6" y2="60" stroke="#FFFFFF" stroke-width="0.8"/>
+      <line x1="146.6" y1="65" x2="278.6" y2="67" stroke="#FFFFFF" stroke-width="0.8"/>
+      <line x1="146.6" y1="72" x2="278.6" y2="74" stroke="#FFFFFF" stroke-width="0.8"/>
+      <line x1="146.6" y1="79" x2="278.6" y2="81" stroke="#FFFFFF" stroke-width="0.8"/>
+      <line x1="146.6" y1="86" x2="278.6" y2="88" stroke="#FFFFFF" stroke-width="0.8"/>
+      <line x1="146.6" y1="93" x2="278.6" y2="95" stroke="#FFFFFF" stroke-width="0.8"/>
+      <line x1="150.6" y1="30" x2="150.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="157.6" y1="30" x2="157.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="164.6" y1="30" x2="164.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="171.6" y1="30" x2="171.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="178.6" y1="30" x2="178.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="185.6" y1="30" x2="185.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="192.6" y1="30" x2="192.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="199.6" y1="30" x2="199.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="206.6" y1="30" x2="206.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="213.6" y1="30" x2="213.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="220.6" y1="30" x2="220.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="227.6" y1="30" x2="227.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="234.6" y1="30" x2="234.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="241.6" y1="30" x2="241.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="248.6" y1="30" x2="248.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="255.6" y1="30" x2="255.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="262.6" y1="30" x2="262.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="269.6" y1="30" x2="269.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+      <line x1="276.6" y1="30" x2="276.6" y2="94" stroke="#8F5575" stroke-width="2"/>
+    </g>
+    <path d="M150.6 56 L192.6 52 C210.6 50 226.6 46 242.6 34 L258.6 40 L255.6 46 L262.6 49 C254.6 54 252.6 58 256.6 61 L274.6 62 L270.6 69 L276.6 75 L271.6 81 L274.6 87 C242.6 90 192.6 88 152.6 92 L155.6 83 L148.6 77 L154.6 69 L147.6 63 Z" fill="none" stroke="#7A4964" stroke-width="1.1" stroke-linejoin="round"/>
+    <path d="M150.6 56 L147.6 63 L154.6 69 L148.6 77 L155.6 83 L152.6 92" fill="none" stroke="#523043" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M274.6 62 L270.6 69 L276.6 75 L271.6 81 L274.6 87" fill="none" stroke="#523043" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M242.6 34 L258.6 40 L255.6 46 L262.6 49" fill="none" stroke="#523043" stroke-width="2.6" stroke-linejoin="round"/>
   </g>
-  <g id="key" font-size="13">
-    <rect x="200" y="330" width="28" height="24" fill="#009E73" stroke="#000" stroke-width="4"/><text x="238" y="347">filled, bold outline = gene in use</text>
-    <rect x="480" y="330" width="28" height="24" fill="#fff" stroke="#000" stroke-width="1"/><text x="518" y="347">plain box = gene not in use</text>
+  <g id="nucleus-6" transform="translate(208.6 71) rotate(0)">
+    <ellipse cx="0" cy="0" rx="19" ry="11" fill="#DBEBF4" stroke="#005B8E" stroke-width="1"/>
+    <path d="M-1.36 1.58 C-1.07 1.11 0.01 -0.63 0.36 -1.24 C0.72 -1.86 1.54 -1.99 0.77 -2.13 C0 -2.27 -2.55 -2.02 -4.27 -2.08 C-5.99 -2.15 -8.66 -2.45 -9.54 -2.52" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M2.34 0.64 C2.2 1 2.34 2.74 1.48 2.79 C0.63 2.85 -2.33 0.78 -2.8 0.97 C-3.28 1.16 -1.74 3.54 -1.35 3.92 C-0.96 4.3 -0.62 3.35 -0.47 3.24" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M2.23 -0.2 C2.91 -0.43 6.31 -0.93 6.31 -1.59 C6.32 -2.24 3.3 -4.04 2.26 -4.11 C1.22 -4.18 1.05 -2.46 0.08 -2.02 C-0.89 -1.59 -2.96 -1.57 -3.56 -1.48" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M-3.05 -2.09 C-2.96 -2.58 -1.76 -4.18 -2.5 -4.98 C-3.25 -5.78 -7.03 -6.52 -7.52 -6.92 C-8.02 -7.32 -5.46 -7.41 -5.47 -7.4 C-5.48 -7.38 -7.23 -6.93 -7.59 -6.83" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M-4 0.7 C-3.44 0.92 -0.71 1.72 -0.64 2.02 C-0.57 2.32 -3.12 2.01 -3.56 2.51 C-4 3 -3.75 4.81 -3.27 4.99 C-2.79 5.16 -1.09 3.82 -0.66 3.59" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M2.77 -0.21 C2.62 0.08 2.66 1.22 1.84 1.49 C1.02 1.76 -0.59 1.25 -2.13 1.42 C-3.66 1.59 -7.01 2.26 -7.38 2.53 C-7.75 2.79 -4.87 2.93 -4.36 3.01" fill="none" stroke="#0072B2" stroke-width="0.8"/>
   </g>
-  <text x="390" y="395" font-size="13" text-anchor="middle" fill="#333">The DNA icon is identical in all three cells. Only the set of genes in use differs.</text>
+  <g id="rod-cell-7">
+    <rect x="343" y="11" width="22" height="36" fill="#FAECCC" stroke="#7F5700" stroke-width="1" rx="5"/>
+    <ellipse cx="354" cy="14" rx="8.5" ry="1.1" fill="#F1CA73" stroke="#7F5700" stroke-width="0.5"/>
+    <ellipse cx="354" cy="17" rx="8.5" ry="1.1" fill="#F1CA73" stroke="#7F5700" stroke-width="0.5"/>
+    <ellipse cx="354" cy="20" rx="8.5" ry="1.1" fill="#F1CA73" stroke="#7F5700" stroke-width="0.5"/>
+    <ellipse cx="354" cy="23" rx="8.5" ry="1.1" fill="#F1CA73" stroke="#7F5700" stroke-width="0.5"/>
+    <ellipse cx="354" cy="26" rx="8.5" ry="1.1" fill="#F1CA73" stroke="#7F5700" stroke-width="0.5"/>
+    <ellipse cx="354" cy="29" rx="8.5" ry="1.1" fill="#F1CA73" stroke="#7F5700" stroke-width="0.5"/>
+    <ellipse cx="354" cy="32" rx="8.5" ry="1.1" fill="#F1CA73" stroke="#7F5700" stroke-width="0.5"/>
+    <ellipse cx="354" cy="35" rx="8.5" ry="1.1" fill="#F1CA73" stroke="#7F5700" stroke-width="0.5"/>
+    <ellipse cx="354" cy="38" rx="8.5" ry="1.1" fill="#F1CA73" stroke="#7F5700" stroke-width="0.5"/>
+    <ellipse cx="354" cy="41" rx="8.5" ry="1.1" fill="#F1CA73" stroke="#7F5700" stroke-width="0.5"/>
+    <ellipse cx="354" cy="44" rx="8.5" ry="1.1" fill="#F1CA73" stroke="#7F5700" stroke-width="0.5"/>
+    <rect x="352" y="47" width="4" height="6" fill="#FAECCC" stroke="#7F5700" stroke-width="0.5"/>
+    <path d="M351 53 C340 57 345 73 351 77 L357 77 C363 73 368 57 357 53 Z" fill="#FAECCC" stroke="#7F5700" stroke-width="1"/>
+    <ellipse cx="349.5" cy="63" rx="1.7" ry="6" fill="#EBC9DC" stroke="#8F5575" stroke-width="0.5"/>
+    <ellipse cx="354" cy="63" rx="1.7" ry="6" fill="#EBC9DC" stroke="#8F5575" stroke-width="0.5"/>
+    <ellipse cx="358.5" cy="63" rx="1.7" ry="6" fill="#EBC9DC" stroke="#8F5575" stroke-width="0.5"/>
+    <path d="M354 76 L354 109" fill="none" stroke="#7F5700" stroke-width="4.5"/>
+    <path d="M354 76 L354 109" fill="none" stroke="#FAECCC" stroke-width="2.8"/>
+    <path d="M352 106 C343 110 345 117 354 115 C363 117 365 110 356 106 Z" fill="#FAECCC" stroke="#7F5700" stroke-width="1"/>
+  </g>
+  <g id="nucleus-8" transform="translate(354 89) rotate(0)">
+    <ellipse cx="0" cy="0" rx="10" ry="12" fill="#DBEBF4" stroke="#005B8E" stroke-width="1"/>
+    <path d="M-0.72 1.72 C-0.57 1.21 0 -0.68 0.19 -1.36 C0.38 -2.03 0.81 -2.17 0.4 -2.32 C0 -2.48 -1.34 -2.2 -2.25 -2.27 C-3.15 -2.34 -4.56 -2.67 -5.02 -2.75" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M1.23 0.69 C1.16 1.09 1.23 2.99 0.78 3.05 C0.33 3.11 -1.23 0.85 -1.48 1.06 C-1.73 1.26 -0.92 3.87 -0.71 4.28 C-0.51 4.69 -0.33 3.66 -0.25 3.53" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M1.17 -0.22 C1.53 -0.47 3.32 -1.02 3.32 -1.73 C3.33 -2.44 1.74 -4.4 1.19 -4.48 C0.64 -4.56 0.55 -2.68 0.04 -2.21 C-0.47 -1.73 -1.56 -1.72 -1.88 -1.62" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M-1.6 -2.28 C-1.56 -2.81 -0.92 -4.56 -1.32 -5.43 C-1.71 -6.31 -3.7 -7.11 -3.96 -7.55 C-4.22 -7.99 -2.87 -8.09 -2.88 -8.07 C-2.88 -8.06 -3.81 -7.56 -3.99 -7.46" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M-2.1 0.77 C-1.81 1.01 -0.38 1.87 -0.34 2.2 C-0.3 2.53 -1.64 2.2 -1.87 2.74 C-2.1 3.28 -1.98 5.24 -1.72 5.44 C-1.47 5.63 -0.57 4.17 -0.34 3.91" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+    <path d="M1.46 -0.22 C1.38 0.08 1.4 1.33 0.97 1.63 C0.54 1.92 -0.31 1.36 -1.12 1.55 C-1.93 1.74 -3.69 2.47 -3.88 2.76 C-4.08 3.05 -2.56 3.2 -2.3 3.28" fill="none" stroke="#0072B2" stroke-width="0.8"/>
+  </g>
+  <text x="71" y="133" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle">skin cell (keratinocyte)</text>
+  <text x="212.6" y="133" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle">heart muscle cell</text>
+  <text x="354" y="133" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle">rod cell of the eye</text>
+  <g id="chromosome-stretch-9">
+    <line x1="3" y1="170" x2="139" y2="170" stroke="#0072B2" stroke-width="3" stroke-linecap="round"/>
+    <rect x="8" y="164" width="24" height="12" fill="#0072B2" stroke="#00507D" stroke-width="1" rx="2"/>
+    <path d="M20 164 C20.44 163.85 21.92 163.4 22.63 163.1 C23.34 162.8 23.99 162.5 24.27 162.2 C24.55 161.9 24.56 161.6 24.29 161.3 C24.03 161 23.4 160.7 22.69 160.4 C21.99 160.1 20.95 159.8 20.07 159.5 C19.2 159.2 18.15 158.9 17.43 158.6 C16.71 158.3 16.04 158 15.75 157.7 C15.46 157.4 15.44 157.1 15.68 156.8 C15.93 156.5 16.55 156.2 17.25 155.9 C17.94 155.6 18.97 155.3 19.85 155 C20.73 154.7 21.78 154.4 22.51 154.1 C23.24 153.8 23.92 153.5 24.22 153.2 C24.53 152.9 24.57 152.6 24.34 152.3 C24.1 152 23.5 151.7 22.81 151.4 C22.13 151.1 21.1 150.8 20.22 150.5 C19.35 150.2 18 149.75 17.55 149.6" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="20" y="187" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">skin</text>
+    <text x="20" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">keratin</text>
+    <rect x="42" y="164" width="24" height="12" fill="#FFFFFF" stroke="#00507D" stroke-width="1" rx="2"/>
+    <text x="54" y="187" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">heart</text>
+    <text x="54" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">myosin</text>
+    <rect x="76" y="164" width="24" height="12" fill="#FFFFFF" stroke="#00507D" stroke-width="1" rx="2"/>
+    <text x="88" y="187" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">light-</text>
+    <text x="88" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">sensitive</text>
+    <text x="88" y="204.6" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">protein</text>
+    <rect x="110" y="164" width="24" height="12" fill="#0072B2" stroke="#00507D" stroke-width="1" rx="2"/>
+    <path d="M122 164 C122.44 163.85 123.92 163.4 124.63 163.1 C125.34 162.8 125.99 162.5 126.27 162.2 C126.55 161.9 126.56 161.6 126.29 161.3 C126.03 161 125.4 160.7 124.69 160.4 C123.99 160.1 122.95 159.8 122.07 159.5 C121.2 159.2 120.15 158.9 119.43 158.6 C118.71 158.3 118.04 158 117.75 157.7 C117.46 157.4 117.44 157.1 117.68 156.8 C117.93 156.5 118.55 156.2 119.25 155.9 C119.94 155.6 120.97 155.3 121.85 155 C122.73 154.7 123.78 154.4 124.51 154.1 C125.24 153.8 125.92 153.5 126.22 153.2 C126.53 152.9 126.57 152.6 126.34 152.3 C126.1 152 125.5 151.7 124.81 151.4 C124.13 151.1 123.1 150.8 122.22 150.5 C121.35 150.2 120 149.75 119.55 149.6" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="122" y="187" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">used in</text>
+    <text x="122" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">all cells</text>
+  </g>
+  <g id="chromosome-stretch-10">
+    <line x1="144.6" y1="170" x2="280.6" y2="170" stroke="#0072B2" stroke-width="3" stroke-linecap="round"/>
+    <rect x="149.6" y="164" width="24" height="12" fill="#FFFFFF" stroke="#00507D" stroke-width="1" rx="2"/>
+    <text x="161.6" y="187" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">skin</text>
+    <text x="161.6" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">keratin</text>
+    <rect x="183.6" y="164" width="24" height="12" fill="#0072B2" stroke="#00507D" stroke-width="1" rx="2"/>
+    <path d="M195.6 164 C196.04 163.85 197.52 163.4 198.23 163.1 C198.94 162.8 199.59 162.5 199.87 162.2 C200.15 161.9 200.16 161.6 199.89 161.3 C199.63 161 199 160.7 198.29 160.4 C197.59 160.1 196.55 159.8 195.67 159.5 C194.8 159.2 193.75 158.9 193.03 158.6 C192.31 158.3 191.64 158 191.35 157.7 C191.06 157.4 191.04 157.1 191.28 156.8 C191.53 156.5 192.15 156.2 192.85 155.9 C193.54 155.6 194.57 155.3 195.45 155 C196.33 154.7 197.38 154.4 198.11 154.1 C198.84 153.8 199.52 153.5 199.82 153.2 C200.13 152.9 200.17 152.6 199.94 152.3 C199.7 152 199.1 151.7 198.41 151.4 C197.73 151.1 196.7 150.8 195.82 150.5 C194.95 150.2 193.6 149.75 193.15 149.6" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="195.6" y="187" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">heart</text>
+    <text x="195.6" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">myosin</text>
+    <rect x="217.6" y="164" width="24" height="12" fill="#FFFFFF" stroke="#00507D" stroke-width="1" rx="2"/>
+    <text x="229.6" y="187" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">light-</text>
+    <text x="229.6" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">sensitive</text>
+    <text x="229.6" y="204.6" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">protein</text>
+    <rect x="251.6" y="164" width="24" height="12" fill="#0072B2" stroke="#00507D" stroke-width="1" rx="2"/>
+    <path d="M263.6 164 C264.04 163.85 265.52 163.4 266.23 163.1 C266.94 162.8 267.59 162.5 267.87 162.2 C268.15 161.9 268.16 161.6 267.89 161.3 C267.63 161 267 160.7 266.29 160.4 C265.59 160.1 264.55 159.8 263.67 159.5 C262.8 159.2 261.75 158.9 261.03 158.6 C260.31 158.3 259.64 158 259.35 157.7 C259.06 157.4 259.04 157.1 259.28 156.8 C259.53 156.5 260.15 156.2 260.85 155.9 C261.54 155.6 262.57 155.3 263.45 155 C264.33 154.7 265.38 154.4 266.11 154.1 C266.84 153.8 267.52 153.5 267.82 153.2 C268.13 152.9 268.17 152.6 267.94 152.3 C267.7 152 267.1 151.7 266.41 151.4 C265.73 151.1 264.7 150.8 263.82 150.5 C262.95 150.2 261.6 149.75 261.15 149.6" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="263.6" y="187" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">used in</text>
+    <text x="263.6" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">all cells</text>
+  </g>
+  <g id="chromosome-stretch-11">
+    <line x1="286" y1="170" x2="422" y2="170" stroke="#0072B2" stroke-width="3" stroke-linecap="round"/>
+    <rect x="291" y="164" width="24" height="12" fill="#FFFFFF" stroke="#00507D" stroke-width="1" rx="2"/>
+    <text x="303" y="187" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">skin</text>
+    <text x="303" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">keratin</text>
+    <rect x="325" y="164" width="24" height="12" fill="#FFFFFF" stroke="#00507D" stroke-width="1" rx="2"/>
+    <text x="337" y="187" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">heart</text>
+    <text x="337" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">myosin</text>
+    <rect x="359" y="164" width="24" height="12" fill="#0072B2" stroke="#00507D" stroke-width="1" rx="2"/>
+    <path d="M371 164 C371.44 163.85 372.92 163.4 373.63 163.1 C374.34 162.8 374.99 162.5 375.27 162.2 C375.55 161.9 375.56 161.6 375.29 161.3 C375.03 161 374.4 160.7 373.69 160.4 C372.99 160.1 371.95 159.8 371.07 159.5 C370.2 159.2 369.15 158.9 368.43 158.6 C367.71 158.3 367.04 158 366.75 157.7 C366.46 157.4 366.44 157.1 366.68 156.8 C366.93 156.5 367.55 156.2 368.25 155.9 C368.94 155.6 369.97 155.3 370.85 155 C371.73 154.7 372.78 154.4 373.51 154.1 C374.24 153.8 374.92 153.5 375.22 153.2 C375.53 152.9 375.57 152.6 375.34 152.3 C375.1 152 374.5 151.7 373.81 151.4 C373.13 151.1 372.1 150.8 371.22 150.5 C370.35 150.2 369 149.75 368.55 149.6" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="371" y="187" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">light-</text>
+    <text x="371" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">sensitive</text>
+    <text x="371" y="204.6" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">protein</text>
+    <rect x="393" y="164" width="24" height="12" fill="#0072B2" stroke="#00507D" stroke-width="1" rx="2"/>
+    <path d="M405 164 C405.44 163.85 406.92 163.4 407.63 163.1 C408.34 162.8 408.99 162.5 409.27 162.2 C409.55 161.9 409.56 161.6 409.29 161.3 C409.03 161 408.4 160.7 407.69 160.4 C406.99 160.1 405.95 159.8 405.07 159.5 C404.2 159.2 403.15 158.9 402.43 158.6 C401.71 158.3 401.04 158 400.75 157.7 C400.46 157.4 400.44 157.1 400.68 156.8 C400.93 156.5 401.55 156.2 402.25 155.9 C402.94 155.6 403.97 155.3 404.85 155 C405.73 154.7 406.78 154.4 407.51 154.1 C408.24 153.8 408.92 153.5 409.22 153.2 C409.53 152.9 409.57 152.6 409.34 152.3 C409.1 152 408.5 151.7 407.81 151.4 C407.13 151.1 406.1 150.8 405.22 150.5 C404.35 150.2 403 149.75 402.55 149.6" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="405" y="187" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">used in</text>
+    <text x="405" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">all cells</text>
+  </g>
+  <g id="key-12">
+    <rect x="52" y="214" width="20" height="10" fill="#0072B2" stroke="#00507D" stroke-width="1" rx="2"/>
+    <text x="77" y="222" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">gene in use</text>
+    <rect x="150" y="214" width="20" height="10" fill="#FFFFFF" stroke="#00507D" stroke-width="1" rx="2"/>
+    <text x="175" y="222" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">gene not in use</text>
+    <path d="M266 219 C266.25 219.34 267 220.49 267.5 221.05 C268 221.6 268.5 222.11 269 222.32 C269.5 222.54 270 222.54 270.5 222.34 C271 222.13 271.5 221.64 272 221.09 C272.5 220.55 273 219.74 273.5 219.06 C274 218.38 274.5 217.56 275 217 C275.5 216.44 276 215.92 276.5 215.7 C277 215.47 277.5 215.45 278 215.64 C278.5 215.84 279 216.32 279.5 216.86 C280 217.4 280.5 218.2 281 218.88 C281.5 219.57 282 220.39 282.5 220.95 C283 221.52 283.5 222.05 284 222.28 C284.5 222.52 285 222.55 285.5 222.37 C286 222.19 286.75 221.38 287 221.19" fill="none" stroke="#D55E00" stroke-width="1.6"/>
+    <text x="292" y="222" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">RNA copy of a gene</text>
+  </g>
 </svg>

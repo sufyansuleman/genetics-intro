@@ -2,95 +2,120 @@
 
 ## Introduction
 
-Stretched out end to end, the DNA inside one of your cells would be about 2 meters long. The calculation is simple. A typical cell holds two copies of the genome, about 6 billion letters in total [@nurk2022], and neighboring letters sit about 0.34 nanometers (millionths of a millimeter) apart [@watson1953]. Multiply the two: 6 billion × 0.34 nanometers is about 2 meters. Yet the nucleus that holds almost all of this DNA is only 5–10 micrometers (thousandths of a millimeter) across [@bionumbers_nucleus], far too small to see without a microscope. Every time a cell divides, it must also copy all of it. How does so much DNA fit into so little space, and how is it copied with so few mistakes?
+Stretched out end to end, the DNA in one of your cells would be about 2 meters long. DNA is a chain of base pairs, or paired letters, and a cell contains 6.27 billion of them in a man and 6.37 billion in a woman [@piovesan2019]. Neighboring pairs lie about 0.34 nanometers (millionths of a millimeter) apart [@watson1953], so 6.3 billion pairs have a total length of about 2.1 meters. Yet the nucleus, which holds almost all of this DNA, is only 5–10 micrometers (thousandths of a millimeter) across [@bionumbers_nucleus], far too small to see without a microscope. The cell must also copy all of this DNA every time it divides. How does so much DNA fit into so little space, and how is it copied with so few mistakes?
 
 ## Learning objectives
 
 After this chapter, you should be able to:
 
 1. Trace the levels of organization from the body to cells, the nucleus, chromosomes, DNA and base pairs.
-2. Describe the structure of DNA: four bases, two strands, and the base-pairing rules.
-3. State that most human cells carry 46 chromosomes in 23 pairs, one set inherited from each parent.
+2. Describe the structure of DNA, with its four bases, two strands and base-pairing rules.
+3. Describe the human chromosome set and how DNA is packed into chromosomes.
 4. Explain why the bases pair as they do, and how this allows DNA to be copied accurately.
 5. Describe how mitochondrial DNA differs from the DNA in the nucleus.
 6. Explain why nearly every cell carries the same genome, and name the exceptions.
+7. Describe two experiments that identified DNA as the genetic material, and one that showed how it is copied.
+8. Explain why the last parts of the human genome were hard to read, and what a pangenome is.
 
 ## From the body to the DNA molecule
 
-The body is built from organs, and each organ is made of **cells**, the basic units of life. Human cells are very small. A lymphocyte, a type of white blood cell, is about 7 micrometers (µm) across [@bionumbers_lymphocyte].
+The body is built from organs, and organs are built from **cells**, the basic units of life. Human cells are very small. A lymphocyte, a type of white blood cell, measures about 7 micrometers (µm) across [@bionumbers_lymphocyte].
 
-Most human cells contain a **nucleus**, a compartment enclosed by a membrane. In a small cell such as a lymphocyte, the nucleus fills most of the cell. It holds the cell's DNA, divided among structures called **chromosomes**. Each chromosome is a single, very long DNA molecule packed together with proteins.
+Most human cells contain a **nucleus**, a compartment enclosed by a membrane. In a small cell such as a lymphocyte, the nucleus fills most of the space. It holds almost all of the cell's DNA, divided among the **chromosomes**. Each chromosome consists of a single, very long DNA molecule and the proteins that package it.
 
-The DNA molecule itself is a **double helix**, two strands twisted around each other like a twisted ladder. The helix is about 2 nanometers (nm) wide [@watson1953]. The rungs of the ladder are pairs of chemical units called **bases**. @fig-ch01-levels shows these levels in order of size.[ You can move through them in the interactive model later in this chapter.]{.content-visible when-format="html"}
+The DNA molecule is a **double helix**, in which two strands wind around each other like the sides of a twisted ladder. The helix is about 2 nanometers (nm) wide [@watson1953]. Its rungs are pairs of chemical units called **bases**. @fig-ch01-levels shows the levels from the cell to a single base pair.[ You can move through them in the interactive model later in this chapter.]{.content-visible when-format="html"}
 
-![Levels of organization, from the whole body to a single base pair.](../assets/svg/ch01-levels.svg){#fig-ch01-levels fig-alt="A top-to-bottom chain of seven boxes: body, about the height of a person; organ, centimeters; cell, about 7 micrometers for a small white blood cell; nucleus, 5 to 10 micrometers; chromosome, visible only when tightly packed; DNA double helix, about 2 nanometers wide; base pairs, about 0.34 nanometers apart."}
+![From cell to base pair. Each panel enlarges a small part of the one before and has its own scale bar. **a** A lymphocyte in section, with its nucleus and mitochondria. **b** The nucleus cut open. Each chromosome is a long thread that keeps to its own region. One is drawn in blue. **c** A stretch of the thread. DNA (blue) is wound around histone proteins (green). **d** The DNA double helix. **e** One base pair seen face on, and two neighboring pairs seen from the side. Gray circles stand for the backbone. The line at the bottom places these sizes on one scale. Schematic drawing.](../assets/svg/ch01-levels.svg){#fig-ch01-levels fig-alt="Five drawings linked as a zoom. A round cell with a large nucleus and five small mitochondria, each holding a circle of DNA. The nucleus enlarged, filled with threads of chromatin, one of them blue. A chain of eight green protein discs with blue DNA wound around them. A double helix 2 nanometers wide, with one turn measuring 3.4 nanometers. An adenine–thymine base pair, and two pairs stacked 0.34 nanometers apart. Below, a logarithmic scale from 10 meters to 0.1 nanometers marks the DNA of one cell (2.1 meters), the DNA of chromosome 1 (8.5 centimeters), a cell (7 micrometers), a nucleosome (11 nanometers), the double helix (2 nanometers) and the base-pair step (0.34 nanometers)."}
+
+## How we know that DNA carries the information
+
+Chromosomes contain both DNA and protein. How do we know which of the two carries the genetic information? Until the 1940s, most scientists expected it to be protein. Proteins are built from 20 kinds of unit, whereas DNA is built from only four, so DNA seemed too simple to carry genetic information. Two experiments changed this view.
+
+In 1944, Oswald Avery, Colin MacLeod and Maclyn McCarty reported a study of bacteria that cause pneumonia. Material extracted from a type with a protective coat could give the coat to a type that lacked it, and the change was inherited. To identify the active substance, the team purified the material and treated it with enzymes. Enzymes that digest protein, or the related molecule RNA, had no effect. The activity was lost only after treatment with preparations that break down DNA. The purified material was so potent that 0.01 millionths of a gram was enough [@avery1944].
+
+In 1952, Alfred Hershey and Martha Chase asked the same question about a **bacteriophage**, or phage, a virus that infects bacteria. It consists of little more than DNA and a protein coat. They labeled the protein with radioactive sulfur and the DNA with radioactive phosphorus, so that each could be followed during infection [@hersheychase1952]. The Data interpretation at the end of this chapter uses their measurements.
+
+Neither experiment was accepted as proof on its own. Hershey and Chase themselves wrote that the chemical identification of the genetic part "must wait". The case for DNA rested on several lines of evidence that supported the same conclusion. The structure of the molecule then explained how DNA could carry information and be copied.
 
 ## Chromosomes
 
-Most human cells contain **46 chromosomes**, arranged in **23 pairs**. One chromosome of each pair comes from the mother, through the egg, and the other from the father, through the sperm. The two chromosomes of a pair carry the same genes in the same order, although they may carry different variants of those genes.
+A cell does not keep its DNA as one long thread but divides it among chromosomes. Most human cells contain **46 chromosomes**, arranged in **23 pairs**. One chromosome of each pair comes from the mother, through the egg, and the other from the father, through the sperm. The two chromosomes of a pair carry the same genes in the same order, although they may carry different variants of those genes.
 
-Twenty-two of the pairs, called **autosomes**, are numbered 1 to 22, roughly from largest to smallest. The remaining pair are the **sex chromosomes**. Most females have two X chromosomes (XX), and most males have one X and one Y (XY). Some people have other combinations, such as a single X or XXY, and sex development also varies naturally.
+Twenty-two of the pairs are **autosomes**, numbered 1 to 22, roughly from largest to smallest. The order is not exact, because chromosome 21, with 47 million base pairs, is shorter than chromosome 22, with 51 million [@piovesan2019]. The remaining pair are the **sex chromosomes**. Most females have two X chromosomes (XX), and most males have one X and one Y (XY). Some people have other combinations, such as a single X or XXY, and sex development also varies naturally.
 
-An image of all the chromosomes of a cell, sorted into pairs, is called a **karyotype** (@fig-ch1-karyotype). Clinical laboratories use karyotypes to check whether a person has the usual number and structure of chromosomes.
+A **karyotype** shows all the chromosomes of a cell, sorted into pairs (@fig-ch1-karyotype). Clinical laboratories use karyotypes to check whether a person has the usual number and structure of chromosomes. Every chromosome has a narrow region, the **centromere**, where it is held when the cell divides. Its two ends, the **telomeres**, consist of the sequence TTAGGG repeated many times [@moyzis1988].
 
-To fit into the nucleus, the DNA of each chromosome is wrapped around proteins called **histones**, like thread on spools. The spools are then folded further. This packed combination of DNA and protein is called **chromatin**. Just before a cell divides, the chromatin is packed even more tightly, and only then do chromosomes become visible as separate rods under a light microscope.
+How can 2 meters of DNA fit into a nucleus only a few micrometers across? The answer begins with proteins called **histones**. The DNA of each chromosome is wound around them, like thread around spools. Each group of histones and the DNA around it form a **nucleosome**. A nucleosome holds 147 base pairs, and a new one follows about every 200 base pairs [@dombrowski2022]. A nucleus therefore contains about 30 million nucleosomes. Together, the DNA and its proteins form **chromatin**. In images of intact cells, chromatin appears as an irregular chain, 5 to 24 nanometers thick, and not as the regular thick fiber of older textbooks [@ou2017]. Just before a cell divides, the chromatin is packed even more tightly, and only then do chromosomes become visible as separate rods under a light microscope.
 
-Packing does more than save space. The proteins that read a gene must first be able to reach its DNA. Where the chromatin is tightly packed, access is limited and genes are mostly inactive. Where it is open, genes can be used. Each type of cell keeps a different set of regions open, and this helps to give the cell its identity [@klemm2019].
+Tightly packed chromatin limits the access of the proteins that read genes, so its genes are mostly inactive. Open chromatin allows these proteins to bind, and the gene can be used. Each type of cell keeps a different set of regions open, and this pattern helps to give the cell its identity [@klemm2019].
 
-![A schematic human karyotype: 22 pairs of autosomes, numbered roughly from largest to smallest, and one pair of sex chromosomes, XX or XY.](../assets/svg/ch01-karyotype.svg){#fig-ch1-karyotype fig-alt="Schematic drawing of 22 numbered pairs of chromosomes, decreasing roughly in size, followed by a sex-chromosome pair shown as XX or XY."}
+![The human chromosomes drawn to scale, with the 22 autosomes and the two most common combinations of sex chromosomes, XX and XY. Lengths, centromeres and bands come from the reference genome [@ucsc_cytoband]. Gray bands show how strongly each region takes up a standard stain. Hatched regions are listed there as variable regions or as thin stalks. The colored outlines are added. Parental origin cannot be seen in a real karyotype.](../assets/svg/ch01-karyotype.svg){#fig-ch1-karyotype fig-alt="Twenty-two pairs of banded chromosomes in two rows, roughly decreasing in length from chromosome 1 to chromosome 22, followed by an XX pair and an XY pair. In each pair the left chromosome has a blue outline for the mother and the right one an amber outline for the father. The Y chromosome is much shorter than the X. A scale bar shows 50 million base pairs."}
 
 ## A second genome in the mitochondria
 
-A small part of a cell's DNA lies outside the nucleus, in the **mitochondria**. These are the compartments that release most of the energy a cell uses. Each mitochondrion carries its own DNA in the form of a small circle, separate from the 46 chromosomes.
+The chromosomes hold almost all of a cell's DNA, but not all of it. A small part lies outside the nucleus, in the **mitochondria**, the compartments that release most of the energy a cell uses. Each mitochondrion carries its own DNA in the form of a small circle, separate from the 46 chromosomes.
 
-The **mitochondrial genome** is only 16,569 base pairs long and contains 37 genes, of which 13 carry instructions for proteins [@anderson1981]. A cell can hold many copies of it, because it contains many mitochondria. Despite its small size, this genome matters in medicine, since variants in it can cause disease. It is also inherited differently from the chromosomes, because a child receives mitochondria from the mother's egg [@giles1980]. Chapter 4 explains what this means for families.
+The **mitochondrial genome** is only 16,569 base pairs long and contains 37 genes, of which 13 carry instructions for proteins [@anderson1981]. The number of copies differs widely between cell types. One estimate gives an average of about 3,400 copies per cell, which together make up about 0.9% of the cell's DNA [@piovesan2019]. Despite its small size, this genome matters in medicine, because variants in it can cause disease. It is also inherited differently from the chromosomes, because a child receives mitochondria from the mother's egg [@giles1980]. Chapter 4 explains what this means for families.
 
 ## The four letters and base pairing
 
-Each strand of DNA is a chain of building blocks called **nucleotides**. Every nucleotide has three parts: a sugar, a phosphate group and one of four **bases**. The bases are adenine (A), cytosine (C), guanine (G) and thymine (T), and they give the four letters their names. The sugars and phosphates link up to form a **backbone**, and the bases project from it like the teeth of a comb.
+To see how a molecule can carry information, we need to look at its building blocks. Each strand of DNA is a chain of **nucleotides**, and every nucleotide consists of a sugar, a phosphate group and one of four **bases**. The four letters of DNA stand for these bases, which are adenine (A), cytosine (C), guanine (G) and thymine (T). The sugars and phosphates are linked into a continuous **backbone**, from which the bases project.
 
-The two strands are held together by their bases, which pair in a fixed way (@fig-ch1-pairing). **A pairs with T, and G pairs with C.** This rule is called **complementary base pairing**.
+The two strands are held together by their bases, which pair in a fixed way (@fig-ch1-pairing). **A pairs with T, and G pairs with C.** This is the rule of **complementary base pairing**.
 
-The rule follows from the size and chemistry of the bases. A and G are large, whereas C and T are small. A large base always faces a small one, so the two backbones stay the same distance apart along the whole molecule. Within each pair, the bases are held together by weak attractions called **hydrogen bonds** [@watson1953]. A and T form two of them, and G and C form three [@paulingcorey1956]. Other combinations do not fit together in the same way.
+The rule follows from the size and chemistry of the bases. A and G are large, whereas C and T are small. Because a large base always faces a small one, the two backbones stay the same distance apart along the whole molecule. Within each pair, the bases are held together by **hydrogen bonds**, which are weak attractions [@watson1953]. A and T form two of them, and G and C form three [@paulingcorey1956]. Other combinations do not fit together in the same way.
 
-The rule has an important consequence. If you know the sequence of one strand, you can work out the other. If one strand reads ATGC, its partner reads TACG.
+This rule has an important consequence. The sequence of one strand determines the sequence of the other.
 
-James Watson and Francis Crick published the double-helix model in 1953 [@watson1953]. Their model depended on X-ray images of DNA fibers produced by Rosalind Franklin and Raymond Gosling, which revealed its helical shape. These images were published in the same issue of *Nature* [@franklin1953]. A few years earlier, Erwin Chargaff had found that DNA contains roughly equal amounts of A and T, and of G and C [@chargaff1950]. Base pairing explains this pattern.
+Each strand also has a direction, which is set by the way its sugars are linked. The two ends are called the **5′ end** and the **3′ end** ("five prime" and "three prime"), after numbered carbon atoms in the sugar. The two strands of a double helix run in opposite directions, so they are **antiparallel**. The strand 5′-ATGC-3′ is therefore paired with 3′-TACG-5′. By convention, a sequence is written from 5′ to 3′, so this partner is written 5′-GCAT-3′.
 
-The order of the bases along a strand is called the **DNA sequence**. The sequence, not the shape of the molecule, carries the genetic information.
+James Watson and Francis Crick published the double-helix model in 1953 [@watson1953]. The base pairs lie 0.34 nanometers apart, and the helix makes a full turn after 10 of them. The model explained why DNA contains roughly equal amounts of A and T, and of G and C, as Erwin Chargaff had found a few years earlier [@chargaff1950]. Watson and Crick wrote that they were "stimulated by a knowledge of the general nature of the unpublished experimental results and ideas" of Maurice Wilkins, Rosalind Franklin and their co-workers. The X-ray images of DNA fibers by Franklin and Raymond Gosling, which showed its helical shape, appeared in the same issue of *Nature* [@franklin1953].
 
-![DNA as a ladder (left) and as a double helix (right). The backbones form the sides; base pairs (A–T and G–C) form the rungs.](../assets/svg/ch01-base-pairing.svg){#fig-ch1-pairing fig-alt="Left: a straight ladder of six base pairs, A–T, G–C, T–A, C–G, A–T and G–C, between two labeled sugar-phosphate backbones. Right: a double helix built the same way as the ladder."}
+Watson and Crick also noted that the pairing "immediately suggests a possible copying mechanism for the genetic material" [@watson1953].
 
-## How DNA is copied: replication
+The genetic information lies in the **DNA sequence**, the order of the bases along a strand, and not in the shape of the molecule.
 
-Before a cell divides, it must copy its entire genome so that each new cell receives a complete set. This process is called **DNA replication**, and base pairing makes it possible. It can be described in four steps (@fig-ch1-replication):
+![Base pairing and the structure of DNA. **a** A pairs with T through two hydrogen bonds (dashed), and G pairs with C through three. A large base, or **purine**, always faces a small one, or **pyrimidine**, so both pairs are equally wide. **b** Six base pairs drawn as a ladder. The two backbones run in opposite directions. One nucleotide is outlined. **c** The double helix, with a wide major groove and a narrow minor groove.](../assets/svg/ch01-base-pairing.svg){#fig-ch1-pairing fig-alt="Three panels. Structural formulas of an adenine–thymine pair with two hydrogen bonds and a guanine–cytosine pair with three, equally wide. A ladder with the pairs A–T, G–C, T–A, C–G, A–T and G–C between two sugar–phosphate backbones running in opposite directions. A right-handed double helix, 2 nanometers wide, with a major and a minor groove and one turn of 3.4 nanometers."}
 
-1. **The strands separate.** The hydrogen bonds between the bases are weak, so enzymes can open the helix, much like a zipper.
-2. **Each strand serves as a pattern.** Each strand is now a **template**. Its exposed bases show which base must come next in the new partner strand.
-3. **New strands are built.** An enzyme called **DNA polymerase** moves along the template and adds one matching nucleotide at a time, A opposite T and G opposite C.
-4. **Errors are corrected.** DNA polymerase checks the nucleotide it has just added and removes it if it does not match. This is called **proofreading**. Other proteins then repair most of the errors that remain.
+## How DNA is copied
 
-The result is two DNA molecules with the same sequence as the original. Each contains one original strand and one new strand, so biologists call this **semiconservative replication**. Matthew Meselson and Franklin Stahl demonstrated it in bacteria in 1958 [@meselson1958]. The In depth section describes their experiment and explains the labels 5′ and 3′ at the ends of each strand.
+The second question of this chapter was how DNA is copied with so few mistakes. Before a cell divides, it must copy its entire genome so that each new cell receives a complete set. This process, **DNA replication**, depends on base pairing. It can be described in four steps (@fig-ch1-replication):
 
-Because of these corrections, replication is highly accurate. The estimated error rate is one wrong letter for every 100 million to 10 billion letters copied [@bebenek2018]. The errors that remain are one source of new variants, a topic for Chapter 5.
+1. **The strands separate.** Because the hydrogen bonds between the bases are weak, enzymes can open the helix.
+2. **Each strand serves as a pattern.** Each strand is now a **template**, whose exposed bases determine which base comes next in the new partner strand.
+3. **New strands are built.** The enzyme **DNA polymerase** moves along the template and adds one matching nucleotide at a time, A opposite T and G opposite C.
+4. **Errors are corrected.** Through **proofreading**, DNA polymerase checks each nucleotide it has just added and removes it if it does not match. Other proteins then repair most of the errors that remain.
 
-Replication is also a target for medicines. Acyclovir, a drug against herpes viruses, resembles the nucleotide that carries G. It is activated mainly in infected cells, because the first step needs an enzyme made by the virus [@elion1977]. The viral DNA polymerase then builds the drug into the growing strand and cannot continue [@reardon1989]. The virus can no longer copy its DNA, while healthy cells are largely unaffected.
+The result is two DNA molecules with the same sequence as the original. Because each contains one original strand and one new strand, the process is called **semiconservative replication**. Matthew Meselson and Franklin Stahl demonstrated it in bacteria in 1958 [@meselson1958]. Their experiment is described in the In depth box.
 
-![DNA replication. The two strands separate, and each acts as a template. New letters are added one at a time, following the pairing rule (A with T, G with C), so each new molecule keeps one original strand and gains one new strand.](../assets/svg/ch01-replication.svg){#fig-ch1-replication fig-alt="DNA replication in three panels. First, the original molecule has 5′-ATGCCGTA-3′ paired with 3′-TACGGCAT-5′. Second, the strands have separated and each is being copied, with new letters pairing A with T and G with C, and loose letters waiting to be added. Third, there are two identical molecules, each with one original strand (blue, solid) and one new strand (orange, dashed)."}
+Replication reaches its accuracy in stages. DNA polymerase alone selects a wrong nucleotide about once in 10,000 to 100,000 letters. Proofreading makes this 100 to 1,000 times better, and repair lowers the final rate to one wrong letter in 100 million to 10 billion [@bebenek2018]. A dividing human cell adds about 12.6 billion letters, so between 1 and about 130 errors remain. Without any correction, there would be more than 100,000. The errors that remain are one source of new variants, a topic for Chapter 5.
+
+Replication is also a target for medicines. Acyclovir, a drug against herpes viruses, resembles the nucleotide that carries G. It is activated mainly in infected cells, because the first step requires an enzyme made by the virus [@elion1977]. The viral DNA polymerase then inserts the drug into the growing strand and cannot continue [@reardon1989]. The virus can no longer copy its DNA, while healthy cells are largely unaffected.
+
+![DNA replication. **a** The replication fork. An enzyme called helicase opens the helix, and each original strand serves as a template. DNA polymerase adds nucleotides only at the 3′ end of a new strand. One new strand therefore grows toward the fork in one piece, and the other grows away from it in short pieces. The In depth box explains this. **b** The site where nucleotides are added. A matching nucleotide is added, and a mismatched one is removed by proofreading. **c** Each new molecule has one original and one new strand. Several other proteins are left out.](../assets/svg/ch01-replication.svg){#fig-ch1-replication fig-alt="Diagram in three parts. A double helix opens at a fork into two dark template strands. Below the upper template, one striped light blue strand grows toward the fork. Above the lower template, three short striped pieces grow away from the fork. The close-up shows a T added opposite an A, and then a wrong C removed from opposite the same A. The last part shows two DNA molecules, each with one dark and one striped strand."}
 
 ## One genome, many cell types
 
-The body contains many kinds of cells, such as skin, muscle, nerve and blood cells. They look and behave very differently, yet nearly all of them carry the same genome, copied from the single fertilized egg from which you developed.
+Replication gives every new cell the same genome. How, then, can the body contain so many kinds of cells, such as skin, muscle, nerve and blood cells? Although they differ greatly in form and function, nearly all of them carry the same genome, copied from the single fertilized egg from which you developed. Strong evidence came in 1997, when researchers reported the birth of a lamb that had grown from the nucleus of an udder cell of an adult sheep. The nucleus of a specialized cell still held everything needed to build a whole animal [@wilmut1997].
 
-What differs between cell types is which genes they *use*. A cell uses a gene when it reads the gene's instructions and makes its product. Geneticists say that such a gene is **expressed**, or switched on. Developing red blood cells use the genes for hemoglobin, cells in the eye use genes for light-sensitive proteins, and heart muscle cells use genes for contraction (@fig-ch1-same-genome). In each cell type, many other genes are present but switched off. Chapter 2 explains how genes are switched on and off.
+Cell types differ in which genes they *use*. A cell uses a gene when it reads the gene's instructions and makes its product. Such a gene is said to be **expressed**, or switched on. Developing red blood cells use the genes for hemoglobin, cells in the eye use genes for light-sensitive proteins, and heart muscle cells use genes for contraction (@fig-ch1-same-genome). In each cell type, many other genes are present but switched off. Chapter 2 explains how genes are switched on and off.
 
 There are a few exceptions to “the same genome everywhere”:
 
 - **Mature red blood cells** lose their nucleus as they develop, so they carry no nuclear DNA.
 - **Eggs and sperm** carry one copy of each chromosome instead of two, which makes 23 chromosomes instead of 46.
+- **B and T lymphocytes**, cells of the immune system, cut and rejoin parts of their DNA as they mature. In this way they build many different antibodies and receptors [@hozumi1976].
 - **Individual cells** acquire small changes in their DNA during life, so the genome is not perfectly identical in every cell.
 
-![Three cell types with the same genome. Each uses a different set of genes.](../assets/svg/ch01-same-genome.svg){#fig-ch1-same-genome fig-alt="A skin cell, a heart muscle cell and a cell in the eye, each containing the same DNA icon. Below each, a row of four gene boxes with different boxes highlighted as genes in use."}
+![Three cell types with the same genome. Below each cell are the same four genes. A filled box with an RNA copy marks a gene in use, and an open box marks a gene not in use. The genes are drawn side by side for comparison. In the genome, they do not lie next to each other.](../assets/svg/ch01-same-genome.svg){#fig-ch1-same-genome fig-alt="Three cells with a nucleus each: a round skin cell with fibers and spiny edges, a branched and striped heart muscle cell, and a long rod cell of the eye with stacked discs. Under each cell are four gene boxes. The skin cell uses the keratin gene, the heart cell the myosin gene and the rod cell the gene for a light-sensitive protein. All three use the fourth gene."}
+
+## Reading the whole genome
+
+Nearly every cell carries the genome, but can we read all of it? In 2004, an international project published a nearly finished sequence of the human genome, with 341 gaps [@ihgsc2004]. Even in later versions, about 8% of the genome stayed hidden. The missing parts included all centromeres and the short arms of chromosomes 13, 14, 15, 21 and 22 [@nurk2022]. Much of this DNA consists of long repeats. Short pieces of a repeat look almost the same, so it was not possible to put them in the right order.
+
+The solution was to read much longer pieces, from about 20,000 to more than 100,000 letters at a time. In 2022, researchers used them to publish the first complete sequence of a human genome, 3.055 billion base pairs long [@nurk2022]. Only the Y chromosome was missing, and it followed in 2023 [@rhie2023].
+
+One sequence cannot represent everyone, however. In 2023, another group published the first draft of a **pangenome**, a reference that combines the genomes of many people. It contains the genomes of 47 genetically diverse people and adds 119 million base pairs that the older reference lacked [@liao2023]. With such a reference, laboratories can find variants that a comparison with a single sequence would miss.
 
 ::: {.content-visible when-format="html"}
 ## Interactive model
@@ -122,43 +147,61 @@ completeStrand()
 ```
 :::
 
-## Activity
+## Common misconception
 
-::: {.activity safety="Rubbing alcohol (isopropyl alcohol) is flammable and poisonous if swallowed. Keep it away from flames, do not drink it, and have an adult handle it when children take part."}
-**Extract DNA from strawberries.** This activity is adapted from teaching protocols published by the National Human Genome Research Institute and the US Department of Agriculture [@nhgri_strawberry; @usda_strawberry].
-
-**Materials:** 2–3 strawberries; a sealable plastic bag; 2 teaspoons (10 mL) of dish detergent; 1 teaspoon (5 g) of salt; ½ cup (about 120 mL) of water; a coffee filter; a clear glass or cup; about 100 mL of rubbing alcohol (isopropyl alcohol, 70% or stronger), chilled in the freezer beforehand; a wooden skewer or toothpick.
-
-1. Mix the water, detergent and salt. This is the extraction solution.
-2. Put the strawberries in the bag, add 2 tablespoons (30 mL) of the solution, seal the bag and mash the fruit thoroughly for a minute or two.
-3. Pour the mash through the coffee filter into the glass.
-4. Slowly pour an equal volume of cold rubbing alcohol down the side of the glass so that it forms a layer on top. Do not stir.
-5. Wait a few minutes. White, cloudy strands form where the two layers meet. Lift them out with the skewer.
-
-**What is happening?** The detergent breaks open the cell and nuclear membranes. The salt helps the DNA molecules clump together. DNA does not dissolve in alcohol, so it comes out of solution at the boundary. The strands you see are not single DNA molecules. Each is a tangle of millions of them, mixed with other cell material.
+::: {.callout-warning title="“Your heart cells don't have eye-color genes”"}
+In fact, nearly every cell in your body carries the complete genome. A heart cell differs from a cell in your eye because it uses a different set of genes, not because it has a different set. Studies of genetics students have found that this misconception can persist even after instruction [@smith2012].
 :::
+
+## In depth
+
+::: {.callout-note title="The Meselson–Stahl experiment, and how a whole genome is copied" collapse="true"}
+**Three models, one experiment.** In the 1950s, three models of DNA copying were possible. In the *conservative* model, the old molecule stays whole and a new one is built beside it. In the *semiconservative* model, each new molecule keeps one old strand. In the *dispersive* model, old and new pieces are mixed in both strands.
+
+Meselson and Stahl grew bacteria with a heavy form of nitrogen (^15^N), which made their DNA denser than usual. They then moved the bacteria to ordinary nitrogen (^14^N) and measured the density of the DNA as the cells divided [@meselson1958]. After one generation, all of the DNA had the same intermediate density (@fig-ch1-meselson). This excludes the conservative model, which predicts heavy and light molecules side by side. After two generations, half was intermediate and half was light. This excludes the dispersive model, which predicts one band that moves slowly toward light. Only the semiconservative model fits both results. The authors noted, however, that they had not shown that the two halves of each molecule were single strands.
+
+![The Meselson–Stahl experiment. **a** The molecules and density bands that each model predicts after 0, 1 and 2 generations in light medium. Thicker bands hold more DNA. **b** Share of DNA with intermediate density. Circles were read from the published figure, with an error of about 0.06. Diamonds mark generations 0 and 1, where only one kind of DNA was reported. The dispersive model has no line, because it predicts one band that shifts toward light. Drawn from data in Meselson and Stahl (1958).](../assets/svg/ch01-meselson-stahl.svg){#fig-ch1-meselson fig-alt="Top, drawings for the conservative, semiconservative and dispersive models. At generation 1, the conservative model gives a heavy and a light band, and the other two give one intermediate band. At generation 2, the conservative model still gives a heavy and a light band, the semiconservative model an intermediate and a light band, and the dispersive model one band between them. Bottom, a graph in which the share of intermediate DNA rises from 0 to 1 at one generation and then falls to about 0.14 at 4.1 generations. The points follow the semiconservative curve and not the conservative line at zero."}
+
+**Leading and lagging strands.** DNA polymerase can add nucleotides only to the 3′ end, so new strands always grow in the 5′-to-3′ direction. The two templates, however, run in opposite directions. As the helix opens, one new strand, the **leading strand**, can be built without interruption. The other, the **lagging strand**, must be built backward in short pieces, each started when more of the template has been exposed. These pieces, the **Okazaki fragments**, are later joined into one strand [@burgers2017].
+
+**Many starting points.** Copying starts at many places along each chromosome, the **origins of replication**. In one human cell line, origins lie about 40,000 base pairs apart, and each copying site moves at about 700 base pairs per minute. In other cell lines the distances are longer and the speed is higher [@guilbaud2011]. Problem 1.4 shows why one origin per chromosome would not be enough.
+
+**The ends.** The usual enzymes cannot copy the very ends of a chromosome completely, so telomeres can become shorter with each division. In some cells, the enzyme **telomerase** adds the repeats back. Recent work shows that both strands at the end need help, each from a different enzyme [@takai2024].
+:::
+
+## Summary
+
+- The body is organized in levels, from organs and cells to the nucleus, chromosomes, DNA and base pairs. Each is usually much smaller than the one before.
+- Most human cells carry **46 chromosomes** in **23 pairs**, with 22 pairs of autosomes and one pair of sex chromosomes. One chromosome of each pair comes from each parent.
+- Experiments with bacteria and viruses in 1944 and 1952 pointed to DNA, not protein, as the genetic material.
+- About 2 meters of DNA fit into the nucleus because the DNA is wound around histones to form **chromatin**.
+- DNA is a double helix of two strands held together by **complementary base pairing**, A with T and G with C. The strands run in opposite directions.
+- In **replication**, each strand serves as a template for a new partner, so each new molecule keeps one original strand. Proofreading and repair keep errors rare.
+- Mitochondria carry a small genome of their own, with 37 genes, inherited through the egg.
+- Nearly every cell carries the same genome. Cell types differ in which genes they use.
+- The first complete sequence of a human genome was published in 2022. A **pangenome** combines the genomes of many people.
 
 ## Self-assessment
 
 ::: {.quiz #q1-1}
-How many chromosomes does a human sperm cell normally carry?
+A human cell contains 23 chromosomes, and one of them is a Y. Which cell is it?
 
-- [x] 23
-  : Correct. Eggs and sperm carry one chromosome from each pair, so that fertilization restores the full set of 46.
-- [ ] 46
-  : 46 is the number in most body cells. If sperm and eggs each carried 46, the fertilized egg would have 92.
-- [ ] 92
-  : That would be double the usual number in body cells. Eggs and sperm carry half, not double.
+- [x] A sperm cell
+  : Correct. Eggs and sperm carry one chromosome from each pair. Only sperm can carry a Y.
+- [ ] An egg cell
+  : An egg also has 23 chromosomes, but its sex chromosome is normally an X.
+- [ ] A skin cell of a man
+  : It has a Y, but it carries 46 chromosomes in 23 pairs.
 :::
 
 ::: {.quiz #q1-2}
-One strand of DNA reads **ATTGCA**. What does its partner strand read?
+One strand of DNA reads 5′-ATTGCA-3′. What does its partner strand read?
 
-- [ ] ATTGCA
+- [ ] 3′-ATTGCA-5′
   : The partner is not a copy of the same letters. Each base pairs with a different base, A with T and G with C.
-- [ ] GCCATG
+- [ ] 3′-GCCATG-5′
   : This swaps A with G and T with C. The rule is A with T, and G with C.
-- [x] TAACGT
+- [x] 3′-TAACGT-5′
   : Correct. A pairs with T, T with A, G with C and C with G.
 :::
 
@@ -195,49 +238,162 @@ Acyclovir is built into a growing strand of viral DNA, and no further nucleotide
   : The rules stay the same. The drug is accepted because it resembles a normal nucleotide.
 :::
 
-## Common misconception
+## Concept questions
 
-::: {.callout-warning title="Common misconception: “Your heart cells don't have eye-color genes”"}
-It is tempting to think that each organ keeps only the genes it needs. In fact, nearly every cell in your body carries the complete genome, including genes that influence eye color, hair texture and hemoglobin. A heart cell differs from a cell in your eye because it uses a different set of those genes, not because it carries a different set. Studies of genetics students have found that this misconception can persist even after instruction [@smith2012].
+::: {.exercise #cq1-1}
+Avery and his colleagues treated their active material with enzymes that digest protein, with an enzyme that digests RNA, and with preparations that break down DNA. Why did they need all three treatments? What could you conclude if they had done only the last one?
+
+::: answer
+Each treatment tests one candidate. The activity survived the enzymes that digest protein and RNA, so neither substance was needed. It was lost only when DNA was broken down, so DNA was needed. With the last treatment alone, the loss could have had another cause, such as an enzyme in the preparation that digests protein. The two treatments without effect are the controls that make the third convincing.
+:::
 :::
 
-## In depth
+::: {.exercise #cq1-2}
+A student writes, "If A is paired with G by mistake, the helix is only a little wider at that point, so the cell cannot notice." What is wrong with this claim?
 
-::: {.callout-note title="In depth: strand direction, two ways of copying, and the Meselson–Stahl experiment" collapse="true"}
-**Strand direction.** Each DNA strand has a direction, set by how its sugars are linked. The two ends are called the **5′ end** and the **3′ end** (“five prime” and “three prime”), after numbered carbon atoms in the sugar. The two strands of a double helix run in opposite directions, so they are **antiparallel**. By convention, sequences are written from 5′ to 3′. The partner of 5′-ATGC-3′ is therefore written 5′-GCAT-3′, which is the complementary letters read in reverse.
+::: answer
+A and G are both large bases, so the pair is indeed too wide for backbones that keep a constant distance. That is exactly why it is noticed. DNA polymerase senses the shape of each new pair. At a mismatch it slows down and moves the strand to the site where the wrong nucleotide is removed. Repair proteins remove most of the errors that remain.
+:::
+:::
 
-**Leading and lagging strands.** DNA polymerase can add nucleotides only to the 3′ end, so new strands always grow in the 5′-to-3′ direction. The two templates, however, run in opposite directions. As the helix opens, one new strand can be built without interruption. This is the **leading strand**. The other, the **lagging strand**, must be built backward in short pieces, each started when more of the template has been exposed. The pieces are called **Okazaki fragments** and are later joined into one strand [@burgers2017].
+::: {.exercise #cq1-3}
+A cell holds on average about 3,400 copies of the mitochondrial genome, but only two copies of each autosome. Why can mitochondrial DNA often be read from old bones when nuclear DNA cannot? Name two things that it cannot tell you.
 
-**The Meselson–Stahl experiment.** Meselson and Stahl grew bacteria in a medium containing a heavy form of nitrogen (^15^N), so that their DNA became denser than usual. They then moved the bacteria to a medium with ordinary nitrogen (^14^N) and measured the density of the DNA after each round of replication [@meselson1958]. After one round, all the DNA had an intermediate density, because each molecule had one heavy strand and one light strand. After two rounds, half the molecules were intermediate and half were light. This is exactly the pattern that semiconservative replication predicts.
+::: answer
+DNA breaks down with time. With thousands of copies, the chance is higher that some piece of every region survives. Mitochondrial DNA cannot show variants in the nuclear genome, such as those behind most inherited traits. It also cannot tell a person apart from brothers, sisters or other relatives in the same maternal line, because they normally share the sequence.
+:::
+:::
+
+::: {.exercise #cq1-4}
+In 2002, mice were cloned from the nucleus of a mature B lymphocyte [@hochedlinger2002]. What would you expect to find in the antibody genes of the skin cells of such a mouse? What does the experiment show about specialized cells?
+
+::: answer
+The skin cells carry the same rejoined antibody genes as the donor cell, because every cell of the mouse descends from that one nucleus. The researchers found this in all tissues. The experiment shows two things at once. A mature cell still has the genes to build a whole animal, and its genome is not perfectly identical to that of the fertilized egg.
+:::
+:::
+
+## Problems
+
+::: {.exercise #pr1-1}
+Human telomeres carry the repeat TTAGGG.
+
+1. Write the partner strand of 5′-TTAGGGTTAGGG-3′ in the 5′-to-3′ direction.
+2. How many hydrogen bonds hold these 12 base pairs together?
+3. How many would hold 12 pairs made of A and T only?
+
+::: answer
+1. 5′-CCCTAACCCTAA-3′.
+2. There are six A–T pairs with two bonds each and six G–C pairs with three each, so 12 + 18 = 30.
+3. 12 × 2 = 24. A stretch rich in G and C has more bonds.
+:::
+:::
+
+::: {.exercise #pr1-2}
+The genome in the particle of the bacteriophage φX174 has 5,386 bases. Of these, 1,291 are A, 1,254 are G, 1,157 are C and 1,684 are T [@ncbi_phix174].
+
+1. Calculate the percentage of each base.
+2. What do the percentages tell you about this DNA?
+3. Inside the bacterium, a partner strand is made. Predict the percentages for the double helix.
+
+::: answer
+1. A 24.0%, G 23.3%, C 21.5% and T 31.3%.
+2. A does not equal T, and G does not equal C, so this is not a normal double helix. The genome in the particle is a single strand.
+3. The new strand has a T for every A and an A for every T, and the same holds for G and C. A and T are each (1,291 + 1,684) ÷ (2 × 5,386) = 27.6%. G and C are each (1,254 + 1,157) ÷ (2 × 5,386) = 22.4%.
+:::
+:::
+
+::: {.exercise #pr1-3}
+Is there enough room in the nucleus? Chromosome 1 has 249 million base pairs [@piovesan2019]. Use 0.34 nm per base pair and one nucleosome per 200 base pairs.
+
+1. How long is the DNA of chromosome 1?
+2. How many nucleosomes does it carry? How long are they in a row, at 11 nm each?
+3. Treat all the DNA of a cell (6.3 billion base pairs) as a cylinder 2 nm wide. What share of a nucleus 7 µm across does it fill?
+4. What, then, is the real difficulty of packing DNA?
+
+::: answer
+1. 249 million × 0.34 nm = 8.5 cm.
+2. 249 million ÷ 200 = about 1.24 million nucleosomes. In a row they are 1.24 million × 11 nm = 1.4 cm long, about six times shorter than the DNA itself.
+3. The volume of the DNA is π × (1 nm)² × 6.3 billion × 0.34 nm = 6.7 µm³. The volume of the nucleus is π/6 × (7 µm)³ = 180 µm³. The share is 3.7%.
+4. Space is not the main difficulty. The cell must fold 46 threads, each centimeters long, so that they do not tangle, can be separated when it divides, and leave the right genes within reach.
+:::
+:::
+
+::: {.exercise #pr1-4}
+In one human cell line, each copying site moves at 700 base pairs per minute, and two sites leave every origin in opposite directions. DNA is copied within about 8 hours.
+
+1. How long would chromosome 1 (249 million base pairs) take from one origin in the middle?
+2. What is the smallest number of origins that could finish in 8 hours?
+3. Origins lie about 40,000 base pairs apart. How many does chromosome 1 have, and how long does each stretch take? Why does copying still last 8 hours?
+4. A dividing cell adds 12.6 billion nucleotides. How many errors do you expect from DNA polymerase alone (1 in 100,000), after proofreading (100 times better) and after repair (1 in 1 billion)?
+
+::: answer
+1. Each site copies 124.5 million base pairs. 124.5 million ÷ 700 = 178,000 minutes, or about 123 days.
+2. In 8 hours, one origin covers 2 × 700 × 480 = 672,000 base pairs. 249 million ÷ 672,000 = 370.5, so at least 371 origins are needed.
+3. Chromosome 1 has about 6,200 origins. Each site copies 20,000 base pairs in about 29 minutes. Copying lasts longer because the origins do not all start at the same time.
+4. About 126,000 errors, then about 1,260, then about 13.
+:::
+:::
+
+## Data interpretation
+
+::: {.exercise #di1-1 title="Which part of the virus enters the cell?"}
+Hershey and Chase grew bacteriophages with radioactive sulfur (^35^S) or radioactive phosphorus (^32^P). They let them attach to bacteria and shook the mixture in a blender. They then separated the bacteria from the liquid. @fig-ch1-hershey shows how much of each label was in the liquid [@hersheychase1952].
+
+![Share of each label outside the cells, in the liquid, and share of infected bacteria that could still produce phages, by time in the blender. Values were read from the published figure, with an error of about 1 percentage point. Drawn from data in Hershey and Chase (1952).](../assets/svg/ch01-hershey-chase.svg){#fig-ch1-hershey fig-alt="Line chart with time in the blender from 0 to 8 minutes. Sulfur in the liquid rises from 5 to 80 percent. Phosphorus in the liquid rises from 15 to 35 percent. The share of infected bacteria that still produce bacteriophages stays between 86 and 111 percent."}
+
+1. Why does sulfur label only the protein, and phosphorus almost only the DNA?
+2. Read the values at 8 minutes. What share of each label stayed with the bacteria?
+3. Why is the third curve needed? What do its points above 100% tell you?
+4. The next generation of phages contained less than 1% of the sulfur but at least 30% of the phosphorus. What does this add? Why did the authors still not claim to have proved that DNA is the genetic material?
+
+::: answer
+1. Two amino acids contain sulfur, and DNA contains none. The backbone of DNA contains phosphorus, and the protein of this virus has almost none.
+2. About 80% of the sulfur and 35% of the phosphorus were in the liquid. So about 20% of the sulfur and 65% of the phosphorus stayed with the bacteria.
+3. The infected bacteria still produced bacteriophages, so the protein that had been shaken off was no longer needed. Without this curve, the blender might simply have ended the infection. Values from 86% to 111% show the error of the counts, so differences of about 10 points mean little.
+4. It shows that material from the DNA is passed on to the next generation. The separation was not complete, however. About 20% of the sulfur stayed with the cells, and other substances without sulfur could have entered together with the DNA.
+:::
+:::
+
+## Activity
+
+::: {.activity safety="No hazards."}
+**Test three models of DNA copying.** Work alone or in pairs, with paper and two colored pens. Cover @fig-ch1-meselson and the In depth box until step 3.
+
+Bacteria with heavy DNA (both strands ^15^N) are moved to light medium (^14^N). The DNA could be copied in three ways. In the conservative model, the old molecule stays whole. In the semiconservative model, each new molecule keeps one old strand. In the dispersive model, old and new pieces are mixed in both strands.
+
+1. For each model, draw the molecules after one, two and three generations. Use one color for heavy DNA and the other for light DNA.
+2. For each drawing, predict the density bands (heavy, intermediate, light or in between). Write down the share of DNA in each band.
+3. Compare your predictions with @fig-ch1-meselson. Which model is excluded after one generation, and which only after two?
+4. Make a new prediction. After one generation in light medium, the bacteria go back to heavy medium for one more generation. Which bands do you expect, and in what shares?
 :::
 
 ## Practice cases
 
 ::: {.practice-case #pc1-1 tag="Real"}
-Erwin Chargaff found that DNA contains roughly equal amounts of A and T, and roughly equal amounts of G and C [@chargaff1950]. These regularities are known as **Chargaff's rules**.
+Erwin Chargaff found that DNA contains roughly equal amounts of A and T, and roughly equal amounts of G and C [@chargaff1950]. These regularities are known as **Chargaff's rules**. In the DNA of human chromosomes, G and C together make up 40.9% of the bases [@piovesan2019].
 
-A DNA sample is analyzed and found to be 30% adenine (A).
-
-1. What percentage is thymine (T)?
-2. What percentages are guanine (G) and cytosine (C)?
+1. What percentages are G and C?
+2. What percentages are A and T?
 3. Explain your reasoning using base pairing.
 
 ::: answer
-1. 30%, because every A is paired with a T.
-2. A and T together make up 60%, leaving 40% for G and C. Because G pairs with C, each is 20%.
+1. Because every G is paired with a C, each is half of 40.9%, or 20.45%.
+2. A and T together make up the remaining 59.1%, so each is 29.55%.
 3. In double-stranded DNA, every A is matched by a T and every G by a C, so the amounts must be equal in pairs.
 :::
 :::
 
 ::: {.practice-case #pc1-2 tag="Hypothetical"}
-A student is asked to write the partner strand of **ATGCGTACCTAG**. Their answer is **TACGCATGGATG**.
+A student pairs the strand 5′-ATGCGTACCTAG-3′ with the strand 3′-TACGCATGGATG-5′.
 
-1. Is the answer correct? If not, at which position is the first error?
+1. Is this correct? If not, at which position is the first error?
 2. Write the correct partner strand.
+3. How is it written from 5′ to 3′?
 
 ::: answer
 1. No. The first eleven letters are correct. The error is at position 12, where the template has G and the partner should have C.
-2. TACGCATGGATC.
+2. 3′-TACGCATGGATC-5′.
+3. 5′-CTAGGTACGCAT-3′.
 :::
 :::
 
@@ -253,16 +409,7 @@ Mature red blood cells lose their nucleus as they develop, yet genetic tests are
 :::
 :::
 
-## Summary
+## Coming next
 
-- The body is organized in levels, from organs and cells to the nucleus, chromosomes, DNA and base pairs. Each is usually much smaller than the one before.
-- Most human cells carry **46 chromosomes** in **23 pairs**: 22 pairs of autosomes and one pair of sex chromosomes. One chromosome of each pair comes from each parent.
-- DNA is a double helix of two strands held together by **complementary base pairing**, A with T and G with C.
-- In **replication**, each strand serves as a template for a new partner, so each new molecule keeps one original strand. Proofreading and repair keep errors rare.
-- Mitochondria carry a small genome of their own, with 37 genes, inherited through the egg.
-- Nearly every cell carries the same genome. Cell types differ in which genes they use.
-
-## Next: From gene to protein
-
-Every cell carries the same instructions, but how does a cell read them? The human insulin used by many people with diabetes is made by bacteria or yeast reading a human gene. Chapter 2 follows the path from gene to protein that makes this possible.
+Every cell carries the same instructions, but how does a cell read them? The human insulin used by many people with diabetes is made by bacteria or yeast that carry a gene for it. Chapter 2 follows the path from gene to protein that makes this possible.
 

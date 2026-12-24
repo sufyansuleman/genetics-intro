@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672 608" width="672" height="608" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
 <title id="t">The case family, complete</title>
-<desc id="d">Four generations. I-1, male, and I-2, female, have died; their sons are II-2 and II-3. II-1 and II-2 have three children: III-2, III-3 and III-5. II-3 and II-4 have two: III-6 and III-7. III-1 and III-2 have a son, IV-1, who was tested and has no variant. III-3 and III-4 have a daughter, IV-2, a carrier. III-5 and III-6, both carriers and joined by a double line, have an unaffected son, IV-3, and an affected daughter, IV-4, the proband. III-7 and III-8 have a son, IV-5, and a daughter, IV-6. III-8 and IV-5 have early diabetes. IV-1 and IV-2 are engaged, shown by a dashed line. A key explains the symbols.</desc>
+<desc id="d">Four generations. I-1, male, and I-2, female, have died; their sons are II-2 and II-3. II-1 and II-2 have three children: III-2, III-3 and III-5. II-3 and II-4 have two: III-6 and III-7. III-1 and III-2 have a son, IV-1, who was tested and has no variant. III-3 and III-4 have a daughter, IV-2, a carrier. III-5 and III-6, both carriers and joined by a double line, have an unaffected son, IV-3, and an affected daughter, IV-4, the proband. III-7 and III-8 have a son, IV-5, and a daughter, IV-6. III-8 and IV-5 have early diabetes. IV-1 and IV-2 are engaged, joined by a double line labeled engaged. A key explains the symbols.</desc>
 <g id="numerals">
 <text x="8" y="36" font-size="18" font-weight="700">I</text>
 <text x="8" y="146" font-size="18" font-weight="700">II</text>
@@ -17,8 +17,9 @@
 <line x1="389" y1="259" x2="433" y2="259" stroke="#000" stroke-width="2"/>
 <line x1="389" y1="265" x2="433" y2="265" stroke="#000" stroke-width="2"/>
 <line x1="545" y1="262" x2="589" y2="262" stroke="#000" stroke-width="2"/>
-<line x1="116" y1="372" x2="238" y2="372" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
-<text x="177" y="364" font-size="14" font-style="italic" text-anchor="middle">engaged</text>
+<line x1="116" y1="369" x2="238" y2="369" stroke="#000" stroke-width="2"/>
+<line x1="116" y1="375" x2="238" y2="375" stroke="#000" stroke-width="2"/>
+<text x="177" y="361" font-size="14" font-style="italic" text-anchor="middle">engaged</text>
 </g>
 <g id="descent-lines">
 <!-- I-1 and I-2: sons II-2, II-3 -->
@@ -94,12 +95,12 @@
 </g>
 <g id="III-5">
 <circle cx="372" cy="262" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
-<circle cx="372" cy="262" r="4.3" fill="#000"/>
+<path d="M372,245 A17,17 0 0 0 372,279 Z" fill="#000"/>
 <text x="372" y="295" font-size="14" text-anchor="middle">III-5</text>
 </g>
 <g id="III-6">
 <rect x="433" y="245" width="34" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
-<circle cx="450" cy="262" r="4.3" fill="#000"/>
+<rect x="433" y="245" width="17" height="34" fill="#000"/>
 <text x="450" y="295" font-size="14" text-anchor="middle">III-6</text>
 </g>
 <g id="III-7">
@@ -118,7 +119,7 @@
 </g>
 <g id="IV-2">
 <circle cx="255" cy="372" r="17" fill="#fff" stroke="#000" stroke-width="2"/>
-<circle cx="255" cy="372" r="4.3" fill="#000"/>
+<path d="M255,355 A17,17 0 0 0 255,389 Z" fill="#000"/>
 <text x="255" y="405" font-size="14" text-anchor="middle">IV-2</text>
 </g>
 <g id="IV-3">
@@ -147,7 +148,7 @@
 <circle cx="40" cy="493" r="15" fill="#000" stroke="#000" stroke-width="2"/>
 <text x="72" y="498" font-size="14">affected</text>
 <circle cx="40" cy="535" r="15" fill="#fff" stroke="#000" stroke-width="2"/>
-<circle cx="40" cy="535" r="4.3" fill="#000"/>
+<path d="M40,520 A15,15 0 0 0 40,550 Z" fill="#000"/>
 <text x="72" y="540" font-size="14">carrier (one variant copy, healthy)</text>
 <rect x="25" y="562" width="30" height="30" fill="#fff" stroke="#000" stroke-width="2"/>
 <line x1="20" y1="597" x2="60" y2="557" stroke="#000" stroke-width="2"/>
@@ -160,7 +161,5 @@
 <line x1="360" y1="532" x2="416" y2="532" stroke="#000" stroke-width="2"/>
 <line x1="360" y1="538" x2="416" y2="538" stroke="#000" stroke-width="2"/>
 <text x="426" y="540" font-size="14">partners who are relatives</text>
-<line x1="360" y1="577" x2="416" y2="577" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
-<text x="426" y="582" font-size="14">engaged</text>
 </g>
 </svg>
