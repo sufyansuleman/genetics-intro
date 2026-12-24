@@ -1,79 +1,171 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
-<title id="t">Why more genes give a bell curve: 1, 2 and 10 genes</title>
-<desc id="d">Three bar charts of how many people have each number of tall allele copies, assuming each copy is tall with chance one half. One gene gives 3 groups with 25, 50 and 25 percent of people. Two genes give 5 groups, with 6, 25, 37.5, 25 and 6 percent. Ten genes give 21 groups that form a smooth bell-shaped curve with the most people in the middle, at most about 18 percent in any one group. All three charts share the same vertical scale, 0 to 50 percent. Schematic, exact binomial proportions.</desc>
-<g id="panel-1">
-<text x="16" y="26" font-size="18" font-weight="700">1 gene</text>
-<line x1="50" y1="200" x2="240" y2="200" stroke="#ced4da" stroke-width="1"/>
-<text x="44" y="205" font-size="16" text-anchor="end">0%</text>
-<line x1="50" y1="125" x2="240" y2="125" stroke="#ced4da" stroke-width="1"/>
-<text x="44" y="130" font-size="16" text-anchor="end">25%</text>
-<line x1="50" y1="50" x2="240" y2="50" stroke="#ced4da" stroke-width="1"/>
-<text x="44" y="55" font-size="16" text-anchor="end">50%</text>
-<rect x="51" y="125" width="61.3" height="75" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="114.3" y="50" width="61.3" height="150" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="177.7" y="125" width="61.3" height="75" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<line x1="50" y1="200" x2="240" y2="200" stroke="#000" stroke-width="2"/>
-<text x="81.7" y="222" font-size="16" text-anchor="middle">0</text>
-<text x="145" y="222" font-size="16" text-anchor="middle">1</text>
-<text x="208.3" y="222" font-size="16" text-anchor="middle">2</text>
-<text x="145" y="246" font-size="16" text-anchor="middle">tall copies</text>
-<text x="145" y="278" font-size="18" font-weight="700" text-anchor="middle">3 groups</text>
-</g>
-<g id="panel-2">
-<text x="268" y="26" font-size="18" font-weight="700">2 genes</text>
-<line x1="302" y1="200" x2="492" y2="200" stroke="#ced4da" stroke-width="1"/>
-<text x="296" y="205" font-size="16" text-anchor="end">0%</text>
-<line x1="302" y1="125" x2="492" y2="125" stroke="#ced4da" stroke-width="1"/>
-<text x="296" y="130" font-size="16" text-anchor="end">25%</text>
-<line x1="302" y1="50" x2="492" y2="50" stroke="#ced4da" stroke-width="1"/>
-<text x="296" y="55" font-size="16" text-anchor="end">50%</text>
-<rect x="303" y="181.3" width="36" height="18.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="341" y="125" width="36" height="75" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="379" y="87.5" width="36" height="112.5" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="417" y="125" width="36" height="75" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="455" y="181.3" width="36" height="18.8" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<line x1="302" y1="200" x2="492" y2="200" stroke="#000" stroke-width="2"/>
-<text x="321" y="222" font-size="16" text-anchor="middle">0</text>
-<text x="397" y="222" font-size="16" text-anchor="middle">2</text>
-<text x="473" y="222" font-size="16" text-anchor="middle">4</text>
-<text x="397" y="246" font-size="16" text-anchor="middle">tall copies</text>
-<text x="397" y="278" font-size="18" font-weight="700" text-anchor="middle">5 groups</text>
-</g>
-<g id="panel-10">
-<text x="520" y="26" font-size="18" font-weight="700">10 genes</text>
-<line x1="554" y1="200" x2="744" y2="200" stroke="#ced4da" stroke-width="1"/>
-<text x="548" y="205" font-size="16" text-anchor="end">0%</text>
-<line x1="554" y1="125" x2="744" y2="125" stroke="#ced4da" stroke-width="1"/>
-<text x="548" y="130" font-size="16" text-anchor="end">25%</text>
-<line x1="554" y1="50" x2="744" y2="50" stroke="#ced4da" stroke-width="1"/>
-<text x="548" y="55" font-size="16" text-anchor="end">50%</text>
-<rect x="555" y="200" width="7" height="0" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="564" y="200" width="7" height="0" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="573.1" y="199.9" width="7" height="0.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="582.1" y="199.7" width="7" height="0.3" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="591.2" y="198.6" width="7" height="1.4" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="600.2" y="195.6" width="7" height="4.4" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="609.3" y="188.9" width="7" height="11.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="618.3" y="177.8" width="7" height="22.2" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="627.4" y="164" width="7" height="36" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="636.4" y="151.9" width="7" height="48.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="645.5" y="147.1" width="7" height="52.9" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="654.5" y="151.9" width="7" height="48.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="663.6" y="164" width="7" height="36" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="672.6" y="177.8" width="7" height="22.2" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="681.7" y="188.9" width="7" height="11.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="690.7" y="195.6" width="7" height="4.4" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="699.8" y="198.6" width="7" height="1.4" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="708.8" y="199.7" width="7" height="0.3" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="717.9" y="199.9" width="7" height="0.1" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="726.9" y="200" width="7" height="0" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<rect x="736" y="200" width="7" height="0" fill="#0072B2" stroke="#000" stroke-width="1"/>
-<line x1="554" y1="200" x2="744" y2="200" stroke="#000" stroke-width="2"/>
-<text x="558.5" y="222" font-size="16" text-anchor="middle">0</text>
-<text x="649" y="222" font-size="16" text-anchor="middle">10</text>
-<text x="739.5" y="222" font-size="16" text-anchor="middle">20</text>
-<text x="649" y="246" font-size="16" text-anchor="middle">tall copies</text>
-<text x="649" y="278" font-size="18" font-weight="700" text-anchor="middle">smooth curve</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 311.81" width="425.2pt" height="311.81pt">
+  <text x="3" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <text x="14" y="11" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">1 gene</text>
+  <g id="axes-1">
+    <line x1="40" y1="26" x2="40" y2="112" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="40" y1="112" x2="118" y2="112" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="37" y1="112" x2="40" y2="112" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="114.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">0</text>
+    <line x1="37" y1="94.8" x2="40" y2="94.8" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="97.7" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">10</text>
+    <line x1="37" y1="77.6" x2="40" y2="77.6" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="80.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">20</text>
+    <line x1="37" y1="60.4" x2="40" y2="60.4" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="63.3" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">30</text>
+    <line x1="37" y1="43.2" x2="40" y2="43.2" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="46.1" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">40</text>
+    <line x1="37" y1="26" x2="40" y2="26" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="28.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">50</text>
+    <line x1="53" y1="112" x2="53" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="53" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">0</text>
+    <line x1="79" y1="112" x2="79" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="79" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">1</text>
+    <line x1="105" y1="112" x2="105" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="105" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">2</text>
+  </g>
+  <g id="bars-1-genes-2">
+    <rect x="44.94" y="69" width="16.12" height="43" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="70.94" y="26" width="16.12" height="86" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="96.94" y="69" width="16.12" height="43" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+  </g>
+  <text x="53" y="65.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">25%</text>
+  <text x="79" y="22.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">50%</text>
+  <text x="105" y="65.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">25%</text>
+  <text x="130" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <text x="141" y="11" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">2 genes</text>
+  <g id="axes-3">
+    <line x1="136" y1="26" x2="136" y2="112" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="136" y1="112" x2="232" y2="112" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="145.6" y1="112" x2="145.6" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="145.6" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">0</text>
+    <line x1="164.8" y1="112" x2="164.8" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="164.8" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">1</text>
+    <line x1="184" y1="112" x2="184" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="184" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">2</text>
+    <line x1="203.2" y1="112" x2="203.2" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="203.2" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">3</text>
+    <line x1="222.4" y1="112" x2="222.4" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="222.4" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">4</text>
+  </g>
+  <line x1="133" y1="112" x2="136" y2="112" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="133" y1="94.8" x2="136" y2="94.8" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="133" y1="77.6" x2="136" y2="77.6" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="133" y1="60.4" x2="136" y2="60.4" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="133" y1="43.2" x2="136" y2="43.2" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="133" y1="26" x2="136" y2="26" stroke="#6E6E6E" stroke-width="0.5"/>
+  <g id="bars-2-genes-4">
+    <rect x="139.65" y="101.25" width="11.9" height="10.75" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="158.85" y="69" width="11.9" height="43" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="178.05" y="47.5" width="11.9" height="64.5" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="197.25" y="69" width="11.9" height="43" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="216.45" y="101.25" width="11.9" height="10.75" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+  </g>
+  <text x="184" y="44" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">37.5%</text>
+  <text x="244" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">c</text>
+  <text x="255" y="11" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">10 genes</text>
+  <g id="axes-5">
+    <line x1="250" y1="26" x2="250" y2="112" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="250" y1="112" x2="418" y2="112" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="254" y1="112" x2="254" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="254" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">0</text>
+    <line x1="294" y1="112" x2="294" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="294" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">5</text>
+    <line x1="334" y1="112" x2="334" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="334" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">10</text>
+    <line x1="374" y1="112" x2="374" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="374" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">15</text>
+    <line x1="414" y1="112" x2="414" y2="115" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="414" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">20</text>
+  </g>
+  <line x1="247" y1="112" x2="250" y2="112" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="247" y1="94.8" x2="250" y2="94.8" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="247" y1="77.6" x2="250" y2="77.6" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="247" y1="60.4" x2="250" y2="60.4" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="247" y1="43.2" x2="250" y2="43.2" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="247" y1="26" x2="250" y2="26" stroke="#6E6E6E" stroke-width="0.5"/>
+  <g id="bars-10-genes-6">
+    <rect x="251.04" y="112" width="5.92" height="0" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="259.04" y="112" width="5.92" height="0" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="267.04" y="111.97" width="5.92" height="0.03" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="275.04" y="111.81" width="5.92" height="0.19" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="283.04" y="111.21" width="5.92" height="0.79" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="291.04" y="109.46" width="5.92" height="2.54" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="299.04" y="105.64" width="5.92" height="6.36" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="307.04" y="99.28" width="5.92" height="12.72" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="315.04" y="91.34" width="5.92" height="20.66" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="323.04" y="84.45" width="5.92" height="27.55" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="331.04" y="81.69" width="5.92" height="30.31" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="339.04" y="84.45" width="5.92" height="27.55" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="347.04" y="91.34" width="5.92" height="20.66" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="355.04" y="99.28" width="5.92" height="12.72" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="363.04" y="105.64" width="5.92" height="6.36" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="371.04" y="109.46" width="5.92" height="2.54" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="379.04" y="111.21" width="5.92" height="0.79" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="387.04" y="111.81" width="5.92" height="0.19" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="395.04" y="111.97" width="5.92" height="0.03" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="403.04" y="112" width="5.92" height="0" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+    <rect x="411.04" y="112" width="5.92" height="0" fill="#AFAFAF" stroke="#585858" stroke-width="0.5"/>
+  </g>
+  <text x="334" y="78.19" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">17.6%</text>
+  <text x="14" y="69" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 14 69)">share of people (%)</text>
+  <text x="229" y="137" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">number of “tall” alleles</text>
+  <text x="3" y="154" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">d</text>
+  <text x="14" y="154" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">measured heights</text>
+  <g id="histogram-men-7">
+    <path d="M99.06 280 L99.06 279.92 L110.88 279.92 L110.88 279.9 L122.69 279.9 L122.69 279.89 L134.5 279.89 L134.5 278.94 L146.31 278.94 L146.31 277.15 L158.12 277.15 L158.12 275.61 L169.94 275.61 L169.94 271.04 L181.75 271.04 L181.75 269.79 L193.56 269.79 L193.56 261.66 L205.38 261.66 L205.38 249.82 L217.19 249.82 L217.19 227.98 L229 227.98 L229 217.04 L240.81 217.04 L240.81 199.62 L252.62 199.62 L252.62 201.34 L264.44 201.34 L264.44 186.52 L276.25 186.52 L276.25 195.09 L288.06 195.09 L288.06 196.45 L299.88 196.45 L299.88 212.93 L311.69 212.93 L311.69 233.36 L323.5 233.36 L323.5 236.2 L335.31 236.2 L335.31 258.66 L347.12 258.66 L347.12 262.21 L358.94 262.21 L358.94 272.37 L370.75 272.37 L370.75 275.23 L382.56 275.23 L382.56 272.78 L394.38 272.78 L394.38 279.93 L406.19 279.93 L406.19 280 Z" fill="#0072B2" stroke="none" fill-opacity="0.38"/>
+    <path d="M99.06 280 L99.06 279.92 L110.88 279.92 L110.88 279.9 L122.69 279.9 L122.69 279.89 L134.5 279.89 L134.5 278.94 L146.31 278.94 L146.31 277.15 L158.12 277.15 L158.12 275.61 L169.94 275.61 L169.94 271.04 L181.75 271.04 L181.75 269.79 L193.56 269.79 L193.56 261.66 L205.38 261.66 L205.38 249.82 L217.19 249.82 L217.19 227.98 L229 227.98 L229 217.04 L240.81 217.04 L240.81 199.62 L252.62 199.62 L252.62 201.34 L264.44 201.34 L264.44 186.52 L276.25 186.52 L276.25 195.09 L288.06 195.09 L288.06 196.45 L299.88 196.45 L299.88 212.93 L311.69 212.93 L311.69 233.36 L323.5 233.36 L323.5 236.2 L335.31 236.2 L335.31 258.66 L347.12 258.66 L347.12 262.21 L358.94 262.21 L358.94 272.37 L370.75 272.37 L370.75 275.23 L382.56 275.23 L382.56 272.78 L394.38 272.78 L394.38 279.93 L406.19 279.93 L406.19 280" fill="none" stroke="#00507D" stroke-width="0.75" stroke-linejoin="round"/>
+  </g>
+  <g id="histogram-women-8">
+    <path d="M51.81 280 L51.81 279.47 L63.62 279.47 L63.62 279.37 L75.44 279.37 L75.44 276.45 L87.25 276.45 L87.25 275.97 L99.06 275.97 L99.06 271.7 L110.88 271.7 L110.88 263.06 L122.69 263.06 L122.69 251.84 L134.5 251.84 L134.5 224.25 L146.31 224.25 L146.31 206.52 L158.12 206.52 L158.12 212.28 L169.94 212.28 L169.94 189.75 L181.75 189.75 L181.75 181.67 L193.56 181.67 L193.56 178.94 L205.38 178.94 L205.38 195.38 L217.19 195.38 L217.19 221.02 L229 221.02 L229 237.71 L240.81 237.71 L240.81 234.97 L252.62 234.97 L252.62 258.73 L264.44 258.73 L264.44 267.28 L276.25 267.28 L276.25 271.43 L288.06 271.43 L288.06 278.15 L299.88 278.15 L299.88 277.03 L311.69 277.03 L311.69 278.82 L323.5 278.82 L323.5 280 L335.31 280 L335.31 279.8 L347.12 279.8 L347.12 279.83 L358.94 279.83 L358.94 280 Z" fill="#56B4E9" stroke="none" fill-opacity="0.38"/>
+    <path d="M51.81 280 L51.81 279.47 L63.62 279.47 L63.62 279.37 L75.44 279.37 L75.44 276.45 L87.25 276.45 L87.25 275.97 L99.06 275.97 L99.06 271.7 L110.88 271.7 L110.88 263.06 L122.69 263.06 L122.69 251.84 L134.5 251.84 L134.5 224.25 L146.31 224.25 L146.31 206.52 L158.12 206.52 L158.12 212.28 L169.94 212.28 L169.94 189.75 L181.75 189.75 L181.75 181.67 L193.56 181.67 L193.56 178.94 L205.38 178.94 L205.38 195.38 L217.19 195.38 L217.19 221.02 L229 221.02 L229 237.71 L240.81 237.71 L240.81 234.97 L252.62 234.97 L252.62 258.73 L264.44 258.73 L264.44 267.28 L276.25 267.28 L276.25 271.43 L288.06 271.43 L288.06 278.15 L299.88 278.15 L299.88 277.03 L311.69 277.03 L311.69 278.82 L323.5 278.82 L323.5 280 L335.31 280 L335.31 279.8 L347.12 279.8 L347.12 279.83 L358.94 279.83 L358.94 280" fill="none" stroke="#2F6380" stroke-width="0.75" stroke-dasharray="3.2 1.8" stroke-linejoin="round"/>
+  </g>
+  <g id="normal-curve-men-9">
+    <path d="M40 280 L41.48 280 L42.95 280 L44.43 280 L45.91 280 L47.38 280 L48.86 280 L50.34 280 L51.81 280 L53.29 280 L54.77 280 L56.24 280 L57.72 280 L59.2 280 L60.67 280 L62.15 280 L63.62 280 L65.1 280 L66.58 280 L68.05 280 L69.53 280 L71.01 280 L72.48 280 L73.96 280 L75.44 280 L76.91 280 L78.39 280 L79.87 280 L81.34 279.99 L82.82 279.99 L84.3 279.99 L85.77 279.99 L87.25 279.99 L88.73 279.99 L90.2 279.99 L91.68 279.98 L93.16 279.98 L94.63 279.98 L96.11 279.98 L97.59 279.97 L99.06 279.97 L100.54 279.96 L102.02 279.96 L103.49 279.95 L104.97 279.95 L106.45 279.94 L107.92 279.93 L109.4 279.92 L110.88 279.91 L112.35 279.9 L113.83 279.89 L115.3 279.87 L116.78 279.86 L118.26 279.84 L119.73 279.82 L121.21 279.79 L122.69 279.77 L124.16 279.74 L125.64 279.71 L127.12 279.67 L128.59 279.63 L130.07 279.59 L131.55 279.54 L133.02 279.49 L134.5 279.43 L135.98 279.36 L137.45 279.29 L138.93 279.21 L140.41 279.13 L141.88 279.03 L143.36 278.93 L144.84 278.81 L146.31 278.69 L147.79 278.55 L149.27 278.41 L150.74 278.24 L152.22 278.07 L153.7 277.88 L155.17 277.67 L156.65 277.45 L158.12 277.21 L159.6 276.95 L161.08 276.67 L162.55 276.37 L164.03 276.05 L165.51 275.7 L166.98 275.32 L168.46 274.92 L169.94 274.49 L171.41 274.04 L172.89 273.55 L174.37 273.03 L175.84 272.48 L177.32 271.89 L178.8 271.26 L180.27 270.6 L181.75 269.91 L183.23 269.17 L184.7 268.39 L186.18 267.57 L187.66 266.71 L189.13 265.8 L190.61 264.85 L192.09 263.85 L193.56 262.81 L195.04 261.73 L196.52 260.59 L197.99 259.41 L199.47 258.19 L200.95 256.91 L202.42 255.6 L203.9 254.23 L205.38 252.82 L206.85 251.37 L208.33 249.88 L209.8 248.34 L211.28 246.77 L212.76 245.15 L214.23 243.5 L215.71 241.82 L217.19 240.1 L218.66 238.36 L220.14 236.59 L221.62 234.79 L223.09 232.98 L224.57 231.15 L226.05 229.31 L227.52 227.46 L229 225.6 L230.48 223.75 L231.95 221.89 L233.43 220.05 L234.91 218.22 L236.38 216.41 L237.86 214.62 L239.34 212.86 L240.81 211.13 L242.29 209.43 L243.77 207.78 L245.24 206.18 L246.72 204.63 L248.2 203.13 L249.67 201.69 L251.15 200.32 L252.62 199.02 L254.1 197.8 L255.58 196.65 L257.05 195.58 L258.53 194.6 L260.01 193.71 L261.48 192.91 L262.96 192.2 L264.44 191.59 L265.91 191.08 L267.39 190.67 L268.87 190.36 L270.34 190.16 L271.82 190.05 L273.3 190.06 L274.77 190.16 L276.25 190.37 L277.73 190.68 L279.2 191.1 L280.68 191.61 L282.16 192.22 L283.63 192.93 L285.11 193.74 L286.59 194.63 L288.06 195.62 L289.54 196.69 L291.02 197.84 L292.49 199.07 L293.97 200.37 L295.45 201.74 L296.92 203.18 L298.4 204.67 L299.88 206.23 L301.35 207.83 L302.83 209.49 L304.3 211.18 L305.78 212.91 L307.26 214.68 L308.73 216.47 L310.21 218.28 L311.69 220.11 L313.16 221.95 L314.64 223.8 L316.12 225.66 L317.59 227.52 L319.07 229.37 L320.55 231.21 L322.02 233.04 L323.5 234.85 L324.98 236.64 L326.45 238.41 L327.93 240.16 L329.41 241.87 L330.88 243.55 L332.36 245.2 L333.84 246.82 L335.31 248.39 L336.79 249.93 L338.27 251.42 L339.74 252.87 L341.22 254.28 L342.7 255.64 L344.17 256.96 L345.65 258.23 L347.12 259.45 L348.6 260.63 L350.08 261.76 L351.55 262.85 L353.03 263.89 L354.51 264.88 L355.98 265.83 L357.46 266.73 L358.94 267.6 L360.41 268.41 L361.89 269.19 L363.37 269.93 L364.84 270.63 L366.32 271.29 L367.8 271.91 L369.27 272.49 L370.75 273.05 L372.23 273.56 L373.7 274.05 L375.18 274.51 L376.66 274.94 L378.13 275.34 L379.61 275.71 L381.09 276.06 L382.56 276.38 L384.04 276.68 L385.52 276.96 L386.99 277.22 L388.47 277.46 L389.95 277.68 L391.42 277.89 L392.9 278.08 L394.38 278.25 L395.85 278.41 L397.33 278.56 L398.8 278.69 L400.28 278.82 L401.76 278.93 L403.23 279.03 L404.71 279.13 L406.19 279.21 L407.66 279.29 L409.14 279.36 L410.62 279.43 L412.09 279.49 L413.57 279.54 L415.05 279.59 L416.52 279.63 L418 279.67" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+  </g>
+  <g id="normal-curve-women-10">
+    <path d="M40 279.91 L41.48 279.89 L42.95 279.88 L44.43 279.86 L45.91 279.84 L47.38 279.82 L48.86 279.79 L50.34 279.76 L51.81 279.73 L53.29 279.69 L54.77 279.65 L56.24 279.61 L57.72 279.56 L59.2 279.5 L60.67 279.44 L62.15 279.37 L63.62 279.29 L65.1 279.21 L66.58 279.11 L68.05 279.01 L69.53 278.89 L71.01 278.76 L72.48 278.62 L73.96 278.46 L75.44 278.29 L76.91 278.11 L78.39 277.9 L79.87 277.68 L81.34 277.44 L82.82 277.17 L84.3 276.88 L85.77 276.57 L87.25 276.23 L88.73 275.86 L90.2 275.46 L91.68 275.03 L93.16 274.57 L94.63 274.07 L96.11 273.54 L97.59 272.97 L99.06 272.35 L100.54 271.7 L102.02 271 L103.49 270.25 L104.97 269.46 L106.45 268.62 L107.92 267.73 L109.4 266.78 L110.88 265.78 L112.35 264.73 L113.83 263.62 L115.3 262.46 L116.78 261.23 L118.26 259.95 L119.73 258.61 L121.21 257.21 L122.69 255.76 L124.16 254.24 L125.64 252.67 L127.12 251.04 L128.59 249.35 L130.07 247.61 L131.55 245.82 L133.02 243.98 L134.5 242.09 L135.98 240.15 L137.45 238.17 L138.93 236.16 L140.41 234.11 L141.88 232.02 L143.36 229.91 L144.84 227.78 L146.31 225.63 L147.79 223.47 L149.27 221.3 L150.74 219.13 L152.22 216.97 L153.7 214.82 L155.17 212.68 L156.65 210.57 L158.12 208.49 L159.6 206.45 L161.08 204.45 L162.55 202.5 L164.03 200.61 L165.51 198.79 L166.98 197.03 L168.46 195.35 L169.94 193.75 L171.41 192.24 L172.89 190.83 L174.37 189.51 L175.84 188.3 L177.32 187.2 L178.8 186.21 L180.27 185.34 L181.75 184.6 L183.23 183.97 L184.7 183.47 L186.18 183.1 L187.66 182.87 L189.13 182.76 L190.61 182.78 L192.09 182.93 L193.56 183.22 L195.04 183.63 L196.52 184.18 L197.99 184.85 L199.47 185.64 L200.95 186.55 L202.42 187.58 L203.9 188.72 L205.38 189.96 L206.85 191.31 L208.33 192.76 L209.8 194.3 L211.28 195.93 L212.76 197.64 L214.23 199.42 L215.71 201.27 L217.19 203.18 L218.66 205.15 L220.14 207.16 L221.62 209.22 L223.09 211.31 L224.57 213.43 L226.05 215.57 L227.52 217.73 L229 219.9 L230.48 222.06 L231.95 224.23 L233.43 226.39 L234.91 228.53 L236.38 230.66 L237.86 232.76 L239.34 234.83 L240.81 236.87 L242.29 238.88 L243.77 240.84 L245.24 242.76 L246.72 244.63 L248.2 246.46 L249.67 248.23 L251.15 249.95 L252.62 251.62 L254.1 253.23 L255.58 254.78 L257.05 256.28 L258.53 257.71 L260.01 259.09 L261.48 260.41 L262.96 261.67 L264.44 262.87 L265.91 264.02 L267.39 265.11 L268.87 266.14 L270.34 267.12 L271.82 268.05 L273.3 268.92 L274.77 269.74 L276.25 270.52 L277.73 271.25 L279.2 271.93 L280.68 272.57 L282.16 273.17 L283.63 273.73 L285.11 274.25 L286.59 274.74 L288.06 275.19 L289.54 275.61 L291.02 275.99 L292.49 276.35 L293.97 276.68 L295.45 276.99 L296.92 277.27 L298.4 277.52 L299.88 277.76 L301.35 277.98 L302.83 278.17 L304.3 278.36 L305.78 278.52 L307.26 278.67 L308.73 278.81 L310.21 278.93 L311.69 279.04 L313.16 279.15 L314.64 279.24 L316.12 279.32 L317.59 279.4 L319.07 279.46 L320.55 279.52 L322.02 279.58 L323.5 279.63 L324.98 279.67 L326.45 279.71 L327.93 279.74 L329.41 279.77 L330.88 279.8 L332.36 279.82 L333.84 279.85 L335.31 279.87 L336.79 279.88 L338.27 279.9 L339.74 279.91 L341.22 279.92 L342.7 279.93 L344.17 279.94 L345.65 279.95 L347.12 279.96 L348.6 279.96 L350.08 279.97 L351.55 279.97 L353.03 279.98 L354.51 279.98 L355.98 279.98 L357.46 279.98 L358.94 279.99 L360.41 279.99 L361.89 279.99 L363.37 279.99 L364.84 279.99 L366.32 279.99 L367.8 279.99 L369.27 280 L370.75 280 L372.23 280 L373.7 280 L375.18 280 L376.66 280 L378.13 280 L379.61 280 L381.09 280 L382.56 280 L384.04 280 L385.52 280 L386.99 280 L388.47 280 L389.95 280 L391.42 280 L392.9 280 L394.38 280 L395.85 280 L397.33 280 L398.8 280 L400.28 280 L401.76 280 L403.23 280 L404.71 280 L406.19 280 L407.66 280 L409.14 280 L410.62 280 L412.09 280 L413.57 280 L415.05 280 L416.52 280 L418 280" fill="none" stroke="#1A1A1A" stroke-width="1.1" stroke-dasharray="3.2 1.8"/>
+  </g>
+  <g id="axes-11">
+    <line x1="40" y1="164" x2="40" y2="280" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="40" y1="280" x2="418" y2="280" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="37" y1="280" x2="40" y2="280" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="282.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">0</text>
+    <line x1="37" y1="246.86" x2="40" y2="246.86" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="249.76" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">4</text>
+    <line x1="37" y1="213.71" x2="40" y2="213.71" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="216.61" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">8</text>
+    <line x1="37" y1="180.57" x2="40" y2="180.57" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="35" y="183.47" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">12</text>
+    <line x1="63.62" y1="280" x2="63.62" y2="283" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="63.62" y="291.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">140</text>
+    <line x1="122.69" y1="280" x2="122.69" y2="283" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="122.69" y="291.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">150</text>
+    <line x1="181.75" y1="280" x2="181.75" y2="283" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="181.75" y="291.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">160</text>
+    <line x1="240.81" y1="280" x2="240.81" y2="283" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="240.81" y="291.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">170</text>
+    <line x1="299.88" y1="280" x2="299.88" y2="283" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="299.88" y="291.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">180</text>
+    <line x1="358.94" y1="280" x2="358.94" y2="283" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="358.94" y="291.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">190</text>
+    <line x1="418" y1="280" x2="418" y2="283" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="418" y="291.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">200</text>
+  </g>
+  <text x="229" y="305" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">height (cm)</text>
+  <text x="14" y="222" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 14 222)">people in each 2 cm (%)</text>
+  <text x="46" y="174" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" font-weight="bold">women</text>
+  <text x="46" y="184.2" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">n = 2,502</text>
+  <text x="46" y="194.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">mean 161.3 cm</text>
+  <text x="46" y="204.6" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">SD 6.8 cm</text>
+  <rect x="46" y="213" width="24" height="8" fill="#56B4E9" stroke="none" fill-opacity="0.38"/>
+  <line x1="46" y1="213" x2="70" y2="213" stroke="#2F6380" stroke-width="0.75" stroke-dasharray="3.2 1.8"/>
+  <line x1="46" y1="217" x2="70" y2="217" stroke="#1A1A1A" stroke-width="1.1" stroke-dasharray="3.2 1.8"/>
+  <text x="418" y="174" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end" font-weight="bold">men</text>
+  <text x="418" y="184.2" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">n = 2,325</text>
+  <text x="418" y="194.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">mean 175.4 cm</text>
+  <text x="418" y="204.6" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">SD 7.3 cm</text>
+  <rect x="394" y="213" width="24" height="8" fill="#0072B2" stroke="none" fill-opacity="0.38"/>
+  <line x1="394" y1="213" x2="418" y2="213" stroke="#00507D" stroke-width="0.75"/>
+  <line x1="394" y1="217" x2="418" y2="217" stroke="#1A1A1A" stroke-width="1.1"/>
 </svg>

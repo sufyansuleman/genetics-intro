@@ -35,8 +35,8 @@ After this chapter, you should be able to:
 1. Use the terms variant, mutation and SNP correctly, and explain why most variants are harmless.
 2. Classify a single-letter change as silent, missense or nonsense, and predict its effect on the protein.
 3. Explain why insertions and deletions can cause a frameshift, and why some do not.
-4. Explain how a variant outside the codons can change how much protein is made.
-5. Describe how new variants arise and how cells repair damaged DNA.
+4. Explain how a variant outside the codons, such as a false splice site, can change how much protein is made.
+5. Describe how new variants arise, explain why some letters change more often than others, and link repair pathways to diseases.
 6. Distinguish inherited, de novo and somatic variants, and say which can be passed on to children.
 
 ## What a variant is
@@ -47,7 +47,21 @@ You may know the word **mutation**. Geneticists now use it mostly for the *event
 
 The simplest variant is a change in a single letter. A single-letter variant that is common in the population is called a **SNP** (pronounced "snip"), short for single-nucleotide polymorphism. Other variants are larger, up to the structural variants of Chapter 0 that span 50 letters or more.
 
-A typical person's genome differs from the reference sequence at 4.1 to 5.0 million places [@kgp2015]. Almost all of these variants are harmless. Many lie outside genes, and others change a gene's sequence without changing what the gene does. Only a small number change a protein in a way that matters for health.
+A typical person's genome differs from the reference sequence at 4.1 to 5.0 million places [@kgp2015]. @tbl-ch5-genome shows what kinds of variant these are. Almost all of them are harmless. Many lie outside genes, and others change a gene's sequence without changing what the gene does. Even the 149 to 182 variants that cut a protein short usually do little harm, because the other copy of the gene still works. Only a small number change a protein in a way that matters for health.
+
+| Kind of variant | Number in one person |
+|:--------------------------------------------|---------------------------:|
+| Single-letter variants | 3.5 to 4.3 million |
+| Small insertions and deletions | 546,000 to 625,000 |
+| Structural variants (50 letters or more) | 2,100 to 2,500 |
+| *Of all these* | |
+| Change an amino acid | 10,200 to 12,200 |
+| Cut a protein short | 149 to 182 |
+| Listed as a cause of a rare disease | 24 to 30 |
+
+: One typical genome compared with the reference. The ranges are median values in five groups of samples, with 2,504 people in all [@kgp2015]. {#tbl-ch5-genome}
+
+The table still misses some variants. The study read short pieces of DNA, and methods that read longer pieces find about ten times as many structural variants [@chaisson2019].
 
 Whether a variant matters depends on where it is and what it changes. The next sections look first at variants inside the codons of a gene, and then at variants outside them.
 
@@ -59,21 +73,21 @@ A gene is read three letters at a time, in codons, so a change in one letter alt
 - **Missense.** The new codon codes for a different amino acid. The protein has one amino acid swapped for another. The effect can be anything from none to severe, depending on where the change is and how different the new amino acid is.
 - **Nonsense.** The new codon is a stop codon. Translation ends early, and the protein is cut short. The shortened protein usually does not work, and often hardly any of it is made (see the In depth box).
 
-A sentence made of three-letter words shows the idea (@fig-ch5-analogy). Take "THE CAT ATE THE RAT". Changing one letter can turn RAT into HAT, which is like a missense change. One word is different, but the sentence is still readable. A nonsense change is like a word that turns into a period, so that the sentence is cut short.
+One codon of *HBB*, the β-globin gene, shows all three (@fig-ch5-codon). Codon 7 is GAG, which means glutamate. A change to GAA is silent, because GAA means glutamate too. A change to GTG puts valine in its place and causes sickle cell anemia in people with two copies. A change to AAG gives lysine and leads to hemoglobin C, which causes only a mild anemia [@piel2013]. A change to TAG is a stop codon and causes β-thalassemia [@clinvar_hbb]. The same codon can therefore change without any effect, with a mild one or with a severe one.
 
-Both kinds of change occur in *HBB*, the β-globin gene. In sickle cell anemia, GAG (glutamate) becomes GTG (valine), a missense change. In a common form of β-thalassemia, CAG (glutamine) becomes TAG (stop), a nonsense change.
+The numbers here count from the first amino acid, the methionine of the start codon. Older papers leave it out, so their numbers are one lower.
 
-![Kinds of variant, shown as changes to a sentence of three-letter words.](../assets/svg/ch05-sentence-analogy.svg){#fig-ch5-analogy fig-alt="Five rows of three-letter words. Original: THE CAT ATE THE RAT. Missense: THE CAT ATE THE HAT, with the H highlighted. Nonsense: THE CAT ATE followed by a stop box. Frameshift, after deleting the C of CAT: THE ATA TET HER AT. In-frame deletion, after removing the word ATE: THE CAT THE RAT. A footnote says silent changes have no sentence equivalent."}
+![Seven versions of codon 7 in *HBB*, shown with codons 5 to 12. Changed letters are orange, and changed amino acids are hatched. The right column counts the amino acids in the whole chain, including the first methionine. **a** Reference. **b** Silent. **c** Missense, the sickle cell variant. **d** Missense, hemoglobin C. **e** Nonsense. The chain ends early. **f** Frameshift after the loss of one letter. **g** In-frame loss of one codon, hemoglobin Leiden.](../assets/svg/ch05-one-codon.svg){#fig-ch5-codon fig-alt="Seven rows of DNA codons with amino acids below, codons 5 to 12 of HBB. Reference codon 7 is GAG, glutamate, chain of 147. GAA keeps glutamate, 147. GTG gives valine, 147, sickle cell. AAG gives lysine, 147, hemoglobin C. TAG is a stop, chain of 6, β-thalassemia. Deleting one A shifts the frame, so Gly, Arg, Ser, Leu, Pro and Leu follow and the chain has 18, β-thalassemia. Deleting codon 8 leaves a gap and a chain of 146, hemoglobin Leiden."}
 
 ## Insertions, deletions and frameshifts
 
 Some variants add letters (**insertions**) or remove them (**deletions**). Their effect depends on how many letters change.
 
-If the number is not a multiple of three, every codon after the change is read in the wrong groups of three, which is called a **frameshift**. In the sentence analogy, deleting the C of CAT turns "THE CAT ATE THE RAT" into "THE ATA TET HER AT". Every word after the change is garbled. In a gene, the misread codons usually soon include a stop codon, so the protein is both wrong and short.
+If the number is not a multiple of three, every codon after the change is read in the wrong groups of three. This is a **frameshift**. Suppose that codon 7 of *HBB* loses its A. The sequence CCT GAG GAG AAG then reads CCT GGG AGA AGT, and all later codons are wrong too. Twelve wrong amino acids follow, and then a stop codon. This variant is a known cause of β-thalassemia [@chang1983]. So changing this one letter causes sickle cell anemia, and losing it causes β-thalassemia.
 
-If the number is a multiple of three, the rest of the sequence is still read correctly. The protein gains or loses one or a few amino acids, but everything else is intact. This is an **in-frame** insertion or deletion. Removing the whole word ATE gives "THE CAT THE RAT". One word is missing, but the rest is still readable.
+If the number is a multiple of three, the rest of the sequence is still read correctly. The protein gains or loses one or a few amino acids, but everything else is intact. This is an **in-frame** insertion or deletion. When *HBB* loses the whole codon GAG, the chain lacks one glutamate, and all other amino acids stay the same (@fig-ch5-codon). This rare variant is known as hemoglobin Leiden [@dejong1968].
 
-The most common variant behind cystic fibrosis is an in-frame deletion. It removes three letters from the *CFTR* gene, so the protein lacks a single amino acid, a phenylalanine, at position 508. Geneticists call it F508del. The protein is almost complete, yet that one missing amino acid stops it folding properly, and most of it is broken down before it reaches the cell surface [@cheng1990]. Medicines now help this protein to fold, reach the cell surface and work better [@middleton2019]. They are not a cure, and they work only for certain variants. Knowing the variant can therefore decide the treatment.
+The most common variant behind cystic fibrosis is an in-frame deletion. It removes three letters from the *CFTR* gene, so the protein lacks a single amino acid, a phenylalanine, at position 508. Its short name is F508del. The protein is almost complete, yet that one missing amino acid stops it folding properly, and most of it is broken down before it reaches the cell surface [@cheng1990]. Medicines now help this protein to fold, reach the cell surface and work better [@middleton2019]. They are not a cure, and they work only for certain variants. Knowing the variant can therefore decide the treatment.
 
 So the size of a change is a poor guide to its effect. Losing three letters can be less damaging than losing one, and changing a single letter can be enough to stop a protein from being made.
 
@@ -81,35 +95,57 @@ So the size of a change is a poor guide to its effect. Losing three letters can 
 
 A variant can cause disease without changing a codon. Chapter 2 described two steps where this can happen.
 
-- **Splicing.** The cell must cut out each intron at exactly the right place. One common Mediterranean variant in *HBB* lies inside an intron and creates a false cutting site. Most of the RNA is then spliced wrongly, but some is still spliced correctly. A person with this variant makes a little β-globin from that copy of the gene [@galanello2010].
+- **Splicing.** The cell must cut out each intron at exactly the right place. An intron ends with the letters AG, and the cell joins the RNA right after them. One common Mediterranean variant in *HBB* changes a G to an A inside the first intron and creates a second AG, too early (@fig-ch5-splicing). When researchers put this gene into cultured cells, about 90% of its RNA was cut at the false site and about 10% at the right one [@busslinger1981]. The false message keeps 19 letters of the intron. Because 19 is not a multiple of three, the reading frame shifts, and a stop codon soon follows.
 - **Transcription.** A variant in the promoter can make it harder for transcription factors to bind. The gene is copied into RNA less often, and less protein is made. Several such variants in *HBB* reduce the amount of β-globin [@cao2010].
 
-In both cases the protein itself can be perfectly normal. There is just too little of it.
+![A false splice site in *HBB*. **a** Intron 1 with the neighboring ends of exons 1 and 2, drawn to scale, and its last 30 letters. A change from G to A makes a second AG (underlined). **b** In cultured cells, most RNA was cut at the false site and a little at the normal site [@busslinger1981]. **c** The mRNA at the joint. The false site keeps 19 letters of the intron, which shift the reading frame and bring a stop codon.](../assets/svg/ch05-splicing.svg){#fig-ch5-splicing fig-alt="Top, a gene map with exon 1, an intron of 130 letters and exon 2, with the last 30 intron letters for the reference and the variant. The variant has an A in place of a G and so has a second AG. Middle, a thin arc joins exon 1 to the normal site, about 10%, and a thick arc to the false site, about 90%. Bottom, the reference mRNA reads GCC CUG GGC AGG CUG CUG. The variant mRNA reads GCC CUG GGC AGU CUA UUU UCC CAC CCU UAG and ends in a stop."}
+
+In both cases the gene still makes some normal protein, but too little of it. A variant in *HBB* that leaves a reduced amount of β-globin is written **β⁺** ("beta plus") [@galanello2010].
 
 ## One gene, two diseases
 
 *HBB* shows how different variants in one gene can cause different conditions (@fig-ch5-hbb).
 
-In **sickle cell anemia**, the missense change swaps one amino acid in β-globin. The protein is still made in normal amounts. But valine, unlike glutamate, does not mix well with water. When oxygen levels are low, it makes the hemoglobin molecules stick together into long fibers. These bend the red blood cells into stiff, curved "sickle" shapes that can block small blood vessels and break down early. It is the most common form of **sickle cell disease** [@medlineplus_scd]. In every form, at least one copy of *HBB* carries the sickle cell variant, and little or no typical hemoglobin is made.
+In **sickle cell anemia**, the missense change swaps one amino acid in β-globin. The protein is still made in normal amounts. But valine, unlike glutamate, does not mix well with water. When oxygen levels are low, it fits into a pocket on a neighboring hemoglobin molecule, so the molecules stick together. They build a fiber of 14 strands, about 20 nm thick [@bishop2023]. Such fibers bend the red blood cells into stiff, curved "sickle" shapes that can block small blood vessels and break down early. It is the most common form of **sickle cell disease** [@medlineplus_scd]. In every form, at least one copy of *HBB* carries the sickle cell variant, and little or no typical hemoglobin is made.
 
-In **β-thalassemia**, the problem is not the shape of β-globin but the amount. Many different variants in *HBB* reduce the amount of β-globin a cell makes, or stop it altogether. More than 200 such variants were known by 2010 [@cao2010]. Without enough β-globin, red blood cells cannot make enough hemoglobin.
+In **β-thalassemia**, the problem is not the shape of β-globin but the amount. Many different variants in *HBB* reduce the amount of β-globin a cell makes, or stop it altogether. More than 200 such variants were known by 2010 [@cao2010]. Without enough β-globin, red blood cells cannot make enough hemoglobin. There is a second problem. The α-globin chains that find no partner clump together and kill many young red cells in the bone marrow [@galanello2010]. The harm is therefore greater than the missing hemoglobin alone would cause.
 
-The nonsense change described above is one of the most common causes of β-thalassemia around the Mediterranean. It changes codon 39 of *HBB* from CAG to TAG [@trecartin1981]. In the current numbering this is position 40, as the In depth box explains. No working β-globin is made from a gene with this variant, so geneticists call it a **β⁰** ("beta zero") variant. A carrier has one copy of the variant, and the other copy of the gene works. A person with two copies cannot make the main adult form of hemoglobin, HbA, and needs regular blood transfusions.
+One of the most common causes of β-thalassemia around the Mediterranean is a nonsense variant. It changes codon 39 of *HBB* from CAG to TAG, which is codon 40 when the first methionine is counted. The patient's mRNA made no β-globin in a test tube. Researchers then added a special tRNA that reads UAG as an amino acid, and β-globin appeared. The early stop signal was therefore the fault [@trecartin1981]. A gene with this variant makes no working β-globin, so the variant is written **β⁰** ("beta zero"). A carrier has one copy of the variant, and the other copy of the gene works. A person with two copies cannot make the main adult form of hemoglobin, HbA, and needs regular blood transfusions.
 
-![Two kinds of *HBB* variant. The sickle cell variant changes the shape of β-globin. The codon 39 variant stops it from being made.](../assets/svg/ch05-hbb-two-diseases.svg){#fig-ch5-hbb fig-alt="A table with three columns: typical β-globin, sickle cell variant, and β-zero thalassemia variant at codon 39. Rows: DNA change (none; GAG to GTG at codon 6, now numbered 7; CAG to TAG at codon 39, now numbered 40). Protein made: yes, yes, no. Protein shape: normal; altered, sticks together when oxygen is low; none. Result: healthy red cells; sickled red cells; too little hemoglobin."}
+This answers the question of the introduction. A single letter matters when it changes a critical part of a protein, or when it decides how much of the protein is made. Most letters do neither.
+
+![Two *HBB* variants compared with the typical gene, in people with two copies of each. The drawing is schematic. **a** DNA and mRNA. At the early stop, the ribosome halts and the mRNA is destroyed. **b** Hemoglobin. Valine sticks out from each β chain, or the β chains are missing. **c** Valine fits into a pocket on the next molecule and builds fibers of 14 strands. Spare α chains clump in developing red cells. **d** Red blood cells, drawn at one scale.](../assets/svg/ch05-hbb-two-diseases.svg){#fig-ch5-hbb fig-alt="Three columns, typical, sickle cell variant and codon 40 stop. DNA and mRNA show GAG, GTG and TAG. Hemoglobin has two α and two β chains, with a valine knob on each β chain in the sickle cell column, and only α chains in the stop column. Typical molecules stay apart, sickle hemoglobin forms a fiber about 20 nm wide, and α chains clump in a bone marrow cell. Red cells are discs, curved sickle shapes, or small, pale and few."}
 
 ## Where new variants come from
 
 Every variant started as a change in one person's DNA. Changes arise in two main ways.
 
 - **Copying errors.** Before a cell divides, it copies all of its DNA. Proofreading corrects most errors (Chapter 1), but with billions of letters to copy, an occasional one slips through.
-- **Damage.** Ultraviolet (UV) light from the sun can fuse neighboring letters together. Some chemicals, including several in tobacco smoke, attach to DNA and distort it.
+- **Damage.** Ultraviolet (UV) light from the sun can fuse neighboring letters together. Some chemicals, including several in tobacco smoke, attach to DNA and distort it. Some damage needs no outside cause. Every day, about 10,000 bases simply fall off the DNA of a single cell [@chatterjee2017].
 
-Cells have teams of **repair enzymes** that find and fix most errors and damage. A variant arises only when a change escapes repair and is then copied into new cells (@fig-ch05-repair).
+Cells find and fix most errors and damage. Different kinds of damage need different tools, so cells have several repair pathways (@tbl-ch5-repair). A variant arises only when a change escapes repair and is then copied into new cells (@fig-ch05-repair).
 
-![Most DNA damage and copying errors are repaired. Those that escape repair become variants.](../assets/svg/ch05-repair.svg){#fig-ch05-repair fig-alt="A copying error or DNA damage leads to a question: is it repaired? If yes, as in most cases, the original sequence is restored. If no, the change is copied when the cell divides and becomes a new variant."}
+| Pathway | What it repairs | If it fails |
+|:------------------------|:---------------------------|:---------------------------|
+| **Mismatch repair** | Copying errors | Lynch syndrome, with a high risk of colorectal and some other cancers |
+| **Base excision repair** | One small damaged base | *MUTYH*-associated polyposis, with many polyps in the colon |
+| **Nucleotide excision repair** | Bulky damage from UV light or tobacco smoke | Xeroderma pigmentosum |
+| **Homologous recombination** | Breaks in both strands, repaired by copying | A higher risk of breast and ovarian cancer (*BRCA1* and *BRCA2*) |
+| **End joining** | Breaks in both strands, joined directly, often with letters lost | Rare immune deficiencies, such as DNA ligase IV syndrome |
 
-New variants arise in every generation. A study of Icelandic families found that each child carries, on average, about 60 new single-letter variants that are present in neither parent [@kong2012]. Most of them arose in the father's sperm. The number of new variants rises by about 1.5 for each extra year of the father's age, compared with about 0.4 for each year of the mother's age [@jonsson2017]. The usual explanation is that sperm-producing cells keep dividing throughout a man's life, and each division can add a copying error. This cannot be the whole story. Even young fathers pass on about three times as many new variants as young mothers, and this ratio hardly changes with age [@gao2019]. DNA damage that builds up over time must also matter.
+: Main repair pathways [@chatterjee2017; @medlineplus_lynch; @medlineplus_mutyh; @medlineplus_xp; @nci_brca; @altmann2016]. {#tbl-ch5-repair}
+
+**Xeroderma pigmentosum** shows what repair does for us every day. People with this recessive condition cannot remove the damage that sunlight causes. Among 106 patients, those who developed one of the common skin cancers were diagnosed with the first at a median age of 9 years, compared with 67 years in the general population [@bradford2011].
+
+![DNA damage and repair, drawn schematically. **a** Four kinds of damage and the pathways that repair them. **b** Nucleotide excision repair removes a short piece of the damaged strand and copies the other strand to fill the gap. The real piece is longer. **c** A methylated C that loses an amino group becomes T. If the cell copies the DNA before repair, one of the two new molecules carries a T–A pair. Me stands for a methyl group.](../assets/svg/ch05-repair.svg){#fig-ch05-repair fig-alt="Top, a double helix with a G-T mismatch, a missing base, two fused T and a break in both strands, each enlarged and matched to mismatch repair, base excision repair, nucleotide excision repair, and homologous recombination or end joining. Middle, four steps in which fused T bend the helix, proteins cut on both sides, the piece leaves, and polymerase fills the gap before ligase seals it. Bottom, a methylated C-G pair becomes T facing G, which is either repaired or copied into a new T-A variant."}
+
+Some changes are much more common than others. A change between A and G or between C and T is a **transition**, and any other change is a **transversion**. Each letter can change in three ways, and only one of them is a transition. Yet in a study of 78 children, 68% of the new variants were transitions [@kong2012]. The main reason is the **CpG site**, a C followed by a G. Such a C often carries a methyl group. When it loses an amino group, it turns into T, which is a normal letter of DNA, so the error is easily missed. Transitions are about 18 times more frequent at CpG sites than elsewhere.
+
+New variants arise in every generation. The same study, in Icelandic families, found that each child carries, on average, about 60 new single-letter variants that are present in neither parent [@kong2012]. Most of them arose in the father's sperm. The number of new variants rises by about 1.5 for each extra year of the father's age, compared with about 0.4 for each year of the mother's age [@jonsson2017]. @fig-ch5-age shows a similar rise in another set of Icelandic families. It also shows how much children of parents of the same age differ. The change for any one child is small, and nearly all new variants are harmless.
+
+![New variants in 390 children, traced to the father (filled circles, solid line) or the mother (open circles, dashed line), against the age of that parent at the birth. Each year adds about 1.35 variants from fathers (95% confidence interval 1.24 to 1.45) and 0.38 from mothers (0.31 to 0.45). Calculated from published data [@halldorsson2019].](../assets/svg/ch05-parental-age.svg){#fig-ch5-age fig-alt="Scatter plot with two rising straight lines. Fathers, aged 16 to 56, pass on about 38, 51 and 65 new variants at ages 20, 30 and 40. Mothers, aged 16 to 46, pass on about 10, 14 and 18. Points scatter widely around both lines."}
+
+The usual explanation is that sperm-producing cells keep dividing throughout a man's life, and each division can add a copying error. This cannot be the whole story. Even young fathers pass on about three times as many new variants as young mothers, and this ratio hardly changes with age [@gao2019]. DNA damage that builds up over time must also matter.
 
 ## When and where a variant arises
 
@@ -119,11 +155,11 @@ Where a variant arises decides who carries it and whether it can be passed on (@
 - A **de novo** variant (Latin for "anew") is new. It arose in one egg or sperm, or very early in the embryo. The child usually carries it in every cell, even though neither parent has it, and can pass it on.
 - A **somatic** variant arises in a body cell later in life, for example in a skin cell exposed to sunlight. Only the descendants of that one cell carry it, and because it is not in the eggs or sperm, it cannot be passed on to children.
 
-This explains a puzzle that genetic counselors meet often. A child has a genetic condition, yet both parents test negative for the variant. The variant is most likely de novo.
+This explains a puzzle that genetic counselors meet often. A child has a genetic condition, yet both parents test negative for the variant. The variant is most likely de novo. It is new in the child, or it is present in only some of one parent's eggs or sperm (Advanced chapter A1).
 
-Somatic variants matter for a different reason. Most of them are not harmful on their own. But if one cell collects several variants in genes that control how cells grow and divide, it can turn into a cancer. These changes build up over many years, which helps to explain why cancer is more common with age [@nci_genetics].
+Somatic variants matter for a different reason. They collect in every tissue. Stem cells of the colon, the small intestine and the liver each gain about 40 new variants a year [@blokzijl2016]. Smoking a pack of cigarettes a day for one year adds an estimated 150 to each lung cell [@alexandrov2016]. Almost all of these variants are harmless. But if one cell collects several in genes that control how cells grow and divide, it can turn into a cancer. Such variants are known as **driver variants**. A study of 7,664 tumors estimated about four single-letter drivers per tumor on average, with fewer than one in some types of cancer and more than ten in others [@martincorena2017]. Drivers build up over many years, which helps to explain why cancer is more common with age [@nci_genetics].
 
-![Inherited, de novo and somatic variants.](../assets/svg/ch05-origins.svg){#fig-ch5-origins fig-alt="A flowchart with three paths. A variant already in a parent's egg or sperm cells leads to an inherited variant: in every cell of the child, can be passed on. A new variant in one egg or sperm or the early embryo leads to a de novo variant: in every or most cells of the child, neither parent has it, can be passed on. A variant that arises in one body cell later in life leads to a somatic variant: only in that cell's descendants, such as a tumor, not passed on."}
+![Where a variant arises decides whether it can be passed on. The dotted line surrounds the cells that make eggs or sperm. **a** Inherited. The father has the variant in his body cells and in half of his sperm. **b** De novo. The variant arose in one sperm. In **a** and **b**, every body cell of the child carries it, and so do half of the child's eggs or sperm. **c** Somatic. One skin cell gains the variant, and only its clone carries it. Further variants (black dots) can lead to a tumor.](../assets/svg/ch05-origins.svg){#fig-ch5-origins fig-alt="Three family trees of cells, from sperm and egg to fertilized egg, body cells and eggs or sperm. In the inherited tree the father's cells, half his sperm and all the child's body cells carry the variant. In the de novo tree the father's body cells are free of it, one sperm carries it, and so do the child's body cells. Both can be passed on. In the somatic tree only one skin cell and its clone carry it, and it cannot be passed on."}
 
 ::: {.content-visible when-format="html"}
 ## Interactive model
@@ -142,19 +178,41 @@ editGene()
 ```
 :::
 
-## Activity
+## Common misconception
 
-::: {.activity safety="No hazards."}
-**Mutate a message**
-
-**Materials.** Paper, a pen and six small cards. Write "change one letter" on two cards, "add one letter" on two and "delete one letter" on two.
-
-1. Write a sentence of five three-letter words, for example THE DOG SAW THE CAT. Do not show it to your partner yet.
-2. Your partner draws a card. Apply it to one letter of your sentence.
-3. Copy the new letters out in blocks of three, starting from the first letter, and read the result.
-4. Together, decide which kind of variant you made. It can be missense, nonsense (if a block now means "stop", for example END), frameshift or in-frame.
-5. Swap roles and repeat. Which kind of change did the most damage to the sentence?
+::: {.callout-warning title="“All mutations are bad”"}
+Some variants are harmful, most have no effect, and a few are helpful. The sickle cell variant shows that the same variant can be both harmful and helpful. Two copies cause sickle cell anemia. One copy, the carrier state called **sickle cell trait**, protects strongly against severe malaria. Across many studies, carriers had about one-tenth the odds of severe malaria compared with non-carriers [@taylor2012]. That is why the variant is common where malaria has long been widespread, as Chapter 7 explains.
 :::
+
+## In depth
+
+::: {.callout-note title="What happens to an early stop, how variants are named, and why repeats change" collapse="true"}
+**What happens to a message with an early stop?**
+
+A nonsense variant does not stop transcription. The gene is still copied into mRNA, and the problem appears only when the mRNA is translated. You might expect the ribosome to make a short protein. But cells have a quality-control system, **nonsense-mediated decay**, that recognizes many mRNAs with an early stop codon and destroys them. Cells with the codon 39 variant contain much less β-globin mRNA than normal [@baserga1988; @inacio2004]. So the variant leads to almost no β-globin, not to a short one.
+
+The position of the stop matters. As a rule, a stop codon is recognized as early if it lies more than 50 to 54 letters before the last junction between two exons. Codon 40 lies 195 letters before it. Stop codons in the last exon escape, and so do some that lie very close to the start codon [@inacio2004; @cao2010].
+
+**Why is the sickle cell change at position 6 and also at position 7?**
+
+Older papers number the amino acids of β-globin from the first amino acid of the finished protein. The starting methionine (Chapter 2) is removed after translation, so it was not counted. Today's standard notation, **HGVS**, counts from the start codon [@hgvs2026]. In it, the sickle cell variant is written `HBB c.20A>T p.(Glu7Val)`. Letter 20 of the coding sequence changes from A to T, and amino acid 7 changes from glutamate (Glu) to valine (Val). The codon 39 variant is `c.118C>T p.(Gln40Ter)`, where Ter means a stop.
+
+Three more rules help in reading a report. A letter in an intron is counted from the nearest exon, so the splicing variant in @fig-ch5-splicing is `c.93-21G>A`. It lies 21 letters before the exon that begins with letter 93. Brackets around a protein change mean that it was predicted from the DNA, not measured. In a repeat, a change is written as far toward the 3′ end as possible. When GAG GAG loses one GAG, nobody can tell which one, so the variant is written `c.22_24del p.(Glu8del)`.
+
+**Why do short repeats gain and lose letters?** Where the same letters are repeated, the new strand can slip against its template while DNA is copied. One strand then forms a small loop, and the copy becomes longer or shorter. Mismatch repair corrects most of these loops [@chatterjee2017].
+
+**How do geneticists decide whether a variant causes disease?** Most variants found in a genetic test are harmless, and some are uncertain. Advanced chapter A1 explains how laboratories classify them.
+:::
+
+## Summary
+
+- A **variant** is a difference from the reference sequence. Most variants are harmless.
+- Single-letter changes can be **silent** (same amino acid), **missense** (different amino acid) or **nonsense** (early stop).
+- Insertions and deletions that are not a multiple of three cause a **frameshift**. Those that are a multiple of three are **in-frame**.
+- Different variants in one gene can cause different conditions. In *HBB*, they cause sickle cell anemia and β-thalassemia.
+- A variant outside the codons can disturb splicing or transcription, so that too little of a normal protein is made.
+- New variants come from copying errors and DNA damage that escape repair. Transitions at CpG sites are the most frequent. When a repair pathway fails, the risk of certain cancers rises.
+- **Inherited** and **de novo** variants are usually in every cell and can be passed on. **Somatic** variants are not passed on, but several **driver variants** in one cell can lead to cancer.
 
 ## Self-assessment
 
@@ -170,14 +228,14 @@ A variant changes the codon TGG, which codes for tryptophan, to TGA. What kind o
 :::
 
 ::: {.quiz #q5-4}
-Why does deleting one letter from a gene usually do more harm than deleting three letters in a row?
+In *HBB*, one deletion removes letter 20 of the coding sequence, and another removes letters 22 to 24. Which statement is correct?
 
-- [x] Deleting one letter shifts the reading frame, so every codon after it is misread
-  : Correct. Deleting three letters removes one codon and leaves the rest of the frame intact.
-- [ ] One letter is always more important than three
-  : Any single letter can matter. What matters here is what happens to the letters after the deletion.
-- [ ] Deleting three letters is always harmless
-  : Not always. *CFTR* F508del deletes three letters and causes cystic fibrosis, because the missing amino acid matters.
+- [ ] The larger deletion does more damage
+  : Size is a poor guide. Three letters are one codon, and the rest is read correctly.
+- [x] The deletion of one letter shifts the reading frame and soon leads to a stop codon
+  : Correct. The chain ends after 18 amino acids.
+- [ ] Both leave the reading frame intact
+  : Only the deletion of a multiple of three does.
 :::
 
 ::: {.quiz #q5-5}
@@ -202,26 +260,147 @@ A variant in the promoter of *HBB* lowers how often the gene is copied into RNA.
   : That is a nonsense variant, which changes a codon.
 :::
 
-## Common misconception
+## Concept questions
 
-::: {.callout-warning title="“All mutations are bad”"}
-Most variants have no effect at all. Each of us carries millions of them. Some are harmful, and a few are helpful.
+::: {.exercise #cq5-1}
+*HBB* codon 25 is GGT. In some people with β-thalassemia it is GGA, and no other change was found in the gene. Both codons mean glycine. The amount of normal β-globin mRNA falls by about 75% [@goldsmith1983]. A student says that the laboratory must have made an error, because silent variants are harmless. Explain what may happen, and how you would test it.
 
-The sickle cell variant shows that the same variant can be both. Two copies cause sickle cell anemia. One copy, the carrier state called **sickle cell trait**, protects strongly against severe malaria. Across many studies, carriers had about one-tenth the odds of severe malaria compared with non-carriers [@taylor2012]. That is why the variant is common where malaria has long been widespread, as Chapter 7 explains.
+::: answer
+A codon is also part of the RNA sequence that the cell reads when it cuts out introns. The change makes a site inside exon 1 look like the start of the intron. Part of the RNA is cut there, 16 letters too early, and gives no normal protein. To test this, put the gene with and without the change into cultured cells and compare the lengths and sequences of the mRNA. "Silent" describes the amino acid, not the effect.
+:::
 :::
 
-## In depth
+::: {.exercise #cq5-2}
+Two people each have one *HBB* copy with a nonsense variant and one typical copy. In the first, the stop is at codon 40, in exon 2. This person is a healthy carrier. In the second, it is at codon 122, in exon 3, the last exon. This person has anemia, although the protein is much longer [@cao2010]. Explain. The In depth box helps.
 
-::: {.callout-note title="What happens to an early stop, and how variants are numbered" collapse="true"}
-**What happens to a message with an early stop?**
+::: answer
+The early stop at codon 40 is recognized, and most of the mRNA is destroyed. Little faulty protein is made, and the other copy is enough. A stop in the last exon escapes this control. The cell makes a lot of a shortened, unstable β-globin that clumps and destroys young red cells. One such copy is enough to cause disease, so the condition is dominant. A faulty protein can do more harm than no protein.
+:::
+:::
 
-A nonsense variant does not stop transcription. The gene is still copied into mRNA, and the problem appears only when the mRNA is translated. You might expect the ribosome to make a short protein. But cells have a quality-control system, **nonsense-mediated decay**, that recognizes many mRNAs with an early stop codon and destroys them. Cells with the codon 39 variant contain much less β-globin mRNA than normal [@baserga1988; @inacio2004]. So the variant leads to almost no β-globin, not to a short one.
+::: {.exercise #cq5-3}
+"New variants are copying errors, so the parent whose cells divide more passes on more of them." Which observations in this chapter support this claim? Which one speaks against it as the only explanation, and why?
 
-**Why is the sickle cell change at position 6 and also at position 7?**
+::: answer
+Fathers pass on more new variants than mothers, and the number rises with their age, as the claim predicts. But sperm-producing cells keep dividing after puberty, whereas egg cells stop dividing before birth. If copying were the only cause, the ratio of father to mother should rise steeply with age. It hardly changes. The number also rises with the mother's age, although her egg cells no longer divide. Damage that builds up over time and is not repaired can explain both.
+:::
+:::
 
-Older papers number the amino acids of β-globin from the first amino acid of the finished protein. The starting methionine (Chapter 2) is removed after translation, so it was not counted. Today's standard notation, called **HGVS**, counts from the start codon. In it, the sickle cell variant is written `HBB c.20A>T p.(Glu7Val)`. Letter 20 of the coding sequence changes from A to T, and amino acid 7 changes from glutamate (Glu) to valine (Val). The codon 39 variant is `c.118C>T p.(Gln40Ter)`, where Ter means a stop.
+::: {.exercise #cq5-4}
+Xeroderma pigmentosum is inherited as a recessive condition. The variants that turn a patient's skin cells into cancer are not inherited. Explain how both statements can be true. About one in four patients in one study also had a progressive degeneration of the nervous system [@bradford2011]. Why is this a puzzle?
 
-**How do geneticists decide whether a variant causes disease?** Most variants found in a genetic test are harmless, and some are uncertain. Advanced chapter A1 explains how laboratories classify them.
+::: answer
+The patient inherits two copies of a repair gene that do not work, one from each parent. Damage from sunlight then stays in the skin cells and is copied, so somatic variants build up quickly in genes that control growth. The inherited variants raise the rate, and the somatic ones cause the tumor. Sunlight does not reach the brain, so it cannot explain the damage there. The repair pathway must also deal with damage that arises inside the body.
+:::
+:::
+
+## Problems
+
+::: {.exercise #pr5-1}
+The table gives four variants in *HBB*. The number is the position of the letter in the coding sequence.
+
+| Variant | c.47G>A | c.52A>T | c.59A>G | c.79G>A |
+|:--------|:--------|:--------|:--------|:--------|
+| Codon | TGG | AAG | AAC | GAG |
+
+1. Calculate the number of each codon.
+2. Name the kind of variant and the amino acids.
+3. Write the protein change in HGVS form.
+
+::: answer
+1. Divide by three and round up. The codons are 16, 18, 20 and 27.
+2. The first gives TAG, a nonsense variant in place of tryptophan. The second gives TAG, a nonsense variant in place of lysine. The third gives AGC, a missense variant from asparagine to serine. The fourth gives AAG, a missense variant from glutamate to lysine. It is hemoglobin E, which is common in Southeast Asia.
+3. p.(Trp16Ter), p.(Lys18Ter), p.(Asn20Ser) and p.(Glu27Lys).
+:::
+:::
+
+::: {.exercise #pr5-2}
+The rate of new single-letter variants is 1.20 × 10⁻⁸ per letter per generation. In the study of 78 children, 2.63 billion letters could be read in each copy of the genome [@kong2012].
+
+1. How many new variants does a child have?
+2. In a larger study, the number rose by 1.51 for each year of the father's age [@jonsson2017]. How many more has a child of a father of 40 than a child of a father of 25?
+3. For one given CpG site, the rate of the change from C to T is 1.12 × 10⁻⁷ per copy. Suppose that 130 million children are born each year. In how many is this one letter newly changed?
+4. Two unrelated families have the same rare variant. When should you be careful before you conclude that they share an ancestor?
+
+::: answer
+1. 1.20 × 10⁻⁸ × 2 × 2.63 × 10⁹ = 63.
+2. 15 × 1.51 = 23 more. Nearly all of them are harmless.
+3. 2 × 1.12 × 10⁻⁷ × 130 million = 29 children a year.
+4. When the variant is a transition at a CpG site. The same change arises again and again, so it may be new in each family. Comparing the DNA around the variant can settle the question.
+:::
+:::
+
+::: {.exercise #pr5-3}
+In @fig-ch5-splicing, the false site keeps 19 letters of the intron. Suppose that a cell cut one letter further on, so that only the last 18 letters stayed in the mRNA (CTATTTTCCCACCCTTAG in DNA letters). Exon 1 ends with GCC CTG GGC AG, and exon 2 begins with GCTGCTGGTG.
+
+1. Does the reading frame of exon 2 survive?
+2. Translate from GCC to the second codon that lies fully in exon 2.
+3. Compare the proteins made with 19 and with 18 extra letters.
+4. Now return to the real variant, where 10% of the RNA was spliced correctly. Compare the expected amount of normal β-globin in a person with two such copies, in a carrier, and in a person with two codon 40 variants.
+
+::: answer
+1. Yes. 18 is a multiple of three.
+2. GCC CTG GGC AGC TAT TTT CCC ACC CTT AGG CTG CTG gives Ala–Leu–Gly–Ser–Tyr–Phe–Pro–Thr–Leu–Arg–Leu–Leu. No stop codon appears.
+3. With 19 extra letters, the frame shifts and the chain ends early. With 18, the chain has six more amino acids, and the rest is unchanged. Such a chain may still fail to fold, so an in-frame change is not always harmless.
+4. About 10% with two copies, about 55% in a carrier (half of 100% plus half of 10%), and none with two codon 40 variants. The splicing variant is therefore β⁺, and the codon 40 variant is β⁰. The real share of correct splicing differs between studies.
+:::
+:::
+
+::: {.exercise #pr5-4}
+The enzyme MstII cuts DNA at CCTNAGG, where N is any letter [@rebase_mstii]. In *HBB*, one such site is formed by letters 16 to 22 of the coding sequence, CCTGAGG. The next sites lie 1,200 letters before it and 201 letters after it. A test shows the length of the fragment that begins at the first of these three sites.
+
+1. Which fragment lengths do you expect in a person with two typical copies, in a carrier of the sickle cell variant, and in a person with two copies of it?
+2. Is the site still cut in c.19G>A (hemoglobin C), in c.21G>A (silent) and in c.20del?
+3. An Italian patient with severe β-thalassemia showed the pattern of a sickle cell carrier [@chang1983]. Explain.
+4. What does this say about a test that looks at a site instead of the sequence?
+
+::: answer
+1. 1,200 letters with two typical copies, both 1,200 and 1,401 in a carrier, and only 1,401 with two sickle cell copies.
+2. CCTAAGG is still cut, because N can be A. CCTGAAG and CCTGGGA are not cut.
+3. One copy carried c.20del. The missing A destroys the site, as the sickle cell variant does, but the result is a frameshift. The other copy kept the site and had another β⁰ variant.
+4. The test shows that the site is lost, not why. It cannot tell a harmless silent variant or a frameshift from the sickle cell variant, and it does not see hemoglobin C. A positive result must be confirmed by sequencing or by examining the hemoglobin.
+:::
+:::
+
+## Data interpretation
+
+::: {.exercise #di5-1 title="Which letters change most often?"}
+A study compared the genomes of 78 children with those of their parents and found 4,933 new single-letter variants (@tbl-ch5-changes) [@kong2012].
+
+| Type of change | New variants | Letters examined in one copy of the genome |
+|:--------------------------------|-------------:|---------------------:|
+| Transition, not at a CpG site | 2,489 | 2,583 million |
+| Transition at a CpG site | 855 | 48.8 million |
+| Transversion, not at a CpG site | 1,516 | 2,583 million |
+| Transversion at a CpG site | 73 | 48.8 million |
+
+: New single-letter variants in 78 children, by type. {#tbl-ch5-changes}
+
+1. Calculate the rate of transitions per letter and generation at CpG sites and elsewhere. Remember that each child has two copies of the genome. How many times higher is the rate at CpG sites?
+2. What share of the letters lies at CpG sites, and what share of all new variants are transitions there?
+3. If every change of a letter were equally likely, what share of the new variants would be transitions? Compare this with the table.
+4. Almost everyone with achondroplasia has a change in codon 380 of *FGFR3*, most often from GGG to AGG. The codon before it is TAC. How does this fit the table? Which observation in Practice case 5.3 shows that the rate is not the whole explanation?
+
+::: answer
+1. At CpG sites, 855 ÷ (2 × 78 × 48.8 million) = 1.12 × 10⁻⁷. Elsewhere, 2,489 ÷ (2 × 78 × 2,583 million) = 6.18 × 10⁻⁹. The rate is 18 times higher.
+2. 48.8 ÷ 2,632 = 1.9% of the letters, but 855 ÷ 4,933 = 17% of the new variants.
+3. One third, because each letter can change in three ways and one of them is a transition. The table gives 3,344 ÷ 4,933 = 68%.
+4. The sequence reads TAC GGG, so the changed G belongs to a CpG site, and G to A is a transition. The same letter is therefore changed again and again. But sperm-producing cells with the variant also multiply faster than their neighbors, which raises the number further.
+:::
+:::
+
+## Activity
+
+::: {.activity safety="No hazards."}
+**Predict, then mutate a real gene.** You need two or three dice, paper and the codon table in Chapter 2. These are codons 2 to 13 of *HBB*, 36 letters in all.
+
+`GTG CAT CTG ACT CCT GAG GAG AAG TCT GCC GTT ACT`
+
+1. **Predict.** If you change one letter at random, how often will the result be silent, missense or nonsense? Write down three percentages.
+2. **Simulate.** Roll two dice to choose a letter. Its position is (first die − 1) × 6 + second die. Roll again for the new letter. A roll of 1–2, 3–4 or 5–6 means the first, second or third of the other three letters in alphabetical order. Classify the change with the codon table. Do this 24 times, and start from the original sequence each time.
+3. **Compare** your counts with your prediction and with all 108 possible changes, which are 29 silent, 76 missense and 3 nonsense. Where in the codon do the silent changes lie, and why?
+4. **Think again.** In a real genome, about 10,200 variants change an amino acid, and about 11,200 in codons are silent [@kgp2015]. How does this ratio differ from your simulation? What has removed the missing ones?
+5. **Look up.** Predict how each variant in @fig-ch5-codon is classified. Then search for "HBB Glu7" in ClinVar, a free public database of variants and diseases, and check.
 :::
 
 ## Practice cases
@@ -229,13 +408,13 @@ Older papers number the amino acids of β-globin from the first amino acid of th
 ::: {.practice-case #pc5-1 tag="Real"}
 Hemoglobin C is common in parts of West Africa. It is caused by a change in the same codon of *HBB* as the sickle cell variant. GAG becomes AAG. People with one copy are healthy, and people with two copies have a mild anemia [@piel2013].
 
-1. Use the codon table from Chapter 2 (replace T with U first). Which amino acid takes the place of glutamate?
-2. What type of variant is this?
+1. Is GAG to AAG a transition or a transversion? And GAG to GTG, the sickle cell change?
+2. Lysine carries a positive charge. Hemoglobin C does not form the fibers of sickle cell anemia. Suggest why (@fig-ch5-hbb).
 3. A child inherits the sickle cell allele from one parent and the hemoglobin C allele from the other. Both parents are healthy. Would you expect the child to be healthy too?
 
 ::: answer
-1. Lysine (Lys). GAG codes for glutamate, and AAG codes for lysine.
-2. A missense variant. One amino acid is replaced by another.
+1. G to A is a transition. A to T is a transversion.
+2. The fibers form because valine, which avoids water, fits into a pocket on the next molecule. A charged amino acid such as lysine mixes well with water and does not fit there.
 3. No. Neither copy of the gene makes typical β-globin. The child has a form of sickle cell disease, usually slightly milder than with two sickle cell alleles [@piel2013]. Each parent is healthy because the other copy of the gene is typical.
 :::
 :::
@@ -267,16 +446,6 @@ Achondroplasia is a condition that causes short stature, with short arms and leg
 3. 1 in 2. A de novo variant is in every cell of the child, including the cells that will make eggs or sperm. As with any dominant condition, each child of an affected parent has a 1 in 2 chance of inheriting it.
 :::
 :::
-
-## Summary
-
-- A **variant** is a difference from the reference sequence. Most variants are harmless.
-- Single-letter changes can be **silent** (same amino acid), **missense** (different amino acid) or **nonsense** (early stop).
-- Insertions and deletions that are not a multiple of three cause a **frameshift**. Those that are a multiple of three are **in-frame**.
-- Different variants in one gene can cause different conditions. In *HBB*, they cause sickle cell anemia and β-thalassemia.
-- A variant outside the codons can disturb splicing or transcription, so that too little of a normal protein is made.
-- New variants come from copying errors and DNA damage that escape repair.
-- **Inherited** and **de novo** variants are usually in every cell and can be passed on. **Somatic** variants are not passed on, but they can lead to cancer.
 
 ## Coming next
 

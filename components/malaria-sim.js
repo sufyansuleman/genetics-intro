@@ -10,12 +10,12 @@ let uid = 0;
 export const GENERATIONS = 100;
 export const START_LOW = 0.01;
 export const Y_MAX = 0.3;
-// Fitness (relative survival to adulthood) is ILLUSTRATIVE, not measured.
-// With malaria: AA loses some survival to severe malaria (0.88), AS is protected (1.0), SS has sickle cell disease (0.2).
-// Without malaria: AA and AS are equal (1.0); SS still has disease (0.2).
+// Fitness from Hedrick 2012 (Malaria Journal 11:349), as in Figure 7.4.
+// With malaria: AA 0.88, AS 1.0, SS 0.11, relative to carriers.
+// Without malaria: AA and AS are equal (1.0); SS still has disease (0.11).
 export const FITNESS = {
-  present: { AA: 0.88, AS: 1.0, SS: 0.2 },
-  absent: { AA: 1.0, AS: 1.0, SS: 0.2 },
+  present: { AA: 0.88, AS: 1.0, SS: 0.11 },
+  absent: { AA: 1.0, AS: 1.0, SS: 0.11 },
 };
 
 // Heterozygote advantage balance: q* = s / (s + t), with s = 1 - wAA/wAS and t = 1 - wSS/wAS.

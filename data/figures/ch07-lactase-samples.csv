@@ -1,0 +1,32 @@
+# UCL Global Lactase Persistence Association Database, genotype table of November 2020
+# empty = not typed; typed_all_regions = -14010, -13915 and -13910 all typed
+country,population,lon,lat,copies,f14010,f14009,f13915,f13910,f13907,typed_all_regions,reference
+Finland,Finns,28,65,1876,0,,0,0.575,0,1,"Enattah et al. (2008) Am J Hum Genet. 82, 57"
+Estonia,Estonians,26.4,59.05,628,0,,0,0.514,0,1,"Lember (2006) World J Gastroentero. 12, 7329."
+Sweden,Swedes,15.01,60.03,784,,,,0.7372,,0,"Almon et al. (2007) Scand J Gastroenterol. 42, 165"
+England (Central),British,-2.76,52.71,1368,,,,0.759,,0,"Davey Smith et al. (2009) Eur J Hum Genet. 17, 357"
+Spain,Spanish,-3.7,40.51,1718,,,,0.3859,,0,"Agueda et al. (2010) Caclif Tissue Int. 87, 14"
+Italy,Sardinian,9.12,39.22,306,,,,0.072,,0,"Anagnostou et al. (2009) Am J Hum Biol. 21, 217"
+Italy,Southern,16.25,39.3,378,,,,0.08,,0,"Anagnostou et al. (2009) Am J Hum Biol. 21, 217"
+Greece,Greeks,21.83,39.07,120,0,0,0,0.15,0,1,"Liebert et al 2016, Mulcare (2006) PhD thesis, UCL"
+Russia,Russians (Northwest),40.53,64.53,298,0,,0,0.3893,0,1,"Khabarova et al. (2009) World J Gastroentero. 15, 1849"
+Turkey,Anatolian-Turks,31.33,38.99,116,0,0,0,0.0776,0,1,Liebert et al 2016
+Iran,Iranians,53.69,32.43,154,0,0,0.0065,0.0325,0,1,"Liebert et al 2016, Mulcare (2006) PhD thesis, UCL"
+Jordan,Jordanian,35.93,31.95,112,0,,0.054,0.054,0,1,"Enattah et al. (2008) Am J Hum Genet. 82, 57"
+Saudi Arabia,Arabs,45,23,248,0,,0.57,0.004,0.008,1,"Enattah et al. (2008) Am J Hum Genet. 82, 57"
+Oman,Arabs of Northern Oman,57.01,23.88,684,0,,0.136,0.013,0,1,"Al-Abri et al. (2012) Hum Biol. 84, 271"
+Oman,Dhofaris Arabs of Southern Oman,54.43,18.4,420,0,,0.724,0,0,1,"Al-Abri et al. (2012) Hum Biol. 84, 271"
+Morocco,Berber,-3.77,34.05,154,,,,0.136,,0,"Mulcare et al. (2004) Am J Hum Genet. 74, 1102"
+Senegal,Wolof,-17.45,14.69,138,0,0,0,0,0,1,"Jones et al. (2015) Hum Genet. 134, 917"
+Ghana,Akan,-1.02,7.95,392,0,,0,0,0,1,"Torniainen et al. (2009) BMC Genet. 10, 31"
+Cameroon,Fulani,14.15,11.05,102,0,0,0,0.391,0,1,"Ingram et al. (2007) Hum Genet. 120, 779"
+Sudan,Beni Amer,37.22,19.62,154,0,0.117,0.24,0.006,0.13,1,"Jones et al. (2015) Hum Genet. 134, 917"
+Ethiopia,Afar,41.36,11.6,152,0.0066,0.0066,0.1842,0.0132,0.2434,1,"Jones et al. (2015) Hum Genet. 134, 917"
+Ethiopia,Somali (phenotyped),41.87,9.58,188,0.0053,0.016,0.0532,0.0213,0.0691,1,"Ingram et al (2009) J Mol Evol. 69, 579, corrected Liebert"
+South Africa,Xhosa,20.66,-34.16,218,0.133,,0,0,0,1,"Torniainen et al. (2009) BMC Genet. 10, 31"
+India,North,76.78,30.75,580,0,0,0,0.159,0,1,"Galego Romero et al. (2012) Mol Biol Evol. 29, 249"
+India,South,77.57,12.97,1728,0,0,0.0075,0.085,0,1,"Galego Romero et al. (2012) Mol Biol Evol. 29, 249"
+China,Tibetans (Shigatse),88.88,29.27,572,0,,0,0,0,1,"Peng et al. (2012) J Hum Genet. 57, 394"
+China,Northern Han,126.53,45.8,138,0,,0,,0,0,"Xu et al. (2010) Scand J Gastroentero. 45, 168"
+Russia,Yakuts,129.73,62.03,110,0,0,0,0.0545,0,1,Liebert et al 2016
+Tanzania,Iraqw,35.38,-3.52,52,0.5192,0,0,0,0,1,"Ranciaro et. al. (2014) Am J Hum Genet. 94, 496,  and Tishkoff et al. (2007) Nat Genet. 39, 31"

@@ -69,6 +69,9 @@
 [base editor]{#gl-base-editor}
 : A newer tool that changes a single DNA letter, for example C to T, without cutting both strands. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
 
+[base excision repair]{#gl-base-excision-repair}
+: A repair pathway that replaces a single small damaged base. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+
 [Bayes' theorem]{#gl-bayes-theorem}
 : A method for updating a probability when new information arrives, named after the 18th-century mathematician Thomas Bayes. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
@@ -167,6 +170,12 @@
 [copy-number variant]{#gl-copy-number-variant}
 : A stretch of DNA, typically thousands of letters or more, that is deleted or duplicated. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
+[correlation]{#gl-correlation}
+: A number that shows how strongly two values go together. It is 0 if they are unrelated and 1 if they always match. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
+
+[CpG site]{#gl-cpg-site}
+: A C followed by a G in the DNA sequence. The C often carries a methyl group and then easily changes to T. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+
 [CRISPR]{#gl-crispr}
 : A gene-editing tool that began as a defense system in bacteria, which use it to cut up the DNA of viruses that attack them. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
 
@@ -211,7 +220,16 @@
 [double helix]{#gl-double-helix}
 : The shape of DNA: two strands twisted around each other, like a twisted ladder. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
+[driver variant]{#gl-driver-variant}
+: A somatic variant that helps a cell to grow and so contributes to a cancer. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+
 ## E {.unnumbered .unlisted}
+
+[effective population size]{#gl-effective-population-size}
+: The size of an ideal population that would lose variation by genetic drift as fast as the real one. Introduced in [Chapter 7](../chapters/07-populations.qmd).
+
+[end joining]{#gl-end-joining}
+: A repair pathway that joins the two ends of a DNA break directly, often with the loss of some letters. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [enhancer]{#gl-enhancer}
 : A stretch of regulatory DNA that can lie far from its gene. Transcription factors that bind to it increase the transcription of the gene. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
@@ -221,6 +239,9 @@
 
 [epigenetic]{#gl-epigenetic}
 : Describes chemical marks on DNA and its proteins that change which genes a cell uses without changing the DNA letters ("epi" means "on top of"). Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
+
+[eugenics]{#gl-eugenics}
+: The idea, scientifically wrong and harmful, that humans could be improved by selective breeding. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
 [evolution]{#gl-evolution}
 : In genetics, change in allele frequencies over generations. Introduced in [Chapter 7](../chapters/07-populations.qmd).
@@ -233,6 +254,9 @@
 
 ## F {.unnumbered .unlisted}
 
+[F~ST~]{#gl-fst}
+: The share of genetic variation that lies between populations. A value of 0 means that allele frequencies are the same. Introduced in [Chapter 7](../chapters/07-populations.qmd).
+
 [family history]{#gl-family-history}
 : Information about which relatives have had a condition. For a common disease it points to a raised chance, not a certainty, because relatives share both genes and environment. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
@@ -242,8 +266,14 @@
 [fetal hemoglobin]{#gl-fetal-hemoglobin}
 : The hemoglobin that developing red blood cells mainly produce before birth, using the γ-globin genes. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
+[fitness]{#gl-fitness}
+: The average number of children that people with a genotype have, compared with another genotype. Introduced in [Chapter 7](../chapters/07-populations.qmd).
+
 [five-tier scale]{#gl-five-tier-scale}
 : The five categories laboratories use to classify variants: pathogenic, likely pathogenic, uncertain significance, likely benign and benign. The decision combines frequency, predicted effect, family data, de novo status and lab tests. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
+
+[fixed]{#gl-fixed}
+: Describes an allele that every copy of a gene in a population has. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
 [forensic genealogy]{#gl-forensic-genealogy}
 : Finding a suspect by uploading crime-scene DNA to a genealogy database, finding distant relatives, and building family trees until reaching the suspect. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
@@ -276,6 +306,9 @@
 
 [gene therapy]{#gl-gene-therapy}
 : A treatment that changes a person's genes to treat a disease, for example by adding a working copy of a gene or editing a faulty one. For thalassemia, the person's own blood stem cells are changed in a laboratory and then returned to the body. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
+[gene–environment interaction]{#gl-gene-environment-interaction}
+: A situation in which the effect of a genotype depends on the environment. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
 [genetic code]{#gl-genetic-code}
 : The set of rules that links each codon to an amino acid. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
@@ -324,6 +357,9 @@
 [haploinsufficiency]{#gl-haploinsufficiency}
 : A situation in which a protein is needed in large amounts and one working copy of the gene cannot make enough. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
+[haplotype]{#gl-haplotype}
+: A combination of neighboring variants on one chromosome that tend to be inherited together. Introduced in [Chapter 7](../chapters/07-populations.qmd).
+
 [Hardy-Weinberg principle]{#gl-hardy-weinberg-principle}
 : A rule for working out how common each genotype is from allele frequencies, assuming a large population, no migration, no new variants, no natural selection on the gene, and that people choose partners without regard to the gene. For example, it lets you estimate how many people are carriers from how often a recessive condition occurs. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
@@ -339,6 +375,9 @@
 [heteroplasmy]{#gl-heteroplasmy}
 : A mixture in one cell of normal mitochondrial DNA and copies with a variant. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
+[heterozygosity]{#gl-heterozygosity}
+: The share of people in a population who are heterozygous for a gene or marker. Introduced in [Chapter 7](../chapters/07-populations.qmd).
+
 [heterozygote advantage]{#gl-heterozygote-advantage}
 : When carriers of an allele have an advantage, as with sickle cell and thalassemia variants against malaria. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
@@ -353,6 +392,9 @@
 
 [homologous chromosomes]{#gl-homologous-chromosomes}
 : The two chromosomes of a pair, one from each parent. They carry the same genes at the same positions. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
+
+[homologous recombination]{#gl-homologous-recombination}
+: A repair pathway that mends a break in both strands of DNA by copying a matching sequence. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [homozygous]{#gl-homozygous}
 : Having two identical alleles for a gene (*AA* or *aa*). Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -402,6 +444,9 @@
 [leading strand]{#gl-leading-strand}
 : The new DNA strand that is built without interruption during replication. Introduced in [Chapter 1](../chapters/01-dna.qmd).
 
+[liability]{#gl-liability}
+: A hidden tendency toward a disease, assumed to follow a normal distribution and to combine genetic and environmental effects. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
+
 [likely benign]{#gl-likely-benign}
 : A classification meaning the variant probably does not cause disease. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
@@ -410,6 +455,9 @@
 
 [linkage]{#gl-linkage}
 : The tendency of genes that lie close together on the same chromosome to be inherited together. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
+
+[linkage disequilibrium]{#gl-linkage-disequilibrium}
+: The occurrence of alleles at neighboring places together more often than chance predicts. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
 [loss of function]{#gl-loss-of-function}
 : An effect in which the altered copy of a gene makes little or no working protein. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
@@ -433,6 +481,9 @@
 
 [migration]{#gl-migration}
 : The movement of alleles between populations when people move and have children with people from other populations. It is also called gene flow. Introduced in [Chapter 7](../chapters/07-populations.qmd).
+
+[mismatch repair]{#gl-mismatch-repair}
+: A repair pathway that corrects errors made when DNA is copied. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [missense]{#gl-missense-variant}
 : A single-letter change in which the new codon codes for a different amino acid. Introduced in [Chapter 5](../chapters/05-variants.qmd).
@@ -495,6 +546,9 @@
 
 [nucleotide]{#gl-nucleotide}
 : A building block of a DNA strand. Each strand is a chain of nucleotides. Introduced in [Chapter 1](../chapters/01-dna.qmd).
+
+[nucleotide excision repair]{#gl-nucleotide-excision-repair}
+: A repair pathway that cuts out a short piece of a strand with bulky damage, for example from UV light. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [nucleus]{#gl-nucleus}
 : A compartment enclosed by a membrane, found in most human cells. It holds the cell's DNA. Introduced in [Chapter 1](../chapters/01-dna.qmd).
@@ -569,6 +623,9 @@
 [prenatal test]{#gl-prenatal-test}
 : A test during a pregnancy that asks whether the baby has a particular condition. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
+[principal component analysis]{#gl-principal-component-analysis}
+: A method that places people in a plot so that those who share more alleles lie closer together. A plot usually shows only a small part of the variation. Introduced in [Chapter 7](../chapters/07-populations.qmd).
+
 [prior probability]{#gl-prior-probability}
 : The chance of something before new information is considered. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
@@ -604,8 +661,8 @@
 [reference sequence]{#gl-reference-sequence}
 : A standard DNA sequence that scientists use for comparison. A variant is a place where a person's DNA differs from it. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
-[repair enzymes]{#gl-repair-enzymes}
-: Proteins that find and fix most errors and damage in DNA. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+[regression toward the mean]{#gl-regression-toward-the-mean}
+: The tendency of the relatives of people with extreme values to lie closer to the average. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
 [repeat expansion]{#gl-repeat-expansion}
 : A short sequence repeated many times that can grow longer from one generation to the next. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
@@ -681,6 +738,9 @@
 [splicing]{#gl-splicing}
 : The step in which introns are cut out of the first RNA copy of a gene and the exons are joined together. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
+[standard deviation]{#gl-standard-deviation}
+: A measure of how widely values spread around their mean. In a normal distribution, 68% of values lie within one standard deviation of the mean. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
+
 [start codon]{#gl-start-codon}
 : The codon where translation begins, AUG, which also specifies the amino acid methionine. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
@@ -707,6 +767,9 @@
 [template strand]{#gl-template-strand}
 : The DNA strand that RNA polymerase moves along during transcription, adding one matching RNA nucleotide at a time. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
+[threshold]{#gl-threshold}
+: In the liability model, the level of liability above which a person becomes ill. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
+
 [trait]{#gl-trait}
 : Any feature that can be observed or measured, such as eye color, height, blood group or the risk of developing a disease. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
@@ -725,11 +788,17 @@
 [transfusion-dependent β-thalassemia]{#gl-transfusion-dependent-beta-thalassemia}
 : The severe form of β-thalassemia, in which a person needs regular blood transfusions. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
+[transition]{#gl-transition}
+: A change between A and G or between C and T. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+
 [translation]{#gl-translation}
 : The step in which ribosomes read mRNA three bases at a time, from a start codon to a stop codon. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
 [transposon]{#gl-transposon}
 : A piece of mobile DNA that can insert itself into a gene. Sometimes called a jumping gene. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
+
+[transversion]{#gl-transversion}
+: A change of a DNA letter other than between A and G or between C and T. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [true-breeding]{#gl-true-breeding}
 : Producing offspring like the parents generation after generation, as Mendel's round-seeded plants made only round seeds. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -747,6 +816,9 @@
 
 ## V {.unnumbered .unlisted}
 
+[variance]{#gl-variance}
+: The square of the standard deviation. It measures how much a trait varies in a group. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
+
 [variant]{#gl-variant}
 : A place in the genome where people differ. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
@@ -755,6 +827,11 @@
 
 [variation]{#gl-variation}
 : The differences between individuals. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
+
+## W {.unnumbered .unlisted}
+
+[Wahlund effect]{#gl-wahlund-effect}
+: The lack of heterozygous people in a sample that mixes populations with different allele frequencies. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
 ## X {.unnumbered .unlisted}
 
@@ -767,10 +844,16 @@
 [X-linked recessive]{#gl-x-linked-recessive}
 : The pattern of a condition caused by a recessive allele on the X chromosome. Mostly males are affected, it passes through unaffected carrier women, and it is never passed from father to son. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
+[xeroderma pigmentosum]{#gl-xeroderma-pigmentosum}
+: A recessive condition in which cells cannot remove the DNA damage that sunlight causes. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+
 ## Β {.unnumbered .unlisted}
 
 [β-thalassemia]{#gl-beta-thalassemia}
 : An inherited blood disorder that develops when both copies of the *HBB* gene carry variants that reduce or stop the production of β-globin, one of the protein chains of hemoglobin. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
+
+[β⁺]{#gl-beta-plus}
+: A variant of HBB that leaves a reduced amount of β-globin. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [β⁰]{#gl-beta-zero}
 : Said "beta-zero". The name for an *HBB* variant that stops the gene from making any working β-globin. Introduced in [Chapter 5](../chapters/05-variants.qmd).

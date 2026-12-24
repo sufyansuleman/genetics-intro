@@ -364,7 +364,7 @@ export const strings =
     "balance": "balance",
     "key": "Solid line: frequency of S. Dashed horizontal line: the balance value with malaria, s / (s + t), where s is the survival cost to AA and t is the cost to SS.",
     "readout": "{malaria}. Frequency of S at generation 100: {freq}. Carriers (AS) at generation 100: {carriers} of people.",
-    "note": "Fitness values are illustrative, not measured."
+    "note": "Fitness values (0.88, 1 and 0.11) are published estimates for a region with malaria and without modern treatment. The value of 0.88 rests on an assumed death rate."
   },
   "siblingChance": {
     "title": "The healthy sibling's chances",

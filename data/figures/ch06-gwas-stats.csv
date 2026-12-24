@@ -1,0 +1,4 @@
+# GIANT height: GCST000817 (a) and GCST90245992 (b), GWAS Catalog, read 2026-12-24
+panel,snps_plotted,snps_in_file,largest_n,snps_below_5e-8,windows_1Mb,windows_with_signal,snps_above_axis,largest_minus_log10_p
+a,1067156,2469635,133859,2179,2707,138,0,51.3
+b,1372608,1372608,1597374,116180,2724,1981,4004,1146.9

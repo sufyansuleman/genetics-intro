@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Records from the Netherlands show that the average height of Dutch people has been rising since 1858. In a national survey in 2009, young Dutch men averaged 183.8 cm and young women 170.7 cm [@schonbeck2013]. The Dutch are now among the tallest people in the world [@ncdrisc2016]. The rise took about 150 years, only five or six generations. That is far too short a time for the genes of a whole country to change much. Height clearly runs in families. So what changed?
+Records from the Netherlands show that the average height of Dutch people has been rising since 1858. In a national survey in 2009, young Dutch men averaged 183.8 cm and young women 170.7 cm [@schonbeck2013]. The Dutch are now among the tallest people in the world [@ncdrisc2016]. The rise took about 150 years, only five or six generations. That is far too short a time for the genes of a whole country to change much. The rise has since stopped [@schonbeck2013]. Height clearly runs in families. So what changed? And how can a trait depend strongly on genes and still change so much?
 
 ## Recap
 
@@ -34,17 +34,17 @@ After this chapter, you should be able to:
 
 1. Distinguish traits shaped mostly by one gene from traits shaped by many genes.
 2. Explain why many genes of small effect produce a smooth, bell-shaped spread of values.
-3. Give examples of the environment changing a trait, including a trait controlled by one gene.
-4. Say what heritability measures, and what it does not.
+3. Give examples of the environment changing a trait, including a trait controlled by one gene, and define gene–environment interaction.
+4. Estimate heritability from twin correlations, state the assumptions, and say what heritability does not measure.
 5. Explain what a family history of a common disease means for a person's own risk.
 6. Explain why eye color and earlobe shape are not simple one-gene traits.
 7. Describe what epigenetic marks are, without overstating what they do.
 
 ## One gene or many?
 
-β-thalassemia depends on one gene. With two working copies of *HBB*, a person does not have it. With one, they are a carrier. With none, they have the condition. People fall into clear groups, and Punnett squares predict the chances well. Traits like this are called **single-gene** or **monogenic** traits.
+β-thalassemia depends on one gene, *HBB*. People fall into clear groups by the number of working copies, and Punnett squares predict the chances well. Such traits are **single-gene** or **monogenic** traits.
 
-Most human traits are not like this. Height, weight, blood pressure and the risk of common diseases do not come in a few neat groups. Many genes shape them, each with a small effect. A trait like this is called **polygenic** ("many genes"). Most polygenic traits are also affected by the environment, such as food, illness, exercise and smoking. A trait shaped by many genes together with the environment is called **multifactorial**.
+Most human traits are not like this. Height, weight, blood pressure and the risk of common diseases do not come in a few neat groups. Many genes shape them, each with a small effect. A trait like this is **polygenic** ("many genes"). Most polygenic traits are also affected by the environment, such as food, illness, exercise and smoking. A trait shaped by many genes together with the environment is **multifactorial**.
 
 The spectrum in Chapter 0 (@fig-ch06-spectrum) places these traits side by side. β-thalassemia lies near one end, and the language you speak lies at the other. This chapter is about the wide middle.
 
@@ -52,21 +52,27 @@ The spectrum in Chapter 0 (@fig-ch06-spectrum) places these traits side by side.
 
 Suppose height depended on one gene with two alleles, one "tall" and one "short". Chapter 3 showed that a gene like this gives three possible genotypes. A person has two tall alleles, one of each, or two short alleles. If each "tall" allele adds the same amount of height, everyone would fall into one of three height groups.
 
-Now add a second gene. Each person has four alleles that affect height, and anywhere from none to all four can be "tall" alleles. That gives five groups. With ten genes there are 21 groups, and with a hundred genes there are so many that the groups blur into a smooth range (@fig-ch6-bell). This is called **continuous variation**. The values run from low to high with no clear gaps.
+Now add a second gene. Each person has four alleles that affect height, and anywhere from none to all four can be "tall" alleles. That gives five groups. With ten genes there are 21 groups, and with a hundred genes there are so many that the groups blur into a smooth range (@fig-ch6-bell). The result is **continuous variation**, in which the values run from low to high with no clear gaps.
 
-As genes are added, something else happens. Extreme values become rare. To be very tall in this model, a person would need "tall" alleles at almost every gene, which is unlikely, just as rolling five dice rarely gives five sixes. Most people get a mix and land near the middle. The result is a **bell curve**, or **normal distribution**, with many people near the average and fewer and fewer toward each end. The heights of adult men, or of adult women, follow this shape closely.
+As genes are added, something else happens. Extreme values become rare. To be very tall in this model, a person would need "tall" alleles at almost every gene, which is unlikely, just as twenty tosses of a coin rarely give twenty heads. The shares follow the binomial distribution of Chapter 3. Most people get a mix and land near the middle. The result is a **bell curve**, or **normal distribution**, with many people near the average and fewer and fewer toward each end.
 
-![The more genes add to a trait, the more groups there are and the smoother the curve.](../assets/svg/ch06-bell-curves.svg){#fig-ch6-bell fig-alt="Three bar charts. With 1 gene there are 3 bars, the middle one twice as tall as the others. With 2 genes there are 5 bars. With 10 genes there are many narrow bars forming a smooth bell shape."}
+Real heights follow this shape closely. A US survey measured 2,325 men aged 20 to 79 in 2017 and 2018, and their mean height was 175.4 cm [@nhanes2018]. The **standard deviation**, a measure of spread, was 7.3 cm. In a perfect normal distribution, 68% of the values lie within one standard deviation of the mean and 95% within two. Among these men it was 69% and 95% (@fig-ch6-bell). The square of the standard deviation is the **variance**, which this chapter needs later.
 
-The shuffle of Chapter 3 also explains why brothers and sisters can differ so much. Imagine two parents of average height with a tall son and a short daughter. Each parent passes on a different random half of their alleles to each child. The son probably happened to receive more "tall" alleles from both parents, and the daughter fewer. Children of the same parents can land at quite different places on the curve.
+![How many genes make a bell curve. **a** to **c** A model with 1, 2 and 10 genes, each with a “tall” and a “short” allele of equal frequency and effect. **d** Measured heights of adults aged 20 to 79 in the United States, with a normal curve for each sex (dashed for women) [@nhanes2018].](../assets/svg/ch06-bell-curves.svg){#fig-ch6-bell fig-alt="Four bar charts. With 1 gene there are 3 groups holding 25, 50 and 25 percent of people. With 2 genes there are 5 groups. With 10 genes there are 21 groups in a bell shape, 17.6 percent in the middle one. Measured heights of 2,502 women and 2,325 men each follow a bell curve, with means of 161.3 and 175.4 cm."}
+
+The shuffle of Chapter 3 also explains why brothers and sisters can differ so much. Each parent passes on a different random half of their alleles to each child. One child may happen to receive more "tall" alleles from both parents, and another fewer. Children of the same parents can therefore land at quite different places on the curve.
 
 ## The role of the environment
 
-Genes set a range of possible heights. Where a person ends up in that range depends partly on how they grow up. Children who are well fed and rarely seriously ill tend to grow taller than they would otherwise. Researchers link the large rises in height seen in many countries over the past century to better nutrition and fewer childhood illnesses [@ncdrisc2016]. That is how the Dutch could grow so much taller without their genes changing much.
+Children who are well fed and rarely seriously ill tend to grow taller than they would otherwise. Researchers link the large rises in height seen in many countries over the past century to better nutrition and fewer childhood illnesses [@ncdrisc2016]. Dutch men born in 1896 reached about 169 cm on average, and those born in 1996 about 183 cm. In South Korea, the mean height of women rose from 142 to 162 cm over the same years (@fig-ch6-environment). This answers the first question of the chapter. The genes hardly changed, but the conditions in which children grew up did.
 
 The environment matters even for some single-gene conditions. **Phenylketonuria (PKU)** is caused by variants in both copies of the *PAH* gene. This gene makes an enzyme that breaks down phenylalanine, an amino acid found in protein-rich food. Without the enzyme, phenylalanine builds up and damages the developing brain, and untreated PKU causes severe intellectual disability [@vanspronsen2021].
 
-Many countries now test newborn babies for PKU with a drop of blood from the heel. A baby with PKU starts a special low-phenylalanine diet soon after birth, and this prevents most of the brain damage [@blau2010]. Children who are treated early and stay on the diet usually have intelligence in the normal range [@vanspronsen2021]. The variants are still there, but the diet changes their effect on the child.
+Many countries now test newborn babies for PKU with a drop of blood from the heel. A baby with PKU starts a special low-phenylalanine diet soon after birth, and this prevents most of the brain damage [@blau2010]. Children who are treated early and stay on the diet usually have intelligence in the normal range [@vanspronsen2021]. In a study of 55 children who were treated early, those still on the diet at age eight did as well in tests as their brothers and sisters without PKU [@koch1984]. The variants are still there, but the diet changes their effect on the child. High phenylalanine in food harms a child with PKU and hardly matters for a child without it. When the effect of a genotype depends on the environment in this way, geneticists speak of a **gene–environment interaction**.
+
+Interactions also occur in common traits, where they are smaller. Each copy of a common allele of the gene *FTO* goes with a higher body mass index (BMI), the weight in kilograms divided by the square of the height in meters. In 218,166 adults, the difference was 0.46 kg/m² per copy in inactive people and 0.32 in active people (@fig-ch6-environment) [@kilpelainen2011]. Physical activity went with an effect about 30% smaller, but it did not remove it. The study has limits. Most people reported their own activity, and the interaction was clear in North America but not in Europe.
+
+![The environment and two traits. **a** Mean height at age 18 by year of birth, for men (solid) and women (dashed), with 95% uncertainty intervals [@ncdrisc2016]. **b** Difference in body mass index (BMI) per copy of an *FTO* allele in physically inactive and active adults, with 95% confidence intervals. The numbers below are the adults in each group [@kilpelainen2011].](../assets/svg/ch06-environment.svg){#fig-ch6-environment fig-alt="A line chart of mean height for people born from 1896 to 1996 in the Netherlands, Italy and South Korea. All six lines for men and women rise. A second chart shows a BMI difference per allele copy of 0.46 in inactive adults and 0.32 in active adults."}
 
 So "Is it genes or environment?" is usually the wrong question. For most traits, the answer is both, working together.
 
@@ -76,22 +82,46 @@ Type 2 diabetes shows how this works in medicine. In this condition, blood sugar
 
 Type 2 diabetes often runs in families. In a large European study, people with an affected parent, brother or sister were almost three times as likely to develop it as people without one [@interact2012]. A **family history** like this means a raised chance, not a certainty. Relatives share genes, but they also share homes, food and habits. The study could explain only a small part of the raised chance by body weight, habits and the gene variants known at the time.
 
-The chance can also be lowered. In a trial of 3,234 adults with raised blood sugar, one group was helped to lose some weight and to be active for at least 150 minutes a week. Over about three years, this group had 58% fewer new cases of diabetes than a group given a placebo, a tablet with no active medicine [@knowler2002]. The benefit became smaller over the next 20 years, and many people still developed diabetes. But those in the lifestyle group typically had about three and a half more years without it [@dpp2025]. A family history is therefore a reason to act early.
+The chance can also be lowered. In a trial of 3,234 adults with raised blood sugar, one group was helped to lose some weight and to be active for at least 150 minutes a week. Over about three years, this group had 58% fewer new cases of diabetes than a group given a placebo, a tablet with no active medicine [@knowler2002]. Over 20 years, many people in both groups still developed diabetes, but those in the lifestyle group typically had about three and a half more years without it [@dpp2025]. A family history is therefore a reason to act early.
 
 ## What heritability means
 
-How much do genes matter for a trait like height? Scientists answer with a number called **heritability**. It is the share of the *differences* between people in a group that comes from genetic differences between them. It runs from 0 (none of the differences are genetic) to 1 (all of them are).
+How much do genes matter for a trait like height? Geneticists answer with **heritability**. It is the share of the *differences* between people in a group that comes from genetic differences between them. It runs from 0 (none of the differences are genetic) to 1 (all of them are).
 
-One way to estimate heritability is to study twins. **Identical twins** come from one fertilized egg and share nearly all their DNA. **Non-identical twins** come from two eggs. Like any brothers and sisters, they share about half of the DNA that varies between people. Both kinds of twins usually grow up together. If identical twins are more alike in a trait than non-identical twins, this suggests that genes matter for that trait (@fig-ch6-twins).
+A simple model shows what is measured. A person's height is the mean of the group plus a genetic part and an environmental part. If the two parts vary independently of each other, their variances add up.
 
-![Twin studies compare how alike identical and non-identical twins are.](../assets/svg/ch06-twins.svg){#fig-ch6-twins fig-alt="Two pairs of simple figures. The identical twins share nearly all their DNA, shown as a nearly full bar. The non-identical twins share about half, shown as a half-full bar. Both pairs grow up together. A note says that if identical twins are more alike in a trait than non-identical twins, this suggests that genes matter for it."}
+*V*~P~ = *V*~G~ + *V*~E~
 
-A study of more than 30,000 twin pairs in eight wealthy countries estimated the heritability of adult height at 0.87 to 0.93 in men [@silventoinen2003]. In other words, in those countries, most of the differences in height between men came from differences in their genes.
+*V*~P~ is the variance of the trait in the group, *V*~G~ the genetic part and *V*~E~ the environmental part. Heritability, written *h*², is the ratio *V*~G~ ÷ *V*~P~. For Dutch men, one published model gives a genetic variance of 43.7 cm² and an environmental variance of 5.6 cm² [@silventoinen2003]. Together they make 49.3 cm², a standard deviation of 7.0 cm. Heritability is then 43.7 ÷ 49.3 = 0.89.
+
+Nobody can measure *V*~G~ directly, but twins offer a way to estimate it. **Identical twins** come from one fertilized egg and share nearly all their DNA. **Non-identical twins** come from two eggs. Like any brothers and sisters, they share about half of the DNA that varies between people. Both kinds of twins usually grow up together. If identical twins are more alike in a trait than non-identical twins, this suggests that genes matter for that trait (@fig-ch6-twins).
+
+How alike they are is expressed as a **correlation**. It is 0 when twins are no more alike than strangers, and 1 when both always lie equally far from the mean. For the height of Dutch men, it was 0.89 for identical and 0.47 for non-identical twins. Identical twins share all genetic effects, and the others share half. Twice the difference between the two correlations therefore estimates heritability.
+
+2 × (0.89 − 0.47) = 0.84
+
+The rest can be divided too. What twins share beyond their genes, such as their home, is 2 × 0.47 − 0.89 = 0.05. The last part, 1 − 0.89 = 0.11, belongs to each twin alone. More detailed models of the same twins gave a heritability of 0.78 or 0.89, depending on what they assumed. It is safe to say that most of the variation is genetic, but not to trust the second decimal.
+
+![What twins share, and how alike they are in height. **a** One chromosome pair in each twin, drawn schematically. Gray bars mark the stretches that both twins received from the same copy of a parent. **b** Correlations between twins in eight countries. **c** Variance of men's height, divided by a model into genetic, shared environment and individual parts. The UK study had no men [@silventoinen2003].](../assets/svg/ch06-twins.svg){#fig-ch6-twins fig-alt="Drawings show identical twins with the same chromosomes and non-identical twins sharing about half. A dot plot shows that identical twins correlate about 0.9 and non-identical twins about 0.5 in all countries. Stacked bars show that the genetic part is by far the largest part of the variance in men."}
+
+The method rests on assumptions. Parents may treat identical twins more alike than other twins, and the estimate is then too high. This point has long been debated [@hwang2021]. Tall people also tend to have children with tall people. Non-identical twins then share more than half of the alleles for height, and the estimate is too low [@jelenkovic2016].
+
+A study without twins avoids the first problem. Ordinary siblings share between 37% and 62% of the DNA in which people vary, and chance decides how much (Chapter 3). In 3,375 pairs, siblings who shared more were also more alike in height. This gave a heritability of 0.80, with a 95% confidence interval from 0.46 to 0.85 [@visscher2006].
 
 Heritability is easy to misread in two ways.
 
-- **It is not about one person.** It does not say that 90% of *your* height comes from your genes. It describes the differences within a group, in one place and at one time.
-- **It does not mean that a trait cannot change.** Height is highly heritable, yet the average Dutch height rose by many centimeters in 150 years. Better living conditions made the whole population taller, while genes still explained most of who was taller than whom.
+- **It is not about one person.** One person has no variance, so heritability cannot say how much of *your* height comes from your genes. It describes the differences within a group, in one place and at one time.
+- **It does not mean that a trait cannot change.** Height is highly heritable, yet the average Dutch height rose by many centimeters in 150 years. Better living conditions made the whole population taller, while genes still explained most of who was taller than whom. This answers the second question of the chapter.
+
+## Children and their parents
+
+Heritability also appears when children are compared with their parents. In 1886, Francis Galton published the heights of 205 couples and their adult children [@galton1886]. In the 934 records of children that survive, a child differs from the mean, on average, by about 0.71 of the difference of the parents (@fig-ch6-parents). The 95% confidence interval runs from 0.61 to 0.81. Parents whose mean height is 10 cm above average have children who are about 7 cm above it.
+
+The children of very tall parents are therefore tall, but on average less so than their parents. This is **regression toward the mean**. Part of what made the parents so tall was their environment and chance, and these are not passed on. The slope estimates heritability only if parents and children do not also share an environment, which they usually do.
+
+Galton also coined the word **eugenics**, for the idea that humans could be improved by selective breeding. That idea was scientifically wrong and led to great harm [@nhgri_eugenics]. His measurements remain useful.
+
+![Heights of 934 adult children and their parents, from Galton's records of 205 families. Each small point is one child, and the large points are means of six groups. The solid line is the regression line, and the dashed line marks equal height. Heights of women are multiplied by 1.08, as Galton did [@galton1886].](../assets/svg/ch06-parents-children.svg){#fig-ch6-parents fig-alt="A scatter plot of the height of adult children against the mean height of their parents. The line through the data has a slope of 0.71 and is less steep than the line of equal height, so children of tall parents are on average shorter than their parents and children of short parents taller."}
 
 ## Eye color, earlobes and other "one-gene" traits
 
@@ -99,19 +129,19 @@ Many school books describe eye color as a single-gene trait in which brown is do
 
 Much of the difference between blue and brown eyes comes from one variant. It lies inside a gene called *HERC2*, but it does not act through that gene. It sits in an enhancer, a stretch of regulatory DNA (Chapter 2) that controls the neighboring gene *OCA2* [@eiberg2008; @visser2012]. The OCA2 protein helps cells in the iris make the brown pigment melanin. With the brown-associated allele, the enhancer works well, and the iris makes plenty of OCA2 protein and pigment. With the blue-associated allele, the enhancer is weaker, and the iris makes little of either (@fig-ch6-herc2).
 
-![An enhancer inside *HERC2* controls how much OCA2 protein is made, and so how much pigment the iris makes.](../assets/svg/ch06-herc2-oca2.svg){#fig-ch6-herc2 fig-alt="A stretch of DNA with HERC2 on the left and OCA2 on the right. An enhancer inside HERC2, the site of the variant rs12913832, has an arrow to OCA2. Below, two rows. Brown-associated allele: strong enhancer, much OCA2 protein, much pigment, brown. Blue-associated allele: weak enhancer, little OCA2 protein, little pigment, blue. A note says other genes add greens, hazels and shades."}
+![A variant inside *HERC2* controls *OCA2*. **a** Above, the end of *HERC2* and the start of *OCA2*, drawn to scale, with exons as tall boxes. Below, pigment cells of the iris, drawn schematically. With the brown-associated allele, a DNA loop brings the enhancer to the *OCA2* promoter. With the blue-associated allele, fewer proteins bind, the loop forms less often, and the cell makes less pigment [@visser2012]. **b** Eye color by genotype [@sturm2008].](../assets/svg/ch06-herc2-oca2.svg){#fig-ch6-herc2 fig-alt="A map shows the variant rs12913832 inside HERC2, about 20,800 bases before OCA2. In a cell with the brown-associated allele a DNA loop joins enhancer and promoter, and there are several RNA molecules and many pigment grains. With the blue-associated allele there is no loop, one RNA and few grains. Bars show brown eyes in 85 percent of T/T people and blue eyes in 72 percent of C/C people."}
 
-This one variant predicts eye color well, but not perfectly. In a study of people of mainly northern European ancestry, it explained about two-thirds of the variation in eye color [@sturm2008]. Other genes add greens, hazels and shades. Eye color is really a polygenic trait with one variant of large effect.
+This one variant predicts eye color well, but not perfectly. In a study of people of mainly northern European ancestry, it explained about two-thirds of the variation in eye color [@sturm2008]. Of 1,932 people with two blue-associated alleles, 72% had blue eyes, 27% green or hazel, and 1% brown. Of 173 people with two brown-associated alleles, 85% had brown eyes (@fig-ch6-herc2). Eye color is really a polygenic trait with one variant of large effect.
 
 Other "classic" single-gene traits fare worse. A study of nearly 75,000 people found 49 regions of the genome linked to whether earlobes are attached [@shaffer2017]. A 1975 study found no evidence for a genetic basis of tongue rolling [@martin1975].
 
 ## Epigenetic marks that switch genes on and off
 
-Almost every cell in your body has the same DNA. Yet a liver cell and a skin cell use very different sets of genes (Chapter 2). Part of what keeps each cell type using the right genes is a set of chemical marks attached to the DNA and to the proteins it is wrapped around. These marks are called **epigenetic** marks ("epi" means "on top of"). They do not change the letters of the DNA, only which genes a cell uses.
+Almost every cell in your body has the same DNA. Yet a liver cell and a skin cell use very different sets of genes (Chapter 2). Part of what keeps each cell type using the right genes is a set of chemical marks attached to the DNA and to the proteins it is wrapped around. These **epigenetic** marks ("epi" means "on top of") do not change the letters of the DNA, only which genes a cell uses.
 
-Some epigenetic marks change in response to the environment. Smoking, for example, changes many marks in blood cells, and most of these return toward normal within about five years of quitting [@joehanes2016]. Findings like this have led to headlines claiming that people pass the effects of their life experiences to their children and grandchildren through these marks.
+Some epigenetic marks change in response to the environment. Smoking, for example, changes many marks in blood cells, and most of these return toward normal within about five years of quitting [@joehanes2016]. Could such marks also carry the effects of a person's life to children and grandchildren?
 
-The evidence for that in humans is weak. Epigenetic marks are largely erased and rewritten when eggs and sperm are made, and again in the early embryo [@horsthemke2018]. Studies that seem to show effects across generations are hard to interpret, because families also share genes, homes, food and habits [@horsthemke2018]. Epigenetics is a real and important part of how genes are used. Whether it carries experiences from one generation to the next in humans is still an open question.
+The evidence for this in humans is weak. Epigenetic marks are largely erased and rewritten when eggs and sperm are made, and again in the early embryo [@horsthemke2018]. Studies that seem to show effects across generations are hard to interpret, because families also share genes, homes, food and habits [@horsthemke2018]. Epigenetics is an important part of how genes are used. Whether it carries experiences from one generation to the next in humans is still an open question.
 
 ::: {.content-visible when-format="html"}
 ## Interactive model
@@ -130,35 +160,68 @@ heightSim({genes: 1})
 ```
 :::
 
-## Activity
+## Common misconception
 
-::: {.activity safety="No hazards."}
-**Dice heights**
+::: {.callout-warning title="“There is a gene for X”"}
+Headlines often announce "the gene for" height, intelligence or a common disease. For most traits, no such gene exists. Height is shaped by thousands of variants, each with only a tiny effect, and many change height by less than a millimeter [@wood2014]. A study of 5.4 million people found more than 12,000 of them [@yengo2022].
 
-**Materials.** Five ordinary dice per group, paper and a pen.
+"Gene for" thinking also makes traits seem fixed and set at birth. This way of thinking, **genetic essentialism**, leads people to overrate genetic explanations even when the evidence is weak [@darnimrod2011].
 
-1. Roll one die 20 times. Make a tally of how often each number (1 to 6) comes up.
-2. Now roll all five dice together 20 times. Each time, add up the five numbers and tally the total (it will be between 5 and 30).
-3. Combine your tallies with the rest of the class or group, and draw a bar chart for each.
-4. Compare the two shapes. Which one is flat? Which one has most results in the middle and few at the ends?
-5. Think of each die as one gene that adds to height. Which chart looks more like the heights of real people? Why?
+When you read "scientists find the gene for X", it usually means "scientists find a variant linked to a small change in the chance of X". A gene of large effect, like *HBB* for β-thalassemia, is the exception, not the rule.
 :::
+
+## In depth
+
+::: {.callout-note title="Genome-wide association studies, polygenic scores, and diseases with a threshold" collapse="true"}
+**Finding many small effects with GWAS**
+
+How do scientists find thousands of variants that each change height by only a tiny amount? They use a **genome-wide association study (GWAS)**. It reads the DNA of many people at hundreds of thousands to millions of SNPs (Chapter 5). At each one, it compares the mean height of people with zero, one and two copies of an allele. Results are shown in a **Manhattan plot**, with one dot per SNP (@fig-ch6-gwas). Each step of 1 on the vertical axis means a P value ten times smaller. The dashed line marks 5 × 10⁻⁸, the usual limit for a finding (Advanced chapter A2).
+
+![Two genome-wide association studies of height. Each dot is one SNP. **a** 133,653 people [@langoallen2010]. **b** 1,597,374 people of European ancestry [@yengo2022]. Triangles mark SNPs above the top of the axis. Gene names give the nearest gene.](../assets/svg/ch06-gwas.svg){#fig-ch6-gwas fig-alt="Two Manhattan plots over chromosomes 1 to 22. With about 134,000 people there are separate peaks, the highest near ZBTB38 and GDF5. With about 1.6 million people signals above the line cover most of every chromosome."}
+
+The two plots show the same trait with different numbers of people. With 133,653 people, only 5% of all windows of one million bases held a SNP above the line [@langoallen2010]. With 1.6 million people, 73% did [@yengo2022]. The largest height GWAS so far, with 5.4 million people, found 12,111 independent SNPs [@yengo2022]. More people do not change the genetics of height. They make smaller effects visible.
+
+**Polygenic scores and their limits**
+
+Adding up a person's many small-effect alleles gives a **polygenic score**. The height variants together accounted for about 40% of the differences in height in people of European ancestry, but only about 10 to 20% in people of other ancestries [@yengo2022]. One reason is that most GWAS have studied people of European ancestry. Polygenic scores also predict averages for groups much better than they predict one person's trait.
+
+**Diseases with a threshold**
+
+Type 2 diabetes is either present or absent, yet many genes shape it. The **liability** model explains how this can be [@falconer1965]. It assumes that everyone has a hidden tendency toward the disease, the sum of many genetic and environmental effects, which follows a normal distribution. People above a **threshold** become ill.
+
+Suppose that 5% of people are ill. The threshold then lies 1.64 standard deviations above the mean. In a study of 34,166 twin pairs aged 45 or more, 72% of the variation in liability to type 2 diabetes was genetic (95% confidence interval 61 to 78%) [@willemsen2015]. With these numbers, a parent, child, brother or sister of a patient has a chance of about 17% (@fig-ch6-liability). That is about three times the usual chance, close to what the large European study in this chapter observed. The liability itself cannot be measured, so the model remains an assumption.
+
+![The liability model, calculated and not observed. **a** A disease in which 5% of people lie above the threshold. **b** Parents, children, brothers and sisters of a patient, for a heritability of 72%. Their curve lies to the right, so 17% are above the same threshold.](../assets/svg/ch06-liability.svg){#fig-ch6-liability fig-alt="Two bell curves on one axis with a threshold at 1.645 standard deviations. In the general population 5 percent lie above it. The curve for first-degree relatives of a patient is shifted to the right and 17 percent lie above it."}
+
+**Can the same disease come from one gene in one family and many genes in another?** Advanced chapter A2 explains how.
+:::
+
+## Summary
+
+- **Single-gene** traits fall into clear groups. Most traits are **polygenic**. They are shaped by many genes of small effect, usually together with the environment.
+- Many genes of small effect produce **continuous variation** and a bell-shaped curve. The **variance** describes its spread.
+- The environment changes traits. The Dutch grew much taller in 150 years, and a diet prevents most of the harm of PKU. When the effect of a genotype depends on the environment, this is a **gene–environment interaction**.
+- A **family history** of a common disease means a raised chance, not a certainty. For type 2 diabetes, changes in lifestyle lower the chance.
+- **Heritability** is the share of the variance in a group that comes from genetic differences. Twice the difference between the correlations of identical and non-identical twins estimates it. It is not about one person, and it does not mean a trait cannot change.
+- Children of very tall parents are tall, but on average less so than their parents (**regression toward the mean**).
+- Eye color, earlobes and tongue rolling are not simple single-gene traits. In eye color, an enhancer that lies inside *HERC2* controls the gene *OCA2*.
+- **Epigenetic** marks change which genes a cell uses, not the DNA letters. Evidence that they carry experiences across generations in humans is weak.
 
 ## Self-assessment
 
 ::: {.quiz #q6-3}
-Which of these traits is most likely to be shaped by many genes?
+For a trait, identical twins correlate 0.89 and non-identical twins 0.87. What does this suggest?
 
-- [x] Adult height
-  : Correct. Height is shaped by thousands of variants, each with a small effect, plus the environment.
-- [ ] Huntington disease
-  : Huntington disease is caused by a variant in one gene, *HTT* (Chapter 4).
-- [ ] Sickle cell anemia
-  : Sickle cell anemia is caused by one variant in one gene, *HBB* (Chapter 5).
+- [ ] Genes explain most of the variation
+  : Then identical twins would be much more alike than non-identical twins.
+- [x] The environment that twins share explains most of it
+  : Correct. 2 × (0.89 − 0.87) = 0.04, so genes explain little, although relatives are very alike.
+- [ ] Chance explains most of it
+  : Then neither kind of twin would be alike.
 :::
 
 ::: {.quiz #q6-4}
-The heritability of adult height in men is about 0.9 in many wealthy countries. What does this mean?
+The heritability of adult height in men has been estimated at about 0.9 in several wealthy countries. What does this mean?
 
 - [x] Most of the differences in height between men in those countries come from genetic differences
   : Correct. Heritability describes the differences within a group, in one place and time.
@@ -190,47 +253,163 @@ What do epigenetic marks change?
   : Epigenetic marks do not add or remove chromosomes.
 :::
 
-## Common misconception
+## Concept questions
 
-::: {.callout-warning title="“There is a gene for X”"}
-Headlines often announce "the gene for" height, intelligence or a common disease. For most traits, no such gene exists. Height is shaped by thousands of variants, each with only a tiny effect, and many change height by less than a millimeter [@wood2014]. A study of 5.4 million people found more than 12,000 of them [@yengo2022].
+::: {.exercise #cq6-1}
+A headline says, "Exercise cancels the obesity gene." Correct it with @fig-ch6-environment. Name one reason why the data do not prove that activity causes the difference.
 
-"Gene for" thinking also makes traits seem fixed and set at birth. Psychologists call this **genetic essentialism**, and it leads people to overrate genetic explanations even when the evidence is weak [@darnimrod2011].
-
-When you read "scientists find the gene for X", it usually means "scientists find a variant linked to a small change in the chance of X". A gene of large effect, like *HBB* for β-thalassemia, is the exception, not the rule.
+::: answer
+The difference per copy falls from 0.46 to 0.32 kg/m², a reduction of 30%, so the effect is weaker but not gone. *FTO* is also one of many genes with variants linked to BMI, not "the" gene. People were not assigned to be active. Active people may also eat differently, and most people reported their own activity.
+:::
 :::
 
-## In depth
+::: {.exercise #cq6-2}
+What happens to the twin estimate of heritability in each of these situations?
 
-::: {.callout-note title="Genome-wide association studies and polygenic scores" collapse="true"}
-**Finding many small effects with GWAS**
+1. Parents treat identical twins more alike than non-identical twins, and this affects the trait.
+2. Tall people tend to have children with tall people.
+3. Why does the study of siblings in this chapter avoid the first problem?
 
-How do scientists find thousands of variants that each change height by only a tiny amount? They use a **genome-wide association study (GWAS)**. It reads the DNA of many people at hundreds of thousands to millions of SNPs (Chapter 5). At each one, it asks whether one allele is more common in taller people. Results are shown in a **Manhattan plot**, with one dot per SNP (@fig-ch6-gwas). Tall peaks mark regions linked to the trait.
+::: answer
+1. The correlation of identical twins rises for a reason that is not genetic, so the estimate is too high.
+2. The parents carry similar alleles for height. Non-identical twins then share more than half, and their correlation rises. The estimate is too low, while the shared environment seems too large.
+3. It compares only ordinary siblings. How much DNA a pair shares is decided by chance in meiosis, and the parents do not know it.
+:::
+:::
 
-![A schematic Manhattan plot. Each dot is one SNP. Peaks above the dashed line mark regions linked to the trait.](../assets/svg/ch06-gwas.svg){#fig-ch6-gwas fig-alt="A schematic plot with chromosomes 1 to 22 along the bottom and strength of evidence up the side. Dots form low bands, with several tall peaks above a dashed significance line, labeled regions linked to height. Not real data."}
+::: {.exercise #cq6-3}
+In Galton's data, parents with a mean height of 180 cm or more averaged 182.9 cm, and their children 181.2 cm. The overall mean was 175.8 cm. A student concludes that people become more similar in each generation. A second student looks the other way. Children of 180 cm or more averaged 183.8 cm, and their parents 178.7 cm. What is the error?
 
-The largest height GWAS so far studied 5.4 million people and found 12,111 independent SNPs linked to height [@yengo2022].
+::: answer
+The observations are right, and the conclusion is wrong. Regression works in both directions, so it cannot be a change over time. A group chosen for extreme values also had extreme luck, which its relatives do not share. The spread is renewed in each generation, because the shuffle of alleles and the environment differ for each child.
+:::
+:::
 
-**Polygenic scores and their limits**
+::: {.exercise #cq6-4}
+Compare the two plots in @fig-ch6-gwas. Did the genetics of height change between 2010 and 2022? What would you expect with ten million people, and what does this say about the sentence "this region is linked to height"?
 
-Adding up a person's many small-effect alleles gives a **polygenic score**. The height variants together accounted for about 40% of the differences in height in people of European ancestry, but only about 10 to 20% in people of other ancestries [@yengo2022]. One reason is that most GWAS have studied people of European ancestry. One analysis tested scores built from European data on 17 traits. On average they were 2.5 times less accurate in people of East Asian ancestry and 4.9 times less accurate in people of African ancestry [@martin2019]. Polygenic scores also predict averages for groups much better than they predict one person's trait.
+::: answer
+The genetics stayed the same. The sample grew twelvefold, so smaller effects rise above the line. With more people, still more regions would pass, although fewer are left to find. If most of the genome is linked to height, a link alone says little. The size of the effect and the way it works matter more.
+:::
+:::
 
-**Can the same disease come from one gene in one family and many genes in another?** Advanced chapter A2 explains how.
+## Problems
+
+::: {.exercise #pr6-1}
+In Australia, the correlations for height are 0.84 and 0.49 in women, and 0.87 and 0.42 in men (identical twins first, then non-identical twins) [@silventoinen2003].
+
+1. Estimate the shares of genes, shared environment and individual environment for each sex.
+2. One result is impossible as a share. Which one, and what could explain it?
+
+::: answer
+1. Women have 2 × (0.84 − 0.49) = 0.70, 2 × 0.49 − 0.84 = 0.14 and 1 − 0.84 = 0.16. Men have 0.90, −0.03 and 0.13.
+2. The shared environment in men, −0.03, because a variance cannot be negative. Chance in the correlations can cause it. Combinations of alleles, such as dominance, also make non-identical twins less than half as alike as identical twins. The published model set this share to 0.
+:::
+:::
+
+::: {.exercise #pr6-2}
+In a population, height has *V*~G~ = 43.7 and *V*~E~ = 5.6 cm².
+
+1. Calculate heritability.
+2. Better childhood conditions for the poorest halve *V*~E~. What is heritability now?
+3. Instead, a crisis doubles *V*~E~. What is heritability now?
+4. Everyone gains 5 cm. Does heritability change?
+5. Does a lower heritability in another country mean that genes matter less in the bodies of its people?
+
+::: answer
+1. 43.7 ÷ 49.3 = 0.89.
+2. 43.7 ÷ 46.5 = 0.94.
+3. 43.7 ÷ 54.9 = 0.80.
+4. 0.89, because adding a constant changes the mean and not the variance.
+5. No. The genetic variance can be the same. Only its share changes, because the environment varies more.
+:::
+:::
+
+::: {.exercise #pr6-3}
+Ten genes each have a "tall" and a "short" allele. All alleles have a frequency of 1/2 and equal effects.
+
+1. How many groups are there, and what share of people is exactly in the middle?
+2. How many people in a million have 18 or more tall alleles?
+3. Two couples are all in the middle group. In couple 1, both partners are heterozygous for all ten genes. In couple 2, both have two tall alleles at the same five genes and two short alleles at the other five. What range can their children cover?
+
+::: answer
+1. There are 21 groups, from 0 to 20 tall alleles. The middle holds 20! ÷ (10! × 10!) ÷ 2²⁰ = 184,756 ÷ 1,048,576 = 17.6%.
+2. (190 + 20 + 1) ÷ 1,048,576 = 0.0002, so about 200 in a million.
+3. Children of couple 1 can have 0 to 20, although each extreme has a chance of only 1 in 1,048,576. All children of couple 2 have exactly 10. Parents with the same phenotype can have very different genotypes, and so very different children.
+:::
+:::
+
+::: {.exercise #pr6-4}
+Use the liability model from the In depth box. For a disease in 5% of people, the threshold is 1.645 and patients have a mean liability of 2.063, both in standard deviations. For a disease in 1%, the values are 2.326 and 2.665. Both diseases have a heritability of 0.72. Siblings share half of the genetic effects, so a patient's sibling has a mean liability of 0.72 ÷ 2 = 0.36 times that of the patient.
+
+1. Find the mean liability of siblings for both diseases.
+2. Find the share of siblings above the threshold, with a standard deviation of 1. In a normal distribution, 18.4% of values lie more than 0.90 above the mean, and 8.5% more than 1.37.
+3. Compare each result with the population.
+4. A clinic says, "The rarer disease has a higher relative risk, so it is more genetic." Comment.
+
+::: answer
+1. 0.36 × 2.063 = 0.74 and 0.36 × 2.665 = 0.96.
+2. 1.645 − 0.74 = 0.90, so 18.4%. 2.326 − 0.96 = 1.37, so 8.5%. The exact values are 17% and 7%, because the siblings of patients vary a little less than the population.
+3. The chances are about 3.7 times and 8.5 times as high.
+4. This is wrong. Both diseases have the same heritability. The relative risk is higher mainly because the usual chance is lower. The sibling's own chance is lower for the rarer disease.
+:::
+:::
+
+## Data interpretation
+
+::: {.exercise #di6-1 title="How often do both twins have diabetes?"}
+Twin registers from eight countries counted type 2 diabetes in pairs of the same sex, aged 45 and over (@tbl-ch6-diabetes) [@willemsen2015].
+
+| | Identical | Non-identical |
+|:-----------------------------------|---------------------:|---------------------:|
+| Pairs | 13,970 | 20,196 |
+| Both have diabetes | 291 | 195 |
+| One has diabetes | 716 | 1,619 |
+| Neither has diabetes | 12,963 | 18,382 |
+| Correlation in liability (95% interval) | 0.76 (0.73 to 0.79) | 0.41 (0.37 to 0.45) |
+
+: Type 2 diabetes in twin pairs. {#tbl-ch6-diabetes}
+
+1. What share of all individual twins has diabetes in each group? Why should you check this before you compare the groups?
+2. Predict, then calculate. If one twin has diabetes, what is the chance that the other has it? Count each affected twin once.
+3. Estimate the three shares of the variation in liability with the twin formula. The published model gave 72%, 4% and 25%.
+4. "It is 72% genetic, so an identical twin of a patient has a 72% chance." Correct this. Name one weakness of the data.
+
+::: answer
+1. Identical twins have (2 × 291 + 716) ÷ 27,940 = 4.6%, and non-identical twins (2 × 195 + 1,619) ÷ 40,392 = 5.0%. If one group had much more diabetes, its pairs would agree more often for that reason alone.
+2. Identical twins have a chance of 582 ÷ (582 + 716) = 45%, and non-identical twins of 390 ÷ (390 + 1,619) = 19%. Both are far above 5%.
+3. Genes explain 2 × (0.76 − 0.41) = 0.70, the shared environment 2 × 0.41 − 0.76 = 0.06, and the individual environment 1 − 0.76 = 0.24.
+4. The 72% describes differences in liability in a population. The chance for the twin of a patient is 45%, so more than half of these twins did not have diabetes at the time of the study. Much of the data was self-reported, some twins will develop diabetes later, and the twins came from Europe and Australia only.
+:::
+:::
+
+## Activity
+
+::: {.activity safety="No hazards."}
+**Build a trait, then measure its heritability.** You need ten coins of one kind, four of another, and paper. In R, `g <- rbinom(40, 10, 0.5); e <- rbinom(40, 4, 0.5); var(g) / var(g + e)` does the same.
+
+1. **Predict.** Ten coins are ten alleles, and heads is "tall". Four coins are the environment, and heads is "favorable". You will make 40 people. Sketch the bar chart you expect for the ten coins, and write down your guess for the heritability.
+2. **Toss** both sets for each person. Record G (0 to 10), E (0 to 4) and P = G + E.
+3. **Check the shape.** Of 40 people, the binomial distribution expects 6.9 with a G of 0 to 3, 8.2 with 4, 9.8 with 5, 8.2 with 6, and 6.9 with 7 to 10. Do a chi-square test (Chapter 3). The limit for four degrees of freedom is 9.49.
+4. **Measure.** Calculate the variances of G and P with a calculator or spreadsheet, and divide them. Compare the result with your guess and with other groups.
+5. **Change the environment.** Predict what happens to the mean and to the heritability if everyone gets 3 extra points, and if everyone gets the same environment, E = 2. Then calculate.
 :::
 
 ## Practice cases
 
 ::: {.practice-case #pc6-1 tag="Real"}
-A study pooled 30,111 pairs of twins from eight wealthy countries [@silventoinen2003]. Average height was greatest in the Netherlands (184 cm in men, 171 cm in women) and least in Italy (177 cm in men, 163 cm in women). The researchers estimated heritability with two models. Model 1 allows for a shared family environment. It gave 0.70 to 0.87 in men and 0.68 to 0.85 in women. Model 2 leaves the shared environment out. It gave 0.87 to 0.94 in men and 0.84 to 0.93 in women.
+A study pooled 30,111 pairs of twins from eight wealthy countries [@silventoinen2003]. Average height was greatest in the Netherlands (184 cm in men, 171 cm in women) and least in Italy (177 cm in men, 163 cm in women). The researchers estimated heritability with two models. Model 1 allows for a shared family environment. It gave 0.70 to 0.87 in men and 0.68 to 0.85 in women. Model 2 leaves the shared environment out. It gave 0.87 to 0.94 in men and 0.84 to 0.93 in women. Model 1 fitted the data better in four of eight groups of women and in one of seven groups of men.
 
 1. The summary of the study gives model 2 for men and model 1 for women. Why does this not show that heritability is lower in women?
-2. Within each model, the estimates differ between countries. Is heritability a fixed property of a trait?
-3. Dutch men were on average 7 cm taller than Italian men. Does the high heritability show that this difference is genetic?
+2. In which sex is there more evidence for a shared environment? Suggest one part of it that could affect height.
+3. Within each model, the estimates differ between countries. Is heritability a fixed property of a trait?
+4. Dutch men were on average 7 cm taller than Italian men. Does the high heritability show that this difference is genetic?
 
 ::: answer
 1. The two numbers come from different models. When men and women are compared with the same model, the ranges are nearly the same. The model decides whether the effect of a shared home is counted separately or as part of the genes.
-2. No. Heritability depends on the group and its environment, and the estimate also depends on the model.
-3. No. Heritability describes differences *within* a group. It says nothing about the cause of differences *between* groups, which could come from genes, the environment or both. The Dutch rise over 150 years shows how much the environment can change average height.
+2. In women, where the model with a shared environment fitted better in four of eight groups. Food, childhood illnesses or family income could be part of it.
+3. No. Heritability depends on the group and its environment, and the estimate also depends on the model.
+4. No. Heritability describes differences *within* a group. It says nothing about the cause of differences *between* groups, which could come from genes, the environment or both. The Dutch rise over 150 years shows how much the environment can change average height.
 :::
 :::
 
@@ -254,23 +433,15 @@ Two parents with brown eyes have a son with blue eyes. Use the simple model in w
 1. What must the parents' genotypes be?
 2. What is the chance that their next child will have blue eyes?
 3. In real families, this model gives the wrong answer now and then. Why?
+4. In @fig-ch6-herc2, how many people with two blue-associated alleles have brown eyes? Can two parents with blue eyes have a child with brown eyes?
 
 ::: answer
 1. Both are *Bb*. The son has blue eyes, so he is *bb*, and he got one *b* from each parent. Both parents have brown eyes, so each also has a *B*.
 2. 1 in 4, as in any cross between two *Bb* parents (Chapter 3).
 3. This variant explains only part of the variation in eye color. Other genes also affect how much pigment the iris makes, so some people have an eye color that the simple model does not predict.
+4. 14 of 1,932, or 0.7%. Yes, it is rare but possible, because other variants matter too. Eye color cannot show who a child's parents are.
 :::
 :::
-
-## Summary
-
-- **Single-gene** traits fall into clear groups. Most traits are **polygenic**. They are shaped by many genes of small effect, usually together with the environment.
-- Many genes of small effect produce **continuous variation** and a bell-shaped curve.
-- The environment changes traits. The Dutch grew much taller in 150 years, and a diet prevents most of the harm of PKU.
-- A **family history** of a common disease means a raised chance, not a certainty. For type 2 diabetes, changes in lifestyle lower the chance.
-- **Heritability** describes the share of differences in a group that comes from genetic differences. It is not about one person, and it does not mean a trait cannot change.
-- Eye color, earlobes and tongue rolling are not simple single-gene traits. In eye color, an enhancer that lies inside *HERC2* controls the gene *OCA2*.
-- **Epigenetic** marks change which genes a cell uses, not the DNA letters. Evidence that they carry experiences across generations in humans is weak.
 
 ## Coming next
 

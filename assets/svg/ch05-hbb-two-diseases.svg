@@ -1,44 +1,454 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
-<title id="t">One gene, two diseases: HBB variants</title>
-<desc id="d">Three columns compare typical beta-globin, the sickle cell variant and the beta-zero thalassemia variant at codon 39. DNA change: none; GAG to GTG at codon 6, now numbered 7; CAG to TAG at codon 39, now numbered 40. Protein made: yes, yes, no. Protein shape: normal; altered, sticks together when oxygen is low; none. Result: healthy red cells with round discs; sickled red cells with crescent shapes; too little hemoglobin with small pale discs.</desc>
-<rect x="130" y="10" width="206" height="76" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="233" y="40" font-size="18" font-weight="700" text-anchor="middle">Typical</text>
-<text x="233" y="64" font-size="18" font-weight="700" text-anchor="middle">β-globin</text>
-<rect x="342" y="10" width="206" height="76" fill="#f1f3f5" stroke="#000" stroke-width="2"/>
-<text x="445" y="40" font-size="18" font-weight="700" text-anchor="middle">Sickle cell</text>
-<text x="445" y="64" font-size="18" font-weight="700" text-anchor="middle">variant</text>
-<rect x="554" y="10" width="204" height="76" fill="#f1f3f5" stroke="#000" stroke-width="2"/>
-<text x="657" y="40" font-size="18" font-weight="700" text-anchor="middle">β⁰-thalassemia</text>
-<text x="657" y="64" font-size="18" font-weight="700" text-anchor="middle">variant (codon 39)</text>
-<line x1="10" y1="92" x2="750" y2="92" stroke="#6c757d" stroke-width="1"/>
-<text x="10" y="118" font-size="18" font-weight="700">DNA change</text>
-<text x="233" y="118" font-size="16" text-anchor="middle">none</text>
-<text x="445" y="118" font-size="16" text-anchor="middle">GAG → GTG</text>
-<text x="445" y="139" font-size="16" text-anchor="middle">at codon 6</text>
-<text x="445" y="160" font-size="16" text-anchor="middle">(now numbered 7)</text>
-<text x="657" y="118" font-size="16" text-anchor="middle">CAG → TAG</text>
-<text x="657" y="139" font-size="16" text-anchor="middle">at codon 39</text>
-<text x="657" y="160" font-size="16" text-anchor="middle">(now numbered 40)</text>
-<line x1="10" y1="190" x2="750" y2="190" stroke="#6c757d" stroke-width="1"/>
-<text x="10" y="216" font-size="18" font-weight="700">Protein made?</text>
-<text x="233" y="216" font-size="20" font-weight="700" text-anchor="middle">Yes</text>
-<text x="445" y="216" font-size="20" font-weight="700" text-anchor="middle">Yes</text>
-<text x="657" y="216" font-size="20" font-weight="700" text-anchor="middle">No</text>
-<line x1="10" y1="258" x2="750" y2="258" stroke="#6c757d" stroke-width="1"/>
-<text x="10" y="284" font-size="18" font-weight="700">Protein shape</text>
-<text x="233" y="284" font-size="16" text-anchor="middle">Normal</text>
-<text x="445" y="284" font-size="16" text-anchor="middle">Altered: sticks</text>
-<text x="445" y="305" font-size="16" text-anchor="middle">together when</text>
-<text x="445" y="326" font-size="16" text-anchor="middle">oxygen is low</text>
-<text x="657" y="284" font-size="16" text-anchor="middle">No protein</text>
-<line x1="10" y1="364" x2="750" y2="364" stroke="#6c757d" stroke-width="1"/>
-<text x="10" y="390" font-size="18" font-weight="700">Result</text>
-<text x="233" y="464" font-size="18" font-weight="700" text-anchor="middle">Healthy red cells</text>
-<text x="445" y="464" font-size="18" font-weight="700" text-anchor="middle">Sickled red cells</text>
-<text x="657" y="464" font-size="18" font-weight="700" text-anchor="middle">Too little</text>
-<text x="657" y="485" font-size="18" font-weight="700" text-anchor="middle">hemoglobin</text>
-<g id="icon-healthy"><circle cx="233" cy="402" r="30" fill="#D55E00" stroke="#000" stroke-width="3"/><circle cx="233" cy="402" r="11" fill="#fbe9dd" stroke="#000" stroke-width="2"/></g>
-<g id="icon-sickled"><path d="M415 424 C423 372 467 368 479 380 C457 384 437 400 415 424 Z" fill="#D55E00" stroke="#000" stroke-width="3" stroke-linejoin="round"/></g>
-<g id="icon-too-little"><circle cx="657" cy="402" r="17" fill="#fbe9dd" stroke="#000" stroke-width="3" stroke-dasharray="5 3"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 420" width="425.2pt" height="420pt">
+  <defs>
+    <clipPath id="clip-14"><path d="M181.6 298 a31 31 0 1 0 62 0 a31 31 0 1 0 -62 0 Z"/></clipPath>
+  </defs>
+  <text x="71" y="12" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">Typical</text>
+  <text x="212.6" y="12" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">Sickle cell variant</text>
+  <text x="354" y="12" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">Codon 40 stop</text>
+  <line x1="2" y1="18" x2="423.2" y2="18" stroke="#D6D6D6" stroke-width="0.5"/>
+  <line x1="2" y1="132" x2="423.2" y2="132" stroke="#D6D6D6" stroke-width="0.5"/>
+  <line x1="2" y1="204" x2="423.2" y2="204" stroke="#D6D6D6" stroke-width="0.5"/>
+  <line x1="2" y1="332" x2="423.2" y2="332" stroke="#D6D6D6" stroke-width="0.5"/>
+  <text x="2" y="29" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <text x="14" y="29" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">DNA and mRNA</text>
+  <text x="71" y="48" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">codon 7</text>
+  <g id="dna-1">
+    <path d="M34.5 52 L107.5 52" fill="none" stroke="#004A74" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M34.5 52 L107.5 52" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M34.5 80 L107.5 80" fill="none" stroke="#004A74" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M34.5 80 L107.5 80" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="39" y1="64.6" x2="39" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="46" y1="64.6" x2="46" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="53" y1="64.6" x2="53" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="64" y1="64.6" x2="64" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="71" y1="64.6" x2="71" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="78" y1="64.6" x2="78" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="89" y1="64.6" x2="89" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="96" y1="64.6" x2="96" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="103" y1="64.6" x2="103" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <text x="39" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="39" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="46" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="46" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="53" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="53" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="64" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="64" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="71" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="71" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="78" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="78" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="89" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="89" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="96" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="96" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="103" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="103" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="32.5" y="55" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end" font-weight="bold">5′</text>
+    <text x="109.5" y="55" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" font-weight="bold">3′</text>
+    <text x="32.5" y="82" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end" font-weight="bold">3′</text>
+    <text x="109.5" y="82" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" font-weight="bold">5′</text>
+  </g>
+  <g id="mrna-2">
+    <path d="M34.5 106 L107.5 106" fill="none" stroke="#8A3D00" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M34.5 106 L107.5 106" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="32.5" y="109" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end" font-weight="bold">5′</text>
+    <text x="109.5" y="109" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" font-weight="bold">3′</text>
+    <text x="39" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="46" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="53" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">U</text>
+    <text x="64" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="71" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="78" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="89" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="96" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="103" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+  </g>
+  <text x="212.6" y="48" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">codon 7</text>
+  <g id="dna-3">
+    <path d="M176.1 52 L249.1 52" fill="none" stroke="#004A74" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M176.1 52 L249.1 52" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M176.1 80 L249.1 80" fill="none" stroke="#004A74" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M176.1 80 L249.1 80" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="180.6" y1="64.6" x2="180.6" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="187.6" y1="64.6" x2="187.6" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="194.6" y1="64.6" x2="194.6" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="205.6" y1="64.6" x2="205.6" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="212.6" y1="64.6" x2="212.6" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="219.6" y1="64.6" x2="219.6" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="230.6" y1="64.6" x2="230.6" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="237.6" y1="64.6" x2="237.6" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="244.6" y1="64.6" x2="244.6" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <text x="180.6" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="180.6" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="187.6" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="187.6" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="194.6" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="194.6" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="205.6" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="205.6" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <rect x="209.5" y="54.6" width="6.2" height="11" fill="#D55E00" stroke="#6A2F00" stroke-width="0.75" rx="1.5"/>
+    <text x="212.6" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">T</text>
+    <rect x="209.5" y="67.6" width="6.2" height="11" fill="#D55E00" stroke="#6A2F00" stroke-width="0.75" rx="1.5"/>
+    <text x="212.6" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">A</text>
+    <text x="219.6" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="219.6" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="230.6" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="230.6" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="237.6" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="237.6" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="244.6" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="244.6" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="174.1" y="55" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end" font-weight="bold">5′</text>
+    <text x="251.1" y="55" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" font-weight="bold">3′</text>
+    <text x="174.1" y="82" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end" font-weight="bold">3′</text>
+    <text x="251.1" y="82" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" font-weight="bold">5′</text>
+  </g>
+  <g id="mrna-4">
+    <path d="M176.1 106 L249.1 106" fill="none" stroke="#8A3D00" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M176.1 106 L249.1 106" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="174.1" y="109" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end" font-weight="bold">5′</text>
+    <text x="251.1" y="109" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" font-weight="bold">3′</text>
+    <text x="180.6" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="187.6" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="194.6" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">U</text>
+    <text x="205.6" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <rect x="209.5" y="92.6" width="6.2" height="11" fill="#D55E00" stroke="#6A2F00" stroke-width="0.75" rx="1.5"/>
+    <text x="212.6" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">U</text>
+    <text x="219.6" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="230.6" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="237.6" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="244.6" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+  </g>
+  <text x="334" y="48" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">codon 40</text>
+  <g id="dna-5">
+    <path d="M297.5 52 L370.5 52" fill="none" stroke="#004A74" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M297.5 52 L370.5 52" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M297.5 80 L370.5 80" fill="none" stroke="#004A74" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M297.5 80 L370.5 80" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="302" y1="64.6" x2="302" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="309" y1="64.6" x2="309" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="316" y1="64.6" x2="316" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="327" y1="64.6" x2="327" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="334" y1="64.6" x2="334" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="341" y1="64.6" x2="341" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="352" y1="64.6" x2="352" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="359" y1="64.6" x2="359" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <line x1="366" y1="64.6" x2="366" y2="67.6" stroke="#0072B2" stroke-width="0.9"/>
+    <text x="302" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="302" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="309" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="309" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="316" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="316" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <rect x="323.9" y="54.6" width="6.2" height="11" fill="#D55E00" stroke="#6A2F00" stroke-width="0.75" rx="1.5"/>
+    <text x="327" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">T</text>
+    <rect x="323.9" y="67.6" width="6.2" height="11" fill="#D55E00" stroke="#6A2F00" stroke-width="0.75" rx="1.5"/>
+    <text x="327" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">A</text>
+    <text x="334" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="334" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="341" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="341" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="352" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="352" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">T</text>
+    <text x="359" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="359" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="366" y="63" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="366" y="76" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="295.5" y="55" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end" font-weight="bold">5′</text>
+    <text x="372.5" y="55" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" font-weight="bold">3′</text>
+    <text x="295.5" y="82" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end" font-weight="bold">3′</text>
+    <text x="372.5" y="82" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" font-weight="bold">5′</text>
+  </g>
+  <g id="mrna-6">
+    <ellipse cx="334" cy="97.5" rx="17" ry="12.5" fill="#D6D6D6" stroke="#6E6E6E" stroke-width="0.75"/>
+    <ellipse cx="334" cy="113" rx="19" ry="6" fill="#D6D6D6" stroke="#6E6E6E" stroke-width="0.75"/>
+    <path d="M297.5 106 L370.5 106" fill="none" stroke="#8A3D00" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M297.5 106 L370.5 106" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="295.5" y="109" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end" font-weight="bold">5′</text>
+    <path d="M375.53 104.11 L383.47 99.89" fill="none" stroke="#8A3D00" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M375.53 104.11 L383.47 99.89" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M388.33 109.31 L396.67 112.69" fill="none" stroke="#8A3D00" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M388.33 109.31 L396.67 112.69" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M400.49 96.66 L406.51 103.34" fill="none" stroke="#8A3D00" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M400.49 96.66 L406.51 103.34" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M407.15 114.16 L415.85 111.84" fill="none" stroke="#8A3D00" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M407.15 114.16 L415.85 111.84" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="311" y="127" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">ribosome stops</text>
+    <text x="394.5" y="127" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">mRNA cut up</text>
+    <text x="302" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="309" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <text x="316" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+    <rect x="323.9" y="92.6" width="6.2" height="11" fill="#D55E00" stroke="#6A2F00" stroke-width="0.75" rx="1.5"/>
+    <text x="327" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">U</text>
+    <text x="334" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="341" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="352" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+    <text x="359" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+    <text x="366" y="101" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">G</text>
+  </g>
+  <text x="2" y="143" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <text x="14" y="143" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">hemoglobin</text>
+  <g id="hemoglobin-7">
+    <path d="M73.4 165 C73.77 167.5 73.46 171.04 72.11 173.14 C70.76 175.25 67.65 176.72 65.3 177.64 C62.95 178.57 60.5 178.6 58 178.71 C55.5 178.83 52.65 179.26 50.3 178.34 C47.95 177.41 45.04 175.37 43.89 173.14 C42.74 170.92 43.03 167.5 43.4 165 C43.77 162.5 44.98 160.37 46.13 158.14 C47.28 155.92 48.32 153.24 50.3 151.66 C52.28 150.09 55.5 148.6 58 148.71 C60.5 148.83 63.32 150.78 65.3 152.36 C67.28 153.93 68.52 156.04 69.87 158.14 C71.22 160.25 73.03 162.5 73.4 165 Z" fill="#ADE0D2" stroke="#00674B" stroke-width="0.75"/>
+    <text x="58" y="168.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">α</text>
+    <path d="M100.17 189 C99.97 191.5 97.94 194.16 96.4 196.16 C94.86 198.16 92.98 199.56 90.92 200.98 C88.85 202.4 86.5 204.35 84 204.68 C81.5 205.02 77.98 204.42 75.92 203 C73.85 201.58 72.56 198.49 71.6 196.16 C70.64 193.83 70.36 191.5 70.17 189 C69.97 186.5 69.46 183.49 70.42 181.16 C71.38 178.83 73.65 176.08 75.92 175 C78.18 173.92 81.5 174.35 84 174.68 C86.5 175.02 88.65 175.94 90.92 177.02 C93.18 178.1 96.04 179.16 97.58 181.16 C99.12 183.16 100.36 186.5 100.17 189 Z" fill="#ADE0D2" stroke="#00674B" stroke-width="0.75"/>
+    <text x="84" y="192.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">α</text>
+    <path d="M100.26 165 C100.4 167.5 98.98 170.76 97.41 172.74 C95.85 174.73 93.11 175.77 90.87 176.9 C88.64 178.03 86.5 179.15 84 179.51 C81.5 179.87 78.11 180.21 75.87 179.08 C73.64 177.95 71.52 175.09 70.59 172.74 C69.65 170.4 70.12 167.5 70.26 165 C70.4 162.5 70.5 160.09 71.43 157.74 C72.37 155.4 73.78 152.29 75.87 150.92 C77.97 149.55 81.5 149.15 84 149.51 C86.5 149.87 88.78 151.73 90.87 153.1 C92.97 154.47 95 155.76 96.57 157.74 C98.13 159.73 100.12 162.5 100.26 165 Z" fill="#008B65" stroke="#00674B" stroke-width="0.75"/>
+    <text x="84" y="168.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle" font-weight="bold">β</text>
+    <path d="M71.98 189 C71.72 191.5 71.22 193.75 70.23 196.06 C69.23 198.37 68.05 201.4 66.01 202.88 C63.97 204.35 60.5 205.18 58 204.88 C55.5 204.59 53.05 202.58 51.01 201.11 C48.97 199.63 47.28 198.08 45.77 196.06 C44.27 194.04 42.23 191.5 41.98 189 C41.72 186.5 42.74 183.08 44.25 181.06 C45.75 179.04 48.72 177.92 51.01 176.89 C53.3 175.87 55.5 175.18 58 174.88 C60.5 174.59 63.72 174.1 66.01 175.12 C68.3 176.15 70.76 178.75 71.75 181.06 C72.75 183.37 72.23 186.5 71.98 189 Z" fill="#008B65" stroke="#00674B" stroke-width="0.75"/>
+    <text x="58" y="192.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle" font-weight="bold">β</text>
+  </g>
+  <g id="hemoglobin-8">
+    <path d="M215 165 C215.37 167.5 215.06 171.04 213.71 173.14 C212.36 175.25 209.25 176.72 206.9 177.64 C204.55 178.57 202.1 178.6 199.6 178.71 C197.1 178.83 194.25 179.26 191.9 178.34 C189.55 177.41 186.64 175.37 185.49 173.14 C184.34 170.92 184.63 167.5 185 165 C185.37 162.5 186.58 160.37 187.73 158.14 C188.88 155.92 189.92 153.24 191.9 151.66 C193.88 150.09 197.1 148.6 199.6 148.71 C202.1 148.83 204.92 150.78 206.9 152.36 C208.88 153.93 210.12 156.04 211.47 158.14 C212.82 160.25 214.63 162.5 215 165 Z" fill="#ADE0D2" stroke="#00674B" stroke-width="0.75"/>
+    <text x="199.6" y="168.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">α</text>
+    <path d="M241.77 189 C241.57 191.5 239.54 194.16 238 196.16 C236.46 198.16 234.58 199.56 232.52 200.98 C230.45 202.4 228.1 204.35 225.6 204.68 C223.1 205.02 219.58 204.42 217.52 203 C215.45 201.58 214.16 198.49 213.2 196.16 C212.24 193.83 211.96 191.5 211.77 189 C211.57 186.5 211.06 183.49 212.02 181.16 C212.98 178.83 215.25 176.08 217.52 175 C219.78 173.92 223.1 174.35 225.6 174.68 C228.1 175.02 230.25 175.94 232.52 177.02 C234.78 178.1 237.64 179.16 239.18 181.16 C240.72 183.16 241.96 186.5 241.77 189 Z" fill="#ADE0D2" stroke="#00674B" stroke-width="0.75"/>
+    <text x="225.6" y="192.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">α</text>
+    <circle cx="240.02" cy="154.91" r="4.6" fill="#D55E00" stroke="#6A2F00" stroke-width="1"/>
+    <path d="M241.86 165 C242 167.5 240.58 170.76 239.01 172.74 C237.45 174.73 234.71 175.77 232.47 176.9 C230.24 178.03 228.1 179.15 225.6 179.51 C223.1 179.87 219.71 180.21 217.47 179.08 C215.24 177.95 213.12 175.09 212.19 172.74 C211.25 170.4 211.72 167.5 211.86 165 C212 162.5 212.1 160.09 213.03 157.74 C213.97 155.4 215.38 152.29 217.47 150.92 C219.57 149.55 223.1 149.15 225.6 149.51 C228.1 149.87 230.38 151.73 232.47 153.1 C234.57 154.47 236.6 155.76 238.17 157.74 C239.73 159.73 241.72 162.5 241.86 165 Z" fill="#008B65" stroke="#00674B" stroke-width="0.75"/>
+    <text x="225.6" y="168.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle" font-weight="bold">β</text>
+    <circle cx="185.18" cy="199.09" r="4.6" fill="#D55E00" stroke="#6A2F00" stroke-width="1"/>
+    <path d="M213.58 189 C213.32 191.5 212.82 193.75 211.83 196.06 C210.83 198.37 209.65 201.4 207.61 202.88 C205.57 204.35 202.1 205.18 199.6 204.88 C197.1 204.59 194.65 202.58 192.61 201.11 C190.57 199.63 188.88 198.08 187.37 196.06 C185.87 194.04 183.83 191.5 183.58 189 C183.32 186.5 184.34 183.08 185.85 181.06 C187.35 179.04 190.32 177.92 192.61 176.89 C194.9 175.87 197.1 175.18 199.6 174.88 C202.1 174.59 205.32 174.1 207.61 175.12 C209.9 176.15 212.36 178.75 213.35 181.06 C214.35 183.37 213.83 186.5 213.58 189 Z" fill="#008B65" stroke="#00674B" stroke-width="0.75"/>
+    <text x="199.6" y="192.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle" font-weight="bold">β</text>
+  </g>
+  <text x="256.6" y="152" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">Val</text>
+  <path d="M254.6 150 L241.6 154" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+  <g id="free-alpha-chains-9">
+    <path d="M333.72 169 C334.04 171.08 333.88 174.03 332.78 175.8 C331.68 177.57 329.1 178.87 327.14 179.63 C325.17 180.4 323.08 180.33 321 180.4 C318.92 180.46 316.6 180.78 314.64 180.02 C312.67 179.25 310.21 177.64 309.22 175.8 C308.23 173.96 308.41 171.08 308.72 169 C309.04 166.92 310.14 165.14 311.13 163.3 C312.12 161.46 312.99 159.3 314.64 157.98 C316.28 156.66 318.92 155.33 321 155.4 C323.08 155.46 325.49 157.05 327.14 158.37 C328.78 159.69 329.77 161.53 330.87 163.3 C331.97 165.07 333.41 166.92 333.72 169 Z" fill="#ADE0D2" stroke="#00674B" stroke-width="0.75"/>
+    <text x="321" y="172.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">α</text>
+    <path d="M353.61 161 C353.66 163.08 352.31 165.7 350.99 167.35 C349.67 168.99 347.53 169.87 345.7 170.87 C343.86 171.86 342.08 172.99 340 173.31 C337.92 173.63 335.03 173.78 333.2 172.79 C331.36 171.79 329.77 169.31 329.01 167.35 C328.24 165.38 328.55 163.08 328.61 161 C328.66 158.92 328.58 156.81 329.34 154.85 C330.1 152.88 331.42 150.3 333.2 149.21 C334.97 148.13 337.92 147.99 340 148.31 C342.08 148.63 343.92 150.05 345.7 151.13 C347.47 152.22 349.34 153.2 350.66 154.85 C351.98 156.49 353.55 158.92 353.61 161 Z" fill="#ADE0D2" stroke="#00674B" stroke-width="0.75"/>
+    <text x="340" y="164.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">α</text>
+    <path d="M373.08 170 C372.8 172.08 371.18 174.05 369.99 175.77 C368.8 177.49 367.63 179.04 365.96 180.32 C364.29 181.61 362.08 183.3 360 183.46 C357.92 183.63 355.13 182.61 353.46 181.33 C351.79 180.04 350.91 177.66 350.01 175.77 C349.11 173.88 348.36 172.08 348.08 170 C347.8 167.92 347.44 165.16 348.34 163.27 C349.24 161.38 351.52 159.47 353.46 158.67 C355.4 157.87 357.92 158.3 360 158.46 C362.08 158.63 364.02 158.88 365.96 159.68 C367.9 160.48 370.47 161.55 371.66 163.27 C372.85 164.99 373.36 167.92 373.08 170 Z" fill="#ADE0D2" stroke="#00674B" stroke-width="0.75"/>
+    <text x="360" y="173.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">α</text>
+    <path d="M344.32 186 C344 188.08 342.86 189.86 341.86 191.69 C340.87 193.52 339.98 195.66 338.34 196.98 C336.69 198.3 334.08 199.66 332 199.61 C329.92 199.56 327.48 197.99 325.84 196.67 C324.19 195.35 323.22 193.47 322.14 191.69 C321.05 189.92 319.64 188.08 319.32 186 C319 183.92 319.13 180.97 320.21 179.19 C321.3 177.42 323.87 176.09 325.84 175.33 C327.8 174.56 329.92 174.66 332 174.61 C334.08 174.56 336.37 174.26 338.34 175.02 C340.3 175.78 342.79 177.36 343.79 179.19 C344.78 181.02 344.64 183.92 344.32 186 Z" fill="#ADE0D2" stroke="#00674B" stroke-width="0.75"/>
+    <text x="332" y="189.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">α</text>
+    <path d="M363.43 187 C363.33 189.08 363.3 191.12 362.53 193.08 C361.75 195.04 360.54 197.62 358.79 198.75 C357.03 199.88 354.08 200.15 352 199.85 C349.92 199.54 348.04 198.03 346.29 196.9 C344.53 195.77 342.78 194.73 341.47 193.08 C340.16 191.43 338.53 189.08 338.43 187 C338.33 184.92 339.57 182.23 340.88 180.58 C342.18 178.93 344.43 178.06 346.29 177.1 C348.14 176.15 349.92 175.15 352 174.85 C354.08 174.54 356.93 174.29 358.79 175.25 C360.64 176.2 362.35 178.62 363.12 180.58 C363.9 182.54 363.53 184.92 363.43 187 Z" fill="#ADE0D2" stroke="#00674B" stroke-width="0.75"/>
+    <text x="352" y="190.2" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">α</text>
+    <text x="378" y="189" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">no β chains</text>
+  </g>
+  <text x="2" y="216" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">c</text>
+  <text x="14" y="216" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">how the molecules gather</text>
+  <g id="separate-molecules-10">
+    <circle cx="30.57" cy="239.52" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="36.48" cy="240.57" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="35.43" cy="246.48" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="29.52" cy="245.43" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="60.63" cy="227.77" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="65.23" cy="231.63" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="61.37" cy="236.23" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="56.77" cy="232.37" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="91.15" cy="246.21" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="96.79" cy="244.15" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="98.85" cy="249.79" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="93.21" cy="251.85" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="45.45" cy="267.01" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="47.99" cy="272.45" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="42.55" cy="274.99" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="40.01" cy="269.55" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="74.27" cy="261.75" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="80.25" cy="262.27" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="79.73" cy="268.25" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="73.75" cy="267.73" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="106.9" cy="270.9" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="112.1" cy="273.9" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="109.1" cy="279.1" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="103.9" cy="276.1" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="63.82" cy="290.26" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="68.74" cy="286.82" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="72.18" cy="291.74" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="67.26" cy="295.18" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="30.21" cy="294.15" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="35.85" cy="296.21" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="33.79" cy="301.85" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="28.15" cy="299.79" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="98.74" cy="293.82" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="102.18" cy="298.74" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="97.26" cy="302.18" r="3.6" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="93.82" cy="297.26" r="3.6" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <text x="71" y="322" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">stay apart in low oxygen</text>
+  </g>
+  <g id="fiber-11">
+    <circle cx="221.4" cy="254.34" r="4.4" fill="#B0E1D4" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="248" cy="231.56" r="4.4" fill="#6CBCA6" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="164.4" cy="231.53" r="4.4" fill="#6BBCA6" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="240.4" cy="254.49" r="4.4" fill="#6ABBA5" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="229" cy="231.44" r="4.4" fill="#ABDFD1" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="175.8" cy="254.58" r="4.4" fill="#ABDFD1" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="259.4" cy="254.6" r="4.4" fill="#AADFD0" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="210" cy="231.35" r="4.4" fill="#62B7A0" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="194.8" cy="254.66" r="4.4" fill="#60B79F" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="191" cy="231.31" r="4.4" fill="#A6DDCE" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="213.8" cy="254.7" r="4.4" fill="#A5DDCE" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="255.6" cy="231.3" r="4.4" fill="#58B39A" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="172" cy="231.3" r="4.4" fill="#57B399" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="232.8" cy="254.69" r="4.4" fill="#56B299" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="236.6" cy="231.33" r="4.4" fill="#A0DBCB" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="168.2" cy="254.66" r="4.4" fill="#A0DBCB" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="251.8" cy="254.64" r="4.4" fill="#9FDBCA" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="217.6" cy="231.41" r="4.4" fill="#4DAE94" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="187.2" cy="254.57" r="4.4" fill="#4CAE93" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="198.6" cy="231.52" r="4.4" fill="#9BD9C8" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="206.2" cy="254.45" r="4.4" fill="#9AD9C7" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="263.2" cy="231.64" r="4.4" fill="#44AA8E" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="179.6" cy="231.68" r="4.4" fill="#43A98D" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="225.2" cy="254.29" r="4.4" fill="#42A98D" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="244.2" cy="231.83" r="4.4" fill="#95D7C5" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="160.6" cy="231.87" r="4.4" fill="#95D7C5" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="160.6" cy="254.13" r="4.4" fill="#95D7C5" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="244.2" cy="254.08" r="4.4" fill="#94D7C4" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="225.2" cy="232.06" r="4.4" fill="#3AA588" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="179.6" cy="253.89" r="4.4" fill="#39A587" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="263.2" cy="253.84" r="4.4" fill="#38A487" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="206.2" cy="232.33" r="4.4" fill="#90D5C2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="198.6" cy="253.62" r="4.4" fill="#8FD5C2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="187.2" cy="232.63" r="4.4" fill="#30A182" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="217.6" cy="253.3" r="4.4" fill="#2FA081" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="251.8" cy="232.9" r="4.4" fill="#8BD3BF" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="168.2" cy="232.97" r="4.4" fill="#8BD3BF" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="236.6" cy="252.95" r="4.4" fill="#8AD3BF" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="232.8" cy="233.27" r="4.4" fill="#289D7D" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="172" cy="252.65" r="4.4" fill="#279D7C" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="255.6" cy="252.57" r="4.4" fill="#269C7C" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="213.8" cy="233.68" r="4.4" fill="#86D1BD" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="191" cy="252.23" r="4.4" fill="#86D1BC" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="194.8" cy="234.12" r="4.4" fill="#1F9978" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="210" cy="251.79" r="4.4" fill="#1E9977" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="259.4" cy="234.5" r="4.4" fill="#82D0BA" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="175.8" cy="234.59" r="4.4" fill="#82D0BA" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="229" cy="251.31" r="4.4" fill="#82CFBA" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="240.4" cy="234.99" r="4.4" fill="#189674" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="164.4" cy="250.91" r="4.4" fill="#179673" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="248" cy="250.8" r="4.4" fill="#179573" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="221.4" cy="235.52" r="4.4" fill="#7ECEB8" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="183.4" cy="250.38" r="4.4" fill="#7ECEB8" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="202.4" cy="236.07" r="4.4" fill="#11936F" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="202.4" cy="249.82" r="4.4" fill="#11936F" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="183.4" cy="236.64" r="4.4" fill="#7BCDB6" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="221.4" cy="249.24" r="4.4" fill="#7BCDB6" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="248" cy="237.12" r="4.4" fill="#0C916C" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="164.4" cy="237.24" r="4.4" fill="#0C906C" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="240.4" cy="248.64" r="4.4" fill="#0B906C" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="229" cy="237.74" r="4.4" fill="#78CCB5" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="175.8" cy="248.14" r="4.4" fill="#78CCB5" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="259.4" cy="248.01" r="4.4" fill="#78CCB5" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="210" cy="238.37" r="4.4" fill="#078E69" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="194.8" cy="247.5" r="4.4" fill="#078E69" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="191" cy="239.02" r="4.4" fill="#76CBB4" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="213.8" cy="246.85" r="4.4" fill="#76CBB3" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="255.6" cy="239.55" r="4.4" fill="#048D67" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="172" cy="239.69" r="4.4" fill="#048D67" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="232.8" cy="246.18" r="4.4" fill="#038D67" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="236.6" cy="240.23" r="4.4" fill="#74CBB3" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="168.2" cy="245.64" r="4.4" fill="#74CAB3" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="251.8" cy="245.5" r="4.4" fill="#74CAB3" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="217.6" cy="240.91" r="4.4" fill="#018C66" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="187.2" cy="244.95" r="4.4" fill="#018C66" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="198.6" cy="241.6" r="4.4" fill="#73CAB2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="206.2" cy="244.26" r="4.4" fill="#73CAB2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="263.2" cy="242.16" r="4.4" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="179.6" cy="242.3" r="4.4" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="225.2" cy="243.56" r="4.4" fill="#008B65" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="244.2" cy="242.86" r="4.4" fill="#73CAB2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="160.6" cy="243" r="4.4" fill="#73CAB2" stroke="#00674B" stroke-width="0.5"/>
+  </g>
+  <text x="212.6" y="220" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">fiber in low oxygen</text>
+  <g id="scalebar-12">
+    <line x1="273.6" y1="227" x2="273.6" y2="259" stroke="#1A1A1A" stroke-width="1"/>
+    <line x1="271.1" y1="227" x2="276.1" y2="227" stroke="#1A1A1A" stroke-width="0.75"/>
+    <line x1="271.1" y1="259" x2="276.1" y2="259" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="278.6" y="246" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">20 nm</text>
+  </g>
+  <line x1="204.6" y1="259" x2="190.6" y2="278" stroke="#6E6E6E" stroke-width="0.5"/>
+  <line x1="220.6" y1="259" x2="234.6" y2="278" stroke="#6E6E6E" stroke-width="0.5"/>
+  <g id="close-up-13">
+    <path d="M181.6 298 a31 31 0 1 0 62 0 a31 31 0 1 0 -62 0 Z" fill="#FFFFFF" stroke="none"/>
+    <g clip-path="url(#clip-14)">
+      <path d="M172.6 264 C176.93 265.67 193.1 269 198.6 274 C204.1 279 205.43 286.33 205.6 294 C205.77 301.67 205.1 313.67 199.6 320 C194.1 326.33 177.1 330 172.6 332 Z" fill="#008B65" stroke="#00674B" stroke-width="0.75"/>
+      <path d="M252.6 264 L224.6 273 C213.6 278 212.6 286 214.6 290 C226.6 288 226.6 306 214.6 304 C212.6 312 215.6 320 224.6 324 L252.6 332 Z" fill="#73CAB2" stroke="#00674B" stroke-width="0.75"/>
+      <path d="M203.6 293 L215.6 293 C224.6 292 224.6 302 215.6 301 L203.6 301 Z" fill="#D55E00" stroke="#6A2F00" stroke-width="0.75"/>
+    </g>
+    <path d="M181.6 298 a31 31 0 1 0 62 0 a31 31 0 1 0 -62 0 Z" fill="none" stroke="#6E6E6E" stroke-width="0.75"/>
+  </g>
+  <text x="174.6" y="293" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end">Val</text>
+  <path d="M175.6 291 L209.6 297" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+  <circle cx="209.6" cy="297" r="1.1" fill="#6E6E6E" stroke="none"/>
+  <text x="250.6" y="303" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">pocket</text>
+  <path d="M248.6 300 L222.6 298" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+  <circle cx="222.6" cy="298" r="1.1" fill="#6E6E6E" stroke="none"/>
+  <g id="marrow-cell-15">
+    <circle cx="350" cy="264" r="44" fill="#F6E7EF" stroke="#854F6D" stroke-width="1"/>
+    <circle cx="362" cy="254" r="20" fill="#B8D8E9" stroke="#005B8E" stroke-width="0.75"/>
+    <circle cx="324.38" cy="254.35" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="325.7" cy="254.83" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="328.26" cy="250.52" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="322.13" cy="256.7" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="324.59" cy="251.87" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="331.96" cy="253.76" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="330.36" cy="253.81" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="333.39" cy="280.2" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="333.35" cy="285.94" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="332.23" cy="284.93" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="333.71" cy="279.51" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="334.58" cy="283.73" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="330.01" cy="279.25" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="335.66" cy="282.78" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="364.19" cy="293.03" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="364.14" cy="293.37" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="360.95" cy="292.41" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="361.45" cy="293.48" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="365.79" cy="286.78" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="358.36" cy="287.74" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="366.65" cy="289.49" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="347.27" cy="229.41" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="346.07" cy="230.09" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="344.51" cy="231.68" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="346.84" cy="234.23" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="347.82" cy="234.43" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="349.56" cy="234.93" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="347.71" cy="228.3" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="381.61" cy="283.72" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="382.05" cy="280.55" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="380.14" cy="277.69" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="381.32" cy="280.59" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="375.85" cy="276.51" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="381.54" cy="283.92" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <circle cx="373.89" cy="282.4" r="3.3" fill="#ADE0D2" stroke="#00674B" stroke-width="0.5"/>
+    <text x="350" y="322" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">bone marrow cell</text>
+    <text x="402" y="232" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">α clumps</text>
+    <path d="M402 236 L381 279" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <circle cx="381" cy="279" r="1.1" fill="#6E6E6E" stroke="none"/>
+  </g>
+  <text x="2" y="345" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">d</text>
+  <text x="14" y="345" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">red blood cells</text>
+  <circle cx="35" cy="379" r="14.5" fill="#DEA8C6" stroke="#854F6D" stroke-width="0.75"/>
+  <circle cx="35" cy="379" r="7.25" fill="#ECCCDE" stroke="none"/>
+  <circle cx="71" cy="368" r="14.5" fill="#DEA8C6" stroke="#854F6D" stroke-width="0.75"/>
+  <circle cx="71" cy="368" r="7.25" fill="#ECCCDE" stroke="none"/>
+  <circle cx="107" cy="381" r="14.5" fill="#DEA8C6" stroke="#854F6D" stroke-width="0.75"/>
+  <circle cx="107" cy="381" r="7.25" fill="#ECCCDE" stroke="none"/>
+  <circle cx="63" cy="395" r="14.5" fill="#DEA8C6" stroke="#854F6D" stroke-width="0.75"/>
+  <circle cx="63" cy="395" r="7.25" fill="#ECCCDE" stroke="none"/>
+  <g id="sickle-cell-16" transform="translate(182.6 372) rotate(-20)">
+    <path d="M-27 4 C-17 -15 17 -15 27 4 C13 -3 -13 -3 -27 4 Z" fill="#DEA8C6" stroke="#854F6D" stroke-width="0.75"/>
+    <path d="M-19 0 C-8 -9 8 -9 19 0" fill="none" stroke="#00674B" stroke-width="1"/>
+    <path d="M-13 -2.5 C-5 -6.5 5 -6.5 13 -2.5" fill="none" stroke="#00674B" stroke-width="1"/>
+  </g>
+  <g id="sickle-cell-17" transform="translate(241.6 378) rotate(28)">
+    <path d="M-27 4 C-17 -15 17 -15 27 4 C13 -3 -13 -3 -27 4 Z" fill="#DEA8C6" stroke="#854F6D" stroke-width="0.75"/>
+    <path d="M-19 0 C-8 -9 8 -9 19 0" fill="none" stroke="#00674B" stroke-width="1"/>
+    <path d="M-13 -2.5 C-5 -6.5 5 -6.5 13 -2.5" fill="none" stroke="#00674B" stroke-width="1"/>
+  </g>
+  <g id="sickle-cell-18" transform="translate(209.6 397) rotate(-5)">
+    <path d="M-27 4 C-17 -15 17 -15 27 4 C13 -3 -13 -3 -27 4 Z" fill="#DEA8C6" stroke="#854F6D" stroke-width="0.75"/>
+    <path d="M-19 0 C-8 -9 8 -9 19 0" fill="none" stroke="#00674B" stroke-width="1"/>
+    <path d="M-13 -2.5 C-5 -6.5 5 -6.5 13 -2.5" fill="none" stroke="#00674B" stroke-width="1"/>
+  </g>
+  <circle cx="334" cy="373" r="10.5" fill="#F1D9E6" stroke="#854F6D" stroke-width="0.75"/>
+  <circle cx="334" cy="373" r="5.25" fill="#FBF4F8" stroke="none"/>
+  <circle cx="370" cy="388" r="10.5" fill="#F1D9E6" stroke="#854F6D" stroke-width="0.75"/>
+  <circle cx="370" cy="388" r="5.25" fill="#FBF4F8" stroke="none"/>
+  <text x="71" y="416" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">disc shaped</text>
+  <text x="212.6" y="416" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">stiff and curved</text>
+  <text x="354" y="416" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">small, pale and few</text>
 </svg>

@@ -19,9 +19,9 @@ Session counts assume sessions of 45 minutes and are suggestions. Shorten them b
 | 2 | From gene to protein | 2 | Find the reading frame |
 | 3 | Principles of inheritance | 2 | Predict, then simulate 16 families |
 | 4 | Family trees and patterns of inheritance | 2 | Draw a family tree |
-| 5 | Genetic variants and their effects | 2 | Mutate a message |
-| 6 | Complex traits: genes and environment | 2 | Dice heights |
-| 7 | Population genetics and human ancestry | 2 | Bag of alleles |
+| 5 | Genetic variants and their effects | 2 | Predict, then mutate a real gene |
+| 6 | Complex traits: genes and environment | 2 | Build a trait, then measure its heritability |
+| 7 | Population genetics and human ancestry | 2 | Predict drift, then simulate it |
 | 8 | Genetic testing and counseling | 2 | Draw the risk |
 | 9 | Gene editing, privacy and ethics | 2 | Where do you stand? |
 | 10 | Case study: one family at the genetics clinic | 2 | Counseling role-play |
@@ -338,25 +338,24 @@ Students read the description that the mother of the affected girl gives at the 
 1. Use the terms variant, mutation and SNP correctly, and explain why most variants are harmless.
 2. Classify a single-letter change as silent, missense or nonsense, and predict its effect on the protein.
 3. Explain why insertions and deletions can cause a frameshift, and why some do not.
-4. Explain how a variant outside the codons can change how much protein is made.
-5. Describe how new variants arise and how cells repair damaged DNA.
+4. Explain how a variant outside the codons, such as a false splice site, can change how much protein is made.
+5. Describe how new variants arise, explain why some letters change more often than others, and link repair pathways to diseases.
 6. Distinguish inherited, de novo and somatic variants, and say which can be passed on to children.
 
 ### Timing
 
-- Reading: 20 minutes
-- Activity: 15 minutes
-- Quiz and practice cases: 15 minutes
+- Reading: 35 minutes
+- Activity: 25 minutes
+- Quiz and practice cases: 15 to 20 minutes
+- Concept questions, problems and data interpretation: about 75 minutes, best set as homework or for a second session
 
 ### Activity
 
-**Mutate a message**
-
-Materials: paper and a pen; six small cards. Write "change one letter" on two, "add one letter" on two and "delete one letter" on two.
+**Predict, then mutate a real gene.** Materials: two or three dice, paper and the codon table in Chapter 2.
 
 Safety: No hazards.
 
-Students write a sentence of five three-letter words, such as THE DOG SAW THE CAT. A partner draws a card and applies it to one letter. The student copies the new letters out in blocks of three from the first letter and reads the result. Together they decide which kind of variant they made: missense, nonsense, frameshift or in-frame. They then swap roles and ask which kind of change did the most damage to the sentence. There is no fixed answer, but the chapter's sentence example shows that a frameshift garbles every word after the change.
+Students change one random letter at a time in 36 letters of *HBB* and classify the result. Of all 108 possible changes, 29 are silent (27%), 76 missense (70%) and 3 nonsense (3%). In 24 tries, students can expect about 6, 17 and 1, and about half of all groups see no nonsense change. Of the 29 silent changes, 28 lie at the third letter of a codon, where the code is redundant. In real genomes, there are about 0.9 changes of an amino acid for each silent change, not 2.6. Many changes of an amino acid reduce health or fertility, so natural selection has removed them (Chapter 7). In step 5, ClinVar lists c.20A>T, c.20del and c.19G>T as pathogenic and c.21G>A as likely benign. Without internet access, students write down their predictions and compare them with these classes.
 
 ### Discussion questions
 
@@ -368,7 +367,7 @@ Students write a sentence of five three-letter words, such as THE DOG SAW THE CA
 
 1. A change that swaps one amino acid for another is called ______. A change that creates a stop codon is called ______. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 2. In sickle cell anemia the codon GAG becomes GTG. In a common form of β-thalassemia the codon CAG becomes TAG. Name the kind of change in each case. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-3. Delete the C from THE CAT ATE THE RAT, then regroup the letters in threes. Write the result and name this kind of variant. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+3. Delete the first A from ACT CCT GAG GAG AAG, then regroup the letters in threes. Write the result and name this kind of variant. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 4. Which kind of variant (inherited, de novo or somatic) cannot be passed on to children, and why? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 5. Why can deleting three letters be less damaging than deleting one? Give the example from the chapter. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 6. A variant in an intron of *HBB* does not change any codon. How can it still cause β-thalassemia? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -378,7 +377,7 @@ Students write a sentence of five three-letter words, such as THE DOG SAW THE CA
 ::: {.callout-note collapse="true" title="Worksheet answers"}
 1. Missense, and nonsense.
 2. Sickle cell: missense (glutamate becomes valine). β-thalassemia: nonsense (glutamine becomes a stop codon).
-3. THE ATA TET HER AT. This is a frameshift.
+3. CTC CTG AGG AGA AG. This is a frameshift.
 4. A somatic variant. It arises in a body cell later in life and is not in the eggs or sperm.
 5. Deleting three letters keeps the rest of the sequence in frame, so only one amino acid is lost. For example, F508del in the *CFTR* gene removes one phenylalanine, whereas deleting one letter shifts the reading frame.
 6. It can create a false cutting site, so that most of the RNA is spliced wrongly. Too little normal β-globin is then made.
@@ -390,25 +389,26 @@ Students write a sentence of five three-letter words, such as THE DOG SAW THE CA
 
 1. Distinguish traits shaped mostly by one gene from traits shaped by many genes.
 2. Explain why many genes of small effect produce a smooth, bell-shaped spread of values.
-3. Give examples of the environment changing a trait, including a trait controlled by one gene.
-4. Say what heritability measures, and what it does not.
+3. Give examples of the environment changing a trait, including a trait controlled by one gene, and define gene–environment interaction.
+4. Estimate heritability from twin correlations, state the assumptions, and say what heritability does not measure.
 5. Explain what a family history of a common disease means for a person's own risk.
 6. Explain why eye color and earlobe shape are not simple one-gene traits.
 7. Describe what epigenetic marks are, without overstating what they do.
 
 ### Timing
 
-- Reading: 15 minutes
-- Activity: 15 minutes
-- Quiz and practice cases: 10 minutes (the three practice cases may need a further session)
+- Reading: 35 minutes
+- Activity: 25 minutes
+- Quiz and practice cases: 15 to 20 minutes
+- Concept questions, problems and data interpretation: about 75 minutes, best set as homework or for a second session
 
 ### Activity
 
-**Dice heights.** Materials: five ordinary dice per group, paper and a pen. The class also needs a place to combine tallies and draw bar charts.
+**Build a trait, then measure its heritability.** Materials: ten coins of one kind and four of another for each group, paper, and a calculator or spreadsheet.
 
 Safety: No hazards.
 
-Students roll one die 20 times and tally the results, then roll five dice together 20 times and tally the totals (between 5 and 30). After combining tallies and drawing a bar chart for each, they compare the shapes. One die gives the flat shape. The sum of five dice gives most results in the middle and few at the ends. Treating each die as one gene that adds to height, the five-dice chart looks more like the heights of real people. Results will vary between groups.
+Each coin adds a variance of 1/4. The genetic variance is therefore 2.5, the environmental variance 1, and heritability 2.5 ÷ 3.5 = 0.71. Results differ widely between groups. With 40 people, most lie between about 0.5 and 1.0, so small studies measure heritability poorly. If everyone gets 3 extra points, the mean rises by 3 and heritability stays the same, as with Dutch height. If everyone gets the same environment, heritability becomes 1, although nobody's genes changed.
 
 ### Discussion questions
 
@@ -421,7 +421,7 @@ Students roll one die 20 times and tally the results, then roll five dice togeth
 1. What is the name for a trait shaped by many genes together with the environment? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 2. Why do many genes of small effect produce a smooth bell curve rather than a few groups? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 3. What does a baby with PKU eat to prevent most of the brain damage? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-4. Heritability of adult height in men is about 0.9. Does this mean 90% of one man's height comes from his genes? Explain. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. Heritability of adult height in men has been estimated at about 0.9. Does this mean 90% of one man's height comes from his genes? Explain. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 5. What do epigenetic marks change: the DNA letters or which genes a cell uses? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 6. A man's mother has type 2 diabetes. Does this mean that he will develop it? Explain. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -440,25 +440,27 @@ Students roll one die 20 times and tally the results, then roll five dice togeth
 
 ### Objectives
 
-1. Define allele frequency and calculate it from a simple count.
+1. Define allele frequency, calculate it from a count, and predict genotype frequencies with the Hardy–Weinberg principle.
 2. Describe how mutation, natural selection, genetic drift and migration change allele frequencies.
 3. Explain lactase persistence and protection against malaria as examples of natural selection.
-4. Explain why chance changes allele frequencies faster in small populations, and what a founder effect is.
+4. Explain why chance changes allele frequencies faster in small populations, calculate how fast drift removes variation, and explain founder effects.
 5. Explain why most human genetic variation lies within populations, and what ancestry tests can and cannot tell you.
+6. Explain what haplotypes and linkage disequilibrium are.
 
 ### Timing
 
-- Reading: 20 minutes
-- Activity: 20 minutes
-- Quiz and practice cases: 15 minutes (plan a second session if all three practice cases are used)
+- Reading: 40 minutes
+- Activity: 25 minutes
+- Quiz and practice cases: 15 to 20 minutes
+- Concept questions, problems and data interpretation: about 75 minutes, best set as homework or for a second session
 
 ### Activity
 
-**Bag of alleles.** Materials: a paper bag per group; 50 beads or paper slips of each color for the larger run (10 of each for the small run).
+**Predict drift, then simulate it.** Materials: paper and random digits (ten-sided dice, a printed table or R).
 
-Safety: Beads are a choking hazard for young children. Use paper slips instead if needed.
+Safety: No hazards.
 
-Each group starts with 5 beads of each color (frequency 0.5 for each allele), draws 10 times with replacement, refills the bag to match the 10 draws, and repeats for 10 generations, recording the counts each time. Groups then compare results and, if time allows, repeat with 50 beads and 50 draws per generation. The chapter's point is drift: by chance alone, allele frequencies change and an allele can disappear, and chance matters more in small populations. Individual results will differ between groups.
+The chance that the allele is lost or fixed after 10 generations is 53% with 10 copies, so about 11 of 20 populations, half of them lost and half fixed. The expected average stays at 0.5. With 40 copies, the chance is only about 2%. Most students predict too little change in the small populations. In step 5, a single migrant can bring the lost allele back, so even a little migration works against drift.
 
 ### Discussion questions
 
@@ -483,7 +485,7 @@ Each group starts with 5 beads of each color (frequency 0.5 for each allele), dr
 2. Mutation, natural selection, genetic drift and migration.
 3. Carriers (one copy) are protected against severe malaria. This heterozygote advantage keeps both alleles in the population.
 4. 20 people. Chance has the biggest effect in small populations.
-5. About 93 to 95%.
+5. About 85 to 95%, depending on the kind of variant and on the groups compared.
 :::
 
 ## Chapter 8: Genetic testing and counseling {.unnumbered}

@@ -1176,15 +1176,15 @@ In the online version, each quiz question gives instant feedback on every option
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question 5.4.** Answer A.
+**Question 5.4.** Answer B.
 
 ```{=typst}
 ]
 ```
 
-- A. Deleting one letter shifts the reading frame, so every codon after it is misread. Correct. Deleting three letters removes one codon and leaves the rest of the frame intact.
-- B. One letter is always more important than three. Any single letter can matter. What matters here is what happens to the letters after the deletion.
-- C. Deleting three letters is always harmless. Not always. *CFTR* F508del deletes three letters and causes cystic fibrosis, because the missing amino acid matters.
+- A. The larger deletion does more damage. Size is a poor guide. Three letters are one codon, and the rest is read correctly.
+- B. The deletion of one letter shifts the reading frame and soon leads to a stop codon. Correct. The chain ends after 18 amino acids.
+- C. Both leave the reading frame intact. Only the deletion of a multiple of three does.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -1215,6 +1215,128 @@ In the online version, each quiz question gives instant feedback on every option
 - C. It is cut short by an early stop codon. That is a nonsense variant, which changes a codon.
 
 ```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 5.1.** A codon is also part of the RNA sequence that the cell reads when it cuts out introns. The change makes a site inside exon 1 look like the start of the intron. Part of the RNA is cut there, 16 letters too early, and gives no normal protein. To test this, put the gene with and without the change into cultured cells and compare the lengths and sequences of the mRNA. "Silent" describes the amino acid, not the effect.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 5.2.** The early stop at codon 40 is recognized, and most of the mRNA is destroyed. Little faulty protein is made, and the other copy is enough. A stop in the last exon escapes this control. The cell makes a lot of a shortened, unstable β-globin that clumps and destroys young red cells. One such copy is enough to cause disease, so the condition is dominant. A faulty protein can do more harm than no protein.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 5.3.** Fathers pass on more new variants than mothers, and the number rises with their age, as the claim predicts. But sperm-producing cells keep dividing after puberty, whereas egg cells stop dividing before birth. If copying were the only cause, the ratio of father to mother should rise steeply with age. It hardly changes. The number also rises with the mother's age, although her egg cells no longer divide. Damage that builds up over time and is not repaired can explain both.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 5.4.** The patient inherits two copies of a repair gene that do not work, one from each parent. Damage from sunlight then stays in the skin cells and is copied, so somatic variants build up quickly in genes that control growth. The inherited variants raise the rate, and the somatic ones cause the tumor. Sunlight does not reach the brain, so it cannot explain the damage there. The repair pathway must also deal with damage that arises inside the body.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 5.1.**
+
+```{=typst}
+]
+```
+
+1. Divide by three and round up. The codons are 16, 18, 20 and 27.
+2. The first gives TAG, a nonsense variant in place of tryptophan. The second gives TAG, a nonsense variant in place of lysine. The third gives AGC, a missense variant from asparagine to serine. The fourth gives AAG, a missense variant from glutamate to lysine. It is hemoglobin E, which is common in Southeast Asia.
+3. p.(Trp16Ter), p.(Lys18Ter), p.(Asn20Ser) and p.(Glu27Lys).
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 5.2.**
+
+```{=typst}
+]
+```
+
+1. 1.20 × 10⁻⁸ × 2 × 2.63 × 10⁹ = 63.
+2. 15 × 1.51 = 23 more. Nearly all of them are harmless.
+3. 2 × 1.12 × 10⁻⁷ × 130 million = 29 children a year.
+4. When the variant is a transition at a CpG site. The same change arises again and again, so it may be new in each family. Comparing the DNA around the variant can settle the question.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 5.3.**
+
+```{=typst}
+]
+```
+
+1. Yes. 18 is a multiple of three.
+2. GCC CTG GGC AGC TAT TTT CCC ACC CTT AGG CTG CTG gives Ala–Leu–Gly–Ser–Tyr–Phe–Pro–Thr–Leu–Arg–Leu–Leu. No stop codon appears.
+3. With 19 extra letters, the frame shifts and the chain ends early. With 18, the chain has six more amino acids, and the rest is unchanged. Such a chain may still fail to fold, so an in-frame change is not always harmless.
+4. About 10% with two copies, about 55% in a carrier (half of 100% plus half of 10%), and none with two codon 40 variants. The splicing variant is therefore β⁺, and the codon 40 variant is β⁰. The real share of correct splicing differs between studies.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 5.4.**
+
+```{=typst}
+]
+```
+
+1. 1,200 letters with two typical copies, both 1,200 and 1,401 in a carrier, and only 1,401 with two sickle cell copies.
+2. CCTAAGG is still cut, because N can be A. CCTGAAG and CCTGGGA are not cut.
+3. One copy carried c.20del. The missing A destroys the site, as the sickle cell variant does, but the result is a frameshift. The other copy kept the site and had another β⁰ variant.
+4. The test shows that the site is lost, not why. It cannot tell a harmless silent variant or a frameshift from the sickle cell variant, and it does not see hemoglobin C. A positive result must be confirmed by sequencing or by examining the hemoglobin.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Data 5.1.** (Which letters change most often?)
+
+```{=typst}
+]
+```
+
+1. At CpG sites, 855 ÷ (2 × 78 × 48.8 million) = 1.12 × 10⁻⁷. Elsewhere, 2,489 ÷ (2 × 78 × 2,583 million) = 6.18 × 10⁻⁹. The rate is 18 times higher.
+2. 48.8 ÷ 2,632 = 1.9% of the letters, but 855 ÷ 4,933 = 17% of the new variants.
+3. One third, because each letter can change in three ways and one of them is a transition. The table gives 3,344 ÷ 4,933 = 68%.
+4. The sequence reads TAC GGG, so the changed G belongs to a CpG site, and G to A is a transition. The same letter is therefore changed again and again. But sperm-producing cells with the variant also multiply faster than their neighbors, which raises the number further.
+
+```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
@@ -1224,8 +1346,8 @@ In the online version, each quiz question gives instant feedback on every option
 ]
 ```
 
-1. Lysine (Lys). GAG codes for glutamate, and AAG codes for lysine.
-2. A missense variant. One amino acid is replaced by another.
+1. G to A is a transition. A to T is a transversion.
+2. The fibers form because valine, which avoids water, fits into a pocket on the next molecule. A charged amino acid such as lysine mixes well with water and does not fit there.
 3. No. Neither copy of the gene makes typical β-globin. The child has a form of sickle cell disease, usually slightly milder than with two sickle cell alleles [@piel2013]. Each parent is healthy because the other copy of the gene is typical.
 
 ```{=typst}
@@ -1290,15 +1412,15 @@ In the online version, each quiz question gives instant feedback on every option
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question 6.3.** Answer A.
+**Question 6.3.** Answer B.
 
 ```{=typst}
 ]
 ```
 
-- A. Adult height. Correct. Height is shaped by thousands of variants, each with a small effect, plus the environment.
-- B. Huntington disease. Huntington disease is caused by a variant in one gene, *HTT* (Chapter 4).
-- C. Sickle cell anemia. Sickle cell anemia is caused by one variant in one gene, *HBB* (Chapter 5).
+- A. Genes explain most of the variation. Then identical twins would be much more alike than non-identical twins.
+- B. The environment that twins share explains most of it. Correct. 2 × (0.89 − 0.87) = 0.04, so genes explain little, although relatives are very alike.
+- C. Chance explains most of it. Then neither kind of twin would be alike.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -1343,6 +1465,129 @@ In the online version, each quiz question gives instant feedback on every option
 - C. The number of chromosomes in a cell. Epigenetic marks do not add or remove chromosomes.
 
 ```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 6.1.** The difference per copy falls from 0.46 to 0.32 kg/m², a reduction of 30%, so the effect is weaker but not gone. *FTO* is also one of many genes with variants linked to BMI, not "the" gene. People were not assigned to be active. Active people may also eat differently, and most people reported their own activity.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Concept 6.2.**
+
+```{=typst}
+]
+```
+
+1. The correlation of identical twins rises for a reason that is not genetic, so the estimate is too high.
+2. The parents carry similar alleles for height. Non-identical twins then share more than half, and their correlation rises. The estimate is too low, while the shared environment seems too large.
+3. It compares only ordinary siblings. How much DNA a pair shares is decided by chance in meiosis, and the parents do not know it.
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 6.3.** The observations are right, and the conclusion is wrong. Regression works in both directions, so it cannot be a change over time. A group chosen for extreme values also had extreme luck, which its relatives do not share. The spread is renewed in each generation, because the shuffle of alleles and the environment differ for each child.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 6.4.** The genetics stayed the same. The sample grew twelvefold, so smaller effects rise above the line. With more people, still more regions would pass, although fewer are left to find. If most of the genome is linked to height, a link alone says little. The size of the effect and the way it works matter more.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 6.1.**
+
+```{=typst}
+]
+```
+
+1. Women have 2 × (0.84 − 0.49) = 0.70, 2 × 0.49 − 0.84 = 0.14 and 1 − 0.84 = 0.16. Men have 0.90, −0.03 and 0.13.
+2. The shared environment in men, −0.03, because a variance cannot be negative. Chance in the correlations can cause it. Combinations of alleles, such as dominance, also make non-identical twins less than half as alike as identical twins. The published model set this share to 0.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 6.2.**
+
+```{=typst}
+]
+```
+
+1. 43.7 ÷ 49.3 = 0.89.
+2. 43.7 ÷ 46.5 = 0.94.
+3. 43.7 ÷ 54.9 = 0.80.
+4. 0.89, because adding a constant changes the mean and not the variance.
+5. No. The genetic variance can be the same. Only its share changes, because the environment varies more.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 6.3.**
+
+```{=typst}
+]
+```
+
+1. There are 21 groups, from 0 to 20 tall alleles. The middle holds 20! ÷ (10! × 10!) ÷ 2²⁰ = 184,756 ÷ 1,048,576 = 17.6%.
+2. (190 + 20 + 1) ÷ 1,048,576 = 0.0002, so about 200 in a million.
+3. Children of couple 1 can have 0 to 20, although each extreme has a chance of only 1 in 1,048,576. All children of couple 2 have exactly 10. Parents with the same phenotype can have very different genotypes, and so very different children.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 6.4.**
+
+```{=typst}
+]
+```
+
+1. 0.36 × 2.063 = 0.74 and 0.36 × 2.665 = 0.96.
+2. 1.645 − 0.74 = 0.90, so 18.4%. 2.326 − 0.96 = 1.37, so 8.5%. The exact values are 17% and 7%, because the siblings of patients vary a little less than the population.
+3. The chances are about 3.7 times and 8.5 times as high.
+4. This is wrong. Both diseases have the same heritability. The relative risk is higher mainly because the usual chance is lower. The sibling's own chance is lower for the rarer disease.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Data 6.1.** (How often do both twins have diabetes?)
+
+```{=typst}
+]
+```
+
+1. Identical twins have (2 × 291 + 716) ÷ 27,940 = 4.6%, and non-identical twins (2 × 195 + 1,619) ÷ 40,392 = 5.0%. If one group had much more diabetes, its pairs would agree more often for that reason alone.
+2. Identical twins have a chance of 582 ÷ (582 + 716) = 45%, and non-identical twins of 390 ÷ (390 + 1,619) = 19%. Both are far above 5%.
+3. Genes explain 2 × (0.76 − 0.41) = 0.70, the shared environment 2 × 0.41 − 0.76 = 0.06, and the individual environment 1 − 0.76 = 0.24.
+4. The 72% describes differences in liability in a population. The chance for the twin of a patient is 45%, so more than half of these twins did not have diabetes at the time of the study. Much of the data was self-reported, some twins will develop diabetes later, and the twins came from Europe and Australia only.
+
+```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
@@ -1353,8 +1598,9 @@ In the online version, each quiz question gives instant feedback on every option
 ```
 
 1. The two numbers come from different models. When men and women are compared with the same model, the ranges are nearly the same. The model decides whether the effect of a shared home is counted separately or as part of the genes.
-2. No. Heritability depends on the group and its environment, and the estimate also depends on the model.
-3. No. Heritability describes differences *within* a group. It says nothing about the cause of differences *between* groups, which could come from genes, the environment or both. The Dutch rise over 150 years shows how much the environment can change average height.
+2. In women, where the model with a shared environment fitted better in four of eight groups. Food, childhood illnesses or family income could be part of it.
+3. No. Heritability depends on the group and its environment, and the estimate also depends on the model.
+4. No. Heritability describes differences *within* a group. It says nothing about the cause of differences *between* groups, which could come from genes, the environment or both. The Dutch rise over 150 years shows how much the environment can change average height.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -1383,6 +1629,7 @@ In the online version, each quiz question gives instant feedback on every option
 1. Both are *Bb*. The son has blue eyes, so he is *bb*, and he got one *b* from each parent. Both parents have brown eyes, so each also has a *B*.
 2. 1 in 4, as in any cross between two *Bb* parents (Chapter 3).
 3. This variant explains only part of the variation in eye color. Other genes also affect how much pigment the iris makes, so some people have an eye color that the simple model does not predict.
+4. 14 of 1,932, or 0.7%. Yes, it is rare but possible, because other variants matter too. Eye color cannot show who a child's parents are.
 
 ## Population genetics and human ancestry {.unnumbered}
 
@@ -1424,9 +1671,9 @@ In the online version, each quiz question gives instant feedback on every option
 ]
 ```
 
-- A. 0.1. Correct. 10 out of 100 copies is 0.1, or 10%.
-- B. 0.2. Count copies, not people. 50 people have 100 copies of the gene.
-- C. 10. 10 is the number of copies. The frequency is the share of all copies, which is 10 out of 100.
+- A. 0.20. Correct. There are 2 × 4 + 32 = 40 copies of *a* among 200.
+- B. 0.36. This is the share of people with at least one copy.
+- C. 0.40. There are 40 copies, but 200 in total, not 100.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -1446,15 +1693,15 @@ In the online version, each quiz question gives instant feedback on every option
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question 7.5.** Answer A.
+**Question 7.5.** Answer B.
 
 ```{=typst}
 ]
 ```
 
-- A. 20 people. Correct. Chance has the biggest effect in small populations.
-- B. 2,000 people. Drift happens here too, but more slowly than in a smaller population.
-- C. 2 million people. In a very large population, chance changes in allele frequency are tiny.
+- A. All stayed near 0.5. An average can hide large differences.
+- B. They moved apart, and many lost or fixed the allele. Correct. Drift has no direction, so gains and losses cancel out in the average.
+- C. The allele fell a little in all of them. Selection would do this. Here some rose to 1 and others fell to 0.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -1467,8 +1714,128 @@ In the online version, each quiz question gives instant feedback on every option
 ```
 
 - A. Between continents. Only a small share of the variation lies between major groups.
-- B. Between neighboring countries. Allele frequencies change gradually from place to place, without sharp borders.
+- B. Between neighboring countries. Neighboring populations share most of their variants, and allele frequencies usually change gradually with distance.
 - C. Between people within the same population. Correct. This is one reason why race is a poor guide to a person's genes.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Concept 7.1.**
+
+```{=typst}
+]
+```
+
+No. If the two always occur together, everybody has both or neither, however many people are tested. Useful evidence is a population in which crossing over has separated the two, or an experiment. In cells, one can test which letter changes the activity of the *LCT* promoter. Such tests supported −13910T [@lewinsky2005].
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 7.2.** The two axes hold only 4.7% of the variation, so most differences between people are not on the plot. The pattern also depends on the sample. With 25 people from each region, the second axis shows something else, although nobody's DNA changed. Gaps can also appear because people who live between the sampled places were not included. The plot shows that ancestry leaves a trace in allele frequencies, not that there are types of people.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 7.3.** One variant says very little. An allele with a frequency of 0.4 in one place and 0.5 in another tells almost nothing about one person. But small differences at hundreds or thousands of variants add up, and together they can point to a region. Both facts come from the same data [@witherspoon2007]. A likely region of origin still says little about any single trait or about the person's health.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 7.4.** With a frequency of 0.004, about 0.8% of people carry −13910T, so the test calls almost everybody unable to digest milk. With −13915G, 1 − 0.43² = 82% are expected to carry a persistence allele. About four of five answers are therefore wrong. A variant that is a good marker in one population can be useless in another.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 7.1.**
+
+```{=typst}
+]
+```
+
+1. (64 + 53) ÷ 198 = 0.591.
+2. 34.6, 47.9 and 16.6.
+3. 0.19 + 0.55 + 0.40 = 1.14, which is below 3.84 (P = 0.29). The counts fit. There is one degree of freedom, because the frequency was estimated from the same data.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 7.2.**
+
+```{=typst}
+]
+```
+
+1. 1 − 0.999⁴⁰ = 3.9%.
+2. The frequency is 1/40 = 0.025, so 1 in 1,600 children would have two copies, against 1 in 1,000,000.
+3. (39/40)⁴⁰ = 36%. Most founder groups carry no copy, and many lose it. We hear about the few in which it stayed.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 7.3.**
+
+```{=typst}
+]
+```
+
+1. 0.5 × (31/32)¹⁹ = 0.274.
+2. The 19th root of 0.162 ÷ 0.5 is 0.942. So 1/(2*N*) = 0.058, and *N* is about 9.
+3. Some flies left many offspring and others none, so fewer than 16 passed on their alleles equally. This number is the **effective population size**. In most populations it is smaller than the number of individuals.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 7.4.**
+
+```{=typst}
+]
+```
+
+1. *t* = 1, so *s* = 0.12 ÷ 0.88 = 0.136.
+2. 1 ÷ (1 − 0.136) = 1.16, so it is 16% higher.
+3. 14 have two copies. 774 have none, and 0.136 × 774 = 106 of these are lost.
+4. 0.12 ÷ 2.2 = 0.055, so 2 × 0.055 × 0.945 = 10% are carriers, down from 21%.
+5. Nearly all copies are in healthy carriers, so the allele becomes rarer only slowly, and children with the disease will need care for many generations. Migration also takes the allele to places that never had malaria.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Data 7.1.** (One variant, five samples)
+
+```{=typst}
+]
+```
+
+1. The frequencies are 0.72, 0.74, 0.59, 0.46 and 0.09, and 0.51 in all together. In Europe, the frequency falls from north to south, with large steps between the samples.
+2. The expected numbers are 129.8, 251.4 and 121.8, and the chi-square value is 33. There are far too few *CT*. People with different frequencies were mixed, and they do not form one population. This is known as the **Wahlund effect**.
+3. Yes. Any variant that differs from north to south would seem linked, even with no effect on the disease. Compare people from the same region, or take the region into account in the analysis.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -1481,7 +1848,7 @@ In the online version, each quiz question gives instant feedback on every option
 ```
 
 1. Cyprus lies in the Mediterranean, a former malaria region. Carriers were protected against malaria, so the variants were favored by selection (heterozygote advantage).
-2. Without malaria, carriers no longer have an advantage. But the variants are lost mainly through people with two copies, who are ill, and these people are few. Most copies are in healthy carriers, who pass them on as before. The variants therefore become rarer only very slowly.
+2. Without malaria, carriers no longer have an advantage. But the variants are lost mainly through people with two copies, who are ill, and these people are few. Most copies are in healthy carriers, who pass them on as before. The variants therefore become rarer only very slowly. If nobody with two copies has children, a frequency *q* falls to *q* ÷ (1 + 10*q*) in ten generations. With 12% carriers, *q* is 0.064 and becomes 0.039, so about 7.5% are still carriers after some 250 years.
 3. Testing mostly reduces the number of affected births, because couples who are both carriers can make informed choices (Chapter 8). It changes the carrier rate much less, because carriers still have children. The fall in the estimate may also reflect better measurement and migration.
 
 ```{=typst}
@@ -1496,7 +1863,8 @@ In the online version, each quiz question gives instant feedback on every option
 
 1. Drift, in the form of a **founder effect**. The founder arrived by migration, but it was chance that one founder carried the variant and that their descendants became a large part of the population.
 2. In the large Dutch population, one person's variant stayed rare. Only in the small founding population in South Africa did one carrier make up a large share of the gene pool.
-3. Nearly all of them are distant relatives who inherited the variant from the same ancestor. A later study supports this. In 14 of 15 families, the variant lay among the same neighboring markers. In the last family, it probably arose separately [@groenewald1998].
+3. Nearly all of them are distant relatives who inherited the variant from the same ancestor.
+4. The same letter can change twice, in unrelated people. A long haplotype that is the same around it is very unlikely by chance, so it points to one ancestor. In the last family, the variant probably arose separately.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -1511,6 +1879,7 @@ In the online version, each quiz question gives instant feedback on every option
 1. *CC*. Persistence is dominant, so anyone with a *T* could digest milk.
 2. *CT*. He can digest milk, so he has at least one *T*. His mother could only pass on *C*, so his *T* came from his father.
 3. 1 in 2. The son passes on either his *T* or his *C*. The woman is *CC*, so each child who inherits the *T* will be able to digest milk as an adult.
+4. The man is *TT* or *CT*. The chance that he is *CT* is 0.403 ÷ (0.518 + 0.403) = 0.44, and half of the children of a *CT* man get his *C*. So the chance is 1 − 0.44 ÷ 2 = 0.78.
 
 ## Genetic testing and counseling {.unnumbered}
 

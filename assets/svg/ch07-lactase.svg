@@ -1,52 +1,406 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="356" viewBox="0 0 760 356" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
-<title id="t">Same ability, different variants</title>
-<desc id="d">Three panels, one each for Europe, Arabia and East Africa. In each, a different variant (negative 13910 T in Europe, negative 13915 G in Arabia, negative 14010 C and others in East Africa) leads to an enhancer that keeps the LCT gene on in adults, and then to adults who digest milk. The same ability arose separately in each region.</desc>
-<defs>
-<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker>
-</defs>
-<text x="380" y="34" font-size="22" font-weight="700" text-anchor="middle">Same ability, different variants</text>
-<g id="panel-europe">
-<rect x="10" y="62" width="236" height="276" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
-<rect x="10" y="62" width="236" height="40" rx="6" fill="#f1f3f5" stroke="#000" stroke-width="2"/>
-<text x="128" y="89" font-size="18" font-weight="700" text-anchor="middle">Europe</text>
-<rect x="26" y="118" width="204" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="128" y="143" font-size="18" font-weight="700" text-anchor="middle">−13910T</text>
-<path d="M128 166 V210" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="26" y="216" width="204" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="128" y="239" font-size="16" text-anchor="middle">enhancer keeps <tspan font-style="italic">LCT</tspan></text>
-<text x="128" y="260" font-size="16" text-anchor="middle">on in adults</text>
-<path d="M128 274 V296" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="26" y="300" width="204" height="30" fill="#e6f1f8" stroke="#000" stroke-width="2"/>
-<text x="128" y="321" font-size="16" font-weight="700" text-anchor="middle">adults digest milk</text>
-</g>
-<g id="panel-arabia">
-<rect x="262" y="62" width="236" height="276" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
-<rect x="262" y="62" width="236" height="40" rx="6" fill="#f1f3f5" stroke="#000" stroke-width="2"/>
-<text x="380" y="89" font-size="18" font-weight="700" text-anchor="middle">Arabia</text>
-<rect x="278" y="118" width="204" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="380" y="143" font-size="18" font-weight="700" text-anchor="middle">−13915G</text>
-<path d="M380 166 V210" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="278" y="216" width="204" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="380" y="239" font-size="16" text-anchor="middle">enhancer keeps <tspan font-style="italic">LCT</tspan></text>
-<text x="380" y="260" font-size="16" text-anchor="middle">on in adults</text>
-<path d="M380 274 V296" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="278" y="300" width="204" height="30" fill="#e6f1f8" stroke="#000" stroke-width="2"/>
-<text x="380" y="321" font-size="16" font-weight="700" text-anchor="middle">adults digest milk</text>
-</g>
-<g id="panel-east-africa">
-<rect x="514" y="62" width="236" height="276" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
-<rect x="514" y="62" width="236" height="40" rx="6" fill="#f1f3f5" stroke="#000" stroke-width="2"/>
-<text x="632" y="89" font-size="18" font-weight="700" text-anchor="middle">East Africa</text>
-<rect x="530" y="118" width="204" height="54" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="632" y="143" font-size="18" font-weight="700" text-anchor="middle">−14010C</text>
-<text x="632" y="164" font-size="16" text-anchor="middle">and others</text>
-<path d="M632 180 V210" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="530" y="216" width="204" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="632" y="239" font-size="16" text-anchor="middle">enhancer keeps <tspan font-style="italic">LCT</tspan></text>
-<text x="632" y="260" font-size="16" text-anchor="middle">on in adults</text>
-<path d="M632 274 V296" stroke="#000" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="530" y="300" width="204" height="30" fill="#e6f1f8" stroke="#000" stroke-width="2"/>
-<text x="632" y="321" font-size="16" font-weight="700" text-anchor="middle">adults digest milk</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 418" width="425.2pt" height="418pt">
+  <defs>
+    <clipPath id="clip-7"><path d="M2 162 L423 162 L423 416.1 L2 416.1 Z"/></clipPath>
+    <pattern id="hatch-D55E00-45-26-F0C7A6" patternUnits="userSpaceOnUse" width="2.6" height="2.6" patternTransform="rotate(45)"><rect width="2.6" height="2.6" fill="#F0C7A6"/><line x1="0" y1="0" x2="0" y2="2.6" stroke="#D55E00" stroke-width="1.6"/></pattern>
+    <pattern id="hatch-008662-0-24-99D8C7" patternUnits="userSpaceOnUse" width="2.4" height="2.4" patternTransform="rotate(0)"><rect width="2.4" height="2.4" fill="#99D8C7"/><line x1="0" y1="0" x2="0" y2="2.4" stroke="#008662" stroke-width="1.4"/></pattern>
+    <pattern id="dots-E8C3D7" patternUnits="userSpaceOnUse" width="3" height="3"><rect width="3" height="3" fill="#E8C3D7"/><circle cx="1.5" cy="1.5" r="0.8" fill="#5C364B"/></pattern>
+  </defs>
+  <text x="2" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <g id="gene-map-1">
+    <line x1="14" y1="46" x2="418" y2="46" stroke="#6E6E6E" stroke-width="1"/>
+    <g id="gene-MCM6-2">
+      <rect x="28.97" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="44.12" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="54.56" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="60.88" y="40" width="1.05" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="69.85" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="71.75" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="76.44" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="86.6" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="100.51" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="106.57" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="111.28" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="127.98" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="133.67" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="147.88" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="155.43" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="162.62" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="178.33" y="40" width="5.58" height="12" fill="#0072B2" stroke="none"/>
+      <path d="M36.37 43.4 L39.37 46 L36.37 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <path d="M90.37 43.4 L93.37 46 L90.37 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <path d="M117.37 43.4 L120.37 46 L117.37 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <path d="M171.37 43.4 L174.37 46 L171.37 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <text x="40" y="65" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-style="italic">MCM6</text>
+    </g>
+    <g id="gene-LCT-3">
+      <rect x="194.18" y="40" width="2.75" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="210.99" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="225.78" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="249.65" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="257.67" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="274.66" y="40" width="3.03" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="296.14" y="40" width="2.71" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="308.61" y="40" width="6.52" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="319.54" y="40" width="1.13" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="329.39" y="40" width="1.22" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="333.29" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="347.26" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="358.5" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="372.66" y="40" width="0.9" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="389.04" y="40" width="0.94" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="393.6" y="40" width="0.96" height="12" fill="#0072B2" stroke="none"/>
+      <rect x="398.88" y="40" width="2.92" height="12" fill="#0072B2" stroke="none"/>
+      <path d="M201.58 43.4 L204.58 46 L201.58 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <path d="M219.58 43.4 L222.58 46 L219.58 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <path d="M228.58 43.4 L231.58 46 L228.58 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <path d="M237.58 43.4 L240.58 46 L237.58 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <path d="M264.58 43.4 L267.58 46 L264.58 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <path d="M282.58 43.4 L285.58 46 L282.58 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <path d="M336.58 43.4 L339.58 46 L336.58 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <path d="M363.58 43.4 L366.58 46 L363.58 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <path d="M381.58 43.4 L384.58 46 L381.58 48.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+      <text x="297.99" y="65" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-style="italic">LCT</text>
+    </g>
+    <rect x="134.12" y="37" width="3.2" height="18" fill="#D55E00" stroke="#1A1A1A" stroke-width="0.6"/>
+    <path d="M135.72 35 C143.72 19 186.18 19 194.18 34" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+    <path d="M194.58 39 L189.78 32.5 L195.98 31 Z" fill="#1A1A1A" stroke="none"/>
+    <text x="130.72" y="31" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end">enhancer</text>
+    <text x="199.18" y="31" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" xml:space="preserve"><tspan font-style="italic">LCT</tspan><tspan> promoter</tspan></text>
+    <g id="scalebar-4">
+      <line x1="355" y1="12" x2="397.08" y2="12" stroke="#1A1A1A" stroke-width="1"/>
+      <line x1="355" y1="9.5" x2="355" y2="14.5" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="397.08" y1="9.5" x2="397.08" y2="14.5" stroke="#1A1A1A" stroke-width="0.75"/>
+      <text x="376.04" y="22" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle"></text>
+    </g>
+    <text x="351" y="15" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">10 kb</text>
+  </g>
+  <g id="zoom-5">
+    <path d="M134.12 55 L14 77" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <path d="M137.32 55 L411 77" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <rect x="14" y="77" width="397" height="79" fill="none" stroke="#6E6E6E" stroke-width="0.5" rx="3"/>
+    <text x="403" y="90" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end" xml:space="preserve"><tspan>120 letters of </tspan><tspan font-style="italic">MCM6</tspan><tspan> intron 13</tspan></text>
+  </g>
+  <g id="sequence-6">
+    <text x="34" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="39.95" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="45.9" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="51.85" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="57.8" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="63.75" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="69.7" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="75.65" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <rect x="78.5" y="100.4" width="6.2" height="11.4" fill="#E8A673" stroke="#1A1A1A" stroke-width="0.6"/>
+    <text x="81.6" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <rect x="84.45" y="100.4" width="6.2" height="11.4" fill="#E8A673" stroke="#1A1A1A" stroke-width="0.6"/>
+    <text x="87.55" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="93.5" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="99.45" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="105.4" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="111.35" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="117.3" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="123.25" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="129.2" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="135.15" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="141.1" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="147.05" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="153" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="158.95" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="164.9" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="170.85" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="176.8" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="182.75" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="188.7" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="194.65" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="200.6" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="206.55" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="212.5" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="218.45" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="224.4" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="230.35" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="236.3" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="242.25" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="248.2" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="254.15" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="260.1" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="266.05" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="272" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="277.95" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="283.9" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="289.85" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="295.8" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="301.75" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="307.7" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="313.65" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="319.6" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="325.55" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="331.5" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="337.45" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="343.4" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="349.35" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="355.3" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="361.25" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="367.2" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="373.15" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="379.1" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="385.05" y="109" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="34" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="39.95" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="45.9" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="51.85" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="57.8" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="63.75" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="69.7" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="75.65" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="81.6" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="87.55" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="93.5" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="99.45" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="105.4" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="111.35" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="117.3" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="123.25" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="129.2" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="135.15" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="141.1" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="147.05" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="153" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="158.95" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="164.9" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="170.85" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="176.8" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="182.75" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="188.7" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="194.65" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="200.6" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="206.55" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="212.5" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="218.45" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="224.4" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="230.35" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="236.3" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="242.25" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="248.2" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="254.15" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="260.1" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="266.05" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="272" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="277.95" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="283.9" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <rect x="286.75" y="137.4" width="6.2" height="11.4" fill="#E8A673" stroke="#1A1A1A" stroke-width="0.6"/>
+    <text x="289.85" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="295.8" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="301.75" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="307.7" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <text x="313.65" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <rect x="316.5" y="137.4" width="6.2" height="11.4" fill="#E8A673" stroke="#1A1A1A" stroke-width="0.6"/>
+    <text x="319.6" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="325.55" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="331.5" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <rect x="334.35" y="137.4" width="6.2" height="11.4" fill="#E8A673" stroke="#1A1A1A" stroke-width="0.6"/>
+    <text x="337.45" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="343.4" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="349.35" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="355.3" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">G</text>
+    <text x="361.25" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="367.2" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="373.15" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">T</text>
+    <text x="379.1" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">C</text>
+    <text x="385.05" y="146" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8" fill="#1A1A1A" text-anchor="middle">A</text>
+    <path d="M57.8 93 L81.6 99.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="57.8" y="90" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">−14010 C</text>
+    <path d="M117.3 93 L87.55 99.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="117.3" y="90" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">−14009 G</text>
+    <path d="M248.2 130 L289.85 136.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="248.2" y="127" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">−13915 G</text>
+    <path d="M313.65 130 L319.6 136.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="313.65" y="127" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">−13910 T</text>
+    <path d="M379.1 130 L337.45 136.6" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="379.1" y="127" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">−13907 G</text>
+    <text x="25" y="109" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end" font-weight="bold">5′</text>
+    <text x="394.05" y="146" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" font-weight="bold">3′</text>
+  </g>
+  <g id="land-8" clip-path="url(#clip-7)">
+    <path d="M418.41 355.48 L419.87 361.29 L421.66 361 L423.73 362.71 L426.48 372.49 L432.48 375.66 L434.85 380.86 L437.17 380.7 L437.72 383.33 L443.57 389.38 L444.73 395.94 L443.02 402.62 L438.86 407.82 L436.11 413.27 L435.43 417.38 L434.29 417.96 L430.26 418.35 L426.08 420.29 L426.53 421.3 L424.21 419.1 L422.29 419.34 L422.72 418.28 L419.32 420.5 L413.97 419.39 L409.84 416.7 L409.71 414.58 L407.8 412.66 L408.58 412.18 L405.81 412.74 L406.64 411.31 L405.58 409.25 L404.57 411.6 L402.53 411.84 L405.18 407.82 L404.8 405.4 L403.44 407.94 L399.43 411.11 L395.85 405.33 L388.06 402.79 L374.9 404.73 L368.07 408.82 L359.6 408.77 L355.29 411.24 L351.2 411.24 L347.4 409.47 L347.35 407.68 L349.09 406.88 L349.14 403.25 L343.09 390.06 L344.45 390.69 L343.46 388.51 L345.4 390.18 L343.39 385.7 L344.75 379.65 L345.2 380.96 L351.68 376.53 L362.5 373.99 L365.9 370.39 L365.67 368.04 L367.46 366.34 L368.95 368.96 L369.08 365.81 L372 366.25 L371.07 366.01 L371.17 364.05 L372.73 363.92 L372.18 363.25 L373.49 363.15 L374.17 361.07 L375.15 361.63 L375.23 360.39 L378.78 360.51 L380.65 362.25 L380.32 363.66 L381.61 362.3 L384.25 363.2 L384.81 362.45 L383.62 361.38 L386.75 356.64 L392.02 355.89 L390.13 353.62 L397.87 356.06 L400.11 355.19 L399.56 356.11 L400.51 356.62 L401.67 355.5 L402.71 356.45 L401.47 358.58 L400.13 358.75 L398.92 362.67 L410.92 369.39 L412.49 368.69 L413.95 365.45 L415.87 353.06 L416.97 352.57 L418.41 355.48 Z M379.46 324.5 L381.88 322.76 L380.8 324.79 L382.41 326.03 L379.87 325.83 L381.23 328.71 L379.36 327.14 L378.71 323.8 L380.24 321.24 L379.46 324.5 Z M-6.65 154.93 L-8.64 156.07 L-13.13 156.02 L-12.17 154.96 L-6.65 154.93 Z M353.19 306.14 L358.79 299.7 L359.19 301.15 L353.19 306.14 Z M366.28 298.44 L367.84 299.24 L365.14 301.13 L364.82 297.88 L366.28 298.44 Z M367.87 304.63 L366.05 303.11 L367.46 300.33 L368.98 300.47 L367.87 304.63 Z M371.5 299.12 L372.66 299.43 L372.63 302.07 L371.5 299.12 Z M373.19 296.24 L374.47 299.77 L373.66 299.67 L370.79 296.14 L373.19 296.24 Z M361.74 293.94 L363.86 294.88 L362.9 296.94 L360.83 294.11 L361.74 293.94 Z M406.71 346.57 L404.47 346.86 L406.11 344.56 L407.77 344.93 L406.71 346.57 Z M384.56 333.51 L386.62 334.13 L387.23 335.9 L382.03 334.55 L379.89 335.03 L380.65 333.51 L384.56 333.51 Z M366.98 347.4 L359.75 348 L359.65 346.94 L361.51 346.5 L365.82 347.44 L367.16 346.14 L366.98 347.4 Z M360 349.24 L362.07 350.86 L359.98 350.86 L357.35 349.6 L360 349.24 Z M355.54 346.69 L357.28 346.65 L357.71 347.64 L353.4 348.41 L351.88 348.36 L352.01 347.2 L354.86 347.69 L354.33 346.28 L355.54 346.69 Z M324.81 330.6 L326.75 332.78 L326.37 333.99 L324.2 332.15 L322.51 331.33 L324.81 330.6 Z M184.19 159.12 L179.27 159.73 L180.86 158.35 L184.19 159.12 Z M209.85 157.33 L205.39 157.04 L206.22 156.02 L209.85 157.33 Z M117.59 240.55 L123.74 241.11 L119.98 242.03 L116.93 241.23 L117.59 240.55 Z M116.5 232.28 L118.29 233.03 L119.45 234.31 L118.49 234.31 L115.14 232.54 L116.5 232.28 Z M144.33 240.43 L143.3 241.88 L139.87 242.71 L138.89 241.67 L144.33 240.43 Z M89.15 191.55 L87.36 194.02 L85.37 191.94 L88.27 190.75 L89.15 191.55 Z M378.38 346.94 L371.14 351.12 L369.18 351.17 L369.33 349.82 L373.03 347.49 L378.38 346.94 Z M415.89 147.72 L419.09 149.34 L411.38 148.84 L415.89 147.72 Z M375.13 304.01 L376.56 309.01 L375.58 311.29 L374.32 308.99 L373.74 312.86 L370.59 311.48 L370.59 308.65 L368.75 307.78 L368.52 308.63 L366.58 307.78 L365.09 309.79 L365.88 307.13 L368.62 305.51 L369.43 307.05 L370.46 306.72 L373.84 304.76 L373.77 302.94 L375.13 304.01 Z M362.75 281.5 L365.7 281.89 L366.33 285.13 L363.48 289.49 L364.44 292.27 L369.61 293.07 L368.93 293.53 L370.41 295.61 L369.4 295.34 L366.38 292.85 L366.53 294.64 L364.46 292.83 L361.59 293.16 L362.35 291.11 L361.44 290.55 L361.09 291.59 L360.18 290.62 L359.4 287.21 L360.91 287.57 L361.49 281.77 L362.75 281.5 Z M393.93 328.33 L395.55 328.62 L395.75 332.15 L397.89 334.62 L405.13 330.14 L423.83 337.18 L424.89 339.63 L430.06 341.85 L430.08 342.77 L427.94 343.33 L432.03 348.46 L433.59 348.41 L435.28 350.78 L437.75 351.34 L436.41 352.33 L429.98 350.93 L425.6 346.11 L419.6 344.61 L419.92 345.99 L415.97 346.4 L418.92 347.76 L417.08 349.14 L413.24 348.87 L410.7 345.73 L407.6 346.5 L407.24 344.11 L408.33 343.96 L406.87 343.35 L406.21 340.31 L403.54 338.54 L395.19 335.8 L394.87 333.94 L392.52 336.39 L392.12 334.52 L390.15 333.31 L394.51 332.9 L395.07 331.64 L391.01 331.98 L390.05 330.34 L387.71 329.9 L391.21 327.43 L393.93 328.33 Z M372.3 324.14 L369.43 325.81 L360.76 325.57 L360.05 327.6 L361.67 329.88 L363.96 328.57 L368.62 328.45 L363.4 331.11 L367.21 337.18 L364.14 338.15 L364.06 336.46 L362.27 335.18 L362.47 333.02 L360.63 333.7 L361.06 340.09 L359.27 340.33 L358.36 339.41 L358.69 335.15 L356.98 334.21 L360.66 324.21 L362.7 323.34 L369.88 324.5 L372.56 322.45 L372.3 324.14 Z M328.14 341.1 L331.44 342.99 L335.85 343.38 L336.86 342.1 L341.17 343.33 L342.35 345.1 L345.88 345.41 L346.36 347.69 L345.56 347.4 L325.84 344.4 L325.99 343.62 L322.84 342.85 L324.88 340.86 L328.14 341.1 Z M300.71 313.9 L303.38 313.95 L310.87 321.26 L312.2 321.09 L316.99 324.96 L315.99 326.03 L318.33 325.4 L319.11 326.44 L318.23 327.96 L320.55 329.08 L321.28 332.85 L323.17 332.32 L324.43 333.55 L324.05 340.64 L321.25 339.92 L321.15 340.84 L315.96 336.6 L307.44 325.71 L306.03 322.06 L298.19 315.04 L297.66 313.03 L300.71 313.9 Z M351.93 310.37 L352.99 309.77 L354.15 311.19 L353.67 312.33 L354.93 311.92 L354.86 312.74 L358.11 313.56 L355.59 314.48 L356.32 315.96 L353.67 316.57 L354.38 317.63 L352.56 317.8 L355.11 320.95 L354.4 321.65 L357.4 324.19 L354.71 323.9 L353.82 328.42 L351.76 329.08 L350.55 334.13 L348.03 336.02 L346.49 336.6 L345.71 334.4 L344.12 334.93 L342.4 333.65 L339.58 335.15 L339.03 333.55 L335.42 333.75 L332.04 324.36 L333.83 321.65 L337.84 323.17 L338.57 319.93 L342.3 318.91 L344.88 315.48 L348.46 314.53 L351.93 310.37 Z M228.31 142.06 L212.15 144.31 L205.01 146.27 L200.22 149.17 L194.35 149.05 L192.99 148.04 L197.17 146.42 L199.9 145.16 L198.43 144.65 L211.74 141.96 L228 140.2 L231.26 140.92 L228.31 142.06 Z M196.92 149.15 L199.72 149.42 L197.12 150.99 L196.87 152.47 L202.74 155.39 L192.63 154.86 L194 154.43 L192.11 153.46 L188.07 153.55 L187.14 152.49 L190.11 151.59 L190.87 150.7 L189.94 150.46 L191.98 149.37 L196.92 149.15 Z M417.35 194.94 L418.71 201.62 L422.27 208.42 L420.03 207.23 L418.03 207.71 L416.85 211.03 L418.66 213.88 L416.9 213.55 L415.64 215.43 L415.01 214.15 L415.97 202.61 L414.58 200.07 L414.98 197.48 L416.77 197.21 L416.27 195.2 L417.35 194.94 Z M420.03 219.79 L422.29 220.25 L423.93 219.28 L423.35 220.9 L425.09 221.56 L420.4 222.79 L418.56 224.92 L411.61 223.56 L413.12 225.5 L410.62 226.3 L409.97 223.83 L411.38 221.77 L413.85 221.82 L414.61 216.69 L420.03 219.79 Z M413.5 226.44 L415.39 231.14 L412.82 234.24 L411.83 238.88 L412.59 240.12 L411.28 241.42 L409.99 242.08 L409.97 240.26 L407.47 242.78 L407.17 241.57 L405.83 242.83 L402.98 242.88 L402.33 241.74 L402.45 243.51 L399.56 245.51 L398.12 244.26 L398.7 242.71 L395.19 243 L391.01 243.51 L390.61 244.67 L387.5 244.33 L387.58 243.43 L392.55 240.63 L399.81 240.53 L402.43 236.1 L403.64 235.76 L402.58 236.73 L403.46 237.62 L406.16 236.49 L409.89 232.47 L410.32 228.14 L411.38 226.78 L413.22 227.63 L413.52 226.83 L412.41 226.74 L413.5 226.44 Z M396.18 243.65 L397.13 244.72 L395.72 246.09 L394.34 245.47 L392.24 247.31 L391.54 246.07 L390.3 245.88 L392.6 244.04 L396.18 243.65 Z M388.14 245.25 L389.47 245.25 L390.25 246.89 L388.56 250.57 L386.93 251.49 L387.2 249.92 L386.67 251.1 L385.69 250.84 L385.69 249.24 L386.8 247.62 L385.79 246.26 L386.04 247.43 L384.61 247.74 L384.2 245.88 L387 244.45 L388.14 245.25 Z M362.52 271.82 L361.84 273.42 L360.15 270.54 L362.09 266.74 L363.81 265.38 L364.84 266.13 L362.52 271.82 Z M337.01 278.18 L334.82 281.98 L333.56 282.47 L331.44 281.19 L332.9 278.45 L337.01 278.18 Z M259.09 302.82 L260.93 303.88 L263.85 308.92 L263.27 311 L260.95 312.09 L259.39 311.68 L258.78 310.03 L258.41 306.76 L259.36 303.38 L260.22 303.62 L259.09 302.82 Z M182.35 356.64 L184.72 363.8 L184.04 365.18 L182.65 364.12 L181.9 370.94 L176.4 386.55 L172.19 388.42 L168.48 387.06 L166.52 380.48 L168.16 377.07 L169.52 373.87 L168.23 369.1 L169.49 365.86 L176.2 363.9 L176.83 362.3 L178.37 362.06 L178.32 359.62 L180.48 358.67 L180.48 356.66 L181.52 355.79 L182.35 356.64 Z M81.74 227.63 L81.56 231.77 L79.27 232.35 L79.02 230.15 L78.18 227.56 L80.73 226.71 L81.74 227.63 Z M81.36 222.96 L80.63 226.42 L79.39 224.82 L79.42 223.59 L81.36 222.96 Z M96.74 234.07 L95.55 237.77 L89.63 235.64 L88.82 235.04 L89.55 234.16 L96.74 234.07 Z M49.62 184.94 L47.05 187.22 L52.97 187.48 L49.12 190.17 L50.73 190.44 L47.91 190.8 L52.04 191.28 L54.36 194.19 L57.26 195.59 L57.76 196.82 L55.8 196.56 L58.14 197.48 L57.59 198.52 L60.66 198.49 L61.87 199.58 L58.52 202 L60.99 202.7 L58.22 203.67 L49.9 203.82 L43.29 205.44 L46.9 202.68 L49.55 202.63 L51.34 201.35 L47.65 201.71 L44.2 201.01 L47 199.92 L47.13 198.49 L45.66 198.76 L46.7 197.96 L50.53 197.55 L50.23 195.44 L48.41 194.52 L49.8 193.58 L45.08 194.21 L44.43 193.48 L45.92 191.19 L44.28 191.31 L44.65 190.56 L43.02 192.66 L44.38 189.2 L42.01 189.3 L44.81 184.82 L49.62 184.94 Z M39.36 193.31 L42.01 192.93 L43.67 194.67 L41.45 195.9 L42.26 198.47 L41.5 200.12 L32.91 202 L31.95 201.69 L33.26 201.03 L31.29 201.03 L32.83 200.12 L35.33 199.07 L32.45 199.34 L34.95 197.79 L32.02 197.31 L33.31 196.34 L32.1 195.25 L35.91 195.3 L36.97 194.33 L35.38 194.23 L36.61 193.1 L39.36 193.31 Z M18.29 166.28 L20.66 165.92 L19.34 166.6 L23.13 168 L23.18 169.16 L11.33 173.01 L0.36 172.09 L3.03 170.16 L-3.12 169.6 L0.99 168.87 L1.97 168.07 L-4.25 167.98 L-1.25 167.44 L-2.61 167.2 L-1.66 166.4 L0.89 167.06 L-0.24 165.78 L3.49 166.77 L2.86 167.52 L4.19 168.61 L6.51 166.6 L8.33 167.4 L9.94 166.4 L11.73 167.49 L11.33 166.45 L13.22 166.94 L16.5 165.58 L18.29 166.28 Z M97.19 160.64 L95.38 161.32 L93.41 161.37 L96.31 160.5 L97.52 158.9 L97.19 160.64 Z M-18.04 124.34 L-7.58 125.07 L-23.29 125.75 L-5.87 125.31 L2.78 126.47 L-17.89 128 L-3.77 128.85 L3.66 127.95 L3.94 129.09 L-0.82 131.07 L7.97 128.99 L28.65 129.43 L15.21 131.58 L17.28 131.92 L15.89 132.35 L6.66 132.94 L9.59 134.94 L4.19 136.2 L2.68 138.5 L8.33 138.48 L5.88 139.13 L10.97 139.59 L11.23 140.41 L0.46 140.95 L8.28 143.22 L8.23 144.62 L1.42 144.77 L8.83 146.15 L1.19 146.75 L6.11 147.84 L5.76 148.71 L1.12 149.25 L-6.87 147.84 L-5.03 148.67 L-12.02 149.56 L-3.37 148.91 L1.9 150.09 L1.27 152.03 L-4.63 149.8 L-9.75 150.58 L-5.08 150.14 L-5.87 151.47 L2.1 152.95 L0.79 153.82 L2.63 153.58 L3.21 155.88 L1.04 156.05 L0.89 155.08 L-1.35 156.07 L-4.45 154.21 L-10.63 153.22 L-7.43 154.3 L-14.13 154.76 L-13.3 155.47 L-15.82 156.1 L-9.65 156.05 L-11.56 157.18 L-6.9 156.31 L1.27 157.09 L-9.29 160.35 L-20.64 161.85 L-24.04 160.94 L-23.61 162.02 L-29.84 165.8 L-32.97 165.78 L-32.36 166.5 L-37.71 167.83 L-36.52 166.11 L-38.74 165.9 L-37.71 166.21 L-39.65 166.82 L-38.84 167.54 L-43.81 167.9 L-42.49 168.56 L-46.13 169.16 L-43.83 170.52 L-47.36 170.95 L-44.94 171.37 L-44.76 172.33 L-46.88 173.95 L-48.85 173.59 L-47.49 174.17 L-48.19 174.73 L-50.79 174.78 L-48.8 175.14 L-48.7 176.86 L-49.91 177.2 L-51.04 180.1 L-53.26 179.91 L-51.34 180.56 L-51.75 181.53 L-56.94 180.88 L-55.33 179.76 L-58.63 179.86 L-58.18 178.41 L-63.12 179.62 L-64.6 178.53 L-66.8 177.51 L-65.64 176.33 L-69.39 175.38 L-68.06 174 L-69.57 174.54 L-72.47 172.26 L-69.24 171.17 L-72.57 171.44 L-72.12 170.57 L-68.89 169.99 L-71.01 168.78 L-70.55 169.87 L-73.78 170.83 L-74.99 168.46 L-71.33 167.37 L-76.65 167.83 L-77.06 166.67 L-71.69 164.71 L-77.69 166.48 L-77.21 165.27 L-74.61 164.71 L-77.89 164.44 L-78.17 163.4 L-70.12 163.14 L-78.02 163.09 L-76.53 161.49 L-71.64 161.2 L-77.11 161.27 L-76.25 160.52 L-71.44 160.55 L-70.6 160.09 L-71.74 160.21 L-71.31 159.27 L-69.34 159.17 L-71.31 159.07 L-69.39 157.09 L-80.01 155.47 L-70.3 156.19 L-73.05 154.72 L-71.16 154.74 L-76.17 154.3 L-73.07 153.09 L-77.26 153.34 L-76.5 152.78 L-77.79 151.45 L-77.31 152.59 L-78.57 153.63 L-82.68 153.41 L-80.79 151.45 L-82.7 151.23 L-80.54 150.21 L-82.88 149.88 L-81.92 149.1 L-83.96 148.54 L-83.31 148.06 L-84.29 147.17 L-86.81 147.17 L-84.37 146.2 L-90.19 144.21 L-90.07 143.39 L-102.09 141.79 L-114.77 142.42 L-117.7 141.67 L-114.24 141.07 L-121.91 140.05 L-109.7 138.86 L-117.37 139.08 L-125.84 136.93 L-108.85 135.07 L-104.33 132.72 L-111.04 132.77 L-111.44 131.97 L-97.43 130.23 L-96.82 128.72 L-94.88 128.31 L-85.28 129.67 L-91.93 128.1 L-80.06 127.27 L-77.84 127.73 L-77.56 128.97 L-76.2 127.35 L-67.43 128.31 L-70.96 127.2 L-68.69 126.98 L-55.3 128.65 L-54.29 126.98 L-57.39 126.31 L-46.83 126.31 L-58.93 125.55 L-44.28 124.9 L-38.74 125.7 L-40.23 124.8 L-37.63 124.49 L-18.04 124.34 Z M102.79 182.98 L104.25 182.84 L103.57 183.51 L98.33 184.65 L100.12 185.01 L97.8 190.51 L94.54 190.73 L93.18 192.49 L89.96 192.47 L88.9 190.34 L89.93 189.54 L84.18 181.94 L83.12 183.76 L81.56 183.51 L78.06 185.84 L74.43 186.03 L71.55 184.7 L71.6 183.76 L73.49 183.78 L72.31 183.54 L73.65 182.45 L70.49 183.39 L70.67 182.42 L75.11 180.13 L70.44 182.23 L71.81 181.07 L70.42 180.27 L71.7 179.69 L70.37 179.81 L70.09 178.84 L76.62 178.43 L70.87 178.67 L69.89 176.81 L74.43 176.83 L70.42 176.13 L77.88 174.75 L74.43 174.78 L76.54 173.86 L79.19 174.46 L78.03 173.71 L79.09 172.65 L82.72 173.16 L86.12 172.16 L81.69 172.19 L89.58 168.75 L88.02 168.39 L89.68 166.6 L92.83 166.11 L90.54 166.28 L90.76 165.29 L96.33 163.94 L93.86 163.77 L96.76 163.57 L94.77 162.46 L101.7 160.96 L99.08 160.72 L103.49 158.44 L107.1 157.64 L106.97 158.56 L108.69 157.28 L108.16 158.76 L109.75 158.32 L109.44 157.38 L112.85 157.57 L111.31 156.6 L114.64 156.26 L116.33 157.21 L119.63 154.74 L122.43 155.1 L120.59 156.89 L124.29 154.96 L124.49 156.17 L128.4 154.64 L128.53 156.56 L130.14 155.08 L135.43 156.19 L130.01 156.8 L132.31 157.79 L138.08 157.28 L140.68 157.84 L139.09 158.42 L141.79 158.54 L141.01 159.41 L147.86 159.12 L160.74 162.7 L161.3 164.83 L154.9 166.67 L137.88 164.03 L144.91 166.96 L144.21 168.29 L145.8 170.62 L151.85 172.14 L153.41 171.46 L149.68 169.77 L150.43 168.85 L157.69 170.28 L159.41 169.79 L157.85 167.81 L163.87 165.58 L168.64 166.82 L169.47 164.57 L167.83 163.81 L168.89 161.4 L166.69 160.38 L173.15 160.84 L175.16 162.36 L170.65 163.43 L174.66 164.9 L177.61 164.47 L178.14 163.02 L180.36 162.24 L189.56 161.15 L193.09 159.58 L194.83 159.6 L191.73 161.35 L206.35 159.56 L206.45 160.94 L208.04 161.15 L211.06 159.6 L209.15 158.15 L211.01 157.52 L219.28 158.3 L230.15 161.15 L231.76 159.7 L226.11 158.25 L227.07 155.37 L225.46 154.55 L229.57 153.09 L232.39 150 L238.01 150.14 L241.01 150.65 L238.64 153.63 L240.73 154.84 L240.43 159.65 L242.98 160.84 L237.38 164.52 L237.81 165.19 L231.43 164.93 L239.15 166.24 L245.95 162.56 L245 160.98 L246.84 159.92 L250.21 159.63 L252.18 160.86 L252 162.53 L256.42 162.99 L253.06 162.6 L254.1 161.37 L253.21 159.82 L243.46 159.1 L242.95 157.64 L244.87 155.76 L241.72 153.68 L246.51 151.98 L246 150.36 L248.05 150.92 L247.24 153.7 L248.37 154.09 L256.67 154.86 L249.13 152.54 L254.57 152.54 L252.68 151.93 L255.31 151.38 L266.98 153 L264.99 154.11 L264.58 155.71 L266.73 154.98 L265.89 156.63 L266.9 156.94 L268.57 155.83 L267.08 154.5 L268.04 153.09 L261.23 151.13 L260.6 148.52 L276.51 147.75 L273.73 148.84 L275.98 149.63 L274.11 148.79 L278.22 147.94 L274.26 146.71 L277.36 146.61 L273.73 145.91 L277.84 145.21 L276.81 144.65 L294.63 142.86 L292.57 142.4 L306.18 142.06 L308.98 142.57 L308.4 143.12 L309.13 142.3 L306.71 141.41 L313.59 141.58 L311.9 141.28 L312.05 140.24 L319.67 138.45 L324.83 139.28 L320.14 139.98 L328.29 140.39 L325.72 141.41 L337.56 140.9 L344.5 142.83 L343.77 143.68 L340.99 143.03 L344.17 143.97 L342.13 145.01 L322.51 150.43 L336.71 148.23 L334.04 148.11 L335.42 147.43 L342.4 147.7 L343.56 149.05 L342.66 150.31 L343.99 150.8 L342.88 150.36 L344.57 149.05 L343.62 148.69 L345 148.5 L356.07 148.47 L357.3 148.74 L356.02 149.29 L359.35 149.95 L366.38 150.19 L369.1 149.44 L368.6 148.35 L371.42 148.09 L382.92 149.63 L381.66 150.14 L383.29 150.6 L381.2 151.01 L383.37 151.26 L383.37 152.1 L379.46 151.33 L387.76 155.34 L391.87 152.49 L394.49 153.7 L400.54 153.24 L405.2 154.43 L405.93 153.29 L410.34 153.55 L408.78 152.44 L410.87 151.86 L408.23 151.52 L413.12 150.89 L412.44 150.17 L426.15 151.26 L421.66 151.91 L427.61 151.59 L425.8 152.47 L424.92 151.76 L423.48 153.05 L428.7 151.52 L434.34 151.93 L435.66 152.56 L433.01 153.07 L441.93 155.15 L457.54 154.89 L460.59 155.93 L460.39 157.69 L463.11 158.1 L464.19 159.8 L462.98 160.69 L464.77 159.8 L464.7 158.66 L468.88 157.86 L480.63 157.81 L485.04 160.09 L487.39 159.99 L488.54 159.27 L486.43 158.06 L487.26 156.89 L500.95 157.4 L511.23 159.63 L511.23 169.09 L507.5 170.23 L503.37 169.07 L502.01 169.14 L503.85 169.77 L497.49 170.03 L501.3 169.5 L506.77 170.81 L507.38 172.72 L510.15 174.66 L509.02 175.75 L503.72 174.63 L493.23 177.8 L486.91 181.43 L484.08 179.91 L479.04 180.37 L476.62 181.7 L476.82 180.2 L473.29 181.75 L470.24 181.29 L465.76 186.01 L468.96 186.71 L467.77 188.04 L469.23 190.48 L467.97 190.87 L468.48 189.78 L467.55 189.85 L466.06 190.82 L465.15 192.25 L466.13 194.06 L460.99 195.42 L460.89 197.99 L456.96 198.23 L456.02 201.18 L452.62 203.21 L449.62 192.98 L450.68 189.35 L452.87 187.92 L452.92 186.68 L456.48 186.18 L466.03 180.22 L470.17 179.13 L471.43 175.82 L474.48 175.43 L471.96 174.83 L469.21 175.19 L468.6 177.56 L461.24 179.81 L461.77 178.87 L460.28 179.04 L461.6 176.79 L453.45 177.29 L446.42 181.77 L446.07 182.5 L448.61 183.32 L438.96 184.07 L441.08 183.1 L434.7 181.92 L432.4 183.15 L416.9 183.2 L398.45 193.61 L402.33 194.38 L402.13 196.36 L404.52 195.2 L403.69 195.64 L404.92 196 L403.46 196.97 L406.69 195.98 L406.49 196.99 L407.12 195.11 L409.89 195.25 L413.85 197.6 L412.51 198.08 L414.15 200.28 L411.71 203.62 L410.67 209.38 L399 220.47 L393.15 223.23 L389.7 221.87 L384.58 225.62 L384.45 227.68 L379.06 230.29 L378.61 231.67 L380.98 232.95 L383.72 236.87 L383.19 241.42 L376.44 243.53 L375.83 241.5 L376.99 239.75 L375.51 237.58 L377.57 237.17 L376.69 235.13 L371.8 234.29 L373.97 232.93 L373.01 232.64 L373.49 230.9 L370.94 229.74 L362.9 232.83 L364.56 231.24 L363.18 230.87 L365.67 228.55 L364.59 227.41 L357.4 231.74 L354.38 231.87 L354.08 233.58 L357.3 234.5 L358.19 236.68 L361.87 235.01 L366.71 236.05 L365.88 237.43 L360.43 238.96 L357.88 242.22 L360.66 243.63 L362.12 247.52 L364.67 249.56 L360.08 249.27 L361.79 249.17 L364.72 251.73 L360.46 253.38 L365.22 254.27 L363.78 255.22 L364.94 255.19 L363.63 256.07 L364.03 258.1 L361.87 258.78 L360.2 262.02 L358.94 261.75 L359.67 262.84 L357.81 263.35 L359.02 263.64 L359.02 265.12 L354.53 267.34 L355.09 267.88 L351.08 271.02 L346.49 271.48 L345.53 272.59 L343.64 270.66 L343.72 272.79 L335.8 274.92 L335.62 277.46 L333.91 275.93 L334.59 274.58 L331.21 273.56 L326.4 275.74 L323.72 280.65 L331.79 289.34 L333.35 296.07 L332.22 299.12 L326.22 301.25 L326.2 302.7 L325.04 301.83 L326.12 303.23 L324.25 302.36 L325.11 303.81 L322.44 305.68 L321.58 305.75 L322.24 302.19 L318.61 301.03 L318.46 299.58 L317.5 300.16 L316.09 297.04 L311.83 295.95 L311.98 294.06 L309.61 294.25 L307.67 304.13 L309.15 304.08 L310.62 309.16 L313.34 309.93 L317.62 313.83 L318.23 319.47 L320.27 323.2 L318.33 323.34 L312.83 319.57 L309.86 310.98 L306.28 306.57 L305.3 306.64 L306.73 298.2 L304.04 290.6 L303.83 286.46 L301.62 284.45 L301.41 286.12 L299.95 285.98 L300.28 286.78 L297.94 288.52 L297.83 287.6 L296.09 288.08 L296.2 286.61 L294.99 287.79 L295.92 284.04 L294.53 279.88 L294.25 280.82 L293.15 279.68 L294.43 279.52 L290.17 276.25 L289.04 272.47 L288.08 271.19 L286.74 271.87 L285.86 269.47 L284.93 273.73 L284.32 272.18 L283.26 273.88 L283.04 272.64 L282.71 274 L281.95 273.1 L281.2 274.34 L280.92 273.03 L279.61 274.19 L279.15 272.42 L279.18 273.73 L276.66 274.84 L276.15 277.41 L272.37 278.74 L264.84 286.48 L259.87 288.54 L258.73 301.59 L256.47 303.4 L257.65 304.32 L255.15 304.51 L252.89 307.01 L250.44 305.02 L242.35 286.73 L240.66 278.57 L240.51 274.63 L241.77 273.93 L240.33 274.05 L241.01 272.76 L239.42 272.67 L239.02 275.35 L235.74 276.37 L231.33 272.62 L234.38 271.94 L235.16 270.68 L233.07 271.48 L230.95 270.78 L229.95 269.52 L230.85 268.84 L227.78 268.77 L224.93 264.66 L212.27 265.82 L201.99 264.15 L200.48 260.91 L195.51 262.41 L192.86 261.87 L187.34 259.02 L183.69 253.48 L182.37 253.89 L180.99 252.73 L177.76 255.44 L180.48 259.48 L183.89 262.04 L185.53 266.57 L186.03 263.69 L187.39 263.88 L186.81 267.66 L188.85 268.55 L193.97 268.07 L199.67 262.79 L200.25 267.34 L205.62 269.64 L208.26 272.57 L204.86 277.17 L203.32 277.58 L203.2 280.53 L197.32 283.39 L196.27 285.32 L190.01 286.7 L189.11 288.66 L180.16 292.56 L168.21 296.02 L166.44 294.45 L164.07 284.38 L160.22 278.74 L156.48 275.81 L154.42 269.18 L152.1 267.78 L146.15 258.73 L144.74 258.65 L145.62 255.02 L143.73 259.38 L139.32 254.13 L139.8 256.55 L147.66 268.63 L147.46 271.02 L150.41 273.27 L151.92 281.02 L154.69 282.83 L157.06 288.98 L161.27 291.18 L166.74 296.62 L164.7 298.73 L166.27 298.56 L169.09 301.22 L170.75 301.3 L185.5 297.57 L186.66 297.93 L186.11 301.3 L186.99 301.42 L185.85 301.54 L185.6 303.74 L178.42 315.67 L159.01 332.92 L156.36 337.86 L155.27 341.25 L157.16 343.55 L156.53 346.98 L157.62 350.76 L159.84 352.36 L159.41 357.97 L160.42 362.35 L157.9 366.34 L144.81 374.23 L147.03 380.4 L146.93 384.81 L140.12 388.61 L138.86 395.82 L133.01 402.35 L125.73 407.68 L120.06 409.25 L114.31 408.86 L107.93 410.75 L104.73 409.03 L104 409.69 L102.46 406.01 L103.67 405.21 L103.37 403.37 L96.01 392.55 L93.91 380.89 L87.16 370.12 L87.08 364.87 L92.38 353.3 L90.23 348.46 L91.19 346.82 L88.42 341.37 L90.41 340.74 L88.32 340.62 L87.16 337.62 L81.71 332.3 L79.39 327.99 L80.91 327.41 L81.03 325.74 L82.67 326.1 L80.96 325.23 L82.54 319.11 L81.89 316.73 L80.15 316.66 L78.26 314.65 L78.36 315.52 L75.31 315.14 L74.91 315.94 L74.53 315.14 L74.75 315.98 L72.79 316.18 L71.23 312.98 L66.84 310.59 L60.76 311.68 L52.42 315.04 L49.39 313.61 L44.15 313.95 L38.45 316.03 L36.64 315.45 L25.97 308.68 L22.95 302.53 L18.66 299.41 L19.47 298.49 L18.39 298.05 L19.45 297.59 L17.28 298.03 L15.16 296.38 L16.02 296.04 L15.24 294.06 L18.56 293.96 L16.02 294.25 L13.24 290.84 L15.69 288.49 L16.92 284.09 L15.84 279.71 L16.6 277.6 L14.91 275.52 L14.35 276.08 L17.38 268.87 L24.81 259.02 L28.34 258.05 L31.75 255.46 L33.08 253.69 L32.73 250.52 L34.14 247.74 L40.07 244.35 L42.54 239.95 L44.15 239.68 L45.79 241.35 L52.65 241.64 L60.64 238.18 L70.82 237.87 L73.82 236.8 L77.4 237.36 L81.89 236.2 L83.7 237.67 L85.52 237.33 L83.91 238.83 L85.49 241.28 L82.82 243.77 L83.45 244.93 L88.42 247.04 L95.73 248.18 L97.07 250.5 L105.21 253.26 L107.91 252.02 L108.18 248.59 L112.01 246.85 L121.06 250.26 L130.75 251.95 L135.81 250.09 L139.64 251.37 L144.38 250.11 L148.17 242.95 L147.74 238.69 L148.67 237.48 L144.94 237.46 L140.12 239.34 L136.22 237.46 L132.31 239.05 L130.49 237.7 L126.89 237.79 L128.65 236.95 L126.18 237.07 L126.11 234.65 L123.74 233.92 L124.12 233.05 L125.88 233.51 L124.92 232.88 L125.27 230.85 L123.28 231.04 L123.46 229.78 L124.87 228.79 L130.59 228.82 L132.71 227.92 L130.95 226.81 L136.24 227.07 L141.61 224.87 L145.72 224.77 L154.22 227.53 L161.85 226.32 L162.74 224.99 L161.88 223.13 L149.8 217.3 L152.38 216.74 L154.49 215.02 L152.68 213.69 L156.28 212.17 L146.27 214.18 L145.75 215.97 L149.68 216.72 L149.2 217.49 L142.95 219.14 L141.79 218.75 L142.06 217.42 L139.42 216.69 L142.14 215 L137.7 214.56 L137 213.91 L139.59 213.74 L137.53 212.31 L137.8 213.67 L135.11 213.91 L132.16 215.92 L131.98 218.05 L130.39 217.73 L129.46 221.29 L126.74 223.78 L130.47 227.32 L126.79 227.41 L123.51 229.57 L125 228.24 L120.74 227.36 L117.36 227.94 L118.82 229.4 L117.28 228.96 L117.84 229.83 L114.51 228.55 L116.28 231.77 L114.36 232.49 L118.01 234.26 L118.01 235.37 L116.7 234.53 L115.54 234.89 L116.68 235.96 L114.76 235.71 L115.85 238.35 L114.74 237.53 L114.01 238.28 L113.12 236.95 L112.64 237.65 L110.7 234.87 L112.47 233.8 L115.82 234.16 L110.85 233.75 L109.82 232.49 L110.7 232.11 L106.37 229.08 L106.82 225.43 L97.77 221.24 L94.14 216.93 L92.4 218.05 L91.82 215.8 L88.39 216.57 L88.72 219.55 L91.65 221.12 L94.12 224.34 L98.2 225.16 L97.54 226.11 L104 229.23 L103.7 230.2 L100.14 228.65 L99.11 230.37 L100.75 232.18 L97.95 234.75 L96.91 234.53 L98.33 232.33 L97.01 229.78 L85.54 223.98 L83.15 220.2 L79.57 219.06 L72.89 222.33 L67.67 221.07 L65.68 222.04 L65.65 225.07 L59.25 227.78 L56.63 230.92 L57.97 232.76 L52.14 237.55 L46.44 237.7 L43.27 239.37 L40.17 236.34 L34.77 236.95 L35.6 233.58 L34.14 233 L35.3 231.99 L33.56 232.66 L35.58 227.94 L35.55 224.27 L34.32 222.09 L38.05 220.66 L52.44 221.65 L53.73 221.14 L54.74 216.38 L56.07 217.66 L54.56 214.49 L52.19 213.13 L53.07 212.29 L46.6 210.84 L45.56 209.09 L53.98 208.83 L52.77 206.33 L58.52 206.89 L57.94 206.29 L61.02 205.34 L61.92 203.29 L68.12 202.2 L66.16 201.83 L68.23 202 L67.62 200.89 L71.4 197.65 L75.61 197.62 L76.7 196.61 L78.89 197.36 L79.19 196.17 L82.12 196.97 L79.24 195.18 L80.05 194.57 L79.19 192.44 L77.96 192.01 L78.03 189.56 L80.65 189.35 L80.43 188.52 L78.31 189.22 L79.19 188.35 L84.21 186.83 L83.38 189.54 L85.02 189.98 L81.64 192.27 L82.34 194.74 L86.2 196.03 L90.31 194.89 L94.22 196.75 L92.33 195.57 L103.07 193.85 L106.39 194.94 L110.68 191.96 L109.37 193.51 L110.88 193.61 L110.48 189.49 L112.24 187.24 L114.31 186.88 L117.08 188.69 L118.92 188.01 L119.3 185.35 L117.38 185.33 L116.68 183.3 L133.39 181.67 L129.33 179.71 L115.49 181.8 L115.22 180.85 L114.08 181.29 L114.38 180.44 L111.51 179.91 L111.94 177.51 L110.65 175.02 L111.79 173.62 L121.42 169.24 L119.55 167.18 L113.93 167.18 L111.43 168.49 L110.75 169.72 L111.71 170.57 L109.8 171.99 L101.28 175.41 L100.95 179.67 L105.33 181.77 L102.79 182.98 Z M185.22 212.97 L177.11 216.01 L175.24 218.99 L177.11 221.14 L177.58 220.37 L177.79 223.27 L184.44 229.08 L182.37 229.3 L180.89 231.99 L181.19 235.4 L187.95 237.96 L193.52 237.46 L193.27 232.3 L191.75 231.36 L192.58 230.85 L190.57 229.64 L190.92 227.24 L193.27 228.19 L195.36 227.17 L192.96 224.61 L191 224.97 L190.69 226.86 L190.06 223.08 L186.79 222.09 L185.6 219.62 L184.14 219.09 L187.39 218.8 L186.06 217.85 L187.09 216.79 L191.58 216.86 L190.49 216.28 L191.5 213.62 L185.22 212.97 Z" fill="#EBEBEB" stroke="#BDBDBD" stroke-width="0.5" fill-rule="evenodd"/>
+  </g>
+  <rect x="0" y="160" width="13" height="13" fill="#FFFFFF" stroke="none"/>
+  <text x="2" y="170" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <g id="samples-9">
+    <g id="leaders-10">
+      <path d="M160.44 293.58 L161.73 298.49" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+      <circle cx="161.73" cy="298.49" r="1.1" fill="#1A1A1A" stroke="none"/>
+      <path d="M164.3 308.28 L163.01 303.38" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+      <circle cx="163.01" cy="303.38" r="1.1" fill="#1A1A1A" stroke="none"/>
+    </g>
+    <g id="sample-11">
+      <circle cx="128.08" cy="169.14" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M128.08 169.14 L128.08 162.14 A7.0 7.0 0 1 1 124.9 175.38 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="128.08" cy="169.14" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-12">
+      <circle cx="123.98" cy="183.78" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M123.98 183.78 L123.98 176.78 A7.0 7.0 0 1 1 123.37 190.75 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="123.98" cy="183.78" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-13">
+      <circle cx="95.3" cy="181.29" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M95.3 181.29 L95.3 174.29 A7.0 7.0 0 1 1 88.32 181.85 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="95.3" cy="181.29" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6" stroke-dasharray="1.8 1.4"/>
+    </g>
+    <g id="sample-14">
+      <circle cx="50.5" cy="199" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M50.5 199 L50.5 192 A7.0 7.0 0 1 1 43.51 198.61 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="50.5" cy="199" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6" stroke-dasharray="1.8 1.4"/>
+    </g>
+    <g id="sample-15">
+      <circle cx="48.13" cy="228.53" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M48.13 228.53 L48.13 221.53 A7.0 7.0 0 0 1 52.73 233.8 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="48.13" cy="228.53" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6" stroke-dasharray="1.8 1.4"/>
+    </g>
+    <g id="sample-16">
+      <circle cx="80.45" cy="231.65" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M80.45 231.65 L80.45 224.65 A7.0 7.0 0 0 1 83.51 225.35 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="80.45" cy="231.65" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6" stroke-dasharray="1.8 1.4"/>
+    </g>
+    <g id="sample-17">
+      <circle cx="97.87" cy="231.43" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M97.87 231.43 L97.87 224.43 A7.0 7.0 0 0 1 101.24 225.3 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="97.87" cy="231.43" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6" stroke-dasharray="1.8 1.4"/>
+    </g>
+    <g id="sample-18">
+      <circle cx="113.05" cy="232.03" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M113.05 232.03 L113.05 225.03 A7.0 7.0 0 0 1 118.72 227.92 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="113.05" cy="232.03" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-19">
+      <circle cx="159.64" cy="170.4" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M159.64 170.4 L159.64 163.4 A7.0 7.0 0 0 1 164.12 175.77 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="159.64" cy="170.4" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-20">
+      <circle cx="136.44" cy="232.2" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M136.44 232.2 L136.44 225.2 A7.0 7.0 0 0 1 139.72 226.02 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="136.44" cy="232.2" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-21">
+      <circle cx="192.81" cy="248.08" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M192.81 248.08 L192.81 241.08 A7.0 7.0 0 0 1 194.23 241.22 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M192.81 248.08 L194.23 241.22 A7.0 7.0 0 0 1 194.51 241.29 Z" fill="url(#hatch-D55E00-45-26-F0C7A6)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="192.81" cy="248.08" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-22">
+      <circle cx="148.04" cy="249.24" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M148.04 249.24 L148.04 242.24 A7.0 7.0 0 0 1 150.37 242.64 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M148.04 249.24 L150.37 242.64 A7.0 7.0 0 0 1 152.43 243.79 Z" fill="url(#hatch-D55E00-45-26-F0C7A6)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="148.04" cy="249.24" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-23">
+      <circle cx="170.9" cy="270.9" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M170.9 270.9 L170.9 263.9 A7.0 7.0 0 0 1 171.08 263.9 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M170.9 270.9 L171.08 263.9 A7.0 7.0 0 1 1 167.77 277.16 Z" fill="url(#hatch-D55E00-45-26-F0C7A6)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M170.9 270.9 L167.77 277.16 A7.0 7.0 0 0 1 167.46 276.99 Z" fill="url(#dots-E8C3D7)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="170.9" cy="270.9" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-24">
+      <circle cx="201.28" cy="268.58" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M201.28 268.58 L201.28 261.58 A7.0 7.0 0 0 1 201.85 261.6 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M201.28 268.58 L201.85 261.6 A7.0 7.0 0 0 1 206.91 264.43 Z" fill="url(#hatch-D55E00-45-26-F0C7A6)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="201.28" cy="268.58" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-25">
+      <circle cx="194.58" cy="282.22" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M194.58 282.22 L194.58 275.22 A7.0 7.0 0 1 1 187.68 283.36 Z" fill="url(#hatch-D55E00-45-26-F0C7A6)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="194.58" cy="282.22" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-26">
+      <circle cx="47.96" cy="244.16" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M47.96 244.16 L47.96 237.16 A7.0 7.0 0 0 1 53.24 239.56 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="47.96" cy="244.16" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6" stroke-dasharray="1.8 1.4"/>
+    </g>
+    <g id="sample-27">
+      <circle cx="13.47" cy="291.01" r="7" fill="#B4B4B4" stroke="none"/>
+      <circle cx="13.47" cy="291.01" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-28">
+      <circle cx="54.89" cy="307.32" r="7" fill="#B4B4B4" stroke="none"/>
+      <circle cx="54.89" cy="307.32" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-29">
+      <circle cx="93.13" cy="299.82" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M93.13 299.82 L93.13 292.82 A7.0 7.0 0 0 1 97.56 305.24 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="93.13" cy="299.82" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-30">
+      <circle cx="151.29" cy="279.08" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M151.29 279.08 L151.29 272.08 A7.0 7.0 0 0 1 151.55 272.08 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M151.29 279.08 L151.55 272.08 A7.0 7.0 0 0 1 158.29 278.9 Z" fill="url(#hatch-D55E00-45-26-F0C7A6)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M151.29 279.08 L158.29 278.9 A7.0 7.0 0 0 1 151.6 286.07 Z" fill="url(#dots-E8C3D7)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="151.29" cy="279.08" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-31">
+      <circle cx="160.44" cy="293.58" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M160.44 293.58 L160.44 286.58 A7.0 7.0 0 0 1 161.02 286.61 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M160.44 293.58 L161.02 286.61 A7.0 7.0 0 0 1 167.06 291.31 Z" fill="url(#hatch-D55E00-45-26-F0C7A6)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M160.44 293.58 L167.06 291.31 A7.0 7.0 0 0 1 167.15 291.59 Z" fill="url(#hatch-008662-0-24-99D8C7)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M160.44 293.58 L167.15 291.59 A7.0 7.0 0 0 1 162.43 300.29 Z" fill="url(#dots-E8C3D7)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="160.44" cy="293.58" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-32">
+      <circle cx="164.3" cy="308.28" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M164.3 308.28 L164.3 301.28 A7.0 7.0 0 0 1 165.24 301.34 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M164.3 308.28 L165.24 301.34 A7.0 7.0 0 0 1 167.46 302.04 Z" fill="url(#hatch-D55E00-45-26-F0C7A6)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M164.3 308.28 L167.46 302.04 A7.0 7.0 0 0 1 167.67 302.14 Z" fill="url(#hatch-008662-0-24-99D8C7)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M164.3 308.28 L167.67 302.14 A7.0 7.0 0 0 1 170.33 304.72 Z" fill="url(#dots-E8C3D7)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="164.3" cy="308.28" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-33">
+      <circle cx="109.54" cy="409.1" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M109.54 409.1 L109.54 402.1 A7.0 7.0 0 0 1 114.74 404.41 Z" fill="url(#hatch-008662-0-24-99D8C7)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="109.54" cy="409.1" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-34">
+      <circle cx="251.02" cy="252.15" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M251.02 252.15 L251.02 245.15 A7.0 7.0 0 0 1 256.91 248.36 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="251.02" cy="252.15" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-35">
+      <circle cx="253.01" cy="295.17" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M253.01 295.17 L253.01 288.17 A7.0 7.0 0 0 1 256.58 289.15 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <path d="M253.01 295.17 L256.58 289.15 A7.0 7.0 0 0 1 256.85 289.32 Z" fill="url(#hatch-D55E00-45-26-F0C7A6)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="253.01" cy="295.17" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-36">
+      <circle cx="281.52" cy="255.73" r="7" fill="#B4B4B4" stroke="none"/>
+      <circle cx="281.52" cy="255.73" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-37">
+      <circle cx="376.44" cy="215.72" r="7" fill="#B4B4B4" stroke="none"/>
+      <circle cx="376.44" cy="215.72" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6" stroke-dasharray="1.8 1.4"/>
+    </g>
+    <g id="sample-38">
+      <circle cx="384.5" cy="176.45" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M384.5 176.45 L384.5 169.45 A7.0 7.0 0 0 1 386.86 169.85 Z" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="384.5" cy="176.45" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+    <g id="sample-39">
+      <circle cx="146.65" cy="335.08" r="7" fill="#B4B4B4" stroke="none"/>
+      <path d="M146.65 335.08 L146.65 328.08 A7.0 7.0 0 1 1 145.81 342.03 Z" fill="url(#hatch-008662-0-24-99D8C7)" stroke="#FFFFFF" stroke-width="0.4"/>
+      <circle cx="146.65" cy="335.08" r="7" fill="none" stroke="#1A1A1A" stroke-width="0.6"/>
+    </g>
+  </g>
+  <g id="key-40">
+    <rect x="196" y="334" width="144" height="78" fill="#FFFFFF" stroke="none"/>
+    <rect x="200" y="336" width="9" height="9" fill="#0072B2" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="214" y="343.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">−13910 T</text>
+    <rect x="200" y="348" width="9" height="9" fill="url(#hatch-D55E00-45-26-F0C7A6)" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="214" y="355.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">−13915 G</text>
+    <rect x="200" y="360" width="9" height="9" fill="url(#hatch-008662-0-24-99D8C7)" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="214" y="367.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">−14010 C</text>
+    <rect x="200" y="372" width="9" height="9" fill="url(#dots-E8C3D7)" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="214" y="379.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">−13907 G or −14009 G</text>
+    <rect x="200" y="384" width="9" height="9" fill="#B4B4B4" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="214" y="391.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">none of the five</text>
+    <circle cx="204.5" cy="400.5" r="4.8" fill="#B4B4B4" stroke="#1A1A1A" stroke-width="0.7" stroke-dasharray="1.8 1.4"/>
+    <text x="214" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">only some variants tested</text>
+  </g>
 </svg>

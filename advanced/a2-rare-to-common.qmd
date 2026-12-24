@@ -70,7 +70,7 @@ A **polygenic score** adds up the small effects of many variants a person carrie
 
 - **A high score does not decide the outcome.** Many people with a high score never develop the condition, and many who develop it do not have a high score. In one analysis, 50-year-olds in the top 2.5% of a polygenic score for coronary artery disease had about a 1 in 8 chance of developing it over 10 years. This group contributed only 7% of all cases [@hingorani2023]. [@fig-a2-prs shows the same pattern in a simulated population.]{.content-visible unless-format="html"}
 - **Lifestyle still matters.** One study looked at people at high genetic risk of coronary artery disease. The risk of a heart attack or similar event was 46% lower with a healthy lifestyle than with an unhealthy one [@khera2016].
-- **Scores work less well across ancestries.** Most GWAS have studied people of European ancestry, so scores built from them predict less well in other groups (Chapter 6) [@martin2019].
+- **Scores work less well across ancestries.** Most GWAS have studied people of European ancestry, so scores built from them predict less well in other groups (Chapter 6). One analysis tested scores built from European data on 17 traits. On average they were 2.5 times less accurate in people of East Asian ancestry and 4.9 times less accurate in people of African ancestry [@martin2019].
 
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}

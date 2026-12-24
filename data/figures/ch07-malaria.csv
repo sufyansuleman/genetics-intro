@@ -1,0 +1,6 @@
+# allison1954 Table I: children with malaria parasites
+# rs334 allele count from Ensembl
+source,group,count,of
+allison1954,sickle cell trait,12,43
+allison1954,no trait,113,247
+"1000 Genomes, five African samples",copies of the sickle cell allele,121,1008

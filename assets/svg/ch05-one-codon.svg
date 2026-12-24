@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 321" width="425.2pt" height="321pt">
+  <defs>
+    <pattern id="hatch-00674B-45-26-B2E2D5" patternUnits="userSpaceOnUse" width="2.6" height="2.6" patternTransform="rotate(45)"><rect width="2.6" height="2.6" fill="#B2E2D5"/><line x1="0" y1="0" x2="0" y2="2.6" stroke="#00674B" stroke-width="1.1"/></pattern>
+  </defs>
+  <text x="15" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">Codon number</text>
+  <text x="116" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">5</text>
+  <text x="146" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">6</text>
+  <text x="176" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" font-weight="bold">7</text>
+  <text x="206" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">8</text>
+  <text x="236" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">9</text>
+  <text x="266" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">10</text>
+  <text x="296" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">11</text>
+  <text x="326" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">12</text>
+  <text x="351" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">Amino acids</text>
+  <line x1="2" y1="18" x2="423.2" y2="18" stroke="#A8A8A8" stroke-width="0.5"/>
+  <g id="codon-7-1">
+    <rect x="162" y="20" width="28" height="303" fill="#F2F2F2" stroke="none"/>
+  </g>
+  <g id="row-a-2">
+    <text x="2" y="40" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+    <text x="15" y="40" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">Reference</text>
+    <text x="109.8" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="116" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="122.2" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="116" cy="55" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="116" y="57.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Thr</text>
+    <text x="139.8" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="146" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="152.2" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="146" cy="55" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="146" y="57.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Pro</text>
+    <text x="169.8" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="176" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="182.2" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="176" cy="55" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="176" y="57.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Glu</text>
+    <text x="199.8" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="206" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="212.2" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="206" cy="55" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="206" y="57.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Glu</text>
+    <text x="229.8" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="236" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="242.2" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="236" cy="55" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="236" y="57.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Lys</text>
+    <text x="259.8" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="266" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="272.2" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="266" cy="55" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="266" y="57.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Ser</text>
+    <text x="289.8" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="296" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="302.2" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <circle cx="296" cy="55" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="296" y="57.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Ala</text>
+    <text x="319.8" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="326" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="332.2" y="40" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="326" cy="55" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="326" y="57.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Val</text>
+    <text x="360" y="42" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">147</text>
+    <text x="351" y="54" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">typical</text>
+  </g>
+  <g id="row-b-3">
+    <text x="2" y="82" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+    <text x="15" y="82" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">Silent</text>
+    <text x="15" y="93.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">c.21G&gt;A</text>
+    <text x="109.8" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="116" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="122.2" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="116" cy="97" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="116" y="99.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Thr</text>
+    <text x="139.8" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="146" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="152.2" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="146" cy="97" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="146" y="99.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Pro</text>
+    <text x="169.8" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="176" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <rect x="179" y="73.6" width="6.4" height="11" fill="#D55E00" stroke="#6A2F00" stroke-width="0.75" rx="1.5"/>
+    <text x="182.2" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">A</text>
+    <circle cx="176" cy="97" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="176" y="99.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Glu</text>
+    <text x="199.8" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="206" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="212.2" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="206" cy="97" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="206" y="99.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Glu</text>
+    <text x="229.8" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="236" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="242.2" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="236" cy="97" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="236" y="99.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Lys</text>
+    <text x="259.8" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="266" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="272.2" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="266" cy="97" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="266" y="99.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Ser</text>
+    <text x="289.8" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="296" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="302.2" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <circle cx="296" cy="97" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="296" y="99.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Ala</text>
+    <text x="319.8" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="326" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="332.2" y="82" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="326" cy="97" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="326" y="99.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Val</text>
+    <text x="360" y="84" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">147</text>
+    <text x="351" y="96" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">same protein</text>
+  </g>
+  <g id="row-c-4">
+    <text x="2" y="124" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">c</text>
+    <text x="15" y="124" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">Missense</text>
+    <text x="15" y="135.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">c.20A&gt;T</text>
+    <text x="109.8" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="116" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="122.2" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="116" cy="139" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="116" y="141.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Thr</text>
+    <text x="139.8" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="146" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="152.2" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="146" cy="139" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="146" y="141.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Pro</text>
+    <text x="169.8" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <rect x="172.8" y="115.6" width="6.4" height="11" fill="#D55E00" stroke="#6A2F00" stroke-width="0.75" rx="1.5"/>
+    <text x="176" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">T</text>
+    <text x="182.2" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="176" cy="139" r="10.2" fill="url(#hatch-00674B-45-26-B2E2D5)" stroke="#1A1A1A" stroke-width="1.1"/>
+    <rect x="168" y="133.8" width="16" height="10.4" fill="#FFFFFF" stroke="none" rx="3"/>
+    <text x="176" y="141.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Val</text>
+    <text x="199.8" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="206" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="212.2" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="206" cy="139" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="206" y="141.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Glu</text>
+    <text x="229.8" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="236" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="242.2" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="236" cy="139" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="236" y="141.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Lys</text>
+    <text x="259.8" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="266" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="272.2" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="266" cy="139" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="266" y="141.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Ser</text>
+    <text x="289.8" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="296" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="302.2" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <circle cx="296" cy="139" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="296" y="141.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Ala</text>
+    <text x="319.8" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="326" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="332.2" y="124" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="326" cy="139" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="326" y="141.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Val</text>
+    <text x="360" y="126" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">147</text>
+    <text x="351" y="138" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">sickle cell</text>
+  </g>
+  <g id="row-d-5">
+    <text x="2" y="166" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">d</text>
+    <text x="15" y="166" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">Missense</text>
+    <text x="15" y="177.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">c.19G&gt;A</text>
+    <text x="109.8" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="116" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="122.2" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="116" cy="181" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="116" y="183.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Thr</text>
+    <text x="139.8" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="146" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="152.2" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="146" cy="181" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="146" y="183.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Pro</text>
+    <rect x="166.6" y="157.6" width="6.4" height="11" fill="#D55E00" stroke="#6A2F00" stroke-width="0.75" rx="1.5"/>
+    <text x="169.8" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">A</text>
+    <text x="176" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="182.2" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="176" cy="181" r="10.2" fill="url(#hatch-00674B-45-26-B2E2D5)" stroke="#1A1A1A" stroke-width="1.1"/>
+    <rect x="168" y="175.8" width="16" height="10.4" fill="#FFFFFF" stroke="none" rx="3"/>
+    <text x="176" y="183.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Lys</text>
+    <text x="199.8" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="206" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="212.2" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="206" cy="181" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="206" y="183.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Glu</text>
+    <text x="229.8" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="236" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="242.2" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="236" cy="181" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="236" y="183.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Lys</text>
+    <text x="259.8" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="266" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="272.2" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="266" cy="181" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="266" y="183.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Ser</text>
+    <text x="289.8" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="296" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="302.2" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <circle cx="296" cy="181" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="296" y="183.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Ala</text>
+    <text x="319.8" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="326" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="332.2" y="166" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="326" cy="181" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="326" y="183.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Val</text>
+    <text x="360" y="168" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">147</text>
+    <text x="351" y="180" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">hemoglobin C</text>
+  </g>
+  <g id="row-e-6">
+    <text x="2" y="208" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">e</text>
+    <text x="15" y="208" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">Nonsense</text>
+    <text x="15" y="219.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">c.19G&gt;T</text>
+    <text x="109.8" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="116" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="122.2" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="116" cy="223" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="116" y="225.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Thr</text>
+    <text x="139.8" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="146" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="152.2" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="146" cy="223" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="146" y="225.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Pro</text>
+    <rect x="166.6" y="199.6" width="6.4" height="11" fill="#D55E00" stroke="#6A2F00" stroke-width="0.75" rx="1.5"/>
+    <text x="169.8" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">T</text>
+    <text x="176" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="182.2" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <path d="M186.35 227.29 L180.29 233.35 L171.71 233.35 L165.65 227.29 L165.65 218.71 L171.71 212.65 L180.29 212.65 L186.35 218.71 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1"/>
+    <text x="176" y="225.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">stop</text>
+    <text x="199.8" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="206" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="212.2" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="229.8" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="236" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="242.2" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="259.8" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="266" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="272.2" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="289.8" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="296" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="302.2" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="319.8" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="326" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="332.2" y="208" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="360" y="210" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">6</text>
+    <text x="351" y="222" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">β-thalassemia</text>
+  </g>
+  <g id="row-f-7">
+    <text x="2" y="250" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">f</text>
+    <text x="15" y="250" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">Frameshift</text>
+    <text x="15" y="261.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">c.20del, A lost</text>
+    <text x="109.8" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="116" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="122.2" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="116" cy="265" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="116" y="267.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Thr</text>
+    <text x="139.8" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="146" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="152.2" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="146" cy="265" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="146" y="267.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Pro</text>
+    <text x="169.8" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="176" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="182.2" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="176" cy="265" r="10.2" fill="url(#hatch-00674B-45-26-B2E2D5)" stroke="#1A1A1A" stroke-width="1.1"/>
+    <rect x="168" y="259.8" width="16" height="10.4" fill="#FFFFFF" stroke="none" rx="3"/>
+    <text x="176" y="267.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Gly</text>
+    <text x="199.8" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="206" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="212.2" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <circle cx="206" cy="265" r="10.2" fill="url(#hatch-00674B-45-26-B2E2D5)" stroke="#1A1A1A" stroke-width="1.1"/>
+    <rect x="198" y="259.8" width="16" height="10.4" fill="#FFFFFF" stroke="none" rx="3"/>
+    <text x="206" y="267.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Arg</text>
+    <text x="229.8" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="236" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="242.2" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="236" cy="265" r="10.2" fill="url(#hatch-00674B-45-26-B2E2D5)" stroke="#1A1A1A" stroke-width="1.1"/>
+    <rect x="228" y="259.8" width="16" height="10.4" fill="#FFFFFF" stroke="none" rx="3"/>
+    <text x="236" y="267.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Ser</text>
+    <text x="259.8" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="266" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="272.2" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="266" cy="265" r="10.2" fill="url(#hatch-00674B-45-26-B2E2D5)" stroke="#1A1A1A" stroke-width="1.1"/>
+    <rect x="258" y="259.8" width="16" height="10.4" fill="#FFFFFF" stroke="none" rx="3"/>
+    <text x="266" y="267.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Leu</text>
+    <text x="289.8" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="296" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="302.2" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="296" cy="265" r="10.2" fill="url(#hatch-00674B-45-26-B2E2D5)" stroke="#1A1A1A" stroke-width="1.1"/>
+    <rect x="288" y="259.8" width="16" height="10.4" fill="#FFFFFF" stroke="none" rx="3"/>
+    <text x="296" y="267.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Pro</text>
+    <text x="319.8" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="326" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="332.2" y="250" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <circle cx="326" cy="265" r="10.2" fill="url(#hatch-00674B-45-26-B2E2D5)" stroke="#1A1A1A" stroke-width="1.1"/>
+    <rect x="318" y="259.8" width="16" height="10.4" fill="#FFFFFF" stroke="none" rx="3"/>
+    <text x="326" y="267.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Leu</text>
+    <path d="M169.3 238 L176.5 238 L172.9 243 Z" fill="#D55E00" stroke="#6A2F00" stroke-width="0.75"/>
+    <text x="360" y="252" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">18</text>
+    <text x="351" y="264" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">β-thalassemia</text>
+  </g>
+  <g id="row-g-8">
+    <text x="2" y="292" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">g</text>
+    <text x="15" y="292" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A">In-frame</text>
+    <text x="15" y="303.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">c.22_24del</text>
+    <text x="109.8" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="116" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="122.2" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="116" cy="307" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="116" y="309.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Thr</text>
+    <text x="139.8" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="146" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="152.2" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="146" cy="307" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="146" y="309.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Pro</text>
+    <text x="169.8" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="176" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="182.2" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="176" cy="307" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="176" y="309.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Glu</text>
+    <text x="229.8" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="236" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">A</text>
+    <text x="242.2" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <circle cx="236" cy="307" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="236" y="309.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Lys</text>
+    <text x="259.8" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="266" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="272.2" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="266" cy="307" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="266" y="309.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Ser</text>
+    <text x="289.8" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="296" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <text x="302.2" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">C</text>
+    <circle cx="296" cy="307" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="296" y="309.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Ala</text>
+    <text x="319.8" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">G</text>
+    <text x="326" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <text x="332.2" y="292" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="8.5" fill="#0067A0" text-anchor="middle" font-weight="bold">T</text>
+    <circle cx="326" cy="307" r="10.2" fill="#99D8C7" stroke="#00674B" stroke-width="0.75"/>
+    <text x="326" y="309.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Val</text>
+    <rect x="195" y="283.5" width="22" height="11.5" fill="none" stroke="#D55E00" stroke-width="1" stroke-dasharray="2.4 1.6" rx="2"/>
+    <circle cx="206" cy="307" r="10.2" fill="none" stroke="#D55E00" stroke-width="1" stroke-dasharray="2.4 1.6"/>
+    <text x="360" y="294" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle" font-weight="bold">146</text>
+    <text x="351" y="306" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">hemoglobin Leiden</text>
+  </g>
+  <text x="99" y="40" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end" font-weight="bold">5′</text>
+  <text x="339" y="40" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" font-weight="bold">3′</text>
+  <line x1="2" y1="68" x2="423.2" y2="68" stroke="#D6D6D6" stroke-width="0.5"/>
+  <line x1="2" y1="110" x2="423.2" y2="110" stroke="#D6D6D6" stroke-width="0.5"/>
+  <line x1="2" y1="152" x2="423.2" y2="152" stroke="#D6D6D6" stroke-width="0.5"/>
+  <line x1="2" y1="194" x2="423.2" y2="194" stroke="#D6D6D6" stroke-width="0.5"/>
+  <line x1="2" y1="236" x2="423.2" y2="236" stroke="#D6D6D6" stroke-width="0.5"/>
+  <line x1="2" y1="278" x2="423.2" y2="278" stroke="#D6D6D6" stroke-width="0.5"/>
+</svg>

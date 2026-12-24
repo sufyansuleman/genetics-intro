@@ -1,0 +1,4 @@
+# NHANES 2017-2018, DEMO_J and BMX_J, ages 20-79, weighted by WTMEC2YR; CDC/NCHS, read 2026-12-24
+sex,n,mean_cm,sd_cm,share_1sd,share_2sd
+women,2502,161.331,6.798,0.6776,0.9558
+men,2325,175.371,7.349,0.6858,0.9535

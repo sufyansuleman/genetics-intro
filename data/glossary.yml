@@ -93,6 +93,11 @@
   aliases: [base editors]
   def: "A newer tool that changes a single DNA letter, for example C to T, without cutting both strands."
   chapter: chapters/09-editing-life.qmd
+- term: base excision repair
+  slug: base-excision-repair
+  aliases: []
+  def: "A repair pathway that replaces a single small damaged base."
+  chapter: chapters/05-variants.qmd
 - term: Bayes' theorem
   slug: bayes-theorem
   aliases: [bayes theorem]
@@ -253,6 +258,16 @@
   aliases: [copy-number variants]
   def: "A stretch of DNA, typically thousands of letters or more, that is deleted or duplicated."
   chapter: advanced/a1-rare-monogenic.qmd
+- term: correlation
+  slug: correlation
+  aliases: [correlations]
+  def: "A number that shows how strongly two values go together. It is 0 if they are unrelated and 1 if they always match."
+  chapter: chapters/06-many-genes.qmd
+- term: CpG site
+  slug: cpg-site
+  aliases: [CpG sites]
+  def: "A C followed by a G in the DNA sequence. The C often carries a methyl group and then easily changes to T."
+  chapter: chapters/05-variants.qmd
 - term: CRISPR
   slug: crispr
   aliases: []
@@ -323,6 +338,21 @@
   aliases: []
   def: "The shape of DNA: two strands twisted around each other, like a twisted ladder."
   chapter: chapters/01-dna.qmd
+- term: driver variant
+  slug: driver-variant
+  aliases: [driver variants, driver]
+  def: "A somatic variant that helps a cell to grow and so contributes to a cancer."
+  chapter: chapters/05-variants.qmd
+- term: effective population size
+  slug: effective-population-size
+  aliases: []
+  def: "The size of an ideal population that would lose variation by genetic drift as fast as the real one."
+  chapter: chapters/07-populations.qmd
+- term: end joining
+  slug: end-joining
+  aliases: []
+  def: "A repair pathway that joins the two ends of a DNA break directly, often with the loss of some letters."
+  chapter: chapters/05-variants.qmd
 - term: enhancer
   slug: enhancer
   aliases: [enhancers]
@@ -337,6 +367,11 @@
   slug: epigenetic
   aliases: [epigenetic marks, epigenetic mark]
   def: "Describes chemical marks on DNA and its proteins that change which genes a cell uses without changing the DNA letters (\"epi\" means \"on top of\")."
+  chapter: chapters/06-many-genes.qmd
+- term: eugenics
+  slug: eugenics
+  aliases: []
+  def: "The idea, scientifically wrong and harmful, that humans could be improved by selective breeding."
   chapter: chapters/06-many-genes.qmd
 - term: evolution
   slug: evolution
@@ -368,11 +403,21 @@
   aliases: []
   def: "The hemoglobin that developing red blood cells mainly produce before birth, using the γ-globin genes."
   chapter: chapters/02-gene-to-protein.qmd
+- term: fitness
+  slug: fitness
+  aliases: []
+  def: "The average number of children that people with a genotype have, compared with another genotype."
+  chapter: chapters/07-populations.qmd
 - term: five-tier scale
   slug: five-tier-scale
   aliases: []
   def: "The five categories laboratories use to classify variants: pathogenic, likely pathogenic, uncertain significance, likely benign and benign. The decision combines frequency, predicted effect, family data, de novo status and lab tests."
   chapter: advanced/a1-rare-monogenic.qmd
+- term: fixed
+  slug: fixed
+  aliases: []
+  def: "Describes an allele that every copy of a gene in a population has."
+  chapter: chapters/07-populations.qmd
 - term: forensic genealogy
   slug: forensic-genealogy
   aliases: []
@@ -388,6 +433,11 @@
   aliases: [frameshift variant]
   def: "An insertion or deletion that shifts the way the codons are read."
   chapter: chapters/05-variants.qmd
+- term: F~ST~
+  slug: fst
+  aliases: [FST]
+  def: "The share of genetic variation that lies between populations. A value of 0 means that allele frequencies are the same."
+  chapter: chapters/07-populations.qmd
 - term: gain of function
   slug: gain-of-function
   aliases: []
@@ -453,6 +503,11 @@
   aliases: []
   def: "The study of heredity and variation."
   chapter: chapters/00-introduction.qmd
+- term: gene–environment interaction
+  slug: gene-environment-interaction
+  aliases: [gene–environment interactions]
+  def: "A situation in which the effect of a genotype depends on the environment."
+  chapter: chapters/06-many-genes.qmd
 - term: genome
   slug: genome
   aliases: []
@@ -498,6 +553,11 @@
   aliases: []
   def: "A situation in which a protein is needed in large amounts and one working copy of the gene cannot make enough."
   chapter: advanced/a1-rare-monogenic.qmd
+- term: haplotype
+  slug: haplotype
+  aliases: [haplotypes]
+  def: "A combination of neighboring variants on one chromosome that tend to be inherited together."
+  chapter: chapters/07-populations.qmd
 - term: Hardy-Weinberg principle
   slug: hardy-weinberg-principle
   aliases: [hardy–weinberg principle]
@@ -523,6 +583,11 @@
   aliases: []
   def: "A mixture in one cell of normal mitochondrial DNA and copies with a variant."
   chapter: advanced/a1-rare-monogenic.qmd
+- term: heterozygosity
+  slug: heterozygosity
+  aliases: []
+  def: "The share of people in a population who are heterozygous for a gene or marker."
+  chapter: chapters/07-populations.qmd
 - term: heterozygote advantage
   slug: heterozygote-advantage
   aliases: []
@@ -548,6 +613,11 @@
   aliases: []
   def: "The two chromosomes of a pair, one from each parent. They carry the same genes at the same positions."
   chapter: chapters/03-inheritance.qmd
+- term: homologous recombination
+  slug: homologous-recombination
+  aliases: []
+  def: "A repair pathway that mends a break in both strands of DNA by copying a matching sequence."
+  chapter: chapters/05-variants.qmd
 - term: homozygous
   slug: homozygous
   aliases: []
@@ -618,6 +688,11 @@
   aliases: []
   def: "The new DNA strand that is built without interruption during replication."
   chapter: chapters/01-dna.qmd
+- term: liability
+  slug: liability
+  aliases: []
+  def: "A hidden tendency toward a disease, assumed to follow a normal distribution and to combine genetic and environmental effects."
+  chapter: chapters/06-many-genes.qmd
 - term: likely benign
   slug: likely-benign
   aliases: []
@@ -633,6 +708,11 @@
   aliases: []
   def: "The tendency of genes that lie close together on the same chromosome to be inherited together."
   chapter: chapters/03-inheritance.qmd
+- term: linkage disequilibrium
+  slug: linkage-disequilibrium
+  aliases: []
+  def: "The occurrence of alleles at neighboring places together more often than chance predicts."
+  chapter: chapters/07-populations.qmd
 - term: loss of function
   slug: loss-of-function
   aliases: []
@@ -668,6 +748,11 @@
   aliases: [gene flow]
   def: "The movement of alleles between populations when people move and have children with people from other populations. It is also called gene flow."
   chapter: chapters/07-populations.qmd
+- term: mismatch repair
+  slug: mismatch-repair
+  aliases: []
+  def: "A repair pathway that corrects errors made when DNA is copied."
+  chapter: chapters/05-variants.qmd
 - term: missense
   slug: missense-variant
   aliases: [missense variant]
@@ -768,6 +853,11 @@
   aliases: [nucleotides]
   def: "A building block of a DNA strand. Each strand is a chain of nucleotides."
   chapter: chapters/01-dna.qmd
+- term: nucleotide excision repair
+  slug: nucleotide-excision-repair
+  aliases: []
+  def: "A repair pathway that cuts out a short piece of a strand with bulky damage, for example from UV light."
+  chapter: chapters/05-variants.qmd
 - term: nucleus
   slug: nucleus
   aliases: []
@@ -883,6 +973,11 @@
   aliases: [prenatal]
   def: "A test during a pregnancy that asks whether the baby has a particular condition."
   chapter: chapters/08-genetics-in-your-life.qmd
+- term: principal component analysis
+  slug: principal-component-analysis
+  aliases: [principal components]
+  def: "A method that places people in a plot so that those who share more alleles lie closer together. A plot usually shows only a small part of the variation."
+  chapter: chapters/07-populations.qmd
 - term: prior probability
   slug: prior-probability
   aliases: []
@@ -938,11 +1033,11 @@
   aliases: []
   def: "A standard DNA sequence that scientists use for comparison. A variant is a place where a person's DNA differs from it."
   chapter: chapters/05-variants.qmd
-- term: repair enzymes
-  slug: repair-enzymes
-  aliases: [repair enzyme]
-  def: "Proteins that find and fix most errors and damage in DNA."
-  chapter: chapters/05-variants.qmd
+- term: regression toward the mean
+  slug: regression-toward-the-mean
+  aliases: []
+  def: "The tendency of the relatives of people with extreme values to lie closer to the average."
+  chapter: chapters/06-many-genes.qmd
 - term: repeat expansion
   slug: repeat-expansion
   aliases: [repeat expansions]
@@ -1063,6 +1158,11 @@
   aliases: [spliced, splice]
   def: "The step in which introns are cut out of the first RNA copy of a gene and the exons are joined together."
   chapter: chapters/02-gene-to-protein.qmd
+- term: standard deviation
+  slug: standard-deviation
+  aliases: []
+  def: "A measure of how widely values spread around their mean. In a normal distribution, 68% of values lie within one standard deviation of the mean."
+  chapter: chapters/06-many-genes.qmd
 - term: start codon
   slug: start-codon
   aliases: []
@@ -1103,6 +1203,11 @@
   aliases: []
   def: "The DNA strand that RNA polymerase moves along during transcription, adding one matching RNA nucleotide at a time."
   chapter: chapters/02-gene-to-protein.qmd
+- term: threshold
+  slug: threshold
+  aliases: []
+  def: "In the liability model, the level of liability above which a person becomes ill."
+  chapter: chapters/06-many-genes.qmd
 - term: trait
   slug: trait
   aliases: [traits]
@@ -1133,6 +1238,11 @@
   aliases: [transfusion-dependent]
   def: "The severe form of β-thalassemia, in which a person needs regular blood transfusions."
   chapter: chapters/08-genetics-in-your-life.qmd
+- term: transition
+  slug: transition
+  aliases: [transitions]
+  def: "A change between A and G or between C and T."
+  chapter: chapters/05-variants.qmd
 - term: translation
   slug: translation
   aliases: []
@@ -1143,6 +1253,11 @@
   aliases: []
   def: "A piece of mobile DNA that can insert itself into a gene. Sometimes called a jumping gene."
   chapter: chapters/03-inheritance.qmd
+- term: transversion
+  slug: transversion
+  aliases: [transversions]
+  def: "A change of a DNA letter other than between A and G or between C and T."
+  chapter: chapters/05-variants.qmd
 - term: true-breeding
   slug: true-breeding
   aliases: []
@@ -1163,6 +1278,11 @@
   aliases: [uracil (u)]
   def: "The base (U) that RNA uses in place of thymine (T)."
   chapter: chapters/02-gene-to-protein.qmd
+- term: variance
+  slug: variance
+  aliases: []
+  def: "The square of the standard deviation. It measures how much a trait varies in a group."
+  chapter: chapters/06-many-genes.qmd
 - term: variant
   slug: variant
   aliases: [variants]
@@ -1178,6 +1298,11 @@
   aliases: []
   def: "The differences between individuals."
   chapter: chapters/00-introduction.qmd
+- term: Wahlund effect
+  slug: wahlund-effect
+  aliases: []
+  def: "The lack of heterozygous people in a sample that mixes populations with different allele frequencies."
+  chapter: chapters/07-populations.qmd
 - term: X-inactivation
   slug: x-inactivation
   aliases: []
@@ -1193,6 +1318,11 @@
   aliases: []
   def: "The pattern of a condition caused by a recessive allele on the X chromosome. Mostly males are affected, it passes through unaffected carrier women, and it is never passed from father to son."
   chapter: chapters/04-family-trees.qmd
+- term: xeroderma pigmentosum
+  slug: xeroderma-pigmentosum
+  aliases: []
+  def: "A recessive condition in which cells cannot remove the DNA damage that sunlight causes."
+  chapter: chapters/05-variants.qmd
 - term: β-thalassemia
   slug: beta-thalassemia
   aliases: [beta-thalassemia]
@@ -1202,4 +1332,9 @@
   slug: beta-zero
   aliases: [beta zero, beta-zero]
   def: "Said \"beta-zero\". The name for an *HBB* variant that stops the gene from making any working β-globin."
+  chapter: chapters/05-variants.qmd
+- term: β⁺
+  slug: beta-plus
+  aliases: [beta plus]
+  def: "A variant of HBB that leaves a reduced amount of β-globin."
   chapter: chapters/05-variants.qmd

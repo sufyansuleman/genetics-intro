@@ -111,6 +111,10 @@
 // ---- Figures move to the top or bottom of a page, so they leave no gap in the text ----
 #set figure(placement: auto)
 
+// ---- Table cells are narrow, so their text is not justified or hyphenated ----
+#show table: set par(justify: false)
+#show table: set text(hyphenate: false)
+
 // ---- Boxes may continue on the next page; their title stays with the text ----
 #let callout(body: [], title: "", background_color: luma(230), icon: none, icon_color: black, body_background_color: white) = block(
   breakable: true, width: 100%, fill: body_background_color, radius: 2pt, clip: true,
