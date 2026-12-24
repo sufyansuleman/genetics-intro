@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 237" width="425.2pt" height="237pt">
+  <text x="388" y="10" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">Change in LDL</text>
+  <text x="388" y="20.03" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">cholesterol</text>
+  <text x="323.6" y="34" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end">← lower risk</text>
+  <text x="333.6" y="34" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A">higher →</text>
+  <g id="group-off-1">
+    <circle cx="8" cy="31" r="3.4" fill="#0072B2" stroke="#00507D" stroke-width="0.5"/>
+    <text x="16" y="34" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">Gene switched off</text>
+    <text x="16" y="49" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">one study, 15 years, 2006</text>
+    <line x1="180" y1="46" x2="320.59" y2="46" stroke="#005686" stroke-width="1"/>
+    <line x1="180" y1="43.2" x2="180" y2="48.8" stroke="#005686" stroke-width="1"/>
+    <line x1="320.59" y1="43.2" x2="320.59" y2="48.8" stroke="#005686" stroke-width="1"/>
+    <circle cx="244.75" cy="46" r="3.4" fill="#0072B2" stroke="#00507D" stroke-width="0.5"/>
+    <text x="388" y="49" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">−28%</text>
+    <text x="16" y="64" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">nine studies, 2017</text>
+    <line x1="280.24" y1="61" x2="325.43" y2="61" stroke="#005686" stroke-width="1"/>
+    <line x1="280.24" y1="58.2" x2="280.24" y2="63.8" stroke="#005686" stroke-width="1"/>
+    <line x1="325.43" y1="58.2" x2="325.43" y2="63.8" stroke="#005686" stroke-width="1"/>
+    <circle cx="303.02" cy="61" r="3.4" fill="#0072B2" stroke="#00507D" stroke-width="0.5"/>
+    <text x="388" y="64" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">−35 mg/dL</text>
+  </g>
+  <g id="group-mild-2">
+    <circle cx="8" cy="83" r="3.4" fill="#0072B2" stroke="#00507D" stroke-width="0.5"/>
+    <text x="16" y="86" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">Milder variant (letter T in Figure 0.2a)</text>
+    <text x="16" y="101" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">one study, 15 years, 2006</text>
+    <line x1="285.32" y1="98" x2="319.64" y2="98" stroke="#005686" stroke-width="1"/>
+    <line x1="285.32" y1="95.2" x2="285.32" y2="100.8" stroke="#005686" stroke-width="1"/>
+    <line x1="319.64" y1="95.2" x2="319.64" y2="100.8" stroke="#005686" stroke-width="1"/>
+    <circle cx="302.27" cy="98" r="3.4" fill="#0072B2" stroke="#00507D" stroke-width="0.5"/>
+    <text x="388" y="101" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">−15%</text>
+    <text x="16" y="116" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">all studies, 2010</text>
+    <line x1="310.44" y1="113" x2="321.98" y2="113" stroke="#005686" stroke-width="1"/>
+    <line x1="310.44" y1="110.2" x2="310.44" y2="115.8" stroke="#005686" stroke-width="1"/>
+    <line x1="321.98" y1="110.2" x2="321.98" y2="115.8" stroke="#005686" stroke-width="1"/>
+    <circle cx="316.12" cy="113" r="3.4" fill="#0072B2" stroke="#00507D" stroke-width="0.5"/>
+    <text x="388" y="116" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">−12%</text>
+    <text x="16" y="131" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">nine studies, 2017</text>
+    <line x1="311.05" y1="128" x2="330.81" y2="128" stroke="#005686" stroke-width="1"/>
+    <line x1="311.05" y1="125.2" x2="311.05" y2="130.8" stroke="#005686" stroke-width="1"/>
+    <line x1="330.81" y1="125.2" x2="330.81" y2="130.8" stroke="#005686" stroke-width="1"/>
+    <circle cx="321.06" cy="128" r="3.4" fill="#0072B2" stroke="#00507D" stroke-width="0.5"/>
+    <text x="388" y="131" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">−13 mg/dL</text>
+  </g>
+  <g id="group-drug-3">
+    <rect x="5.8" y="147.8" width="4.4" height="4.4" fill="#009E73" stroke="#006F50" stroke-width="0.5"/>
+    <text x="16" y="153" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" font-weight="bold">Drug that blocks the PCSK9 protein</text>
+    <text x="16" y="168" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">heart and artery disease, 2.2 years</text>
+    <line x1="319.64" y1="165" x2="325.43" y2="165" stroke="#007656" stroke-width="1"/>
+    <line x1="319.64" y1="162.2" x2="319.64" y2="167.8" stroke="#007656" stroke-width="1"/>
+    <line x1="325.43" y1="162.2" x2="325.43" y2="167.8" stroke="#007656" stroke-width="1"/>
+    <rect x="320.23" y="162.8" width="4.4" height="4.4" fill="#009E73" stroke="#006F50" stroke-width="0.5"/>
+    <line x1="319.64" y1="165" x2="325.43" y2="165" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="388" y="168" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">−59%</text>
+    <text x="16" y="183" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">no heart attack or stroke before, 4.6 years</text>
+    <line x1="312.24" y1="180" x2="322.87" y2="180" stroke="#007656" stroke-width="1"/>
+    <line x1="312.24" y1="177.2" x2="312.24" y2="182.8" stroke="#007656" stroke-width="1"/>
+    <line x1="322.87" y1="177.2" x2="322.87" y2="182.8" stroke="#007656" stroke-width="1"/>
+    <rect x="315.47" y="177.8" width="4.4" height="4.4" fill="#009E73" stroke="#006F50" stroke-width="0.5"/>
+    <line x1="312.24" y1="180" x2="322.87" y2="180" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="388" y="183" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">not given</text>
+  </g>
+  <g id="axis-4">
+    <line x1="328.6" y1="39" x2="328.6" y2="199" stroke="#6E6E6E" stroke-width="0.75" stroke-dasharray="3 2"/>
+    <line x1="180" y1="199" x2="344" y2="199" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="180" y1="199" x2="180" y2="202" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="180" y="211" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">0.02</text>
+    <line x1="214.81" y1="199" x2="214.81" y2="202" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="214.81" y="211" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">0.05</text>
+    <line x1="241.13" y1="199" x2="241.13" y2="202" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="241.13" y="211" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">0.1</text>
+    <line x1="267.46" y1="199" x2="267.46" y2="202" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="267.46" y="211" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">0.2</text>
+    <line x1="302.27" y1="199" x2="302.27" y2="202" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="302.27" y="211" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">0.5</text>
+    <line x1="328.6" y1="199" x2="328.6" y2="202" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="328.6" y="211" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">1</text>
+    <text x="262" y="223" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">Risk compared with people without the variant or drug</text>
+    <text x="262" y="234" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">(1 means the same risk, 0.5 means half the risk)</text>
+  </g>
+</svg>

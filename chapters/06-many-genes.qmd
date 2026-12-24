@@ -76,7 +76,7 @@ Type 2 diabetes shows how this works in medicine. In this condition, blood sugar
 
 Type 2 diabetes often runs in families. In a large European study, people with an affected parent, brother or sister were almost three times as likely to develop it as people without one [@interact2012]. A **family history** like this means a raised chance, not a certainty. Relatives share genes, but they also share homes, food and habits. The study could explain only a small part of the raised chance by body weight, habits and the gene variants known at the time.
 
-The chance can also be lowered. In a trial of 3,234 adults with raised blood sugar, one group was helped to lose some weight and to be active for at least 150 minutes a week. Over about three years, this group had 58% fewer new cases of diabetes than a group given a **placebo**, a tablet with no active medicine [@knowler2002]. The benefit became smaller over the next 20 years, and many people still developed diabetes. But those in the lifestyle group typically had about three and a half more years without it [@dpp2025]. A family history is therefore a reason to act early.
+The chance can also be lowered. In a trial of 3,234 adults with raised blood sugar, one group was helped to lose some weight and to be active for at least 150 minutes a week. Over about three years, this group had 58% fewer new cases of diabetes than a group given a placebo, a tablet with no active medicine [@knowler2002]. The benefit became smaller over the next 20 years, and many people still developed diabetes. But those in the lifestyle group typically had about three and a half more years without it [@dpp2025]. A family history is therefore a reason to act early.
 
 ## What heritability means
 

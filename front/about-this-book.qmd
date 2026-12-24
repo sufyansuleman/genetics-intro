@@ -2,9 +2,9 @@
 
 ## Who this book is for
 
-This book is written for university students in medicine, nursing, public health and the biomedical sciences. It assumes no previous course in genetics. School biology is helpful, but the necessary ideas are explained when they are first used. Most calculations need only fractions and percentages.
+This book is written for university students in medicine, nursing, public health and the biomedical sciences. It assumes no previous course in genetics. School biology is helpful, but technical terms are explained when they are first used. Most calculations need only fractions, percentages and simple probabilities, and the answers show each step.
 
-It also suits health professionals and researchers from other fields who need an introduction.
+The book also suits health professionals and researchers from other fields. It explains how genetic results are obtained and how far they can be trusted.
 
 By the end of the book, you should be able to:
 
@@ -12,13 +12,14 @@ By the end of the book, you should be able to:
 - predict how a single-gene condition can pass through a family
 - describe how genetic variants arise, and why their effects differ
 - explain how genes and environment together shape common traits and diseases
+- read a figure or table from a genetic study and judge what it does and does not show
 - discuss how genetics is used in medicine, including its limits and the ethical questions it raises
 
 ## How the book is organized
 
 The chapters build on one another and are best read in order.
 
-- **Chapter 0** introduces the central question of how people can be so similar and yet so different.
+- **Chapter 0**, the Introduction, asks the central question of how people can be so similar and yet so different.
 - **Chapters 1 and 2** explain the structure of DNA and how genes are used to make proteins.
 - **Chapters 3 and 4** cover the principles of inheritance and the patterns seen in families.
 - **Chapters 5 to 7** deal with genetic variation, from single variants to whole populations.
@@ -28,12 +29,15 @@ The chapters build on one another and are best read in order.
 
 ## How to study a chapter
 
-Most chapters open with a question from research, medicine or history, followed by a short recap and the learning objectives. The main text can be read on its own. The other parts support your learning in different ways:
+Most chapters open with a question from research, medicine or history, followed by a short recap and the learning objectives. The main text can be read on its own. The other parts support it in different ways.
 
 - **In depth** sections add methods, exceptions and naming rules, and can be left for a second reading.
+- **Self-assessment** questions test whether you have understood the main ideas.
+- **Concept questions** ask you to explain, predict or find the error in an argument. They need reasoning, not calculation.
+- **Problems** are worked out with numbers, step by step.
+- **Data interpretation** exercises present results from published studies and ask what can be concluded from them.
 - **Activities** use simple materials and can be done alone or in class.
-- **Self-assessment** questions test your understanding of the main ideas.
-- **Practice cases** ask you to apply those ideas. A case marked *Real* describes published work and gives its source. A case marked *Hypothetical* was written for teaching.
+- **Practice cases** ask you to apply the ideas to a person, a family or a study. A case marked *Real* describes published work and gives its source. A case marked *Hypothetical* was written for teaching.
 
 ::: {.content-visible when-format="html"}
 **Interactive models** let you change a condition and observe the result.
@@ -41,6 +45,8 @@ Most chapters open with a question from research, medicine or history, followed 
 
 [Try each question before you open its answer.]{.content-visible when-format="html"}[Try each question before you turn to the answers at the back of the book.]{.content-visible unless-format="html"} Important terms are printed in **bold** when they are introduced and are collected in the glossary. Instructors will find lesson plans and worksheets in the [teacher guide](../appendices/teacher-guide.qmd).
 
-## Sources and limits
+## Figures, sources and limits
 
-The facts in this book were checked in December 2026 against the published sources listed at the end. Genetics develops quickly, so some details, such as which treatments are approved, will change. The family in Chapters 4 and 10 and in Practice case A2.1 is fictional, and any resemblance to real people is coincidental. The book is intended for education and does not replace medical advice.
+Many figures are drawn from published data, and their captions name the source. Others are schematic and show an idea instead of measurements.
+
+Numbers in square brackets, such as [1], refer to the bibliography at the end of the book. The facts were checked in December 2026 against these sources. Genetics develops quickly, so some details, such as which treatments are approved, will change. The family in Chapters 4 and 10 and in Practice case A2.1 is fictional, and any resemblance to real people is coincidental. The book is intended for education and does not replace medical advice.

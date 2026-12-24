@@ -4,7 +4,7 @@ This guide is for instructors who use the book in a university course. Each chap
 
 ## How to use this book in class {.unnumbered}
 
-The book has one core path, Chapters 0 to 10, which moves from DNA to disease and ends with an integrative case study. The two chapters of the advanced track (A1 and A2) are optional. They follow the case study and assume students have finished Chapters 3 to 9. Every chapter has a short quiz and practice cases, and every chapter after Chapter 0 also has an activity. For Chapter 0, this guide describes a short class exercise that needs only paper.
+The book has one core path, Chapters 0 to 10, which moves from DNA to disease and ends with an integrative case study. The two chapters of the advanced track (A1 and A2) are optional. They follow the case study and assume students have finished Chapters 3 to 9. Every chapter has a short quiz, practice cases and an activity.
 
 One hypothetical family links two chapters. Its family tree is introduced in Chapter 4, and it returns in the case study in Chapter 10, where students can apply what they have learned since. The answers to the quizzes and practice cases are collected in an appendix, and each chapter section below ends with worksheet answers. Keep these to yourself if students are to work without them.
 
@@ -14,7 +14,7 @@ Session counts assume sessions of 45 minutes and are suggestions. Shorten them b
 
 | Chapter | Title | Suggested sessions | Activity |
 |:--|:----------------------|:--:|:------------------|
-| 0 | Introduction: similar yet different | 1 | Guess, then calculate |
+| 0 | Introduction | 2 | What counts as one difference? |
 | 1 | DNA, chromosomes and the genome | 2 | Test three models of DNA copying |
 | 2 | From gene to protein | 2 | Translate on paper |
 | 3 | Principles of inheritance | 2 | Coin babies |
@@ -28,30 +28,39 @@ Session counts assume sessions of 45 minutes and are suggestions. Shorten them b
 | A1 | Rare monogenic disorders | 2 | Count the repeats |
 | A2 | The genetics of common complex disorders | 2 | Sort the cards |
 
-## Chapter 0: Introduction: similar yet different {.unnumbered}
+## Chapter 0: Introduction {.unnumbered}
 
 ### Objectives
 
 1. Define genetics, heredity, variation and the genome.
-2. Explain why a difference of less than half a percent still adds up to millions of DNA letters.
+2. Explain what is counted when two genomes are compared, and why less than half a percent still adds up to millions of letters.
 3. Distinguish traits shaped mostly by one gene, by many genes together with the environment, and mostly by the environment.
-4. Give examples of how genetics helps to develop medicines and to use them safely.
+4. Give examples of how genetics helps to develop medicines and to use them safely, and compare the effect of a variant with the effect of a drug.
 
 ### Timing
 
-- Reading: 15 minutes
-- Class exercise: 10 minutes
+- Reading: 20 minutes
+- Activity: 20 minutes
 - Quiz and practice cases: 15 to 20 minutes
+- Concept questions, problems and data interpretation: about 60 minutes, best set as homework or for a second session
 
 ### Activity
 
-**Guess, then calculate.** The chapter itself has no activity. This exercise can be used in its place.
-
-Materials: paper and a pen.
+**What counts as one difference?** Materials: paper, a pen and a coin for each pair.
 
 Safety: No hazards.
 
-Students write down, without discussing it, what percentage of DNA letters they think two strangers have in common. Collect the guesses and show their range. Students then work out how many letters differ in one copy of the genome (about 3 billion letters) if 0.1% differ, and if 0.4% differ. The answers are about 3 million and about 12 million. In pairs, they explain why both percentages appear in the chapter, using the figure of shared and different DNA. End by asking why such a small percentage can still matter for traits.
+Collect the first guesses and show their range before the students compare the sequences. The two pairs are real stretches of the gene *PCSK9*. In pair B, some people carry one more CTG than others.
+
+Answer key:
+
+| Comparison | Differences in 40 positions | Identical |
+|:-------------------------------|:--------------------|:---------|
+| Pair A | 1, at position 20 | 97.5% |
+| Pair B, no gap | 10, at positions 28, 31 to 38 and 40 | 75% |
+| Pair B, with a gap of three letters | 1 insertion of 3 letters | all other letters |
+
+Step 4: Two random sequences match at about 1 position in 4, so about 5 of 20. This is why 25% identical means no similarity at all. Step 5: Both rules can be defended. Counted as events, pair B has one difference. Counted as letters, it has three. A good rule says which of the two it uses, and this choice explains most of the gap between the 99.9% and 99.6% in the chapter.
 
 ### Discussion questions
 

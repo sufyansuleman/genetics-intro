@@ -516,7 +516,7 @@
 : A condition caused by variants in both copies of the *PAH* gene, which makes an enzyme that breaks down phenylalanine, an amino acid found in protein-rich food. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
 [placebo]{#gl-placebo}
-: A treatment that looks like the one being tested but contains no active medicine. It is given to a comparison group in a trial. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
+: A treatment that looks like the one being tested but contains no active medicine. It is given to a comparison group in a trial. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 [polygenic]{#gl-polygenic}
 : Describes a trait shaped by many genes. The word means "many genes". Introduced in [Chapter 6](../chapters/06-many-genes.qmd).

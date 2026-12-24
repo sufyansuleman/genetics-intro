@@ -797,7 +797,7 @@
   slug: placebo
   aliases: []
   def: "A treatment that looks like the one being tested but contains no active medicine. It is given to a comparison group in a trial."
-  chapter: chapters/06-many-genes.qmd
+  chapter: chapters/00-introduction.qmd
 - term: polygenic
   slug: polygenic
   aliases: []

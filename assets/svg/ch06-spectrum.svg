@@ -1,37 +1,180 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
-<title id="t">From one gene to mostly environment: a spectrum of traits</title>
-<desc id="d">A horizontal bar in three sections. Left: mostly one gene, with examples beta-thalassemia and Huntington disease. Middle: many genes plus environment, with examples height and type 2 diabetes. Right: mostly environment, with the example of the language you speak. The sections blend into each other, because traits fall along a spectrum rather than in boxes.</desc>
-<defs>
-<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D55E00" stroke-width="3"/></pattern>
-<pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#fff"/><circle cx="4.5" cy="4.5" r="2" fill="#009E73"/></pattern>
-<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker>
-</defs>
-<g id="bar" stroke="#000" stroke-width="3">
-<rect x="10" y="14" width="246" height="74" fill="#0072B2"/>
-<rect x="256" y="14" width="248" height="74" fill="url(#hatch)"/>
-<rect x="504" y="14" width="246" height="74" fill="url(#dots)"/>
-</g>
-<g font-size="18" font-weight="700" text-anchor="middle">
-<rect x="26" y="34" width="214" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="133" y="57" fill="#000">Mostly one gene</text>
-<rect x="266" y="34" width="228" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="380" y="57" font-size="16">Many genes + environment</text>
-<rect x="520" y="34" width="214" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
-<text x="627" y="57">Mostly environment</text>
-</g>
-<g stroke="#000" stroke-width="2"><path d="M133 90 V122"/><path d="M380 90 V122"/><path d="M627 90 V122"/></g>
-<g id="examples" font-size="16" text-anchor="middle">
-<text x="133" y="146" font-weight="700">Examples</text>
-<text x="133" y="172">β-thalassemia</text>
-<text x="133" y="196">Huntington disease</text>
-<text x="380" y="146" font-weight="700">Examples</text>
-<text x="380" y="172">height</text>
-<text x="380" y="196">type 2 diabetes</text>
-<text x="627" y="146" font-weight="700">Example</text>
-<text x="627" y="172">the language you speak</text>
-</g>
-<path d="M40 232 H720" stroke="#000" stroke-width="2" marker-end="url(#ar)"/>
-<text x="40" y="258" font-size="16">Genes matter more</text>
-<text x="720" y="258" font-size="16" text-anchor="end">Environment matters more</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 160" width="425.2pt" height="160pt">
+  <g id="wedge-genes-1">
+    <path d="M10 108 L411 154 L10 154 Z" fill="#0072B2" stroke="#00507D" stroke-width="0.75"/>
+    <text x="18" y="146" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#FFFFFF" font-weight="bold">differences between genes</text>
+  </g>
+  <g id="wedge-environments-2">
+    <path d="M14 108 L415 108 L415 154 Z" fill="#D6D6D6" stroke="#6E6E6E" stroke-width="0.75"/>
+    <circle cx="66" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="74" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="82" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="90" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="98" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="106" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="114" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="122" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="130" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="138" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="146" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="154" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="162" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="170" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="178" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="186" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="194" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="202" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="210" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="218" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="226" cy="111.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="110" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="118" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="126" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="134" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="142" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="150" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="158" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="166" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="174" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="182" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="190" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="198" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="206" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="214" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="222" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="230" cy="117" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="162" cy="122.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="170" cy="122.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="178" cy="122.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="186" cy="122.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="194" cy="122.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="202" cy="122.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="210" cy="122.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="218" cy="122.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="226" cy="122.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="206" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="214" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="222" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="230" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="238" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="246" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="254" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="262" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="270" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="278" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="286" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="294" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="302" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="310" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="318" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="326" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="334" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="342" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="350" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="358" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="366" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="374" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="382" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="390" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="398" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="406" cy="128" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="258" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="266" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="274" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="282" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="290" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="298" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="306" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="314" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="322" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="330" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="338" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="346" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="354" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="362" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="370" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="378" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="386" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="394" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="402" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="410" cy="133.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="302" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="310" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="318" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="326" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="334" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="342" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="350" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="358" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="366" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="374" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="382" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="390" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="398" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="406" cy="139" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="354" cy="144.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="362" cy="144.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="370" cy="144.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="378" cy="144.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="386" cy="144.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="394" cy="144.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="402" cy="144.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="410" cy="144.5" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="398" cy="150" r="1" fill="#6E6E6E" stroke="none"/>
+    <circle cx="406" cy="150" r="1" fill="#6E6E6E" stroke="none"/>
+    <text x="408" y="120" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="end" font-weight="bold">differences between environments</text>
+  </g>
+  <g id="red-blood-cells-3">
+    <circle cx="35" cy="46" r="16" fill="#C06158" stroke="#7B2920" stroke-width="1"/>
+    <circle cx="35" cy="46" r="7.5" fill="#D89C96" stroke="none"/>
+    <circle cx="70" cy="52" r="13" fill="#E9C8C4" stroke="#9E3429" stroke-width="1"/>
+    <circle cx="70" cy="52" r="8.5" fill="#F9EFEE" stroke="none"/>
+    <circle cx="70" cy="52" r="2.8" fill="#DFB0AB" stroke="none"/>
+  </g>
+  <text x="52" y="80" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle">β-thalassemia</text>
+  <path d="M52 85 L52 108" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+  <circle cx="52" cy="108" r="1.1" fill="#6E6E6E" stroke="none"/>
+  <g id="adults-4">
+    <g id="person-5" transform="translate(158 66) scale(1)">
+      <circle cx="0" cy="-45" r="5" fill="#8A8A8A" stroke="none"/>
+      <path d="M-3.5 -38.5 L3.5 -38.5 Q8 -38.5 8 -33 L8 -20 Q8 -18.5 6.5 -18.5 Q5 -18.5 5 -20 L5 -32 L4.5 -32 L4.5 -1.5 Q4.5 0 2.7 0 Q1 0 1 -1.5 L0.6 -19 L-0.6 -19 L-1 -1.5 Q-1 0 -2.7 0 Q-4.5 0 -4.5 -1.5 L-4.5 -32 L-5 -32 L-5 -20 Q-5 -18.5 -6.5 -18.5 Q-8 -18.5 -8 -20 L-8 -33 Q-8 -38.5 -3.5 -38.5 Z" fill="#8A8A8A" stroke="none"/>
+    </g>
+    <g id="person-6" transform="translate(178 66) scale(1.16)">
+      <circle cx="0" cy="-45" r="5" fill="#8A8A8A" stroke="none"/>
+      <path d="M-3.5 -38.5 L3.5 -38.5 Q8 -38.5 8 -33 L8 -20 Q8 -18.5 6.5 -18.5 Q5 -18.5 5 -20 L5 -32 L4.5 -32 L4.5 -1.5 Q4.5 0 2.7 0 Q1 0 1 -1.5 L0.6 -19 L-0.6 -19 L-1 -1.5 Q-1 0 -2.7 0 Q-4.5 0 -4.5 -1.5 L-4.5 -32 L-5 -32 L-5 -20 Q-5 -18.5 -6.5 -18.5 Q-8 -18.5 -8 -20 L-8 -33 Q-8 -38.5 -3.5 -38.5 Z" fill="#8A8A8A" stroke="none"/>
+    </g>
+    <g id="person-7" transform="translate(198 66) scale(1.08)">
+      <circle cx="0" cy="-45" r="5" fill="#8A8A8A" stroke="none"/>
+      <path d="M-3.5 -38.5 L3.5 -38.5 Q8 -38.5 8 -33 L8 -20 Q8 -18.5 6.5 -18.5 Q5 -18.5 5 -20 L5 -32 L4.5 -32 L4.5 -1.5 Q4.5 0 2.7 0 Q1 0 1 -1.5 L0.6 -19 L-0.6 -19 L-1 -1.5 Q-1 0 -2.7 0 Q-4.5 0 -4.5 -1.5 L-4.5 -32 L-5 -32 L-5 -20 Q-5 -18.5 -6.5 -18.5 Q-8 -18.5 -8 -20 L-8 -33 Q-8 -38.5 -3.5 -38.5 Z" fill="#8A8A8A" stroke="none"/>
+    </g>
+    <line x1="147" y1="66.4" x2="209" y2="66.4" stroke="#6E6E6E" stroke-width="0.5"/>
+  </g>
+  <text x="178" y="80" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle">height</text>
+  <path d="M178 85 L178 108" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+  <circle cx="178" cy="108" r="1.1" fill="#6E6E6E" stroke="none"/>
+  <g id="blood-drop-8">
+    <path d="M256 14 C262 27 274 37 274 49 C274 59 266 67 256 67 C246 67 238 59 238 49 C238 37 250 27 256 14 Z" fill="#BC584D" stroke="#7B2920" stroke-width="1"/>
+    <path d="M247 46 L250 43 L258 43 L255 46 Z" fill="#F2F2F2" stroke="#4D4D4D" stroke-width="0.5"/>
+    <path d="M255 46 L258 43 L258 51 L255 54 Z" fill="#D6D6D6" stroke="#4D4D4D" stroke-width="0.5"/>
+    <rect x="247" y="46" width="8" height="8" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="0.5"/>
+    <path d="M258 52 L261 49 L268 49 L265 52 Z" fill="#F2F2F2" stroke="#4D4D4D" stroke-width="0.5"/>
+    <path d="M265 52 L268 49 L268 56 L265 59 Z" fill="#D6D6D6" stroke="#4D4D4D" stroke-width="0.5"/>
+    <rect x="258" y="52" width="7" height="7" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="0.5"/>
+    <path d="M272 24 L275 21 L282 21 L279 24 Z" fill="#F2F2F2" stroke="#4D4D4D" stroke-width="0.5"/>
+    <path d="M279 24 L282 21 L282 28 L279 31 Z" fill="#D6D6D6" stroke="#4D4D4D" stroke-width="0.5"/>
+    <rect x="272" y="24" width="7" height="7" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="0.5"/>
+    <path d="M279 36 L282 33 L288 33 L285 36 Z" fill="#F2F2F2" stroke="#4D4D4D" stroke-width="0.5"/>
+    <path d="M285 36 L288 33 L288 39 L285 42 Z" fill="#D6D6D6" stroke="#4D4D4D" stroke-width="0.5"/>
+    <rect x="279" y="36" width="6" height="6" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="0.5"/>
+  </g>
+  <text x="262" y="80" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle">type 2 diabetes</text>
+  <path d="M262 85 L262 108" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+  <circle cx="262" cy="108" r="1.1" fill="#6E6E6E" stroke="none"/>
+  <g id="speech-bubble-9">
+    <path d="M350 20 L394 20 Q403 20 403 29 L403 46 Q403 55 394 55 L366 55 L352 67 L356 55 L350 55 Q341 55 341 46 L341 29 Q341 20 350 20 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1" stroke-linejoin="round"/>
+    <text x="372" y="41" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle">hello</text>
+  </g>
+  <text x="372" y="80" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="middle">first language</text>
+  <path d="M372 85 L372 108" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+  <circle cx="372" cy="108" r="1.1" fill="#6E6E6E" stroke="none"/>
 </svg>

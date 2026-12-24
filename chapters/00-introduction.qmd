@@ -1,47 +1,47 @@
-# Introduction: similar yet different {#sec-ch0 .unnumbered}
+# Introduction {#sec-ch0 .unnumbered}
 
-## Introduction
-
-Look at the stranger sitting next to you on a bus. You probably differ in height, face, hair and voice. Now compare something you cannot see, the DNA inside your cells. DNA carries the instructions that help to build your body and keep it working, written as a very long sequence of just four chemical "letters". Compare your sequence with the stranger's, letter by letter, and about 99.9% of it is the same [@nhgri_variation]. Even brothers and sisters, who inherit their DNA from the same two parents, can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another?
+Look at the stranger sitting next to you on a bus. You probably differ in height, face, hair and voice. Now compare something you cannot see, the DNA inside your cells. DNA carries the instructions that help to build your body and keep it working, written as a very long sequence of just four chemical "letters". Compare your sequence with the stranger's, letter by letter, and about 99.9% of it is the same [@nhgri_variation]. Even brothers and sisters, who inherit their DNA from the same two parents, can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another? And what can medicine learn from the differences?
 
 ## Learning objectives
 
 After this chapter, you should be able to:
 
 1. Define genetics, heredity, variation and the genome.
-2. Explain why a difference of less than half a percent still adds up to millions of DNA letters.
+2. Explain what is counted when two genomes are compared, and why less than half a percent still adds up to millions of letters.
 3. Distinguish traits shaped mostly by one gene, by many genes together with the environment, and mostly by the environment.
-4. Give examples of how genetics helps to develop medicines and to use them safely.
+4. Give examples of how genetics helps to develop medicines and to use them safely, and compare the effect of a variant with the effect of a drug.
 
 ## What is genetics?
 
 **Genetics** is the study of **heredity**, the passing of traits from parents to children, and of **variation**, the differences between individuals. A **trait** is any feature that can be observed or measured, such as eye color, height, blood group or the risk of developing a disease.
 
-The information behind these traits is stored in **DNA**, a long molecule found in almost every cell of the body (@fig-ch00-traits-to-genes). Its four letters are abbreviated A, C, G and T. A single letter means little on its own, because the information lies in the order. Written language works in the same way. The letters A, C and T can spell CAT or ACT, and only the order tells you which word is meant. Words, in turn, make sense only when they are arranged into a sentence. In DNA, too, it is the order of the letters that forms an instruction a cell can read.
+The information behind these traits is stored in **DNA**, a long molecule found in almost every cell of the body (@fig-ch00-traits-to-genes). Its four letters are abbreviated A, C, G and T. A single letter means little on its own, because the information lies in the order, just as ACT and CAT are different words made of the same letters.
 
-The complete set of DNA instructions is called the **genome**. One copy of the human genome is about 3 billion letters long [@nurk2022]. Most cells carry two copies, one inherited from the mother and one from the father.
+The complete set of DNA instructions is the **genome**. One copy of the human genome is about 3 billion letters long [@nurk2022]. Most cells carry two copies, one inherited from the mother and one from the father.
 
 Within the genome are **genes**, stretches of DNA that carry the instructions for making a particular product, often a **protein**. Proteins do most of the work in the body, from carrying oxygen in the blood to digesting food. Genes are not separate objects but sections of the same long DNA molecules. Between them lie stretches of DNA that do other jobs, or whose function is still unknown. Chapter 2 explains how a cell reads a gene.
 
-The genome is often compared to an instruction book. The comparison is useful but limited. A book is read from beginning to end, whereas each cell reads only the parts it needs, when it needs them.
+The genome is often compared to an instruction book, but no cell reads it from beginning to end. Each cell reads only the parts it needs, when it needs them.
 
 ![Genetics connects the traits we observe in a person to instructions written in DNA.](../assets/svg/ch00-traits-to-genes.svg){#fig-ch00-traits-to-genes fig-alt="Five drawings joined by arrows, from left to right: a person, a cell with a nucleus, a chromosome, a DNA double helix and a gene. The person shows traits we can observe or measure. The nucleus holds the DNA, which is packed into chromosomes. A gene is one highlighted section of the same DNA, with instructions for a product."}
 
 ## Similarity and difference between people
 
-How similar two people are depends on what is counted. The figure of 99.9% counts only the places where one letter is replaced by another. Other differences are larger, because whole stretches of DNA can be missing, added or repeated. When these are counted as well, two people are still about 99.6% identical [@nhgri_variation].
+How similar two people are depends on what is counted. In 2001, a study of 1.2 billion letters found that two copies of the genome differ in a single letter about once in every 1,300 letters (@fig-ch0-alike) [@snpmap2001]. By this measure, more than 99.9% of the letters are identical. This count, however, includes only the places where one letter is replaced by another. Whole stretches of DNA can also be missing, added or repeated.
 
-The remaining 0.4% may seem trivial (@fig-ch0-alike). Because the genome is so long, however, 0.4% of about 3 billion letters is about 12 million letters. Even the narrower count of single letters, about 1 difference in every 1,300 [@snpmap2001], amounts to more than 2 million.
+The genome of one man, published in 2007, showed how much these other differences matter. When it was compared with a reference sequence, they made up only 22% of the differences, but they contained 74% of all the letters that differed [@levy2007]. When everything is counted, two people are still about 99.6% identical [@nhgri_variation].
 
-A place in the genome where people differ is called a **variant**. You will also meet the word **mutation**. Geneticists use it for a change in DNA, but in everyday speech it suggests something harmful, so this book uses *variant* as the neutral term. Most variants have no noticeable effect. Some influence harmless traits such as eye color, and a small number change how the body works and can contribute to disease.
+The remaining 0.4% may seem trivial. Because the genome is so long, however, 0.4% of about 3 billion letters is about 12 million letters. Even the narrower count of single letters amounts to more than 2 million.
 
-Variants also explain part of the difference between siblings. Each parent carries two copies of the genome, but an egg or sperm cell receives only one, and that copy is a new mixture of the parent's two. Each child therefore inherits a different combination of variants, and only identical twins receive the same one. Chapter 3 shows how this mixing works. Genes are not the whole explanation, because siblings also differ in what they eat, which illnesses they catch, and many chance events during development.
+A place in the genome where people differ is a **variant**. You will also meet the word **mutation**. For geneticists it means a change in DNA, but in everyday speech it suggests something harmful, so this book uses *variant* as the neutral term. Most variants have no noticeable effect. Some influence harmless traits such as eye color, and a small number change how the body works and can contribute to disease.
 
-![Two people share most of their genome. The small fraction that differs is still millions of letters long.](../assets/svg/ch00-alike-different.svg){#fig-ch0-alike fig-alt="A long horizontal bar labeled 'shared, about 99.6 to 99.9 percent' with a thin slice at the end labeled 'different'. A magnified view of the slice reads 'about 2 to 12 million letters'."}
+Variants also explain part of the difference between siblings. Each parent carries two copies of the genome, but an egg or sperm cell receives only one, and that copy is a new mixture of the parent's two. Each child therefore inherits a different combination of variants, and only identical twins receive the same one (Chapter 3). Genes are not the whole explanation, because siblings also differ in what they eat, which illnesses they catch, and many chance events during development.
+
+![How two copies of the human genome differ. **a** A real stretch of 1,300 letters around the start of the gene *PCSK9*. Most copies have G at the orange position, and 1 to 2 in 100 have T. About 1 in 7 copies has one more CTG in the underlined repeat. One difference in 1,300 letters is an average, and other letters in this stretch can differ too. **b** The differences between a typical person and the reference sequence. Structural variants, which are 50 letters or longer, are few, but they involve most of the letters [@nhgri_variation].](../assets/svg/ch00-alike-different.svg){#fig-ch0-alike fig-alt="Panel a shows 20 rows of DNA letters. One letter is highlighted in orange and labeled G or T. A repeat of the letters CTG is underlined and labeled as sometimes having one extra copy. Panel b shows two bars split into single letters, small insertions and deletions, and structural variants. By number the variants are 5,000,000, 600,000 and 25,000. By letters they are 5 million, 2 million and more than 20 million."}
 
 ## Genes and environment
 
-Some traits depend mainly on a single gene. One example is **β-thalassemia**, an inherited blood disorder in which the body cannot make enough hemoglobin, the protein that carries oxygen in the blood. It is caused by variants in a gene called *HBB*. A person with a disease-causing variant in both copies of the gene has the condition. A person with such a variant in only one copy is a carrier and is usually healthy [@galanello2010]. Genes decide whether a person has β-thalassemia, but how well they live with it depends strongly on their environment, including access to treatment.
+How much a variant matters depends on the trait. Some traits depend mainly on a single gene. One example is **β-thalassemia**, an inherited blood disorder in which the body cannot make enough hemoglobin, the protein that carries oxygen in the blood. It is caused by variants in a gene called *HBB*. A person with a disease-causing variant in both copies of the gene has the condition. A person with such a variant in only one copy is a carrier and is usually healthy [@galanello2010]. Genes decide whether a person has β-thalassemia, but how well they live with it depends strongly on their environment, including access to treatment.
 
 Most traits are different. Height is influenced by a very large number of genes, each with a small effect, and also by nutrition and health during childhood. The risk of type 2 diabetes is similar, since many genes contribute and so do diet, physical activity and age.
 
@@ -49,15 +49,19 @@ Other traits depend almost entirely on the environment. The first language you s
 
 These examples are points along a spectrum, not separate categories (@fig-ch06-spectrum). For most traits, the useful question is not *whether* genes or environment matter, but how much each contributes and how they act together. Chapter 6 returns to this question in detail.
 
-![Traits range from mostly genetic to mostly environmental. Most traits lie in between.](../assets/svg/ch06-spectrum.svg){#fig-ch06-spectrum fig-alt="Three boxes in a row. Left: mostly one gene, for example beta-thalassemia. Middle: many genes plus environment, for example height and type 2 diabetes. Right: mostly environment, for example the language you speak."}
+![What the differences between people mainly come from, for four traits. Toward the left, differences between genes count for more. Toward the right, differences between environments count for more. The drawing is schematic. The order has a meaning, but the exact positions do not.](../assets/svg/ch06-spectrum.svg){#fig-ch06-spectrum fig-alt="A strip is split into two wedges. The blue wedge, differences between genes, is tall at the left. The dotted gray wedge, differences between environments, is tall at the right. Above the strip from left to right are red blood cells for beta-thalassemia, three adults for height, a drop of blood with sugar for type 2 diabetes and a speech bubble for first language."}
 
 ## Why genetics matters in medicine
 
-Variants can show which proteins a new drug should act on. If people who carry a variant in one gene are protected from a disease, a drug that acts on the product of that gene may protect other people as well.
+Differences between people can show medicine where to act. If people who carry a variant in one gene are protected from a disease, a drug that acts on the product of that gene may protect other people as well.
 
-The gene *PCSK9* is a well-known example. In 2003, researchers found that certain variants in this gene cause high levels of LDL cholesterol, a risk factor for coronary heart disease [@abifadel2003]. Other people carry variants that stop the gene from working. In a study covering 15 years, carriers of such variants had lower LDL cholesterol and a much lower risk of coronary heart disease [@cohen2006]. These findings suggested that blocking the PCSK9 protein could be an effective treatment. A drug that does this was later tested in a trial of 27,564 patients. It lowered LDL cholesterol by 59% and reduced the risk of cardiovascular events such as heart attack and stroke [@sabatine2017]. One analysis estimated that drug programs supported by genetic evidence are about 2.6 times more likely to succeed than programs without it [@minikel2024].
+The gene *PCSK9* is a well-known example. Its protein reduces the number of receptors that remove LDL cholesterol from the blood [@cohen2005]. In 2003, researchers found that certain variants in this gene cause high levels of LDL cholesterol, a risk factor for coronary heart disease [@abifadel2003]. Other variants stop the gene from working. In a study in the United States, 2.6% of 3,363 Black participants carried such a variant, and their LDL cholesterol was 28% lower. Over 15 years, their risk of coronary heart disease was 88% lower, although the data also fit any decrease from 19% to 98% [@cohen2006]. One person with no detectable PCSK9 protein in the blood was healthy, so life without the protein appears to be possible [@zhao2006].
 
-Genetics also influences how patients respond to a drug. The painkiller codeine has little effect until an enzyme in the liver, called CYP2D6, converts it to morphine. An enzyme is a protein that speeds up a chemical reaction. In some people, variants leave this enzyme with little or no activity, and codeine gives them little pain relief. In others the enzyme is unusually active, and the risk of toxic effects from morphine is higher [@crews2012]. The same dose can therefore be ineffective in one patient and harmful in another. Chapter 8 describes how a genetic test before treatment can prevent this kind of harm.
+These findings suggested that a drug could block the protein. Such a drug was tested in 27,564 patients with cardiovascular disease, and it lowered LDL cholesterol by 59%. After about two years, 9.8% of the treated patients had had a cardiovascular event, such as a heart attack or stroke. The figure was 11.3% among patients who received a **placebo**, an injection without the drug [@sabatine2017]. The drug lowered cholesterol more than the variants did, but it prevented less disease (@fig-ch0-pcsk9). One likely reason is time, because carriers have low cholesterol from birth. *PCSK9* is not an isolated case. One analysis estimated that drug programs supported by genetic evidence are about 2.6 times more likely to succeed than programs without it [@minikel2024].
+
+![What the *PCSK9* variants predicted, and what the drug did. Each point is an estimate, and each line shows the range of values that fit the data (95% confidence interval). On this scale, equal distances mean equal ratios. The studies counted slightly different heart and blood vessel events, and some of the same people appear in more than one row, so the rows can be compared only roughly. Data from [@cohen2006; @kent2017; @benn2010; @sabatine2017; @bohula2026].](../assets/svg/ch00-pcsk9.svg){#fig-ch0-pcsk9 fig-alt="A plot of seven estimates with their ranges. A gene switched off gives 0.11 in one study and 0.51 in nine studies. The milder variant gives 0.50 in one study, 0.72 in all studies up to 2010 and 0.82 in nine studies from 2017, where the range crosses 1. The drug gives 0.85 in patients with heart and artery disease and 0.75 in people without an earlier heart attack or stroke. A column lists the change in LDL cholesterol for each row."}
+
+Genetics also influences how patients respond to a drug. The painkiller codeine has little effect until an enzyme in the liver, called CYP2D6, converts it to morphine. An enzyme is a protein that speeds up a chemical reaction. In about 5 to 10% of patients, variants leave this enzyme with little or no activity, and codeine gives them little pain relief. In about 1 to 2%, the enzyme is unusually active, and the risk of toxic effects from morphine is higher. These shares differ widely between populations [@crews2012]. The same dose can therefore be ineffective in one patient and harmful in another. Chapter 8 describes how a genetic test before treatment can prevent this kind of harm.
 
 ::: {.content-visible when-format="html"}
 ## Interactive model
@@ -76,17 +80,43 @@ howSimilar()
 ```
 :::
 
+## Common misconception
+
+::: {.callout-warning title="“Genes are destiny”"}
+Headlines often announce “a gene for” intelligence, obesity or happiness. The phrase suggests that genes fix the outcome, which for most traits and common diseases is wrong. Many genes each shift the probability slightly, and the environment shifts it further. Even for conditions caused mainly by one gene, treatment and care can change the course of a person's life.
+:::
+
+## In depth
+
+::: {.callout-note title="What the 99.6% figure counts, and why a first estimate can change" collapse="true"}
+The 99.9% estimate counts only **single-nucleotide variants** (SNVs), positions where one letter, or nucleotide, is replaced by another. The 99.6% estimate also counts small insertions and deletions, and **structural variants**. These are stretches of 50 letters or more that are inserted, deleted, duplicated, inverted or moved [@chaisson2019].
+
+Compared with the reference sequence, a typical person has about 5 million SNVs and 600,000 small insertions and deletions [@nhgri_variation], but only about 25,000 to 30,000 structural variants [@chaisson2019]. The SNVs involve about 5 million letters and the small insertions and deletions about 2 million. The structural variants involve more than 20 million, because each one spans many letters [@nhgri_variation]. Together this is about 27 million of the 6 billion letters in both copies of the genome, or a little more than 0.4%.
+
+These figures are averages. Estimates also depend on the reference sequence, the sequencing method and how inserted or deleted stretches are counted. This is why the simple sum above does not give exactly 99.6%.
+
+**A first estimate is not the last word.** A milder variant in *PCSK9* changes a single letter, the one marked in @fig-ch0-alike. In 2006, its carriers had about half the usual risk of coronary heart disease, and the data fit any decrease from 21% to 68% [@cohen2006]. When the studies available in 2010 were combined, with 66,698 people, the decrease was 28% [@benn2010]. A pooled analysis of nine studies in 2017 found 18%, with a range that includes no effect at all [@kent2017]. The first estimate was probably too high. A range therefore tells more than a single number.
+:::
+
+## Summary
+
+- **Genetics** studies heredity and variation. Its instructions are written in DNA, and the full set is the **genome**, about 3 billion letters per copy.
+- Any two people are about 99.6–99.9% identical, and the percentage depends on what is counted. The small fraction that differs still amounts to millions of letters.
+- Siblings differ because each child inherits a different combination of each parent's variants, and because their environments differ.
+- Traits range from mostly genetic (β-thalassemia) through many genes plus environment (height) to mostly environmental (first language). Genes change probabilities, but they rarely fix outcomes.
+- Variants can point to new drug targets, as with *PCSK9*, and help to explain why the same dose works in one patient and harms another.
+
 ## Self-assessment
 
 ::: {.quiz #q0-1}
-Two people differ at about 0.4% of the letters in a genome of about 3 billion letters. Roughly how many letters is that?
+Two copies of a stretch of 13 million letters are compared. About how many single-letter differences do you expect?
 
-- [ ] About 12 thousand
-  : Too small by a factor of 1,000. As a decimal, 0.4% is 0.004, and 0.004 × 3,000,000,000 is 12,000,000.
-- [x] About 12 million
-  : Correct. A small percentage of a very large number is still a large number.
-- [ ] About 1.2 billion
-  : That would be 40%, not 0.4%. Check where the decimal point goes.
+- [ ] About 13
+  : That is one in a million, which is far too few.
+- [x] About 10,000
+  : Correct. With one difference in every 1,300 letters, 13,000,000 ÷ 1,300 = 10,000.
+- [ ] About 1.3 million
+  : That is one in ten. Two people would then be only 90% identical.
 :::
 
 ::: {.quiz #q0-2}
@@ -122,33 +152,139 @@ Some people carry variants that stop the *PCSK9* gene from working. Why was this
   : One gene can point to a useful drug target even when many genes and the environment contribute to the disease.
 :::
 
-## Common misconception
+## Concept questions
 
-::: {.callout-warning title="“Genes are destiny”"}
-Headlines often announce “a gene for” intelligence, obesity or happiness. The phrase suggests that genes fix the outcome, which for most traits and common diseases is wrong. Many genes each shift the probability slightly, and the environment shifts it further. Even for conditions caused mainly by one gene, treatment and care can change the course of a person's life. A genetic influence is better understood as a change in probability than as a fixed destiny.
+::: {.exercise #cq0-1}
+A student writes, "Two people are 99.9% identical, so each of my genes is 99.9% identical to yours." What is wrong with this claim?
+
+::: answer
+The figure is an average over the whole genome, and differences are not spread evenly. When the genome was cut into pieces of 200,000 letters, most had between 1 difference in 5,000 letters and 1 in 630 [@snpmap2001]. Many short genes are fully identical in two people, whereas others differ in several places. The number of differences also says little about their effect. One letter in *HBB* can cause disease, and most other differences do nothing noticeable.
+:::
 :::
 
-## In depth
+::: {.exercise #cq0-2}
+People with one switched-off copy of an invented gene X have a *higher* risk of a disease. Would a drug that blocks protein X help? What kind of drug would you look for, and what else would you check in the carriers?
 
-::: {.callout-note title="What the 99.6% figure counts" collapse="true"}
-The 99.9% estimate counts only **single-nucleotide variants** (SNVs), positions where one letter, or nucleotide, is replaced by another. The 99.6% estimate also counts small insertions and deletions, and **structural variants**. These are stretches of 50 letters or more that are inserted, deleted, duplicated, inverted or moved [@chaisson2019].
+::: answer
+Blocking the protein would probably do harm, because less of it goes together with more disease. A useful drug would replace the protein or strengthen it. With *PCSK9*, the direction was the opposite. One should also check whether carriers have other health problems, because these hint at side effects. Finally, something else that carriers share might explain their higher risk.
+:::
+:::
 
-Compared with the reference sequence, a typical person has about 5 million SNVs and 600,000 small insertions and deletions [@nhgri_variation], but only about 25,000 to 30,000 structural variants [@chaisson2019]. The SNVs involve about 5 million letters and the small insertions and deletions about 2 million. The structural variants involve more than 20 million, because each one spans many letters [@nhgri_variation]. Together this is about 27 million of the 6 billion letters in both copies of the genome, or a little more than 0.4%.
+::: {.exercise #cq0-3}
+Correct both halves of this statement. "β-thalassemia is genetic, so the environment does not matter. Language is learned, so genes do not matter."
 
-These figures are averages. Estimates also depend on the reference sequence, the sequencing method and how inserted or deleted stretches are counted, which is why the simple sum above does not give exactly 99.6%. The first complete, gap-free sequence of a human genome was published only in 2022 [@nurk2022].
+::: answer
+*HBB* variants decide who has β-thalassemia, but treatment changes how long and how well a person lives with it. Which language a child speaks depends on the people around it. That humans can learn a language at all, however, depends on a brain that genes help to build. @fig-ch06-spectrum compares *differences between people*. It does not say that the other factor plays no part in the trait.
+:::
+:::
+
+## Problems
+
+::: {.exercise #pr0-1}
+The gene *PCSK9* is about 25,000 letters long. Use 1 single-letter difference in 1,300 letters.
+
+1. How many differences do you expect between two copies of the gene?
+2. What percentage of the letters is then identical?
+3. Someone finds 35 differences. Must this be a mistake?
+
+::: answer
+1. 25,000 ÷ 1,300 = 19.2, so about 19.
+2. 100% − 100% ÷ 1,300 = 99.92%.
+3. No. The rate is an average, and it varies several-fold along the genome.
+:::
+:::
+
+::: {.exercise #pr0-2}
+A hospital gives codeine to 2,000 patients. About 5 to 10% have little or no CYP2D6 activity, and 1 to 2% have unusually high activity [@crews2012].
+
+1. How many patients belong to each group?
+2. Can these percentages tell a doctor how one particular patient will respond?
+
+::: answer
+1. Between 100 and 200 patients get little pain relief, and 20 to 40 have a higher risk of toxic effects.
+2. No. They describe a group and cannot say to which part of it one person belongs. A genetic test of the patient can.
+:::
+:::
+
+::: {.exercise #pr0-3}
+In the trial of the drug against PCSK9, 9.8% of the treated patients and 11.3% of the placebo group had a cardiovascular event within about two years [@sabatine2017].
+
+1. How many fewer events is that per 1,000 patients?
+2. By what share did the risk fall?
+3. How many patients had to be treated to prevent one event?
+4. In a later trial of people without an earlier heart attack or stroke, the five-year figures were 6.2% and 8.0% [@bohula2026]. Repeat questions 1 to 3.
+5. The drug lowered LDL cholesterol by 59%, the variants by 28%. Give three reasons why the variants seemed to protect more.
+
+::: answer
+1. 113 − 98 = 15 fewer events.
+2. 1 − 9.8 ÷ 11.3 = 13%. The published value of 15% also uses the time of each event.
+3. 1,000 ÷ 15 = 67 patients.
+4. There are 80 − 62 = 18 fewer events per 1,000. The risk fell by 1 − 6.2 ÷ 8.0 = 22.5% (published value 25%), and 1,000 ÷ 18 = 56 patients had to be treated.
+5. Carriers have low cholesterol from birth, whereas the patients had it only for a few years. The patients in the first trial were already ill and took other cholesterol-lowering drugs. The estimate for the carriers is uncertain (19 to 98%), and combined studies later gave a smaller effect (@fig-ch0-pcsk9).
+:::
+:::
+
+## Data interpretation
+
+::: {.exercise #di0-1 title="What did the first genome of one person show?"}
+@tbl-ch0-levy lists the differences between the genome of one man and the reference sequence [@levy2007]. There are 4,118,889 differences, and together they involve 12.3 million letters.
+
+| Kind of difference | Number | Length in letters |
+|:-----------------------------------------|------------:|--------------:|
+| One letter replaced | 3,213,401 | 1 |
+| Several neighboring letters replaced | 53,823 | 2–206 |
+| Insertion or deletion in one of the two copies | 292,102 | 1–571 |
+| Insertion or deletion in both copies | 559,473 | 1–82,711 |
+| Stretch turned around | 90 | not given |
+
+: Differences found in the first published genome of a single person. {#tbl-ch0-levy}
+
+1. What share of the differences, and what share of the 12.3 million letters, are single-letter changes?
+2. How long is an average difference of the other kinds? Why does this average mislead?
+3. The authors estimated that 62 more regions, which they could not read letter by letter, add about 10 million letters. What is the share of single-letter changes then?
+4. In 2025, two methods were applied to the same 3,202 people. The older one found 9,596 structural variants per person, and the newer one found 26,115 [@logsdon2025]. Did the people become more different? What should every "percent identical" come with?
+
+::: answer
+1. 3,213,401 ÷ 4,118,889 = 78% of the differences, but 3.2 ÷ 12.3 = 26% of the letters.
+2. 12.3 − 3.2 = 9.1 million letters in 905,488 differences, so about 10 letters each. Most are shorter, and a few are up to 82,711 letters long.
+3. 3.2 ÷ 22.3 = 14%.
+4. No. The same people were studied with a better method, which found 2.7 times as many. The newer method compared the data with more than 100 assembled genomes, not with a single reference. Each percentage needs a statement of what was counted, by which method, and against which reference.
+:::
+:::
+
+## Activity
+
+::: {.activity safety="No hazards."}
+**What counts as one difference?** Work with a partner, with paper, a pen and a coin. Before you start, write down what percentage of DNA letters you think two strangers share.
+
+The two pairs below are real stretches of 40 letters from *PCSK9*.
+
+```
+A1  GAGCTGGTGC TAGCCTTGCG TTCCGAGGAG GACGGCCTGG
+A2  GAGCTGGTGC TAGCCTTGCT TTCCGAGGAG GACGGCCTGG
+
+B1  GCCACTGCTG CTGCTGCTGC TGCTGCTCCT GGGTCCCGCG
+B2  GCCACTGCTG CTGCTGCTGC TGCTGCTGCT CCTGGGTCCC
+```
+
+1. B2 differs from B1 by three extra letters, CTG. Predict how many of the 40 positions differ.
+2. Compare each pair position by position. Give the number of differences and the percentage identical.
+3. Leave a gap of three letters in B1, after GCCA, and compare the pair again.
+4. Make a random sequence of 20 letters by tossing the coin twice for each letter (HH = A, HT = C, TH = G, TT = T). Predict how many letters match those of your partner, and then count.
+5. Write a rule for counting differences. Under your rule, is pair B one difference or three?
 :::
 
 ## Practice cases
 
 ::: {.practice-case #pc0-1 tag="Real"}
-Large studies of human genomes show that two people are about 99.9% identical when only single-letter differences are counted, and about 99.6% identical when larger variants are included [@nhgri_variation]. One copy of the genome is about 3 billion letters long.
+In 2001, two copies of the genome were found to differ in 1 letter out of 1,300 [@snpmap2001]. In 2007, the two copies of the genome inside one man were estimated to be 99.5% the same [@levy2007]. Today the figure for two people is about 99.6% [@nhgri_variation].
 
-1. Express each estimate as “1 letter in every … letters”.
-2. Both estimates describe the same people. Why do they differ?
+1. Express each figure as a number of different letters in 3 billion.
+2. A journalist asks which number is right. Answer in three sentences.
 
 ::: answer
-1. A difference of 0.1% is 1 letter in every 1,000. A difference of 0.4% is 1 letter in every 250.
-2. They count different things. The first counts only single-letter differences, whereas the second also counts stretches of DNA that are missing, added or repeated.
+1. About 2.3 million, 15 million and 12 million.
+2. None of them is simply wrong, because they do not count the same differences. The first counts only replaced letters, whereas the others also count stretches that are missing, added or repeated. Long variants are hard to measure, so the small gap between 99.5% and 99.6% should not be trusted.
 :::
 :::
 
@@ -165,14 +301,6 @@ Two brothers grew up in the same home. As adults, one is 15 cm taller than the o
 3. Siblings in one home can still differ in diet, illnesses, activities and chance events during development, and they grow up at different times.
 :::
 :::
-
-## Summary
-
-- **Genetics** studies heredity and variation. Its instructions are written in DNA, and the full set is the **genome**, about 3 billion letters per copy.
-- Any two people are about 99.6–99.9% identical, yet the small fraction that differs amounts to millions of letters.
-- Siblings differ because each child inherits a different combination of each parent's variants, and because their environments differ.
-- Traits range from mostly genetic (β-thalassemia) through many genes plus environment (height) to mostly environmental (first language). Genes change probabilities, but they rarely fix outcomes.
-- Variants can point to new drug targets, as with *PCSK9*, and help to explain why the same dose works in one patient and harms another.
 
 ## Coming next
 

@@ -7,7 +7,7 @@ In the online version, each quiz question gives instant feedback on every option
 :::
 
 ::: {.content-visible unless-format="html"}
-## Introduction: similar yet different {.unnumbered}
+## Introduction {.unnumbered}
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -19,9 +19,9 @@ In the online version, each quiz question gives instant feedback on every option
 ]
 ```
 
-- A. About 12 thousand. Too small by a factor of 1,000. As a decimal, 0.4% is 0.004, and 0.004 × 3,000,000,000 is 12,000,000.
-- B. About 12 million. Correct. A small percentage of a very large number is still a large number.
-- C. About 1.2 billion. That would be 40%, not 0.4%. Check where the decimal point goes.
+- A. About 13. That is one in a million, which is far too few.
+- B. About 10,000. Correct. With one difference in every 1,300 letters, 13,000,000 ÷ 1,300 = 10,000.
+- C. About 1.3 million. That is one in ten. Two people would then be only 90% identical.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -66,17 +66,111 @@ In the online version, each quiz question gives instant feedback on every option
 - C. It showed that coronary heart disease is caused by a single gene. One gene can point to a useful drug target even when many genes and the environment contribute to the disease.
 
 ```{=typst}
-#block(width: 100%, above: 1em, sticky: true)[
+#block(width: 100%, above: 1em)[
 ```
 
-**Case 0.1** (Large studies of human genomes show that two people are about...)
+**Concept 0.1.** The figure is an average over the whole genome, and differences are not spread evenly. When the genome was cut into pieces of 200,000 letters, most had between 1 difference in 5,000 letters and 1 in 630 [@snpmap2001]. Many short genes are fully identical in two people, whereas others differ in several places. The number of differences also says little about their effect. One letter in *HBB* can cause disease, and most other differences do nothing noticeable.
 
 ```{=typst}
 ]
 ```
 
-1. A difference of 0.1% is 1 letter in every 1,000. A difference of 0.4% is 1 letter in every 250.
-2. They count different things. The first counts only single-letter differences, whereas the second also counts stretches of DNA that are missing, added or repeated.
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept 0.2.** Blocking the protein would probably do harm, because less of it goes together with more disease. A useful drug would replace the protein or strengthen it. With *PCSK9*, the direction was the opposite. One should also check whether carriers have other health problems, because these hint at side effects. Finally, something else that carriers share might explain their higher risk.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Concept 0.3.**
+
+```{=typst}
+]
+```
+
+*HBB* variants decide who has β-thalassemia, but treatment changes how long and how well a person lives with it. Which language a child speaks depends on the people around it. That humans can learn a language at all, however, depends on a brain that genes help to build. @fig-ch06-spectrum compares *differences between people*. It does not say that the other factor plays no part in the trait.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 0.1.**
+
+```{=typst}
+]
+```
+
+1. 25,000 ÷ 1,300 = 19.2, so about 19.
+2. 100% − 100% ÷ 1,300 = 99.92%.
+3. No. The rate is an average, and it varies several-fold along the genome.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 0.2.**
+
+```{=typst}
+]
+```
+
+1. Between 100 and 200 patients get little pain relief, and 20 to 40 have a higher risk of toxic effects.
+2. No. They describe a group and cannot say to which part of it one person belongs. A genetic test of the patient can.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem 0.3.**
+
+```{=typst}
+]
+```
+
+1. 113 − 98 = 15 fewer events.
+2. 1 − 9.8 ÷ 11.3 = 13%. The published value of 15% also uses the time of each event.
+3. 1,000 ÷ 15 = 67 patients.
+4. There are 80 − 62 = 18 fewer events per 1,000. The risk fell by 1 − 6.2 ÷ 8.0 = 22.5% (published value 25%), and 1,000 ÷ 18 = 56 patients had to be treated.
+5. Carriers have low cholesterol from birth, whereas the patients had it only for a few years. The patients in the first trial were already ill and took other cholesterol-lowering drugs. The estimate for the carriers is uncertain (19 to 98%), and combined studies later gave a smaller effect (@fig-ch0-pcsk9).
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Data 0.1.** (What did the first genome of one person show?)
+
+```{=typst}
+]
+```
+
+1. 3,213,401 ÷ 4,118,889 = 78% of the differences, but 3.2 ÷ 12.3 = 26% of the letters.
+2. 12.3 − 3.2 = 9.1 million letters in 905,488 differences, so about 10 letters each. Most are shorter, and a few are up to 82,711 letters long.
+3. 3.2 ÷ 22.3 = 14%.
+4. No. The same people were studied with a better method, which found 2.7 times as many. The newer method compared the data with more than 100 assembled genomes, not with a single reference. Each percentage needs a statement of what was counted, by which method, and against which reference.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Case 0.1** (In 2001, two copies of the genome were found to differ in 1 letter...)
+
+```{=typst}
+]
+```
+
+1. About 2.3 million, 15 million and 12 million.
+2. None of them is simply wrong, because they do not count the same differences. The first counts only replaced letters, whereas the others also count stretches that are missing, added or repeated. Long variants are hard to measure, so the small gap between 99.5% and 99.6% should not be trusted.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
