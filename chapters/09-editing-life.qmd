@@ -1,4 +1,4 @@
-# Genome editing, privacy and ethics
+# Gene editing, privacy and ethics
 
 ## Introduction
 
@@ -9,10 +9,10 @@ On 25 November 2018, the world learned that a researcher in China, He Jiankui, h
 ::: {.quiz #q9-1}
 Part of a DNA strand reads A T G C. Which RNA letters pair with it, in the same order?
 
-- [ ] A U G C
-  : This is the same sequence written as RNA. Pairing needs the partner of each letter.
 - [x] U A C G
   : Correct. In RNA, U takes the place of T, so A pairs with U (Chapter 2).
+- [ ] A U G C
+  : This is the same sequence written as RNA. Pairing needs the partner of each letter.
 - [ ] T A C G
   : These letters would pair with the strand in DNA. RNA uses U in place of T.
 :::
@@ -40,6 +40,8 @@ After this chapter, you should be able to:
 6. Compare arguments from different ethical and religious viewpoints without judging them.
 
 ## How CRISPR edits DNA
+
+**Gene editing**, also called genome editing, changes the DNA sequence at a chosen place in the genome.
 
 **CRISPR** began as a defense system in bacteria, which use it to cut up the DNA of viruses that attack them. In 2012, Jennifer Doudna, Emmanuelle Charpentier and their colleagues showed that one part of this system could be programmed to cut almost any DNA sequence they chose [@jinek2012]. In 2020, Charpentier and Doudna won the Nobel Prize in Chemistry for this work [@nobel2020].
 
@@ -87,13 +89,13 @@ Scientists condemned the work for these reasons [@greely2019]:
 - **Consent and secrecy.** The consent process was flawed, it was unclear who had approved the work, and it was kept secret.
 - **Against the consensus.** International groups of experts had broadly agreed that it was too early to use edited embryos to start a pregnancy.
 
-In 2023, the international summit of scientists on genome editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. Many European countries have ratified (formally accepted) the Oviedo Convention. It allows changes to the human genome only for health purposes, and only if they do not aim "to introduce any modification in the genome of any descendants" [@oviedo1997].
+In 2023, the international summit of scientists on gene editing stated that "heritable human genome editing remains unacceptable at this time" [@summit2023]. Many European countries have ratified (formally accepted) the Oviedo Convention. It allows changes to the human genome only for health purposes, and only if they do not aim "to introduce any modification in the genome of any descendants" [@oviedo1997].
 
-The debate has not ended. In 2025, three professional groups for cell and gene therapy called for a ten-year global moratorium, or pause, on heritable genome editing [@arm2025]. In 2026, a research team tried a newer method, base editing, in human embryos in the laboratory. Under some conditions it changed every copy of a target gene. But it also caused unwanted changes, and the authors concluded that these rule out its use in reproduction for now [@jerabek2026].
+The debate has not ended. In 2025, three professional groups for cell and gene therapy called for a ten-year global moratorium, or pause, on heritable gene editing [@arm2025]. In 2026, a research team tried a newer method, base editing, in human embryos in the laboratory. Under some conditions it changed every copy of a target gene. But it also caused unwanted changes, and the authors concluded that these rule out its use in reproduction for now [@jerabek2026].
 
 ## Who can see your DNA? Genetic privacy
 
-Millions of people have sent saliva to **direct-to-consumer** companies to learn about their ancestry (Chapter 8). Some then upload their results to genealogy websites to find relatives. But you share DNA with your relatives. You share about half with a parent or a sibling, and less with cousins. So when you share your DNA, you also share information about people who never agreed to it.
+Millions of people have sent saliva to **direct-to-consumer** companies to learn about their ancestry (Chapter 8). Some then upload their results to genealogy websites to find relatives. But you have inherited some of the same DNA as your relatives. It is about half for a parent or a sibling, and less for a cousin (Chapter 4). So when you share your DNA, you also share information about people who never agreed to it.
 
 In April 2018, police in California arrested a suspect in the "Golden State Killer" cases, crimes that had gone unsolved for decades. A free online genealogy database had led them to him, although he had never used it [@guerrini2018]. This is called **forensic genealogy** (see Practice case 9.2).
 
@@ -119,7 +121,7 @@ The table is based on the texts of the laws and agreements [@gina2008; @ukcode20
 People reach different answers about gene editing because they start from different values. The views below are examples of how some people and traditions reason. They do not speak for everyone who shares a background.
 
 ::: {.callout-note title="Perspectives"}
-**Secular bioethics.** The UK's Nuffield Council on Bioethics said that any heritable genome editing should "be intended to secure, and be consistent with, the welfare of a person who may be born". It also "should not be expected to increase disadvantage, discrimination, or division in society" [@nuffield2018].
+**Secular bioethics.** The UK's Nuffield Council on Bioethics said that any heritable gene editing should "be intended to secure, and be consistent with, the welfare of a person who may be born". It also "should not be expected to increase disadvantage, discrimination, or division in society" [@nuffield2018].
 
 **Catholic teaching.** A 2008 Vatican document states that procedures on somatic cells "for strictly therapeutic purposes are in principle morally licit". But it adds that "in its current state, germ line cell therapy in all its forms is morally illicit" [@dignitas2008].
 
@@ -203,10 +205,10 @@ In the US, does GINA stop a life insurance company from using your genetic test 
 
 - [ ] Yes, GINA covers all insurance
   : GINA covers health insurance, not every kind.
-- [x] No, GINA does not cover life insurance
-  : Correct. GINA covers health insurance and employment, but not life, disability or long-term care insurance.
 - [ ] Only if the test was done by a doctor
   : Who ordered the test does not change what GINA covers.
+- [x] No, GINA does not cover life insurance
+  : Correct. GINA covers health insurance and employment, but not life, disability or long-term care insurance.
 :::
 
 ## Common misconception
@@ -217,9 +219,7 @@ CRISPR is a powerful tool, but it has limits. Many traits and diseases depend on
 
 ## In depth
 
-::: {.callout-note title="In depth" collapse="true"}
-**Beyond cutting: base editing**
-
+::: {.callout-note title="In depth: base editing, a method without a double cut" collapse="true"}
 Cutting both DNA strands can cause unwanted changes at the cut. **Base editors** are newer tools that change a single DNA letter, for example C to T, without cutting both strands.
 
 A baby boy was born with severe carbamoyl-phosphate synthetase 1 (CPS1) deficiency. In this rare condition, the body cannot clear ammonia, a toxic waste made when protein is broken down. About half of babies with the severe form die in early infancy. Doctors and scientists designed a base editor to correct his specific variant. The whole therapy was developed in about six months, while he was still a baby [@musunuru2025].
@@ -278,7 +278,7 @@ Two partners are both carriers of a β-thalassemia variant. Their first child ha
 - **CRISPR** uses a **guide RNA** to find a DNA sequence and **Cas9** to cut it. The cell's repair can break a gene or write in a new sequence. **Off-target** changes are a risk.
 - **Somatic editing** treats one person. **Germline editing** changes eggs, sperm or embryos and can be passed to future generations.
 - **Exa-cel** edits a patient's own blood stem cells so that they make fetal hemoglobin. It is approved for severe sickle cell disease (with repeated pain crises) and transfusion-dependent β-thalassemia.
-- The 2018 embryo editing was condemned. An international summit of scientists has stated that heritable genome editing is unacceptable at present.
+- The 2018 embryo editing was condemned. An international summit of scientists has stated that heritable gene editing is unacceptable at present.
 - Sharing your DNA also shares information about your relatives. **Forensic genealogy** uses this to identify suspects.
 - Laws such as GINA limit **genetic discrimination**, but they have gaps that differ between countries. Companies that hold DNA data can be sold or attacked.
 - People reason differently about gene editing, depending on their values and their own experience. Several views share caution about heritable changes.

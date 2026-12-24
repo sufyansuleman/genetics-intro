@@ -26,10 +26,10 @@ A parent has Huntington disease, a dominant condition. What is the chance that e
 ::: {.quiz #qa1-2}
 What is a de novo variant?
 
-- [ ] A variant inherited from both parents
-  : A de novo variant is not inherited from either parent.
 - [x] A new variant that is not present in either parent
   : Correct. It arose in an egg or sperm, or very early in development (Chapter 5).
+- [ ] A variant inherited from both parents
+  : A de novo variant is not inherited from either parent.
 - [ ] A variant that appears only in cancer cells
   : That describes a somatic variant in a tumor.
 :::
@@ -170,19 +170,19 @@ A variant is carried by 1 in 10 healthy people in a large population database. C
 
 - [ ] Yes, if computer tools predict damage
   : Computer predictions are weak evidence. Frequency is much stronger here.
-- [x] No, it is far too common
-  : Correct. If 1 in 10 people carried a cause of a rare, serious dominant condition, the condition could not be rare.
 - [ ] Only if it is de novo
   : A variant carried by 1 in 10 people is inherited in almost everyone who has it.
+- [x] No, it is far too common
+  : Correct. If 1 in 10 people carried a cause of a rare, serious dominant condition, the condition could not be rare.
 :::
 
 ::: {.quiz #qa1-4}
 In a dominant negative effect:
 
-- [ ] One working copy makes too little protein
-  : That is haploinsufficiency.
 - [x] The faulty protein interferes with the normal protein
   : Correct. Like a faulty part jamming a machine built from several parts.
+- [ ] One working copy makes too little protein
+  : That is haploinsufficiency.
 - [ ] The protein is stuck "on"
   : That is a gain of function.
 :::
@@ -192,19 +192,19 @@ Two people with 45 CAG repeats in *HTT* develop Huntington disease at different 
 
 - [ ] Reduced penetrance
   : Both developed the disease, so penetrance is not the difference here.
-- [x] Variable expressivity
-  : Correct. The variant shows differently, here in age of onset, influenced by other genes and the environment.
 - [ ] Germline mosaicism
   : Mosaicism describes a variant present in only some cells.
+- [x] Variable expressivity
+  : Correct. The variant shows differently, here in age of onset, influenced by other genes and the environment.
 :::
 
 ::: {.quiz #qa1-6}
 Healthy parents have a child with a de novo dominant condition. Why might it happen again in a second child?
 
-- [x] One parent may have the variant in some of their eggs or sperm
-  : Correct. This is germline mosaicism. The chance is low, but higher than for other families.
 - [ ] De novo variants always run in families
   : A de novo variant is new, but germline mosaicism can make it appear twice.
+- [x] One parent may have the variant in some of their eggs or sperm
+  : Correct. This is germline mosaicism. The chance is low, but higher than for other families.
 - [ ] The first child passes it to the second
   : Siblings do not pass DNA to each other.
 :::
@@ -226,9 +226,7 @@ A genetic condition can appear in a child of unaffected parents in several ways:
 
 ## In depth
 
-::: {.callout-note title="In depth" collapse="true"}
-**The rules behind the five tiers, and the databases they use**
-
+::: {.callout-note title="In depth: the rules behind the five tiers, and the databases they use" collapse="true"}
 The guidelines of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology (ACMG/AMP) give each kind of evidence a code and a strength [@richards2015]. A few examples:
 
 | Code | Strength | Meaning |
@@ -248,9 +246,7 @@ Laboratories combine the codes by set rules. For example, one very strong and on
 Two free public databases are central. **gnomAD** collects sequence data to show how common each variant is. Its version 4 includes 807,162 people [@gnomad2023]. **ClinVar** is a public archive where laboratories share their classifications of variants and the evidence for them [@landrum2014]. When laboratories disagree, ClinVar shows it.
 :::
 
-::: {.callout-note title="In depth" collapse="true"}
-**When it matters which parent a gene came from, and mixtures of mitochondria**
-
+::: {.callout-note title="In depth: imprinting, and mixtures of mitochondria" collapse="true"}
 For a few genes, only one parent's copy is switched on. This is called **imprinting**. On chromosome 15, some genes are active only on the copy inherited from the father. If that part of the father's chromosome 15 is lost (or both copies come from the mother), the result is Prader-Willi syndrome [@cassidy2012]. Nearby, the gene *UBE3A* is active in the brain only on the copy inherited from the mother. If the mother's copy is lost or does not work, the result is Angelman syndrome [@buiting2016]. The same region of DNA can therefore lead to two different conditions, depending on which parent's copy is missing.
 
 Chapter 4 described cells that carry a mitochondrial variant in only some of their copies. This mixture is called **heteroplasmy**. Disease usually appears only when the share of variant copies passes a threshold, and a higher share usually means more severe disease [@stewart2015].

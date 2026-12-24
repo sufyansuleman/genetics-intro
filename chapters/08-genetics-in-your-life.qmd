@@ -20,12 +20,12 @@ A woman's brother has β-thalassemia. She and her parents are healthy. What is t
 ::: {.quiz #q8-2}
 About 12% of people in a population are carriers of a recessive condition. What is the chance that two unrelated people from this population are both carriers?
 
-- [ ] 24%
-  : The two chances are multiplied, not added.
-- [ ] 12%
-  : This is the chance for one person.
 - [x] About 1.4%
   : Correct. 0.12 × 0.12 = 0.0144 (Chapter 7).
+- [ ] 12%
+  : This is the chance for one person.
+- [ ] 24%
+  : The two chances are multiplied, not added.
 :::
 
 ## Learning objectives
@@ -61,7 +61,7 @@ A **screening test** checks many people who have no symptoms, to find the few wh
 
 Two kinds of test can look for a genetic condition before birth. They answer different questions.
 
-The first is a blood test that reads small pieces of DNA in the mother's blood, called **cell-free DNA**. It is a mix of DNA from her own cells and from the placenta, which usually has the same chromosomes as the baby [@medlineplus_nipt]. The test looks for signs of an extra or missing chromosome (Chapter 3). The most common use is to look for a third copy of chromosome 21, which causes Down syndrome. In a study of almost 16,000 pregnancies, the test found all 38 with this extra chromosome. Yet about 1 in 5 positive results was a false alarm [@norton2015]. It is a screening test, so a positive result should be followed by a diagnostic test [@acog_screening].
+The first is a blood test that reads small pieces of DNA in the mother's blood, called **cell-free DNA**. It is a mix of DNA from her own cells and from the placenta, which usually has the same chromosomes as the baby [@medlineplus_nipt]. The test looks for signs of an extra or missing chromosome (Chapter 3). The most common use is to look for a third copy of chromosome 21, which causes Down syndrome. In a study of almost 16,000 pregnancies, the test found all 38 with this extra chromosome. Yet about 1 in 5 positive results was a false alarm [@norton2015]. It is a screening test, so a positive result still has to be confirmed [@acog_screening].
 
 The second kind is a diagnostic test on a sample of cells. In **chorionic villus sampling**, usually done between weeks 11 and 14, the cells come from the placenta [@nhs_cvs]. In **amniocentesis**, usually done between weeks 15 and 20, they come from the fluid around the baby [@nhs_amnio]. These tests can also look for a variant in a single gene, such as *HBB*. Both carry a small risk of miscarriage, for most pregnancies no more than about 1 in 200 [@nhs_cvs; @nhs_amnio].
 
@@ -123,7 +123,7 @@ No choice is right for everyone. People's values, religious beliefs, cultures an
 
 ## Living with thalassemia
 
-In the severe form of β-thalassemia, the body cannot make enough working hemoglobin, and a person needs regular **blood transfusions**. This form is called transfusion-dependent. Transfusions bring in iron, which the body cannot get rid of on its own, and over time the iron builds up and damages the heart, liver and other organs. People with thalassemia therefore also take **iron chelation** medicines, which bind the extra iron so the body can remove it. Together, transfusions and chelation have turned severe thalassemia into a long-term condition with a much longer life expectancy [@kattamis2022]. @fig-ch8-treatment gives an overview.
+In the severe form of β-thalassemia, the body cannot make enough working hemoglobin, and a person needs regular **blood transfusions**. This form is called **transfusion-dependent β-thalassemia**. Transfusions bring in iron, which the body cannot get rid of on its own, and over time the iron builds up and damages the heart, liver and other organs. People with thalassemia therefore also take **iron chelation** medicines, which bind the extra iron so the body can remove it. Together, transfusions and chelation have turned severe thalassemia into a long-term condition with a much longer life expectancy [@kattamis2022]. @fig-ch8-treatment gives an overview.
 
 ![Treatment of transfusion-dependent β-thalassemia.](../assets/svg/ch08-thal-treatment.svg){#fig-ch8-treatment fig-alt="A flow of three boxes: regular blood transfusions, then iron builds up in the body, then iron chelation medicine removes iron. A separate box lists treatments that can end the need for transfusions: stem cell transplant from a matched donor, and gene therapy using the person's own cells, see Chapter 9."}
 
@@ -188,10 +188,10 @@ Which test checks a healthy person for one copy of a recessive variant?
 ::: {.quiz #q8-4}
 A report says a variant is "of uncertain significance". What should happen next?
 
-- [ ] Treat it as disease-causing, to be safe
-  : Most uncertain variants that are later reclassified turn out to be benign.
 - [x] Do not act on it as if it were harmful, because it may be reclassified as evidence builds up
   : Correct. A VUS means there is not yet enough evidence either way.
+- [ ] Treat it as disease-causing, to be safe
+  : Most uncertain variants that are later reclassified turn out to be benign.
 - [ ] Repeat the test until the result changes
   : Repeating the test gives the same variant. What changes over time is the evidence about it.
 :::
@@ -212,10 +212,10 @@ Which of these is *not* part of a genetic counselor's job?
 
 - [ ] Explaining how a condition is inherited
   : This is a core part of genetic counseling.
-- [ ] Taking a family history and drawing a pedigree
-  : Counselors do this to work out the chance of a condition.
 - [x] Telling a couple which option to choose
   : Correct. Counselors help people make informed choices of their own.
+- [ ] Taking a family history and drawing a pedigree
+  : Counselors do this to work out the chance of a condition.
 :::
 
 ## Common misconception
@@ -230,9 +230,7 @@ Everyone also keeps the background chance that any person or any pregnancy has. 
 
 ## In depth
 
-::: {.callout-note title="In depth" collapse="true"}
-**When a good test gives mostly false alarms**
-
+::: {.callout-note title="In depth: when a good test gives mostly false alarms" collapse="true"}
 Two numbers describe how good a test is. **Sensitivity** is the share of people *with* the condition whom the test correctly flags. **Specificity** is the share of people *without* the condition whom the test correctly clears.
 
 Imagine a newborn screening test with 99% sensitivity and 99% specificity. The condition affects 1 in 10,000 babies. These numbers are made up to show the idea. Now screen 1,000,000 babies:
@@ -242,7 +240,7 @@ Imagine a newborn screening test with 99% sensitivity and 99% specificity. The c
 
 So about 10,098 babies are flagged, but only 99 of them have the condition. The share of positive results that are true, called the **positive predictive value**, is about 1 in 100. When a condition is rare, even an excellent test produces many more false alarms than true cases.
 
-This is why a positive screening result should always be followed by a diagnostic test. It is also why families are told that a positive screen is "a reason to check", not a diagnosis.
+This is why families are told that a positive screen is "a reason to check", not a diagnosis.
 :::
 
 ## Practice cases
@@ -299,6 +297,6 @@ Abacavir is a medicine for HIV. In a trial, 1,956 patients in 19 countries were 
 - Carrier couples have several options. Values differ, and there is no single right choice.
 - Transfusion-dependent β-thalassemia is treated with transfusions and iron chelation. A stem cell transplant can cure it, and gene therapies have shown strong results in trials.
 
-## Next: Genome editing, privacy and ethics
+## Next: Gene editing, privacy and ethics
 
 Gene therapy for thalassemia already exists, and one form uses CRISPR to edit a patient's own blood stem cells. In 2018, a researcher went much further. He edited human embryos, and babies were born. Chapter 9 looks at how gene editing works, and at the questions it raises.

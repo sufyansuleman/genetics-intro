@@ -15,19 +15,19 @@ Why does a trait affected by many genes, such as height, form a bell curve in a 
 
 - [ ] Because one gene has many alleles
   : One gene with a few alleles gives a few separate groups, not a smooth curve.
-- [x] Because each person inherits a different mix of many small effects, and most mixes land near the middle
-  : Correct. Extreme mixes are rare, so most people are near the average (Chapter 6).
 - [ ] Because the environment is the same for everyone
   : The environment differs between people and adds to the spread.
+- [x] Because each person inherits a different mix of many small effects, and most mixes land near the middle
+  : Correct. Extreme mixes are rare, so most people are near the average (Chapter 6).
 :::
 
 ::: {.quiz #qa2-2}
 What does a polygenic score add up?
 
-- [ ] The number of genes a person has
-  : Everyone has the same genes. The score is about variants.
 - [x] The small effects of many variants that a person carries
   : Correct. Each variant adds or subtracts a little (Chapter 6).
+- [ ] The number of genes a person has
+  : Everyone has the same genes. The score is about variants.
 - [ ] The number of relatives with a condition
   : That is family history, which is different from a polygenic score.
 :::
@@ -115,7 +115,7 @@ Body weight shows the same two ends. Variants in *MC4R*, a gene for a receptor i
 
 At the other end, a GWAS of about 700,000 people found 941 variants linked to body mass index (BMI). Together they explained only about 6% of the variation in BMI [@yengo2018]. Many of the genes near BMI variants act in the brain [@locke2015]. At both ends, the environment matters too. Genes affect how strongly people respond to the food available around them.
 
-Treatment is changing at both ends. For common obesity, new medicines copy a natural hormone that reduces appetite. In one trial, 1,961 adults received advice on food and activity, and injections of either the medicine semaglutide or a placebo, which contains no medicine. After 68 weeks, body weight had fallen by about 15% with semaglutide and about 2% with the placebo [@wilding2021]. A medicine of the same type was also tested in 14 people with *MC4R* variants. They lost about as much weight as people without a variant [@iepsen2018].
+Treatment is changing at both ends. For common obesity, new medicines copy a natural hormone that reduces appetite. In one trial, 1,961 adults received advice on food and activity, and injections of either the medicine semaglutide or a placebo. After 68 weeks, body weight had fallen by about 15% with semaglutide and about 2% with the placebo [@wilding2021]. A medicine of the same type was also tested in 14 people with *MC4R* variants. They lost about as much weight as people without a variant [@iepsen2018].
 
 A few rarer forms of obesity have a treatment of their own. In people who lack working copies of *POMC* or *LEPR*, the brain does not receive the signal that reduces hunger. The medicine setmelanotide replaces it. In two small trials without a comparison group, 8 of 10 people with the *POMC* form lost at least 10% of their weight in about a year. So did 5 of 11 people with the *LEPR* form [@clement2020]. The medicine is approved for these forms [@ema_imcivree]. As in diabetes, knowing the cause can decide the treatment.
 
@@ -194,10 +194,10 @@ A person has a polygenic score for heart disease in the top 2.5%. What does this
 
 - [ ] The person will develop heart disease
   : Many people with a high score do not develop the condition.
-- [x] The chance is higher than average, but not certain, and lifestyle can still lower it
-  : Correct. A score describes risk, not destiny.
 - [ ] The person's genes are faulty
   : A high score reflects many common variants, each with a tiny effect, that everyone carries in some mix.
+- [x] The chance is higher than average, but not certain, and lifestyle can still lower it
+  : Correct. A score describes risk, not destiny.
 :::
 
 ::: {.quiz #qa2-6}
@@ -223,7 +223,7 @@ It gives a chance, not an answer. Most people with a high score for coronary art
 
 ## In depth
 
-::: {.callout-note title="In depth" collapse="true"}
+::: {.callout-note title="In depth: missing heritability, genetic correlation and Mendelian randomization" collapse="true"}
 **Missing heritability**
 
 Twin studies estimate that about 90% of the variation in height among men is heritable (Chapter 6) [@silventoinen2003]. **SNP-heritability** is the part that common variants in a GWAS can explain. The largest height GWAS (Chapter 6) explained about 40% of the variation in people of European ancestry, nearly all that common variants can capture [@yengo2022]. The gap between the twin and SNP figures was once called "missing heritability". Part of it probably comes from rare variants, which these studies miss.

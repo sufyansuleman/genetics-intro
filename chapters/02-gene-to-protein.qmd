@@ -22,10 +22,10 @@ In a muscle cell, the DNA of a certain gene is tightly packed into chromatin. Wh
 
 - [ ] It has been removed from the genome of this cell
   : Packing does not remove DNA. The gene is still there, with the same sequence.
-- [x] It is probably inactive in this cell
-  : Correct. The proteins that read a gene must first reach its DNA, and tight packing limits their access.
 - [ ] Its sequence has changed
   : Packing changes how easily the DNA can be reached, not the order of its letters.
+- [x] It is probably inactive in this cell
+  : Correct. The proteins that read a gene must first reach its DNA, and tight packing limits their access.
 :::
 
 ## Learning objectives
@@ -165,8 +165,6 @@ switchGenes()
 3. Translate each codon with the codon table and write the one-letter code of each amino acid.
 4. Stop when you reach a stop codon. What word do the letters after the start signal spell?
 5. Make a new sequence for a partner that spells a word of your choice. Only the letters A, C, D, E, F, G, H, I, K, L, M, N, P, Q, R, S, T, V, W and Y are amino-acid codes.
-
-**Answer to step 4:** CAU (H), GAA (E), CUG (L), CCU (P) spell **HELP**, after the start codon AUG (M).
 :::
 
 ## Self-assessment
@@ -234,7 +232,7 @@ News stories often mention genes only in connection with illness, and many genes
 ::: {.practice-case #pc2-1 tag="Real"}
 Adult hemoglobin is made of two α-globin chains and two β-globin chains. Two genes on chromosome 16, *HBA1* and *HBA2*, encode α-globin. One gene on chromosome 11, *HBB*, encodes β-globin.
 
-1. How many different genes are needed to make adult hemoglobin?
+1. How many different genes are used to make adult hemoglobin?
 2. Some children inherit two copies of *HBB* that do not work. Why are they healthy at birth and usually ill only from about 6 months of age [@galanello2010]?
 3. Where in the cell is *HBB* transcribed, and where is its mRNA translated?
 

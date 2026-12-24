@@ -327,7 +327,7 @@ A carrier test reads all the coding parts of *HBB* and finds nothing. The person
 :::
 
 ::: {.quiz #q10-9}
-In a dominant condition, one copy of a gene makes a harmful protein. The other copy is typical, and one working copy is enough. How could CRISPR help without a supplied template?
+In a dominant condition, one copy of a gene makes a harmful protein. The other copy works, and one working copy is enough. How could CRISPR help without a supplied template?
 
 - [ ] By writing the typical sequence into the harmful copy
   : Writing in a chosen sequence needs a template.
@@ -355,4 +355,4 @@ An embryo is edited after its cells have begun to divide, and only some of the c
 
 ## Where to go from here
 
-You have completed the core chapters. [Further reading and next steps](where-next.qmd) suggests free resources. The optional advanced chapters look at rare and common diseases, and A2 explains the early diabetes in this family.
+You have completed the core chapters. [Further reading and next steps](where-next.qmd) suggests free resources. The optional advanced chapters look at rare and common diseases, and Practice case A2.1 explains the early diabetes in this family.

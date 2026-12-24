@@ -8,11 +8,11 @@ Sufyan Suleman is a human geneticist. Sufyan is a postdoctoral researcher in the
 
 This book is for education only. It is not medical advice. If you have a question about your own health or your family's genes, talk to a doctor or a genetic counselor.
 
-The family in Chapters 4 and 10 and every practice case marked *Hypothetical* were made up for teaching. Any likeness to real people is by chance. Practice cases marked *Real* describe published cases, and each one is cited.
+The family in Chapters 4 and 10 and in Practice case A2.1, and every other practice case marked *Hypothetical* were made up for teaching. Any likeness to real people is by chance. Practice cases marked *Real* describe published cases, and each one is cited.
 
 ## How the facts were checked
 
-Every real-world number and factual claim in the book comes from a published source. You can find each source in the References. Numbers in fictional cases and simulations are made up for teaching. As each chapter was written, every claim was checked against its source, and the claim, the source and the date of the check were logged. Where the original paper could not be read, its abstract or an authoritative review was used, and details that could not be confirmed were left out.
+Every real-world number and factual claim in the book comes from a published source. You can find each source in the Bibliography. Numbers in fictional cases and simulations are made up for teaching. As each chapter was written, every claim was checked against its source, and the claim, the source and the date of the check were logged. Where the full paper was not available, the check was made against its abstract or an authoritative review. Details that could not be confirmed were left out.
 
 Science changes, and mistakes happen.
 

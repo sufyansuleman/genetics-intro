@@ -1,6 +1,6 @@
 # Introduction: similar yet different {#sec-ch0 .unnumbered}
 
-## The starting question
+## Introduction
 
 Look at the stranger sitting next to you on a bus. You probably differ in height, face, hair and voice. Now compare something you cannot see, the DNA inside your cells. DNA carries the instructions that help to build your body and keep it working, written as a very long sequence of just four chemical "letters". Compare your sequence with the stranger's, letter by letter, and about 99.9% of it is the same [@nhgri_variation]. Even brothers and sisters, who inherit their DNA from the same two parents, can differ in height, eye color and health. How can people be so alike in their DNA and still so different from one another?
 
@@ -105,10 +105,10 @@ A trait is common in one family across three generations. What can you conclude?
 
 - [ ] The trait must be genetic, because it runs in the family
   : Not necessarily. Family members also share environments, such as diet, habits and language.
-- [x] The trait could be genetic, environmental or both, because family resemblance alone cannot tell them apart
-  : Correct. Families share both genes and environments. Separating the two needs further evidence, which later chapters introduce.
 - [ ] The trait must be environmental, because genetic traits skip generations
   : Some genetic traits appear in every generation, and some skip generations. The pattern alone does not rule genetics in or out.
+- [x] The trait could be genetic, environmental or both, because family resemblance alone cannot tell them apart
+  : Correct. Families share both genes and environments. Separating the two needs further evidence, which later chapters introduce.
 :::
 
 ::: {.quiz #q0-4}

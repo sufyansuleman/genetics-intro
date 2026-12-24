@@ -20,10 +20,10 @@ How many chromosomes does a typical human body cell contain?
 ::: {.quiz #q3-2}
 Two versions of a gene differ by a single DNA letter. What can that change?
 
-- [ ] Nothing, because one letter is too small to matter
-  : One letter can change a codon, and so an amino acid, and so the protein.
 - [x] It can change a codon, and so possibly the protein
   : Correct. Because several codons can stand for the same amino acid, some changes leave the protein the same, but others alter it.
+- [ ] Nothing, because one letter is too small to matter
+  : One letter can change a codon, and so an amino acid, and so the protein.
 - [ ] It changes every protein in the cell
   : A change in one gene affects that gene's product, not every protein.
 :::
@@ -166,21 +166,21 @@ A person has one *A* allele and one *B* allele of the *ABO* gene, and has blood 
 
 - [ ] *A* is dominant and *B* is recessive
   : If that were so, only the effect of *A* would show, and the person would have blood group A.
-- [x] They are codominant
-  : Correct. Both alleles show their effect in the same person.
 - [ ] They are both recessive
   : A recessive allele stays hidden when another allele is present. Here, both can be detected.
+- [x] They are codominant
+  : Correct. Both alleles show their effect in the same person.
 :::
 
 ::: {.quiz #q3-4}
 One parent is *Aa* and the other is *aa*. What is the chance that a child is *aa*?
 
+- [ ] 0
+  : The *Aa* parent can pass on *a*, so an *aa* child is possible.
 - [ ] 1 in 4
   : That is the answer for two *Aa* parents. Here, the *aa* parent always passes on *a*.
 - [x] 1 in 2
   : Correct. The *aa* parent always passes on *a*, and the *Aa* parent passes on *a* half the time.
-- [ ] 0
-  : The *Aa* parent can pass on *a*, so an *aa* child is possible.
 :::
 
 ::: {.quiz #q3-5}
@@ -197,10 +197,10 @@ Two carriers of a recessive condition have a first child who is affected. What i
 ::: {.quiz #q3-6}
 Why are two siblings who are not identical twins genetically different?
 
-- [ ] Each sibling gets new variants, and that is the only reason
-  : New variants do arise, but they are few. Most differences come from how meiosis shuffles the parents' chromosomes.
 - [x] Independent assortment and crossing over give each egg and sperm a different mix
   : Correct. Each child receives a different combination of each parent's DNA.
+- [ ] Each sibling gets new variants, and that is the only reason
+  : New variants do arise, but they are few. Most differences come from how meiosis shuffles the parents' chromosomes.
 - [ ] The older sibling receives more of the father's DNA
   : Every child receives one set of chromosomes from each parent, whatever their birth order.
 :::
@@ -260,7 +260,7 @@ Mendel also followed seed shape and seed color at once. Round (*R*) is dominant 
 :::
 
 ::: {.practice-case #pc3-3 tag="Hypothetical"}
-Two healthy parents have a baby with transfusion-dependent β-thalassemia, a recessive condition.
+Two healthy parents have a baby with β-thalassemia, a recessive condition. The baby has the severe form, called transfusion-dependent because it is treated with regular blood transfusions.
 
 1. What are the parents' genotypes for *HBB*? Use *B* for the working allele and *b* for the non-working allele.
 2. The mother's sister is also a carrier. Her partner is not. Could they have a child with β-thalassemia, and what is the chance that a child of theirs is a carrier?

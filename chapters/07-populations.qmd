@@ -11,10 +11,10 @@ A new variant arises in one egg cell. Who can carry it?
 
 - [ ] All of the woman's children
   : Her other egg cells do not have the variant.
-- [x] The child who develops from that egg, and later that child's children
-  : Correct. This is a de novo variant. The child can pass it on, so a new allele has entered the population.
 - [ ] Nobody, because new variants cannot be inherited
   : This is true of somatic variants, but this one arose in an egg cell.
+- [x] The child who develops from that egg, and later that child's children
+  : Correct. This is a de novo variant. The child can pass it on, so a new allele has entered the population.
 :::
 
 ::: {.quiz #q7-2}
@@ -24,6 +24,8 @@ The average height of adults differs between two countries. Does this show that 
   : Heritability describes differences *within* a group. It says nothing about differences between groups.
 - [x] No, not on its own
   : Correct. The difference could come from genes, the environment or both. The Dutch grew much taller in 150 years without their genes changing much (Chapter 6).
+- [ ] No, because height is shaped only by the environment
+  : Genes explain much of the difference in height between people in the same group (Chapter 6).
 :::
 
 ## Learning objectives
@@ -93,9 +95,7 @@ Drift is strongest in small populations. Toss a coin 10 times and you may easily
 
 ![Drift in a model. Each line follows one allele in a separate population over 100 generations, in five populations of 10 people and five of 500. "Lost" means that the allele has disappeared, and "fixed" that every copy in the population is now this allele.](../assets/fallback/drift-sim.svg){#fig-ch7-drift fig-alt="Two line charts of allele frequency over 100 generations, with every line starting at 0.5. Left, populations of 10 people: the lines swing widely, two end at 1 and three end at 0. Right, populations of 500 people: the lines wander slowly and all five end between 0.23 and 0.54."}
 
-A special case of drift happens when a small group leaves a large population and starts a new one, for example in a new land. The few founders carry only a sample of the original gene pool. By chance, an allele that was rare in the original population may be carried by one of the founders. As the new population grows, that allele can end up much more common than it was in the original population. This is called the **founder effect**. Founder effects explain why some rare conditions are unusually common in particular communities.
-
-Practice case 7.2 is a real example.
+A special case of drift happens when a small group leaves a large population and starts a new one, for example in a new land. The few founders carry only a sample of the original gene pool. By chance, an allele that was rare in the original population may be carried by one of the founders. As the new population grows, that allele can end up much more common than it was in the original population. This is called the **founder effect**. Founder effects explain why some rare conditions are unusually common in particular communities, and Practice case 7.2 gives a real example.
 
 ## Migration, ancestry and "race"
 
@@ -195,10 +195,10 @@ Where does most human genetic variation lie?
 
 - [ ] Between continents
   : Only a small share of the variation lies between major groups.
-- [x] Between people within the same population
-  : Correct. This is one reason why race is a poor guide to a person's genes.
 - [ ] Between neighboring countries
   : Allele frequencies change gradually from place to place, without sharp borders.
+- [x] Between people within the same population
+  : Correct. This is one reason why race is a poor guide to a person's genes.
 :::
 
 ## Common misconception
@@ -211,7 +211,7 @@ The race categories people use every day are social and historical. They are rea
 
 ## In depth
 
-::: {.callout-note title="In depth" collapse="true"}
+::: {.callout-note title="In depth: the Hardy–Weinberg principle and runs of homozygosity" collapse="true"}
 **From carriers to affected births**
 
 In Cyprus, about 12% of people carry a β-thalassemia variant [@kountouris2016]. If two people have children without knowing their carrier status, the chance that both are carriers is 0.12 × 0.12 = 0.0144. Since a child of two carriers has a 1 in 4 chance of being affected (Chapter 3), the chance of an affected birth would be about 0.0144 × 0.25 = 0.0036. That is about 1 in 280.

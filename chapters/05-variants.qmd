@@ -59,7 +59,7 @@ A gene is read three letters at a time, in codons, so a change in one letter alt
 - **Missense:** the new codon codes for a different amino acid. The protein has one amino acid swapped for another. The effect can be anything from none to severe, depending on where the change is and how different the new amino acid is.
 - **Nonsense:** the new codon is a stop codon. Translation ends early, and the protein is cut short. The shortened protein usually does not work, and often hardly any of it is made (see the In depth box).
 
-A sentence made of three-letter words shows the idea (@fig-ch5-analogy). Take "THE CAT ATE THE RAT". Changing one letter can turn RAT into HAT, which is like a missense change. One word is different, but the sentence is still readable. A nonsense change is like a word that turns into a full stop, so that the sentence is cut short.
+A sentence made of three-letter words shows the idea (@fig-ch5-analogy). Take "THE CAT ATE THE RAT". Changing one letter can turn RAT into HAT, which is like a missense change. One word is different, but the sentence is still readable. A nonsense change is like a word that turns into a period, so that the sentence is cut short.
 
 Both kinds of change occur in *HBB*, the β-globin gene. In sickle cell anemia, GAG (glutamate) becomes GTG (valine), a missense change. In a common form of β-thalassemia, CAG (glutamine) becomes TAG (stop), a nonsense change.
 
@@ -90,7 +90,7 @@ In both cases the protein itself can be perfectly normal. There is just too litt
 
 *HBB* shows how different variants in one gene can cause different conditions (@fig-ch5-hbb).
 
-In **sickle cell anemia**, the missense change swaps one amino acid in β-globin. The protein is still made in normal amounts. But valine, unlike glutamate, does not mix well with water. When oxygen levels are low, it makes the hemoglobin molecules stick together into long fibers. These bend the red blood cells into stiff, curved "sickle" shapes that can block small blood vessels and break down early.
+In **sickle cell anemia**, the missense change swaps one amino acid in β-globin. The protein is still made in normal amounts. But valine, unlike glutamate, does not mix well with water. When oxygen levels are low, it makes the hemoglobin molecules stick together into long fibers. These bend the red blood cells into stiff, curved "sickle" shapes that can block small blood vessels and break down early. It is the most common form of **sickle cell disease** [@medlineplus_scd]. In every form, at least one copy of *HBB* carries the sickle cell variant, and little or no typical hemoglobin is made.
 
 In **β-thalassemia**, the problem is not the shape of β-globin but the amount. Many different variants in *HBB* reduce the amount of β-globin a cell makes, or stop it altogether. More than 200 such variants were known by 2010 [@cao2010]. Without enough β-globin, red blood cells cannot make enough hemoglobin.
 
@@ -172,10 +172,10 @@ A variant changes the codon TGG, which codes for tryptophan, to TGA. What kind o
 ::: {.quiz #q5-4}
 Why does deleting one letter from a gene usually do more harm than deleting three letters in a row?
 
-- [ ] One letter is always more important than three
-  : Any single letter can matter. What matters here is what happens to the letters after the deletion.
 - [x] Deleting one letter shifts the reading frame, so every codon after it is misread
   : Correct. Deleting three letters removes one codon and leaves the rest of the frame intact.
+- [ ] One letter is always more important than three
+  : Any single letter can matter. What matters here is what happens to the letters after the deletion.
 - [ ] Deleting three letters is always harmless
   : Not always. *CFTR* F508del deletes three letters and causes cystic fibrosis, because the missing amino acid matters.
 :::
@@ -185,10 +185,10 @@ A long-time smoker develops a lung tumor. The tumor cells carry a variant that t
 
 - [ ] Yes, all variants can be inherited
   : Only variants in eggs or sperm can be passed on.
-- [x] No, it is a somatic variant in lung cells, not in eggs or sperm
-  : Correct. Somatic variants are confined to the body cells where they arose.
 - [ ] Only if the children also smoke
   : Smoking can cause new somatic variants in the children's own cells, but it cannot transfer the parent's variant.
+- [x] No, it is a somatic variant in lung cells, not in eggs or sperm
+  : Correct. Somatic variants are confined to the body cells where they arose.
 :::
 
 ::: {.quiz #q5-6}
@@ -212,7 +212,7 @@ The sickle cell variant shows that the same variant can be both. Two copies caus
 
 ## In depth
 
-::: {.callout-note title="In depth" collapse="true"}
+::: {.callout-note title="In depth: what happens to an early stop, and how variants are numbered" collapse="true"}
 **What happens to a message with an early stop?**
 
 A nonsense variant does not stop transcription. The gene is still copied into mRNA, and the problem appears only when the mRNA is translated. You might expect the ribosome to make a short protein. But cells have a quality-control system, **nonsense-mediated decay**, that recognizes many mRNAs with an early stop codon and destroys them. Cells with the codon 39 variant contain much less β-globin mRNA than normal [@baserga1988; @inacio2004]. So the variant leads to almost no β-globin, not to a short one.
@@ -278,6 +278,6 @@ Achondroplasia is a condition that causes short stature, with short arms and leg
 - New variants come from copying errors and DNA damage that escape repair.
 - **Inherited** and **de novo** variants are usually in every cell and can be passed on. **Somatic** variants are not passed on, but they can lead to cancer.
 
-## Next: Complex traits, genes and environment
+## Next: Complex traits: genes and environment
 
 Sickle cell anemia and β-thalassemia each depend on a single gene. Most human traits do not. In about 150 years, the Dutch became one of the tallest nations in the world, far too fast for their genes to have changed much. Chapter 6 asks what did.

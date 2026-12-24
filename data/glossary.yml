@@ -117,7 +117,7 @@
   slug: carrier-test
   aliases: []
   def: "A test for a healthy person, often planning a family, that asks whether they carry one copy of a recessive variant."
-  chapter: chapters/08-genetics-in-your-life.qmd
+  chapter: chapters/04-family-trees.qmd
 - term: Cas9
   slug: cas9
   aliases: []
@@ -297,7 +297,7 @@
   slug: enzyme
   aliases: [enzymes]
   def: "A protein that speeds up chemical reactions, such as the digestion of food."
-  chapter: chapters/02-gene-to-protein.qmd
+  chapter: chapters/00-introduction.qmd
 - term: epigenetic
   slug: epigenetic
   aliases: [epigenetic marks, epigenetic mark]
@@ -763,6 +763,11 @@
   aliases: [pku, phenylketonuria (pku)]
   def: "A condition caused by variants in both copies of the *PAH* gene, which makes an enzyme that breaks down phenylalanine, an amino acid found in protein-rich food."
   chapter: chapters/06-many-genes.qmd
+- term: placebo
+  slug: placebo
+  aliases: []
+  def: "A treatment that looks like the one being tested but contains no active medicine. It is given to a comparison group in a trial."
+  chapter: chapters/06-many-genes.qmd
 - term: polygenic
   slug: polygenic
   aliases: []
@@ -771,7 +776,7 @@
 - term: polygenic score
   slug: polygenic-score
   aliases: [polygenic scores]
-  def: "The number you get by adding up a person's many small-effect alleles. It estimates risk; it does not give certainty."
+  def: "The number you get by adding up a person's many small-effect alleles. It estimates risk but does not give certainty."
   chapter: chapters/06-many-genes.qmd
 - term: population
   slug: population
@@ -822,7 +827,7 @@
   slug: protein
   aliases: [proteins]
   def: "A chain of smaller units called amino acids. It is the product of many genes."
-  chapter: chapters/02-gene-to-protein.qmd
+  chapter: chapters/00-introduction.qmd
 - term: Punnett square
   slug: punnett-square
   aliases: []
@@ -907,6 +912,11 @@
   slug: sickle-cell-anemia
   aliases: []
   def: "An inherited blood condition caused by two copies of a missense variant in *HBB* that swaps one amino acid in β-globin."
+  chapter: chapters/05-variants.qmd
+- term: sickle cell disease
+  slug: sickle-cell-disease
+  aliases: []
+  def: "A group of conditions in which at least one copy of *HBB* carries the sickle cell variant and little or no typical hemoglobin is made. Sickle cell anemia is the most common form."
   chapter: chapters/05-variants.qmd
 - term: sickle cell trait
   slug: sickle-cell-trait
@@ -1013,6 +1023,11 @@
   aliases: [trna, trnas, transfer rnas, transfer rnas (trnas)]
   def: "An adapter molecule that brings amino acids to the ribosome."
   chapter: chapters/02-gene-to-protein.qmd
+- term: transfusion-dependent β-thalassemia
+  slug: transfusion-dependent-beta-thalassemia
+  aliases: [transfusion-dependent]
+  def: "The severe form of β-thalassemia, in which a person needs regular blood transfusions."
+  chapter: chapters/08-genetics-in-your-life.qmd
 - term: translation
   slug: translation
   aliases: []

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="456" viewBox="0 0 900 456" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-<title id="t">Crossing over in one person's chromosome pair</title>
-<desc id="d">One person's chromosome pair. Before: a plain blue chromosome from this person's mother and a hatched yellow chromosome from this person's father lie side by side. Crossing over: their ends cross and matching pieces are swapped. After: one chromosome is blue with a yellow end and the other yellow with a blue end, each a new combination.</desc>
+<title id="t">Crossing over in one person’s chromosome pair</title>
+<desc id="d">One person’s chromosome pair. Before: a plain blue chromosome from this person’s mother and a hatched yellow chromosome from this person’s father lie side by side. Crossing over: their ends cross and matching pieces are swapped. After: one chromosome is blue with a yellow end and the other yellow with a blue end, each a new combination.</desc>
 <defs><pattern id="hatchO" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#E69F00"/><rect width="2.5" height="8" fill="#6b4a00"/></pattern></defs>
 <g id="headings" font-size="22" font-weight="700" fill="#111">
 <text x="10" y="28">Before</text><text x="10" y="176">Crossing over</text><text x="10" y="340">After</text>
@@ -11,8 +11,8 @@
 <rect x="290" y="86" width="420" height="28" rx="14" fill="#E69F00" stroke="none"/><rect x="290" y="86" width="420" height="28" rx="14" fill="url(#hatchO)"/>
 </g>
 <g font-size="20" fill="#111">
-<text x="10" y="61">from this person's mother</text>
-<text x="10" y="107">from this person's father</text>
+<text x="10" y="61">from this person’s mother</text>
+<text x="10" y="107">from this person’s father</text>
 </g>
 <line x1="500" y1="126" x2="500" y2="150" stroke="#333" stroke-width="2.5"/>
 <path d="M500 160 L493 147 L507 147 Z" fill="#333"/>

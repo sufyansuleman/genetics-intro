@@ -9,12 +9,12 @@ Queen Victoria's youngest son, Leopold, had hemophilia, a condition in which blo
 ::: {.quiz #q4-1}
 Both parents are carriers (*Aa*). What is the chance that a child is *aa*?
 
-- [ ] 1 in 2
-  : 1 in 2 is the chance that a child is a carrier (*Aa*) like the parents.
-- [x] 1 in 4
-  : Correct. One box in four of the Punnett square is *aa*.
 - [ ] 0, because neither parent is affected
   : Unaffected carriers can both pass on *a*. That is how two healthy parents can have an affected child.
+- [x] 1 in 4
+  : Correct. One box in four of the Punnett square is *aa*.
+- [ ] 1 in 2
+  : 1 in 2 is the chance that a child is a carrier (*Aa*) like the parents.
 :::
 
 ::: {.quiz #q4-2}
@@ -80,7 +80,7 @@ The pedigree looks very different from a recessive one (@fig-ch4-dominant):
 - **Males and females are affected equally often,** and either parent can pass it to a son or a daughter, including from father to son.
 - **Unaffected people usually do not pass it on,** because they do not carry the allele.
 
-Huntington disease, which you met in Chapter 3, follows this pattern. Some dominant conditions break these rules. A new variant can appear for the first time in a child, so neither parent is affected. And in some conditions, not everyone who carries the allele shows signs of it, which geneticists call reduced **penetrance**. The advanced chapter A1 returns to it.
+Huntington disease, which you met in Chapter 3, follows this pattern. Some dominant conditions break these rules. A new variant can appear for the first time in a child, so neither parent is affected. And in some conditions, not everyone who carries the allele shows signs of it, which geneticists call reduced **penetrance**. Advanced chapter A1 returns to it.
 
 ![A family with an autosomal dominant condition. Every affected child has an affected parent.](../assets/svg/ch04-dominant.svg){#fig-ch4-dominant fig-alt="A three-generation pedigree. Generation I: an affected father and unaffected mother. Generation II: an affected daughter married to an unaffected man, and an unaffected son. Generation III: the daughter's children, an affected son, an affected daughter and an unaffected daughter."}
 
@@ -120,11 +120,11 @@ This kind of reasoning is called **conditional probability**, the chance of some
 
 The parents of the affected girl are first cousins, because their fathers (II-2 and II-3) are brothers (@fig-ch4-case). A relationship by blood between partners is called **consanguinity**. Marriage between cousins is common in many communities. In one large study in Bradford, England, 18% of babies had parents who were first cousins [@sheridan2013]. Laws differ between countries. Norway banned marriage between cousins in 2025, with exceptions, and Sweden did so in 2026 [@lovdata_marriage; @riksdag2026].
 
-Genetically, what matters is that cousins share ancestors. The two brothers have the same parents (I-1 and I-2). If one of those two carried a rare recessive allele, it could have passed through one brother to the girl's mother and through the other to her father. Two unrelated people are unlikely to carry the same rare allele, but two cousins are more likely to. On average, first cousins share one-eighth of their DNA through their common grandparents [@bennett2002]. Where cousins have married for many generations, relatives are linked through more than one line and can share more than this [@bennett2002; @woods2006].
+Genetically, what matters is that cousins share ancestors. The two brothers have the same parents (I-1 and I-2). If one of those two carried a rare recessive allele, it could have passed through one brother to the girl's mother and through the other to her father. Two unrelated people are unlikely to carry the same rare allele, but two cousins are more likely to. On average, one-eighth of the DNA of first cousins is shared because both inherited it from their common grandparents [@bennett2002]. This is a different measure from the 99.6–99.9% in Chapter 0, which compares every letter in any two people. Where cousins have married for many generations, relatives are linked through more than one line and can share more than this [@bennett2002; @woods2006].
 
 How large is the effect? Among 100 babies of any couple, about 3 to 4 have a major birth defect in the first year of life, according to figures from the United States. Among 100 babies of first cousins, an estimated 2 to 3 more do [@bennett2002]. About 93 to 95 of the 100 do not. In the Bradford study, which followed more than 11,000 babies, the risk was about twice as high when the parents were first cousins [@sheridan2013; @small2024outcomes].
 
-These numbers are averages. The chance for a particular couple depends on their family history. When a recessive condition is known in the family, as it now is here, a carrier test can give a much clearer answer (Chapter 8).
+These numbers are averages. The chance for a particular couple depends on their family history. When a recessive condition is known in the family, as it now is here, a **carrier test** can give a much clearer answer (Chapter 8).
 
 Queen Victoria's family, in which several cousins married, is a poor example of the effect of cousin marriage. Hemophilia is X-linked recessive and would have spread in the same way without it [@bennett2002].
 
@@ -174,8 +174,7 @@ The mother of the affected girl describes her family at the clinic. Draw it with
 1. Number the generations and the people, and mark the proband.
 2. Which people **must** be carriers? Add a dot to their symbols.
 3. Write "2/3" next to the brother of the affected girl. Which other people **might** be carriers?
-
-**Answer:** compare your drawing with @fig-ch4-case. Only the girl's two parents must be carriers. Each of them received the allele from a parent, most likely from the two brothers, who could have inherited it from the same ancestor. The parents' brothers and sisters, and their children, might also be carriers.
+4. Compare your drawing with @fig-ch4-case.
 :::
 
 ## Self-assessment
@@ -185,10 +184,10 @@ In a pedigree, what does a circle with a dot in the middle mean?
 
 - [ ] An affected female
   : An affected person is shown with a filled symbol.
-- [x] A female carrier
-  : Correct. The dot marks a person who carries one copy of a recessive allele but is unaffected.
 - [ ] A female who has died
   : A person who has died is shown with a diagonal line through the symbol.
+- [x] A female carrier
+  : Correct. The dot marks a person who carries one copy of a recessive allele but is unaffected.
 :::
 
 ::: {.quiz #q4-4}
@@ -216,12 +215,12 @@ Why are boys affected by hemophilia much more often than girls?
 ::: {.quiz #q4-6}
 A healthy woman has a brother with cystic fibrosis, an autosomal recessive condition. Both parents are carriers. What is the chance that she is a carrier?
 
+- [ ] 1 in 4
+  : 1 in 4 is the chance of being affected, not of being a carrier.
 - [ ] 1 in 2
   : 1 in 2 is the chance for any child of two carriers. But she is unaffected, which rules out one box.
 - [x] 2 in 3
   : Correct. Of the three remaining boxes (*AA*, *Aa*, *Aa*), two are carriers.
-- [ ] 1 in 4
-  : 1 in 4 is the chance of being affected, not of being a carrier.
 :::
 
 ## Common misconception
@@ -250,7 +249,7 @@ Chance that he is *Bb*, given that he is unaffected = (1/2) ÷ (3/4) = **2/3**.
 
 This method is a simple form of **Bayes' theorem**, named after the 18th-century mathematician Thomas Bayes. Genetic counselors use it with more information, such as a test result.
 
-**X-linked dominant inheritance.** In this less common pattern, one copy of an allele on the X is enough to cause the condition. An affected father passes it to all his daughters and none of his sons. Each child of an affected mother, son or daughter, has a 1 in 2 chance of inheriting it. X-linked hypophosphatemia, which weakens the bones, follows this pattern [@haffner2019].
+**X-linked dominant** inheritance is a less common pattern, in which one copy of an allele on the X is enough to cause the condition. An affected father passes it to all his daughters and none of his sons. Each child of an affected mother, son or daughter, has a 1 in 2 chance of inheriting it. X-linked hypophosphatemia, which weakens the bones, follows this pattern [@haffner2019].
 :::
 
 ## Practice cases

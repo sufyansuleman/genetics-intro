@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
 <title id="t">Treating transfusion-dependent β-thalassemia</title>
-<desc id="d">A three-step flow. Regular blood transfusions lead to iron building up in the body, which leads to iron chelation medicine that removes iron. Separately, a box lists treatments that can end the need for transfusions: a stem cell transplant from a matched donor, and gene therapy using the person's own cells (Chapter 9).</desc>
+<desc id="d">A three-step flow. Regular blood transfusions lead to iron building up in the body, which leads to iron chelation medicine that removes iron. Separately, a box lists treatments that can end the need for transfusions: a stem cell transplant from a matched donor, and gene therapy using the person’s own cells (Chapter 9).</desc>
 <defs>
 <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker>
 </defs>
@@ -18,5 +18,5 @@
 <text x="10" y="206" font-size="18" font-weight="700">Treatments that can end the need for transfusions</text>
 <g id="cures"><rect x="10" y="218" width="740" height="94" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
 <text x="40" y="256" font-size="18"><tspan font-weight="700">Stem cell transplant</tspan> from a matched donor</text>
-<text x="40" y="286" font-size="18"><tspan font-weight="700">Gene therapy</tspan> using the person's own cells (Chapter 9)</text></g>
+<text x="40" y="286" font-size="18"><tspan font-weight="700">Gene therapy</tspan> using the person’s own cells (Chapter 9)</text></g>
 </svg>

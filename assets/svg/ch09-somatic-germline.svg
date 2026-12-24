@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="524" viewBox="0 0 760 524" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
 <title id="t">Somatic editing and germline editing compared</title>
-<desc id="d">Two small three-generation family trees. Circles are females and squares are males. Left, somatic editing: one person in the middle generation is edited, shown with a solid fill and the word edited. Their children are not edited. Right, germline editing: a person who was edited as an embryo, their two children and one of their two grandchildren inherit the edit, shown with solid fills and the word edited. Each child inherits only one of each parent's two copies, so not every descendant inherits it. Partners who joined the family are not edited.</desc>
+<desc id="d">Two small three-generation family trees. Circles are females and squares are males. Left, somatic editing: one person in the middle generation is edited, shown with a solid fill and the word edited. Their children are not edited. Right, germline editing: a person who was edited as an embryo, their two children and one of their two grandchildren inherit the edit, shown with solid fills and the word edited. Each child inherits only one of each parent’s two copies, so not every descendant inherits it. Partners who joined the family are not edited.</desc>
 <rect id="background" width="760" height="524" fill="#fff"/>
 <g id="somatic" transform="translate(0 0)">
 <text x="180" y="34" font-size="20" font-weight="700" text-anchor="middle">Somatic editing</text>

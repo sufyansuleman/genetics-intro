@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-<title id="t">Mendel's seed-shape crosses</title>
+<title id="t">Mendel’s seed-shape crosses</title>
 <desc id="d">Three rows of seeds. Parents: a round seed RR crossed with a wrinkled seed rr. First generation: all seeds round, Rr. The plants pollinate themselves. Second generation: three round seeds, RR, Rr and Rr, and one wrinkled seed, rr, about 3 round to 1 wrinkled.</desc>
 <defs>
 <g id="round"><circle r="32" fill="#DDDDDD" stroke="#222" stroke-width="2.5"/></g>

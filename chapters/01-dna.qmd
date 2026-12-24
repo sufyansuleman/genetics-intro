@@ -66,7 +66,7 @@ The order of the bases along a strand is called the **DNA sequence**. The sequen
 Before a cell divides, it must copy its entire genome so that each new cell receives a complete set. This process is called **DNA replication**, and base pairing makes it possible. It can be described in four steps (@fig-ch1-replication):
 
 1. **The strands separate.** The hydrogen bonds between the bases are weak, so enzymes can open the helix, much like a zipper.
-2. **Each strand serves as a template.** The exposed bases show which base must come next in the new partner strand.
+2. **Each strand serves as a pattern.** Each strand is now a **template**. Its exposed bases show which base must come next in the new partner strand.
 3. **New strands are built.** An enzyme called **DNA polymerase** moves along the template and adds one matching nucleotide at a time, A opposite T and G opposite C.
 4. **Errors are corrected.** DNA polymerase checks the nucleotide it has just added and removes it if it does not match. This is called **proofreading**. Other proteins then repair most of the errors that remain.
 
@@ -156,10 +156,10 @@ One strand of DNA reads **ATTGCA**. What does its partner strand read?
 
 - [ ] ATTGCA
   : The partner is not a copy of the same letters. Each base pairs with a different base, A with T and G with C.
-- [x] TAACGT
-  : Correct. A pairs with T, T with A, G with C and C with G.
 - [ ] GCCATG
   : This swaps A with G and T with C. The rule is A with T, and G with C.
+- [x] TAACGT
+  : Correct. A pairs with T, T with A, G with C and C with G.
 :::
 
 ::: {.quiz #q1-3}
@@ -178,19 +178,19 @@ After a DNA molecule is replicated, what does each of the two new molecules cont
 
 - [ ] Two newly built strands
   : This would mean the original molecule is kept intact and a completely new one is built. Experiments showed this does not happen.
-- [x] One original strand and one newly built strand
-  : Correct. This is semiconservative replication, in which each original strand serves as a template for a new partner.
 - [ ] A random mixture of old and new pieces in both strands
   : Each strand is either entirely original or entirely new, because each original strand serves as a template as a whole.
+- [x] One original strand and one newly built strand
+  : Correct. This is semiconservative replication, in which each original strand serves as a template for a new partner.
 :::
 
 ::: {.quiz #q1-5}
 Acyclovir is built into a growing strand of viral DNA, and no further nucleotide can then be added. Why does this stop the virus from multiplying?
 
-- [ ] It breaks the original DNA strands into pieces
-  : The template strands are not cut. The new strand simply cannot grow any further.
 - [x] The virus cannot finish copying its DNA
   : Correct. New viruses need a complete copy of the viral DNA, and replication has stopped halfway.
+- [ ] It breaks the original DNA strands into pieces
+  : The template strands are not cut. The new strand simply cannot grow any further.
 - [ ] It changes the base-pairing rules
   : The rules stay the same. The drug is accepted because it resembles a normal nucleotide.
 :::

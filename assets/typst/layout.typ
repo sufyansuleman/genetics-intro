@@ -37,6 +37,12 @@
   if id == none { str(n) } else { id + "." + str(n) }
 })
 
+// The bookmarks of the PDF use the heading numbering, so A1 and A2 need it as well.
+#show heading.where(level: 1): set heading(numbering: (..n) => {
+  if n.pos().len() == 1 { id-of(n.pos().first()) + "." } else { numbering("1.1.", ..n) }
+})
+#show bibliography: it => { show heading: set heading(numbering: none); it }
+
 // ---- Chapter opening ----
 #show heading.where(level: 1): it => if not is-divider(it) {
   if start-right { pagebreak(to: "odd", weak: true) } else { pagebreak(weak: true) }

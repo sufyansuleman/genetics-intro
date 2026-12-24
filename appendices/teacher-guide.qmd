@@ -1,20 +1,20 @@
 # Teacher guide {.unnumbered}
 
-This guide is for teachers who use the book with a class. Each chapter section gives objectives, a suggested timing, notes on the activity, discussion questions and a printable worksheet with answers.
+This guide is for instructors who use the book in a university course. Each chapter section gives objectives, a suggested timing, notes on the activity, discussion questions and a printable worksheet with answers.
 
 ## How to use this book in class {.unnumbered}
 
-The book has one core path, Chapters 0 to 10, which moves from DNA to disease and ends with an integrative case study. The two chapters of the advanced track (A1 and A2) are optional. They follow the case study and assume learners have finished Chapters 3 to 9. Every chapter has an interactive model, a hands-on activity, a short quiz and practice cases. Chapter 0 has no activity, so use its interactive model in that slot.
+The book has one core path, Chapters 0 to 10, which moves from DNA to disease and ends with an integrative case study. The two chapters of the advanced track (A1 and A2) are optional. They follow the case study and assume students have finished Chapters 3 to 9. Every chapter has a short quiz and practice cases, and every chapter after Chapter 0 also has an activity. For Chapter 0, this guide describes a short class exercise that needs only paper.
 
-One hypothetical family links two chapters. Its family tree is introduced in Chapter 4, and it returns in the case study in Chapter 10, where learners can apply what they have learned since. The answers to the quizzes and practice cases are collected in an appendix, and each chapter section below ends with worksheet answers. Keep these to yourself if learners are to work without them.
+One hypothetical family links two chapters. Its family tree is introduced in Chapter 4, and it returns in the case study in Chapter 10, where students can apply what they have learned since. The answers to the quizzes and practice cases are collected in an appendix, and each chapter section below ends with worksheet answers. Keep these to yourself if students are to work without them.
 
 ## Pacing {.unnumbered}
 
-Lesson counts assume 45-minute lessons and are suggestions. Shorten them by setting the practice cases as homework.
+Session counts assume sessions of 45 minutes and are suggestions. Shorten them by setting the practice cases as independent work.
 
-| Chapter | Title | Suggested lessons | Activity |
+| Chapter | Title | Suggested sessions | Activity |
 |:--|:----------------------|:--:|:------------------|
-| 0 | Introduction: similar yet different | 1 | None (use the interactive model) |
+| 0 | Introduction: similar yet different | 1 | Guess, then calculate |
 | 1 | DNA, chromosomes and the genome | 2 | Extract DNA from strawberries |
 | 2 | From gene to protein | 2 | Translate on paper |
 | 3 | Principles of inheritance | 2 | Coin babies |
@@ -23,7 +23,7 @@ Lesson counts assume 45-minute lessons and are suggestions. Shorten them by sett
 | 6 | Complex traits: genes and environment | 2 | Dice heights |
 | 7 | Population genetics and human ancestry | 2 | Bag of alleles |
 | 8 | Genetic testing and counseling | 2 | Draw the risk |
-| 9 | Genome editing, privacy and ethics | 2 | Where do you stand? |
+| 9 | Gene editing, privacy and ethics | 2 | Where do you stand? |
 | 10 | Case study: one family at the genetics clinic | 2 | Counseling role-play |
 | A1 | Rare monogenic disorders | 2 | Count the repeats |
 | A2 | The genetics of common complex disorders | 2 | Sort the cards |
@@ -40,13 +40,18 @@ Lesson counts assume 45-minute lessons and are suggestions. Shorten them by sett
 ### Timing
 
 - Reading: 15 minutes
-- Interactive model ("How similar are we?"): 10 minutes
-- Activity: none
+- Class exercise: 10 minutes
 - Quiz and practice cases: 15 to 20 minutes
 
 ### Activity
 
-This chapter has no activity. Use the interactive model "How similar are we?" instead: ask learners to guess how much of their DNA they share with a stranger, then reveal the answer and see what the difference means in letters. Materials: a screen, or the figure of shared and different DNA in the chapter. Safety: none needed.
+**Guess, then calculate.** The chapter itself has no activity. This exercise can be used in its place.
+
+Materials: paper and a pen.
+
+Safety: No hazards.
+
+Students write down, without discussing it, what percentage of DNA letters they think two strangers have in common. Collect the guesses and show their range. Students then work out how many letters differ in one copy of the genome (about 3 billion letters) if 0.1% differ, and if 0.4% differ. The answers are about 3 million and about 12 million. In pairs, they explain why both percentages appear in the chapter, using the figure of shared and different DNA. End by asking why such a small percentage can still matter for traits.
 
 ### Discussion questions
 
@@ -65,7 +70,7 @@ This chapter has no activity. Use the interactive model "How similar are we?" in
 ### Worksheet answers
 
 ::: {.callout-note collapse="true" title="Worksheet answers"}
-1. Heredity; variation.
+1. Heredity and variation.
 2. About 12 million letters.
 3. Family members share environments (diet, habits, language) as well as genes, so resemblance alone cannot tell the two apart.
 4. Left: β-thalassemia. Middle: height. Right: the first language you speak.
@@ -86,7 +91,6 @@ This chapter has no activity. Use the interactive model "How similar are we?" in
 ### Timing
 
 - Reading: 20 minutes
-- Interactive models ("Zoom into you", "Complete the strand"): 10 minutes
 - Activity: 20 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -98,7 +102,7 @@ Materials: 2–3 strawberries; a sealable plastic bag; 2 teaspoons (10 mL) of di
 
 Safety: Rubbing alcohol (isopropyl alcohol) is flammable and poisonous if swallowed. Keep it away from flames, do not drink it, and have an adult handle it when children take part.
 
-Learners should see white, cloudy strands form where the alcohol and the strawberry liquid meet. The chapter explains that the detergent breaks open the cell and nuclear membranes, the salt helps the DNA molecules clump together, and DNA does not dissolve in alcohol. Each strand is a tangle of millions of DNA molecules mixed with other cell material, not a single molecule.
+Students should see white, cloudy strands form where the alcohol and the strawberry liquid meet. The chapter explains that the detergent breaks open the cell and nuclear membranes, the salt helps the DNA molecules clump together, and DNA does not dissolve in alcohol. Each strand is a tangle of millions of DNA molecules mixed with other cell material, not a single molecule.
 
 ### Discussion questions
 
@@ -117,11 +121,11 @@ Learners should see white, cloudy strands form where the alcohol and the strawbe
 ### Worksheet answers
 
 ::: {.callout-note collapse="true" title="Worksheet answers"}
-1. 46; 23.
+1. 46 chromosomes, in 23 pairs.
 2. TACGGCAT (A pairs with T, and G pairs with C).
 3. Body, organ, cell, nucleus, chromosome, DNA double helix, base pair.
 4. The two strands separate and each serves as a template. Enzymes place the matching base opposite each letter (A opposite T, G opposite C), so each new molecule has the same sequence as the original.
-5. Any one of: mature red blood cells lose their nucleus and carry no nuclear DNA; eggs and sperm carry 23 chromosomes instead of 46; small changes arise in individual cells during life.
+5. Any one of these: mature red blood cells lose their nucleus and carry no nuclear DNA, eggs and sperm carry 23 chromosomes instead of 46, or small changes arise in individual cells during life.
 :::
 
 ## Chapter 2: From gene to protein {.unnumbered}
@@ -137,7 +141,6 @@ Learners should see white, cloudy strands form where the alcohol and the strawbe
 ### Timing
 
 - Reading: 20 minutes
-- Interactive models ("Secret message decoder", "Switch genes on"): 10 minutes
 - Activity: 15 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -149,7 +152,7 @@ Materials: a printed copy of the codon table, paper and a pencil.
 
 Safety: No hazards.
 
-Learners write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of three, replace every T with U, translate each codon with the table, and stop at the stop codon. The codons CAU (H), GAA (E), CUG (L) and CCU (P) spell HELP, after the start codon AUG (M). Learners then make a new sequence for a partner that spells a word of their choice.
+Students write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of three, replace every T with U, translate each codon with the table, and stop at the stop codon. The codons CAU (H), GAA (E), CUG (L) and CCU (P) spell HELP, after the start codon AUG (M). Students then make a new sequence for a partner that spells a word of their choice.
 
 ### Discussion questions
 
@@ -169,8 +172,8 @@ Learners write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of t
 ### Worksheet answers
 
 ::: {.callout-note collapse="true" title="Worksheet answers"}
-1. Transcription; translation.
-2. Any one of: it is usually single-stranded; its sugar is ribose rather than deoxyribose; it uses uracil (U) in place of thymine (T).
+1. Transcription, then translation.
+2. Any one of these: it is usually single-stranded, its sugar is ribose rather than deoxyribose, or it uses uracil (U) in place of thymine (T).
 3. mRNA: AUG GGU GAA. Amino acids: M, G, E.
 4. The genetic code is nearly universal: bacteria, plants, fungi and animals all use the same code, with only minor exceptions.
 5. Gene regulation. Each cell type has its own combination of transcription factors, which bind regulatory DNA and switch on its own set of genes.
@@ -190,7 +193,6 @@ Learners write the coding-strand sequence ATG CAT GAA CTG CCT TAA in groups of t
 ### Timing
 
 - Reading: 20 minutes
-- Interactive models ("Punnett square builder", "Make 100 babies"): 10 minutes
 - Activity: 20 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -202,7 +204,7 @@ Materials: two coins, one for each parent; paper and a pen for a tally chart.
 
 Safety: Flip coins over a table or tray so they do not roll away, and keep small coins away from young children.
 
-Both parents are carriers (*Aa*); heads means the gamete carries *A* and tails means *a*. Learners make 20 children and tally the genotypes, then compare with the expected 5 *AA*, 10 *Aa* and 5 *aa*. In a group, they add the tallies together and ask whether the combined result comes closer to 1:2:1. The chapter notes that a Punnett square gives expected proportions, and that small families often differ from 1:2:1.
+Both parents are carriers (*Aa*). Heads means the gamete carries *A* and tails means *a*. Students make 20 children and tally the genotypes, then compare with the expected 5 *AA*, 10 *Aa* and 5 *aa*. In a group, they add the tallies together and ask whether the combined result comes closer to 1:2:1. The chapter notes that a Punnett square gives expected proportions, and that small families often differ from 1:2:1.
 
 ### Discussion questions
 
@@ -222,7 +224,7 @@ Both parents are carriers (*Aa*); heads means the gamete carries *A* and tails m
 ### Worksheet answers
 
 ::: {.callout-note collapse="true" title="Worksheet answers"}
-1. Genotype; heterozygous.
+1. Genotype, and heterozygous.
 2. All first-generation plants had round seeds. In the second generation, wrinkled seeds came back, in about one seed out of four (about 3 round to 1 wrinkled).
 3. The boxes are *AA*, *Aa*, *Aa* and *aa*. The chance of *aa* is 1 in 4.
 4. Independent assortment and crossing over.
@@ -243,7 +245,6 @@ Both parents are carriers (*Aa*); heads means the gamete carries *A* and tails m
 ### Timing
 
 - Reading: 20 minutes
-- Interactive models ("Pedigree detective", "The healthy sibling's chances"): 10 minutes
 - Activity: 25 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -255,7 +256,7 @@ Materials: paper, a pencil and a ruler.
 
 Safety: No hazards. Use the hypothetical family in the chapter rather than your own, because family trees can reveal private information, such as adoption or unknown relatives.
 
-Learners read the description that the mother of the affected girl gives at the clinic. They draw the family with the standard symbols, starting with the oldest generation at the top. They number the generations and the people, mark the proband and add a dot to the people who must be carriers. They write "2/3" next to the brother of the affected girl and say which other people might be carriers. They then compare their drawing with the full family tree in the "When parents are related: consanguinity" section. Only the girl's two parents must be carriers. The parents' brothers and sisters, and their children, might also be carriers.
+Students read the description that the mother of the affected girl gives at the clinic. They draw the family with the standard symbols, starting with the oldest generation at the top. They number the generations and the people, mark the proband and add a dot to the people who must be carriers. They write "2/3" next to the brother of the affected girl and say which other people might be carriers. They then compare their drawing with the full family tree in the "When parents are related: consanguinity" section. Only the girl's two parents must be carriers. Each of them received the allele from a parent, most likely from the two brothers, who could have inherited it from the same ancestor. The parents' brothers and sisters, and their children, might also be carriers.
 
 ### Discussion questions
 
@@ -297,7 +298,6 @@ Learners read the description that the mother of the affected girl gives at the 
 ### Timing
 
 - Reading: 20 minutes
-- Interactive model ("Edit the gene"): 10 minutes
 - Activity: 15 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -309,7 +309,7 @@ Materials: paper and a pen; six small cards. Write "change one letter" on two, "
 
 Safety: No hazards.
 
-Learners write a sentence of five three-letter words, such as THE DOG SAW THE CAT. A partner draws a card and applies it to one letter. The learner copies the new letters out in blocks of three from the first letter and reads the result. Together they decide which kind of variant they made: missense, nonsense, frameshift or in-frame. They then swap roles and ask which kind of change did the most damage to the sentence. There is no fixed answer, but the chapter's sentence example shows that a frameshift garbles every word after the change.
+Students write a sentence of five three-letter words, such as THE DOG SAW THE CAT. A partner draws a card and applies it to one letter. The student copies the new letters out in blocks of three from the first letter and reads the result. Together they decide which kind of variant they made: missense, nonsense, frameshift or in-frame. They then swap roles and ask which kind of change did the most damage to the sentence. There is no fixed answer, but the chapter's sentence example shows that a frameshift garbles every word after the change.
 
 ### Discussion questions
 
@@ -319,7 +319,7 @@ Learners write a sentence of five three-letter words, such as THE DOG SAW THE CA
 
 ### Worksheet
 
-1. A change that swaps one amino acid for another is called ______; a change that creates a stop codon is called ______. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+1. A change that swaps one amino acid for another is called ______. A change that creates a stop codon is called ______. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 2. In sickle cell anemia the codon GAG becomes GTG. In a common form of β-thalassemia the codon CAG becomes TAG. Name the kind of change in each case. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 3. Delete the C from THE CAT ATE THE RAT, then regroup the letters in threes. Write the result and name this kind of variant. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 4. Which kind of variant (inherited, de novo or somatic) cannot be passed on to children, and why? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -329,7 +329,7 @@ Learners write a sentence of five three-letter words, such as THE DOG SAW THE CA
 ### Worksheet answers
 
 ::: {.callout-note collapse="true" title="Worksheet answers"}
-1. Missense; nonsense.
+1. Missense, and nonsense.
 2. Sickle cell: missense (glutamate becomes valine). β-thalassemia: nonsense (glutamine becomes a stop codon).
 3. THE ATA TET HER AT. This is a frameshift.
 4. A somatic variant. It arises in a body cell later in life and is not in the eggs or sperm.
@@ -352,17 +352,16 @@ Learners write a sentence of five three-letter words, such as THE DOG SAW THE CA
 ### Timing
 
 - Reading: 15 minutes
-- Interactive model ("Build a height"): 5 minutes
 - Activity: 15 minutes
-- Quiz and practice cases: 10 minutes (the three practice cases may need a further lesson)
+- Quiz and practice cases: 10 minutes (the three practice cases may need a further session)
 
 ### Activity
 
-**Dice heights.** Materials: five ordinary dice per group, paper and a pen; the class also needs a place to combine tallies and draw bar charts.
+**Dice heights.** Materials: five ordinary dice per group, paper and a pen. The class also needs a place to combine tallies and draw bar charts.
 
 Safety: No hazards.
 
-Learners roll one die 20 times and tally the results, then roll five dice together 20 times and tally the totals (between 5 and 30). After combining tallies and drawing a bar chart for each, they compare the shapes. One die gives the flat shape. The sum of five dice gives most results in the middle and few at the ends. Treating each die as one gene that adds to height, the five-dice chart looks more like the heights of real people. Results will vary between groups.
+Students roll one die 20 times and tally the results, then roll five dice together 20 times and tally the totals (between 5 and 30). After combining tallies and drawing a bar chart for each, they compare the shapes. One die gives the flat shape. The sum of five dice gives most results in the middle and few at the ends. Treating each die as one gene that adds to height, the five-dice chart looks more like the heights of real people. Results will vary between groups.
 
 ### Discussion questions
 
@@ -403,9 +402,8 @@ Learners roll one die 20 times and tally the results, then roll five dice togeth
 ### Timing
 
 - Reading: 20 minutes
-- Interactive models ("Drift", "Malaria and hemoglobin"): 10 minutes
 - Activity: 20 minutes
-- Quiz and practice cases: 15 minutes (plan a second lesson if all three practice cases are used)
+- Quiz and practice cases: 15 minutes (plan a second session if all three practice cases are used)
 
 ### Activity
 
@@ -421,7 +419,7 @@ Each group starts with 5 beads of each color (frequency 0.5 for each allele), dr
 2. Malaria is gone from Sardinia and Cyprus, yet thalassemia variants remain common. Why?
 3. The chapter says the race categories people use every day are social and historical, and a poor guide to anyone's genes. How can something be real in its effects on people's lives and still a poor guide to genes?
 
-**Running this discussion.** Learners may have personal or family stakes in these topics, including their own ancestry, a family health condition or experiences of racism. Agree ground rules first: listen without interrupting, speak about ideas rather than about people, and respect every view. No one has to share personal or family information. Keep the focus on populations and evidence, and do not rank or compare groups of people.
+**Running this discussion.** Students may have personal or family stakes in these topics, including their own ancestry, a family health condition or experiences of racism. Agree ground rules first: listen without interrupting, speak about ideas rather than about people, and respect every view. No one has to share personal or family information. Keep the focus on populations and evidence, and do not rank or compare groups of people.
 
 ### Worksheet
 
@@ -455,7 +453,6 @@ Each group starts with 5 beads of each color (frequency 0.5 for each allele), dr
 ### Timing
 
 - Reading: 20 minutes
-- Interactive models ("Read the report", "Risk in numbers"): 10 minutes
 - Activity: 15 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -465,7 +462,7 @@ Each group starts with 5 beads of each color (frequency 0.5 for each allele), dr
 
 Safety: No hazards. Use the cards provided, not your own family's health information.
 
-Learners shade one grid per card, write each number as a percentage and a fraction, and in pairs decide which form (grid, percentage or fraction) makes each chance easiest to understand. They then write two honest sentences that answer a friend who asks "Is 5 in 100 a big risk?" without frightening or falsely reassuring. There is no single correct answer to this last step. The numbers are close to three figures from the book. About 3 to 4 in 100 babies of any couple have a major birth defect, and for first cousins it is about 2 to 3 more (Chapter 4). For two carriers of the same recessive condition, 25 in 100 children are affected.
+Students shade one grid per card, write each number as a percentage and a fraction, and in pairs decide which form (grid, percentage or fraction) makes each chance easiest to understand. They then write two honest sentences that answer a friend who asks "Is 5 in 100 a big risk?" without frightening or falsely reassuring. There is no single correct answer to this last step. The numbers are close to three figures from the book. About 3 to 4 in 100 babies of any couple have a major birth defect, and for first cousins it is about 2 to 3 more (Chapter 4). For two carriers of the same recessive condition, 25 in 100 children are affected.
 
 ### Discussion questions
 
@@ -473,7 +470,7 @@ Learners shade one grid per card, write each number as a percentage and a fracti
 2. Genetic counselors do not tell people what to decide. Why might this matter for couples who are both carriers?
 3. The Cyprus program changed how many babies were born with β-thalassemia. What choices did it give families, and what questions might it raise?
 
-**Running this discussion.** Learners may have personal or family stakes in this topic, such as a relative with a genetic condition, a family member who has been tested, or a disability. Set ground rules before you begin: listen respectfully, and speak about the couple in the chapter rather than about anyone in the room. No one has to share personal or family health information. The chapter says there is no "right" choice for carrier couples, because values, religious beliefs and cultures differ. Avoid ranking choices or groups of people as better or worse.
+**Running this discussion.** Students may have personal or family stakes in this topic, such as a relative with a genetic condition, a family member who has been tested, or a disability. Set ground rules before you begin: listen respectfully, and speak about the couple in the chapter rather than about anyone in the room. No one has to share personal or family health information. The chapter says there is no "right" choice for carrier couples, because values, religious beliefs and cultures differ. Avoid ranking choices or groups of people as better or worse.
 
 ### Worksheet
 
@@ -489,13 +486,13 @@ Learners shade one grid per card, write each number as a percentage and a fracti
 ::: {.callout-note collapse="true" title="Worksheet answers"}
 1. A carrier test.
 2. Positive, negative, or variant of uncertain significance (VUS).
-3. Any two of: take a family and medical history (often drawing a pedigree); explain how the condition is inherited, which tests exist and what can be done; help people make informed choices and adjust to what they have learned.
+3. Any two of these. Counselors take a family and medical history and often draw a pedigree. They explain how the condition is inherited, which tests exist and what can be done. They help people make informed choices and adjust to what they have learned.
 4. 0.02 (2/3 for the woman, × 0.12 for her partner, × 1/4). In natural frequencies, about 20 in 1,000 pregnancies of couples like them.
 5. Transfusions bring in iron, which the body cannot get rid of. Chelation medicines bind the extra iron so the body can remove it.
 6. The blood test is a screening test, and some positive results are false alarms. A diagnostic test, chorionic villus sampling or amniocentesis, can show whether the extra chromosome is really there.
 :::
 
-## Chapter 9: Genome editing, privacy and ethics {.unnumbered}
+## Chapter 9: Gene editing, privacy and ethics {.unnumbered}
 
 ### Objectives
 
@@ -509,7 +506,6 @@ Learners shade one grid per card, write each number as a percentage and a fracti
 ### Timing
 
 - Reading: 20 minutes
-- Interactive model ("You decide"): 10 minutes
 - Activity: 20 minutes
 - Quiz and practice cases: 15 minutes
 
@@ -519,7 +515,7 @@ Learners shade one grid per card, write each number as a percentage and a fracti
 
 Safety: No hazards. Nobody has to share personal or family information. Respect every view.
 
-The teacher reads a statement (the chapter's examples are "Parents should be allowed to edit embryos to prevent a serious disease" and "Police should be allowed to search genealogy databases"). Learners stand at the point on the line that matches their view, a few people at different points explain their reasons, and anyone whose mind is changed may move and say what moved them. Each learner finishes by writing one sentence on the strongest argument they heard that they disagree with. There is no right answer. The chapter notes that the viewpoints it presents overlap in part. Most accept the treatment of disease in body cells, and several are cautious about heritable changes, at least for now.
+The instructor reads a statement (the chapter's examples are "Parents should be allowed to edit embryos to prevent a serious disease" and "Police should be allowed to search genealogy databases"). Students stand at the point on the line that matches their view, a few people at different points explain their reasons, and anyone whose mind is changed may move and say what moved them. Each student finishes by writing one sentence on the strongest argument they heard that they disagree with. There is no right answer. The chapter notes that the viewpoints it presents overlap in part. Most accept the treatment of disease in body cells, and several are cautious about heritable changes, at least for now.
 
 ### Discussion questions
 
@@ -528,7 +524,7 @@ The teacher reads a statement (the chapter's examples are "Parents should be all
 3. Exa-cel is approved for the same condition in several countries, but many people cannot get it. Who should decide how such treatments are paid for and shared?
 4. The perspectives in the chapter reach different views for different reasons. Which reasons do you find strongest, including any from a view you do not hold?
 
-**Running this discussion.** Learners may hold strong personal, family or religious views, and some may have a disability or a relative with a genetic condition. Set ground rules first: respond to arguments, not to people, and respect every view. No one has to share personal or family information. The chapter's quoted and summarized views show how some people and traditions reason, and they do not speak for everyone who shares a background, so do not ask a learner to speak for a religion or group. Avoid ranking groups, traditions or ways of living as better or worse.
+**Running this discussion.** Students may hold strong personal, family or religious views, and some may have a disability or a relative with a genetic condition. Set ground rules first: respond to arguments, not to people, and respect every view. No one has to share personal or family information. The chapter's quoted and summarized views show how some people and traditions reason, and they do not speak for everyone who shares a background, so do not ask a student to speak for a religion or group. Avoid ranking groups, traditions or ways of living as better or worse.
 
 ### Worksheet
 
@@ -545,7 +541,7 @@ The teacher reads a statement (the chapter's examples are "Parents should be all
 1. Guide RNA: its bases match the target DNA sequence and lead Cas9 to it. Cas9: a protein that cuts both strands of the DNA.
 2. Somatic editing changes the body cells of one person and is not passed on. Germline editing changes an egg, a sperm or an early embryo, so the change can be passed to children and later generations.
 3. No. Exa-cel is somatic editing of blood stem cells, so eggs and sperm are not changed.
-4. Any two of: no medical need (there were already safe ways to stop the father passing on HIV); unknown risks (including unexpected edits, and the babies were mosaics); flawed consent and secrecy; going against broad international agreement.
+4. Any two of these. There was no medical need, because there were already safe ways to stop the father passing on HIV. The risks were unknown, the edits were unexpected, and the babies were mosaics. Consent was flawed, and the work was secret. It went against broad international agreement.
 5. Life, disability and long-term care insurance. GINA covers health insurance and employment.
 6. A change at a place in the DNA that only resembles the target. It could damage an important gene.
 :::
@@ -562,13 +558,12 @@ The teacher reads a statement (the chapter's examples are "Parents should be all
 ### Timing
 
 - Reading (presentation, family history, investigations, letter): 15 minutes
-- Interactive model ("Build the family tree"): 10 minutes
 - Activity: 20 minutes
-- Guided questions (seven steps) and final quiz (10 questions): about 45 minutes, best split across a second lesson
+- Guided questions (seven steps) and final quiz (10 questions): about 45 minutes, best split across a second session
 
 ### Activity
 
-**Counseling role-play.** Materials: paper for the observer's notes. Learners work in groups of three. One is a genetic counselor, one is a parent of the girl, and one is an observer.
+**Counseling role-play.** Materials: paper for the observer's notes. Students work in groups of three. One is a genetic counselor, one is a parent of the girl, and one is an observer.
 
 Safety: No hazards. Use the case family only. Nobody shares personal or family information.
 
@@ -583,7 +578,7 @@ The counselor explains the girl's result and the chance for another pregnancy, u
 
 ### Worksheet
 
-1. What are the genotypes of the girl (IV-4) and her parents? Use *B* for the typical *HBB* allele and *b* for the family variant. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+1. What are the genotypes of the girl (IV-4) and her parents? Use *B* for the working *HBB* allele and *b* for the family variant. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 2. What is the chance that the father's sister (III-7) is a carrier, and what is the chance for each of her children? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 3. What does `p.(Gln40Ter)` mean? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 4. Before testing, what was the chance that a pregnancy of the two engaged cousins would be affected, as a natural frequency? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -612,13 +607,12 @@ The counselor explains the girl's result and the chance for another pregnancy, u
 ### Timing
 
 - Reading: 25 minutes
-- Interactive models ("Variant detective", "Penetrance simulator"): 15 minutes
 - Activity: 15 minutes
-- Quiz and practice cases: 20 minutes (the three practice cases may need a further lesson)
+- Quiz and practice cases: 20 minutes (the three practice cases may need a further session)
 
 ### Activity
 
-**Count the repeats.** Materials: the printed or on-screen fictional *HTT* sequences from the chapter and a pencil (the chapter suggests marking every third letter to help count).
+**Count the repeats.** Materials: the fictional *HTT* sequences from the chapter and a pencil (the chapter suggests marking every third letter to help count).
 
 Safety: No hazards. All sequences are fictional.
 
@@ -670,9 +664,8 @@ Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38
 ### Timing
 
 - Reading: 25 minutes
-- Interactive models ("Place it on the map", "Monogenic or polygenic?", "Polygenic score explorer"): 15 minutes
 - Activity: 15 minutes
-- Quiz and practice cases: 20 minutes (the three practice cases may need a further lesson)
+- Quiz and practice cases: 20 minutes (the three practice cases may need a further session)
 
 ### Activity
 
@@ -680,7 +673,7 @@ Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38
 
 Safety: No hazards.
 
-In groups, learners place each card on the chart and write one sentence explaining its position. They then say which cards were hardest to place, and compare their chart with that of another group. On the website, they can also compare it with the interactive version.
+In groups, students place each card on the chart and write one sentence explaining its position. They then say which cards were hardest to place, and compare their chart with that of another group.
 
 Answer key:
 
@@ -720,6 +713,6 @@ For the two *HBB* variants, accept both a "rare" and a "common" placement if the
 1. Rare variants with large effects cause single-gene conditions. Common variants with small effects, together, shape traits such as height.
 2. A region linked to the trait, not necessarily the gene that causes the effect, because neighboring variants are inherited together.
 3. Any two of: many people with a high score do not develop the condition, and many who develop it do not have a high score. Lifestyle still matters. Scores work less well across ancestries.
-4. Any one of: diagnosis at a young age, with a parent and grandparent diagnosed young (a dominant pattern); not being overweight.
+4. Either diagnosis at a young age, with a parent and grandparent diagnosed young (a dominant pattern), or not being overweight.
 5. Variants in *MC4R*. No, because most obesity is polygenic. Among people with severe childhood obesity in the study, only 5.8% carried *MC4R* variants.
 :::

@@ -4,10 +4,10 @@ If you want to keep learning, these resources are free to use.
 
 ## Go deeper in this book
 
-The **optional advanced chapters** return to the family in Chapter 10:
+The **optional advanced chapters** look more closely at two groups of conditions:
 
 - [Rare monogenic disorders](../advanced/a1-rare-monogenic.qmd) looks at how geneticists decide whether a variant causes disease.
-- [The genetics of common complex disorders](../advanced/a2-rare-to-common.qmd) follows the early diabetes in one branch of the family.
+- [The genetics of common complex disorders](../advanced/a2-rare-to-common.qmd) compares single-gene and many-gene forms of the same disease. Its Practice case A2.1 returns to the family in Chapter 10.
 
 ## Free resources
 

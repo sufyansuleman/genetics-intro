@@ -21,7 +21,7 @@
 <text x="36" y="249" font-size="18" font-weight="700" text-anchor="middle">b</text>
 <text x="64" y="242" font-size="16" font-weight="700" letter-spacing="0.5">RESULT</text>
 <text x="64" y="263" font-size="16" font-weight="700">Heterozygous for <tspan font-style="italic">HBB</tspan> c.118C&gt;T p.(Gln40Ter)</text>
-<text x="64" y="288" font-size="16">One changed copy and one usual copy. CAG became TAG, a stop signal (Ter),</text>
+<text x="64" y="288" font-size="16">One changed copy and one working copy. CAG became TAG, a stop signal (Ter),</text>
 <text x="64" y="309" font-size="16">so the protein ends early.</text>
 </g>
 <g id="callout-c">
@@ -39,14 +39,14 @@
 <text x="36" y="465" font-size="18" font-weight="700" text-anchor="middle">d</text>
 <text x="64" y="458" font-size="16" font-weight="700" letter-spacing="0.5">INTERPRETATION</text>
 <text x="64" y="479" font-size="16" font-weight="700">This individual is a carrier of β-thalassemia. Carriers are usually healthy.</text>
-<text x="64" y="504" font-size="16">One changed copy, and the usual copy makes enough β-globin. She can pass it on.</text>
+<text x="64" y="504" font-size="16">One changed copy, and the working copy makes enough β-globin. She can pass it on.</text>
 </g>
 <g id="callout-e">
 <rect x="10" y="522" width="740" height="101" fill="#f1f3f5" stroke="#6c757d" stroke-width="1.5"/>
 <circle cx="36" cy="546" r="15" fill="#fff" stroke="#000" stroke-width="2"/>
 <text x="36" y="552" font-size="18" font-weight="700" text-anchor="middle">e</text>
 <text x="64" y="545" font-size="16" font-weight="700" letter-spacing="0.5">LIMITATIONS</text>
-<text x="64" y="566" font-size="16" font-weight="700">This test does not detect all possible variants; a negative result</text>
+<text x="64" y="566" font-size="16" font-weight="700">This test does not detect all possible variants. A negative result</text>
 <text x="64" y="587" font-size="16" font-weight="700">reduces but does not remove the chance of being a carrier.</text>
 <text x="64" y="612" font-size="16">No test finds everything. A negative result leaves a small residual risk.</text>
 </g>

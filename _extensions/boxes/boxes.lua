@@ -46,6 +46,7 @@ local function hands_on(el)
     quarto.log.warning("activity: missing safety=\"...\" attribute")
   end
   el.attributes["safety"] = nil
+  if safety then safety = safety:gsub("'", "’") end
   local out = pandoc.List({})
   local safety_line = safety and pandoc.Para({ pandoc.Strong({ pandoc.Str(S.safety .. ":") }),
     pandoc.Space(), pandoc.Str(safety) }) or nil
