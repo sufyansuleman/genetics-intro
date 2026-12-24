@@ -1,0 +1,8 @@
+# Candidate genes for Miller syndrome, ng2010 (doi:10.1038/ng.499, PMC2847889), Table 1.
+# after = not in dbSNP129 or HapMap 8. The value 1 in the last two columns is after CDC27 was
+# removed by hand as a false positive (table footnote).
+database_comparison,variants_needed,sibling_A,both_siblings,plus_patient_2,plus_patient_3
+before,1,4670,3940,3099,2654
+before,2,2863,2362,1810,1525
+after,1,456,228,26,8
+after,2,31,9,1,1

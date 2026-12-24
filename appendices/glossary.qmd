@@ -87,6 +87,9 @@
 [blood transfusion]{#gl-blood-transfusion}
 : A treatment that brings in blood from a donor. People with transfusion-dependent β-thalassemia need regular transfusions all their lives. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
+[burden test]{#gl-burden-test}
+: A test that counts all rare, damaging variants in one gene together and compares the count between people with and without a condition. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
+
 ## C {.unnumbered .unlisted}
 
 [cap]{#gl-cap}
@@ -161,6 +164,9 @@
 [consanguinity]{#gl-consanguinity}
 : A relationship by blood between partners, for example between first cousins. Their children have a higher chance of a recessive condition, because related parents are more likely to carry the same rare recessive allele. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
+[constraint]{#gl-constraint}
+: A measure of how much rarer loss-of-function variants in a gene are than the mutation rate predicts. It shows selection against losing one copy. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
+
 [continuous variation]{#gl-continuous-variation}
 : Variation in which the values run smoothly from low to high, with no clear gaps. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
@@ -175,6 +181,9 @@
 
 [CpG site]{#gl-cpg-site}
 : A C followed by a G in the DNA sequence. The C often carries a methyl group and then easily changes to T. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+
+[credible set]{#gl-credible-set}
+: The variants of a GWAS peak that together hold 99% of the probability of being the cause. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
 
 [CRISPR]{#gl-crispr}
 : A gene-editing tool that began as a defense system in bacteria, which use it to cut up the DNA of viruses that attack them. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
@@ -271,6 +280,9 @@
 
 [fetal hemoglobin]{#gl-fetal-hemoglobin}
 : The hemoglobin that developing red blood cells mainly produce before birth, using the γ-globin genes. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+
+[fine-mapping]{#gl-fine-mapping}
+: Comparing all variants of a GWAS peak to find those that are most likely to be the cause. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
 
 [fitness]{#gl-fitness}
 : The average number of children that people with a genotype have, compared with another genotype. Introduced in [Chapter 7](../chapters/07-populations.qmd).
@@ -411,6 +423,9 @@
 [homology-directed repair]{#gl-homology-directed-repair}
 : A pathway that repairs a cut through both DNA strands by copying a matching piece of DNA. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
 
+[homozygosity mapping]{#gl-homozygosity-mapping}
+: Finding the gene for a recessive condition by looking for a long stretch of DNA in which both copies are the same in all affected people. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
+
 [homozygous]{#gl-homozygous}
 : Having two identical alleles for a gene (*AA* or *aa*). Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
@@ -477,6 +492,9 @@
 [lipid nanoparticle]{#gl-lipid-nanoparticle}
 : A tiny fat bubble that can carry a gene editor into cells, mainly in the liver. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
 
+[LOEUF]{#gl-loeuf}
+: The upper limit of the ratio of observed to expected loss-of-function variants in a gene. A low value means that selection acts against losing one copy. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
+
 [loss of function]{#gl-loss-of-function}
 : An effect in which the altered copy of a gene makes little or no working protein. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
@@ -490,6 +508,9 @@
 
 [Manhattan plot]{#gl-manhattan-plot}
 : A plot of GWAS results with one dot per SNP. The higher a dot, the stronger the link to the trait. The tallest columns look like a city skyline, which gives the plot its name. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
+
+[maximum credible allele frequency]{#gl-maximum-credible-allele-frequency}
+: The highest frequency that a variant can have in the population if it causes a given disease. It depends on the prevalence, the inheritance, the share of patients with the variant and the penetrance. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
 
 [meiosis]{#gl-meiosis}
 : The special kind of cell division that makes gametes. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -576,6 +597,9 @@
 
 ## O {.unnumbered .unlisted}
 
+[odds ratio]{#gl-odds-ratio}
+: The odds of a condition in people with an allele divided by the odds in people without it. A value of 1 means no difference. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
+
 [off-target change]{#gl-off-target-change}
 : A change made by gene editing at the wrong place in the DNA, usually a place that resembles the target. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
 
@@ -600,7 +624,7 @@
 : A family tree that geneticists use to follow a condition through a family. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
 [penetrance]{#gl-penetrance}
-: The share of people with a variant who develop the condition. When some people with the variant stay unaffected, geneticists call it reduced penetrance. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
+: The share of people with a variant who develop the condition by a given age. When some people with the variant stay unaffected, geneticists call it reduced penetrance. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
 [pharmacogenetic test]{#gl-pharmacogenetic-test}
 : A test for a person about to take a medicine that asks whether the medicine will work for them or harm them. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
@@ -613,6 +637,9 @@
 
 [placebo]{#gl-placebo}
 : A treatment that looks like the one being tested but contains no active medicine. It is given to a comparison group in a trial. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
+
+[pleiotropy]{#gl-pleiotropy}
+: An effect of one variant or gene on two or more traits. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
 
 [polar body]{#gl-polar-body}
 : One of the small cells formed when an egg is made. It receives a set of chromosomes but does not become an egg. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
@@ -628,6 +655,9 @@
 
 [population]{#gl-population}
 : A group of people who live in the same area and mostly have children with each other. Introduced in [Chapter 7](../chapters/07-populations.qmd).
+
+[population stratification]{#gl-population-stratification}
+: A false association that arises when both an allele and a trait differ between groups of different ancestry in the same study. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
 
 [positive predictive value]{#gl-positive-predictive-value}
 : The share of positive results that are true. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
@@ -777,6 +807,9 @@
 [standard deviation]{#gl-standard-deviation}
 : A measure of how widely values spread around their mean. In a normal distribution, 68% of values lie within one standard deviation of the mean. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
+[standard error]{#gl-standard-error}
+: A measure of how far chance alone moves a result from the true value. It becomes smaller in larger samples. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
+
 [start codon]{#gl-start-codon}
 : The codon where translation begins, AUG, which also specifies the amino acid methionine. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
@@ -836,6 +869,9 @@
 [transversion]{#gl-transversion}
 : A change of a DNA letter other than between A and G or between C and T. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
+[triplosensitive]{#gl-triplosensitive}
+: Describes a gene that causes harm when a person has three copies instead of two. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
+
 [true-breeding]{#gl-true-breeding}
 : Producing offspring like the parents generation after generation, as Mendel's round-seeded plants made only round seeds. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
@@ -868,6 +904,9 @@
 
 [Wahlund effect]{#gl-wahlund-effect}
 : The lack of heterozygous people in a sample that mixes populations with different allele frequencies. Introduced in [Chapter 7](../chapters/07-populations.qmd).
+
+[Wald ratio]{#gl-wald-ratio}
+: The effect of a variant on a disease divided by its effect on a risk factor. It estimates what the risk factor itself does. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
 
 ## X {.unnumbered .unlisted}
 

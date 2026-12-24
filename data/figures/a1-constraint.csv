@@ -1,0 +1,12 @@
+# Loss-of-function constraint, gnomAD v4 API (gnomad.broadinstitute.org/api, GRCh38), 24 December 2026.
+# oe_lof_lower and oe_lof_upper bound the 90% interval. inheritance = usual inheritance of the disease.
+gene,inheritance,oe_lof,oe_lof_lower,oe_lof_upper,obs_lof,exp_lof
+SCN1A,dominant,0.067101,0.043688,0.106683,13,193.737959
+COL1A1,dominant,0.10733,0.076121,0.154557,21,195.658752
+HTT,dominant,0.287076,0.244933,0.337877,104,362.273537
+FGFR3,dominant,0.301411,0.219651,0.420964,25,82.943187
+MYH7,dominant,0.572376,0.496198,0.662471,129,225.376481
+BRCA1,dominant,0.806182,0.702837,0.92759,140,173.657955
+PAH,recessive,1.031465,0.843402,1.270071,64,62.04768
+CFTR,recessive,1.054742,0.934656,1.193106,181,171.606023
+HBB,recessive,1.859091,1.28504,2.756802,18,9.682152

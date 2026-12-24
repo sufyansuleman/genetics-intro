@@ -1,0 +1,25 @@
+# a: calculated from an odds ratio of 2.36 per SD (huertachagoya2026), equal normal curves
+# b: smit2025 Supplementary Table 7, percent of BMI variation explained with 95% CI
+# c: smit2025, percent with obesity (BMI 30 or more), UK Biobank; read 2026-12-24
+panel,group,score,value,ci_low,ci_high
+b,"UK Biobank, European-like",PGS_LC,17.6,17.3,17.8
+b,"UK Biobank, European-like",PGS_Khera,8.6,8.5,8.8
+b,"BioMe, European-like",PGS_LC,13.4,12.3,14.5
+b,"BioMe, European-like",PGS_Khera,6.6,5.8,7.5
+b,"BioMe, East Asian-like",PGS_LC,16,12.2,19.7
+b,"BioMe, East Asian-like",PGS_Khera,6.8,4.4,9.4
+b,"BioMe, South Asian-like",PGS_LC,13.7,10.2,17
+b,"BioMe, South Asian-like",PGS_Khera,6.2,3.8,9.1
+b,"BioMe, American-like",PGS_LC,10.5,9.5,11.7
+b,"BioMe, American-like",PGS_Khera,5,4.1,5.8
+b,"BioMe, African-like",PGS_LC,6.3,5.5,7.1
+b,"BioMe, African-like",PGS_Khera,2.8,2.3,3.4
+b,"Uganda, African-like",PGS_LC,2.2,1.2,3.6
+b,"Uganda, African-like",PGS_Khera,1.1,0.4,2.1
+a,unaffected above 1.645 SD (%),,5.0,,
+a,later patients above 1.645 SD (%),,21.6,,
+a,difference of means (SD),,0.859,,
+a,area under the ROC curve,,0.728,,
+c,lowest 1% of scores,PGS_LC,1.7,,
+c,"all 340,224 people",PGS_LC,24.1,,
+c,highest 1% of scores,PGS_LC,69.5,,

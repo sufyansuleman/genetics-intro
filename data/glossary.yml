@@ -123,6 +123,11 @@
   aliases: [blood transfusions]
   def: "A treatment that brings in blood from a donor. People with transfusion-dependent β-thalassemia need regular transfusions all their lives."
   chapter: chapters/08-genetics-in-your-life.qmd
+- term: burden test
+  slug: burden-test
+  aliases: [burden tests]
+  def: "A test that counts all rare, damaging variants in one gene together and compares the count between people with and without a condition."
+  chapter: advanced/a2-rare-to-common.qmd
 - term: cap
   slug: cap
   aliases: []
@@ -243,6 +248,11 @@
   aliases: [consanguineous]
   def: "A relationship by blood between partners, for example between first cousins. Their children have a higher chance of a recessive condition, because related parents are more likely to carry the same rare recessive allele."
   chapter: chapters/04-family-trees.qmd
+- term: constraint
+  slug: constraint
+  aliases: []
+  def: "A measure of how much rarer loss-of-function variants in a gene are than the mutation rate predicts. It shows selection against losing one copy."
+  chapter: advanced/a1-rare-monogenic.qmd
 - term: continuous variation
   slug: continuous-variation
   aliases: []
@@ -268,6 +278,11 @@
   aliases: [CpG sites]
   def: "A C followed by a G in the DNA sequence. The C often carries a methyl group and then easily changes to T."
   chapter: chapters/05-variants.qmd
+- term: credible set
+  slug: credible-set
+  aliases: [credible sets]
+  def: "The variants of a GWAS peak that together hold 99% of the probability of being the cause."
+  chapter: advanced/a2-rare-to-common.qmd
 - term: CRISPR
   slug: crispr
   aliases: []
@@ -413,6 +428,11 @@
   aliases: []
   def: "The hemoglobin that developing red blood cells mainly produce before birth, using the γ-globin genes."
   chapter: chapters/02-gene-to-protein.qmd
+- term: fine-mapping
+  slug: fine-mapping
+  aliases: []
+  def: "Comparing all variants of a GWAS peak to find those that are most likely to be the cause."
+  chapter: advanced/a2-rare-to-common.qmd
 - term: fitness
   slug: fitness
   aliases: []
@@ -643,6 +663,11 @@
   aliases: []
   def: "A pathway that repairs a cut through both DNA strands by copying a matching piece of DNA."
   chapter: chapters/09-editing-life.qmd
+- term: homozygosity mapping
+  slug: homozygosity-mapping
+  aliases: []
+  def: "Finding the gene for a recessive condition by looking for a long stretch of DNA in which both copies are the same in all affected people."
+  chapter: advanced/a1-rare-monogenic.qmd
 - term: homozygous
   slug: homozygous
   aliases: []
@@ -743,6 +768,11 @@
   aliases: [lipid nanoparticles]
   def: "A tiny fat bubble that can carry a gene editor into cells, mainly in the liver."
   chapter: chapters/09-editing-life.qmd
+- term: LOEUF
+  slug: loeuf
+  aliases: []
+  def: "The upper limit of the ratio of observed to expected loss-of-function variants in a gene. A low value means that selection acts against losing one copy."
+  chapter: advanced/a1-rare-monogenic.qmd
 - term: loss of function
   slug: loss-of-function
   aliases: []
@@ -763,6 +793,11 @@
   aliases: [manhattan plots]
   def: "A plot of GWAS results with one dot per SNP. The higher a dot, the stronger the link to the trait. The tallest columns look like a city skyline, which gives the plot its name."
   chapter: chapters/06-many-genes.qmd
+- term: maximum credible allele frequency
+  slug: maximum-credible-allele-frequency
+  aliases: []
+  def: "The highest frequency that a variant can have in the population if it causes a given disease. It depends on the prevalence, the inheritance, the share of patients with the variant and the penetrance."
+  chapter: advanced/a1-rare-monogenic.qmd
 - term: meiosis
   slug: meiosis
   aliases: []
@@ -898,6 +933,11 @@
   aliases: []
   def: "A compartment enclosed by a membrane, found in most human cells. It holds the cell's DNA."
   chapter: chapters/01-dna.qmd
+- term: odds ratio
+  slug: odds-ratio
+  aliases: [odds ratios]
+  def: "The odds of a condition in people with an allele divided by the odds in people without it. A value of 1 means no difference."
+  chapter: advanced/a2-rare-to-common.qmd
 - term: off-target change
   slug: off-target-change
   aliases: [off-target, off-target changes]
@@ -936,7 +976,7 @@
 - term: penetrance
   slug: penetrance
   aliases: [reduced penetrance]
-  def: "The share of people with a variant who develop the condition. When some people with the variant stay unaffected, geneticists call it reduced penetrance."
+  def: "The share of people with a variant who develop the condition by a given age. When some people with the variant stay unaffected, geneticists call it reduced penetrance."
   chapter: chapters/04-family-trees.qmd
 - term: pharmacogenetic test
   slug: pharmacogenetic-test
@@ -958,6 +998,11 @@
   aliases: []
   def: "A treatment that looks like the one being tested but contains no active medicine. It is given to a comparison group in a trial."
   chapter: chapters/00-introduction.qmd
+- term: pleiotropy
+  slug: pleiotropy
+  aliases: []
+  def: "An effect of one variant or gene on two or more traits."
+  chapter: advanced/a2-rare-to-common.qmd
 - term: polar body
   slug: polar-body
   aliases: []
@@ -983,6 +1028,11 @@
   aliases: [populations]
   def: "A group of people who live in the same area and mostly have children with each other."
   chapter: chapters/07-populations.qmd
+- term: population stratification
+  slug: population-stratification
+  aliases: []
+  def: "A false association that arises when both an allele and a trait differ between groups of different ancestry in the same study."
+  chapter: advanced/a2-rare-to-common.qmd
 - term: positive predictive value
   slug: positive-predictive-value
   aliases: [ppv]
@@ -1223,6 +1273,11 @@
   aliases: []
   def: "A measure of how widely values spread around their mean. In a normal distribution, 68% of values lie within one standard deviation of the mean."
   chapter: chapters/06-many-genes.qmd
+- term: standard error
+  slug: standard-error
+  aliases: [standard errors]
+  def: "A measure of how far chance alone moves a result from the true value. It becomes smaller in larger samples."
+  chapter: advanced/a2-rare-to-common.qmd
 - term: start codon
   slug: start-codon
   aliases: []
@@ -1318,6 +1373,11 @@
   aliases: [transversions]
   def: "A change of a DNA letter other than between A and G or between C and T."
   chapter: chapters/05-variants.qmd
+- term: triplosensitive
+  slug: triplosensitive
+  aliases: [triplosensitivity]
+  def: "Describes a gene that causes harm when a person has three copies instead of two."
+  chapter: advanced/a1-rare-monogenic.qmd
 - term: true-breeding
   slug: true-breeding
   aliases: []
@@ -1363,6 +1423,11 @@
   aliases: []
   def: "The lack of heterozygous people in a sample that mixes populations with different allele frequencies."
   chapter: chapters/07-populations.qmd
+- term: Wald ratio
+  slug: wald-ratio
+  aliases: []
+  def: "The effect of a variant on a disease divided by its effect on a risk factor. It estimates what the risk factor itself does."
+  chapter: advanced/a2-rare-to-common.qmd
 - term: X-inactivation
   slug: x-inactivation
   aliases: []

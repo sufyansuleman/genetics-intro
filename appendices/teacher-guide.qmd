@@ -25,8 +25,8 @@ Session counts assume sessions of 45 minutes and are suggestions. Shorten them b
 | 8 | Genetic testing and counseling | 2 | What does a positive result mean? |
 | 9 | Gene editing, privacy and ethics | 2 | A structured ethical analysis |
 | 10 | Case study: one family at the genetics clinic | 2 | Explain a number |
-| A1 | Rare monogenic disorders | 2 | Count the repeats |
-| A2 | The genetics of common complex disorders | 2 | Sort the cards |
+| A1 | Rare monogenic disorders | 2 | Be the laboratory |
+| A2 | The genetics of common complex disorders | 2 | A GWAS with dice |
 
 ## Chapter 0: Introduction {.unnumbered}
 
@@ -668,56 +668,62 @@ Possible replies to the two questions:
 
 ### Objectives
 
-1. Classify a variant on the five-tier scale and name the kinds of evidence used.
-2. Explain loss of function, haploinsufficiency, gain of function and dominant negative effects, and link each to dominant or recessive inheritance.
-3. Explain penetrance and expressivity.
-4. Explain how a dominant condition can appear in a child of unaffected parents, and why it can occasionally happen again in a brother or sister.
-5. Describe variants larger than a single letter: repeat expansions, copy-number variants and changes in chromosome number.
+1. Explain how sequencing a few people can find the gene behind a rare condition.
+2. Classify a variant with points from several kinds of evidence, and calculate the highest frequency that a disease variant can have.
+3. Explain loss of function, haploinsufficiency, gain of function and dominant negative effects, and link each to dominant or recessive inheritance.
+4. Explain penetrance and expressivity, and why families and populations give different estimates.
+5. Explain how a dominant condition can appear in a child of unaffected parents, and why it can occasionally happen again in a brother or sister.
+6. Describe variants larger than a single letter, and explain how one stretch of DNA can cause two diseases when it is lost or doubled.
+7. Judge how strong the evidence for a new treatment of a rare disease is.
 
 ### Timing
 
 - Reading: 25 minutes
-- Activity: 15 minutes
+- Activity: 30 minutes
 - Quiz and practice cases: 20 minutes (the three practice cases may need a further session)
+- Concept questions, problems and data interpretation: 75 minutes, or as homework
 
 ### Activity
 
-**Count the repeats.** Materials: the fictional *HTT* sequences from the chapter and a pencil (the chapter suggests marking every third letter to help count).
+**Be the laboratory.** Materials: paper, and ClinVar if there is internet access. Pairs.
 
-Safety: No hazards. All sequences are fictional.
+Safety: No hazards. The variants are real, and no patient is described.
 
-Answer key (using the chapter's thresholds: fewer than 36 repeats, 36 to 39 reduced penetrance, 40 or more full penetrance):
+Students sort four real *MYH7* variants, score them with a short form of the rules of the expert panel, and compare the result with their first guess.
 
-| Person | CAG repeats | Group |
-|---|---|---|
-| Person 1 | 21 | Fewer than 36 repeats (unaffected) |
-| Person 2 | 38 | 36 to 39: reduced penetrance |
-| Person 3 | 43 | 40 or more: full penetrance |
+| Variant | Points | Sum and tier |
+|:------------------|:--------------------------------------|:------------------|
+| A, p.Lys1459Asn | Frequency −4, prediction 1 | −3, likely benign |
+| B, p.Gly1057Ser | Patients 4, frequency 2, prediction 1 | 7, likely pathogenic |
+| C, p.Arg787His | Frequency −8, not inherited with the disease −4, another variant −1, region 2 | −11, benign |
+| D, p.Arg1909Pro | New 2, frequency 2, prediction 1 | 5, uncertain |
 
-Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38 to 43 in one generation. This is a repeat expansion. The chapter says expansion happens far more often when the gene is passed on by the father, and that because the repeat can grow, the disease can start earlier in the next generation, a pattern called anticipation. Question 3 is open. The chapter gives no single answer, so accept any reasoned view.
+The expert panel gives the same tiers. Two relatives are too few to count for variant D. The panel had once called D likely pathogenic by judgment and later changed it to uncertain. Most people overrate computer predictions and the place in the protein.
+
+For step 5, one more patient with a new variant, or enough affected relatives, would add points. A frequency of 0.02%, or a disease in the family that is not inherited together with the variant, would point the other way.
 
 ### Discussion questions
 
 1. People with 36 to 39 CAG repeats in *HTT* carry a disease-causing allele, yet some never develop symptoms. How should a doctor explain a result like this to a patient?
 2. A healthy couple have a child with a new dominant condition. What would you want them to understand about the chance of it happening again?
 3. Two people with the same variant can have the condition differently. What else besides the variant might explain this?
-4. In the study of a gene therapy for Huntington disease, the treated people were compared with people outside the trials. Why does this make it harder to say that the treatment worked? What would a better comparison look like?
+4. The same variant has a penetrance of about 50% in families and 6% in the general population. Which number should a healthy person hear whose variant was found by chance?
 
 ### Worksheet
 
 1. Name the five tiers used to classify a variant. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-2. A variant is carried by 1 in 10 healthy people in a large database. Could it cause a rare, serious dominant condition? Why? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+2. Add up the points for PS4, PM2 and PP3. Which tier does the sum give? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 3. What is the difference between penetrance and expressivity? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-4. What is a dominant negative effect? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+4. What does a low LOEUF say about a gene? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 5. Healthy parents have a child with a de novo dominant condition. Why might it happen again in a second child? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ### Worksheet answers
 
 ::: {.callout-note collapse="true" title="Worksheet answers"}
 1. Pathogenic, likely pathogenic, uncertain significance, likely benign, benign.
-2. No. It is far too common. If 1 in 10 people carried a cause of a rare, serious dominant condition, the condition could not be rare.
-3. Penetrance is the share of people with a variant who develop the condition. Expressivity is how strongly the condition shows in people who have it, such as how severe it is or how early it starts.
-4. The faulty protein joins with normal proteins and spoils them, as with a variant that disrupts the whole collagen triple helix.
+2. 4 + 2 + 1 = 7, which is likely pathogenic.
+3. Penetrance is the share of people with a variant who develop the condition by a given age. Expressivity is how strongly the condition shows in people who have it, such as how severe it is or how early it starts.
+4. Variants that stop the gene are much rarer in the population than expected. Selection therefore acts against losing one copy.
 5. One parent may have germline mosaicism, with the variant in some of their eggs or sperm. The chance is low, but higher than for other families.
 :::
 
@@ -726,41 +732,34 @@ Question 2: Person 2 is the father of Person 3, and the repeat has grown from 38
 ### Objectives
 
 1. Explain why common variants usually have small effects and rare variants can have large ones.
-2. Place conditions on the frequency–effect spectrum, from single-gene to many-gene.
-3. Explain what a peak in a Manhattan plot shows, and why the gene at the peak is often not the causal gene.
-4. Explain what polygenic scores can and cannot predict.
-5. Compare a single-gene and a many-gene form of the same trait, and explain why the diagnosis matters.
+2. Read a chart of allele frequency against odds ratio, and explain its empty corners.
+3. Calculate an odds ratio and its standard error, and explain the threshold used in a GWAS.
+4. Explain why the gene at a peak is often not the causal gene, and what fine-mapping does.
+5. Calculate a simple polygenic score, and say what scores can and cannot predict.
+6. Compare a single-gene and a many-gene form of the same trait, and explain why the diagnosis matters.
 
 ### Timing
 
 - Reading: 25 minutes
-- Activity: 15 minutes
+- Activity: 30 minutes
 - Quiz and practice cases: 20 minutes (the three practice cases may need a further session)
+- Concept questions, problems and data interpretation: 75 minutes, or as homework
 
 ### Activity
 
-**Sort the cards.** Materials: a large sheet of paper with the frequency–effect chart drawn on it (rare to common across, small to large effect upward), and cards for: *HBB* thalassemia variant, Huntington disease, *HNF1A*-MODY, *MC4R* variant, a type 2 diabetes GWAS variant, a BMI GWAS variant, lactase persistence, the sickle cell variant, achondroplasia (*FGFR3*) and a height GWAS variant.
+**A GWAS with dice.** Materials: twenty dice for each pair, or R. Pairs.
 
 Safety: No hazards.
 
-In groups, students place each card on the chart and write one sentence explaining its position. They then say which cards were hardest to place, and compare their chart with that of another group.
+The class tests 100 variants without any effect and then one with a true effect. In R, `sum(abs(rbinom(100, 20, 1/2) - rbinom(100, 20, 1/2)) >= 7)` counts the hits.
 
-Answer key:
+Expected results:
 
-| Card | Place on the chart |
-|---|---|
-| *HBB* thalassemia variant | Rare, large effect. Common where malaria was common |
-| Sickle cell variant | Rare, large effect. Common where malaria was common |
-| Huntington disease | Rare, large effect |
-| *HNF1A*-MODY | Rare, large effect |
-| Achondroplasia (*FGFR3*) | Rare, large effect |
-| *MC4R* variant | Rare, large to intermediate effect. Two altered copies have a stronger effect than one |
-| Type 2 diabetes GWAS variant | Common, small effect |
-| BMI GWAS variant | Common, small effect |
-| Height GWAS variant | Common, small effect |
-| Lactase persistence | Common, large effect. An exception that selection favored |
+- About 4 of the 100 variants without an effect are hits, and the chance of at least one hit is 98%. After the repetition, usually none remains.
+- A single pair finds the true odds ratio of 2 in only 15% of cases. Five pooled pairs find it in 62% of cases.
+- Most real odds ratios are near 1.03 and not 2, so real studies need hundreds of thousands of patients.
 
-For the two *HBB* variants, accept both a "rare" and a "common" placement if the group explains it.
+As a warm-up, students can place conditions on an empty copy of the chart of frequency and effect. *HBB* thalassemia, Huntington disease, *HNF1A*-MODY and achondroplasia are rare with a large effect. A GWAS variant for height is common with a small effect. Lactase persistence is common with a large effect, because selection favored it.
 
 ### Discussion questions
 
@@ -771,7 +770,7 @@ For the two *HBB* variants, accept both a "rare" and a "common" placement if the
 
 ### Worksheet
 
-1. Which kind of variants cause single-gene (Mendelian) conditions, and which kind together shape traits such as height? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+1. Why are variants with large harmful effects usually rare, and which kind of variants together shape traits such as height? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 2. What does a peak in a Manhattan plot mark? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 3. Give two reasons a polygenic score is not a diagnosis. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 4. Name one feature that points toward MODY rather than type 2 diabetes. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -780,7 +779,7 @@ For the two *HBB* variants, accept both a "rare" and a "common" placement if the
 ### Worksheet answers
 
 ::: {.callout-note collapse="true" title="Worksheet answers"}
-1. Rare variants with large effects cause single-gene conditions. Common variants with small effects, together, shape traits such as height.
+1. Natural selection keeps them rare, because people with a serious early disease have fewer children on average. Common variants with small effects, together, shape traits such as height.
 2. A region linked to the trait, not necessarily the gene that causes the effect, because neighboring variants are inherited together.
 3. Any two of: many people with a high score do not develop the condition, and many who develop it do not have a high score. Lifestyle still matters. Scores work less well across ancestries.
 4. Either diagnosis at a young age, with a parent and grandparent diagnosed young (a dominant pattern), or not being overweight.

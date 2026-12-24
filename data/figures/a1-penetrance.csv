@@ -1,0 +1,9 @@
+# Penetrance with 95% CI. quarrell2007 (abstract, doi:10.1136/jmg.2006.045120); mcgurk2023 (PMC10502871).
+# Interval of 17/65 is exact binomial, computed. The clinic value for MYBPC3 is approximate and has no interval.
+group,row,setting,percent,ci_low,ci_high
+"Huntington disease, HTT with 36 to 39 repeats",by age 65,clinic,63.9,55.5,73.2
+"Hypertrophic cardiomyopathy, MYBPC3 p.Arg502Trp",by age 45,clinic,50.0,,
+"Hypertrophic cardiomyopathy, MYBPC3 p.Arg502Trp",by late adulthood,population,6.4,4.6,9.0
+"Hypertrophic cardiomyopathy, all rare variants",relatives with a variant (17 of 65),clinic,26.15,16.03,38.54
+"Hypertrophic cardiomyopathy, all rare variants",pathogenic variants,population,22.5,17.5,28.8
+"Hypertrophic cardiomyopathy, all rare variants",variants of uncertain significance,population,0.55,0.45,0.68

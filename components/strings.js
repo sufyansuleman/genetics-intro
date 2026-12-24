@@ -1086,13 +1086,13 @@ export const strings =
     "newFamily": "New family",
     "chartTitle": "Three-generation family with a dominant variant",
     "chartDesc": "Family tree with 13 people in three generations. The variant is passed down from the founder in generation I. Seven people carry it: {carriers} of them have the condition (filled symbols), the others carry it without the condition (vertical line through the symbol). Six people do not carry it (plain symbols).",
-    "key": "Filled: carrier with the condition. A vertical line marks a person who has the variant but no symptoms. Plain: no variant.",
-    "live": "Penetrance {p}%: {a} of {n} carriers in this family have the condition.",
-    "liveNew": "New family. Penetrance {p}%: {a} of {n} carriers in this family have the condition.",
-    "note": "Penetrance is the share of people with a variant who develop the condition. In a single family the count varies by chance.",
+    "key": "Filled: has the variant and the condition. A vertical line marks a person who has the variant but no symptoms. Plain: no variant.",
+    "live": "Penetrance {p}%: {a} of the {n} people with the variant in this family have the condition.",
+    "liveNew": "New family. Penetrance {p}%: {a} of the {n} people with the variant in this family have the condition.",
+    "note": "Penetrance is the share of people with a variant who develop the condition by a given age. In a single family the count varies by chance.",
     "fallback": {
       "title": "Penetrance at 50 percent: one example family",
-      "desc": "Family tree with 13 people in three generations. Seven carry an autosomal dominant variant. At 50 percent penetrance, {a} of the 7 carriers have the condition (filled symbols) and a vertical line marks a person who has the variant but no symptoms."
+      "desc": "Family tree with 13 people in three generations. Seven carry an autosomal dominant variant. At 50 percent penetrance, {a} of the 7 people with the variant have the condition (filled symbols) and a vertical line marks a person who has the variant but no symptoms."
     }
   },
   "freqEffectMap": {

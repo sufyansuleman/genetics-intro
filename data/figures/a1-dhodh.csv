@@ -1,0 +1,14 @@
+# DHODH variants, ng2010 Table 4. Protein length 395 amino acids, UniProt Q02127.
+kindred,dna_change,protein_change,amino_acid,kind
+1,c.454G>A,p.G152R,152,missense
+1,c.605G>C,p.G202A,202,missense
+2,c.403C>T,p.R135C,135,missense
+2,c.1036C>T,p.R346W,346,missense
+3,c.595C>T,p.R199C,199,missense
+3,c.611delT,p.L204PfsX8,204,frameshift
+4,c.605G>A,p.G202D,202,missense
+4,c.730C>T,p.R244W,244,missense
+5,c.56G>A,p.G19E,19,missense
+5,c.1036C>T,p.R346W,346,missense
+6,c.851C>T,p.T284I,284,missense
+6,c.1175A>G,p.D392G,392,missense

@@ -1,0 +1,11 @@
+# Mirshahi et al. 2022, percent of carriers affected with 95% CI; HNF1A diabetes by age 40,
+# GCK mildly raised blood sugar; carriers are HNF1A carriers; read 2026-12-24
+group,gene,percent,ci_low,ci_high,carriers
+referred patients,HNF1A,98,97,99,661
+their relatives,HNF1A,86,83,89,622
+US health system,HNF1A,49,25,78,14
+UK Biobank,HNF1A,32,17,55,22
+referred patients,GCK,97,96,98,
+their relatives,GCK,96,94,98,
+US health system,GCK,89,71,98,
+UK Biobank,GCK,96,90,99,

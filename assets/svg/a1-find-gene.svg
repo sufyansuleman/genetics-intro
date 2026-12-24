@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 340.16" width="425.2pt" height="340.16pt">
+  <defs>
+    <pattern id="hatch-602A00-45-22-ECB78C" patternUnits="userSpaceOnUse" width="2.2" height="2.2" patternTransform="rotate(45)"><rect width="2.2" height="2.2" fill="#ECB78C"/><line x1="0" y1="0" x2="0" y2="2.2" stroke="#602A00" stroke-width="0.9"/></pattern>
+  </defs>
+  <text x="2" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <g id="family-1">
+    <text x="80" y="11" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">family 1</text>
+    <g id="mating-2">
+      <line x1="67" y1="24" x2="93" y2="24" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="80" y1="24" x2="80" y2="39.5" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="68" y1="39.5" x2="92" y2="39.5" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="68" y1="39.5" x2="68" y2="48" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="92" y1="39.5" x2="92" y2="48" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-3">
+      <path d="M53 17 L67 17 L67 31 L53 31 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-4">
+      <path d="M93 24 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-5">
+      <path d="M68 47.8 L75.2 55 L68 62.2 L60.8 55 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <path d="M68 75 L68 68.5" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M68 64.5 L69.8 68.5 L66.2 68.5 Z" fill="#1A1A1A" stroke="none"/>
+    <circle cx="68" cy="81.5" r="5.6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="68" y="84.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle" font-weight="bold">1</text>
+    <g id="person-6">
+      <path d="M92 47.8 L99.2 55 L92 62.2 L84.8 55 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <path d="M92 75 L92 68.5" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M92 64.5 L93.8 68.5 L90.2 68.5 Z" fill="#1A1A1A" stroke="none"/>
+    <circle cx="92" cy="81.5" r="5.6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="92" y="84.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle" font-weight="bold">2</text>
+  </g>
+  <g id="family-7">
+    <text x="190" y="11" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">family 2</text>
+    <g id="mating-8">
+      <line x1="177" y1="24" x2="203" y2="24" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="190" y1="24" x2="190" y2="39.5" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="190" y1="39.5" x2="190" y2="39.5" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="190" y1="39.5" x2="190" y2="48" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-9">
+      <path d="M163 17 L177 17 L177 31 L163 31 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-10">
+      <path d="M203 24 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-11">
+      <path d="M190 47.8 L197.2 55 L190 62.2 L182.8 55 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <path d="M190 75 L190 68.5" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M190 64.5 L191.8 68.5 L188.2 68.5 Z" fill="#1A1A1A" stroke="none"/>
+    <circle cx="190" cy="81.5" r="5.6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="190" y="84.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle" font-weight="bold">3</text>
+  </g>
+  <g id="family-12">
+    <text x="300" y="11" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">family 3</text>
+    <g id="mating-13">
+      <line x1="287" y1="24" x2="313" y2="24" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="300" y1="24" x2="300" y2="39.5" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="300" y1="39.5" x2="300" y2="39.5" stroke="#1A1A1A" stroke-width="0.75"/>
+      <line x1="300" y1="39.5" x2="300" y2="48" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-14">
+      <path d="M273 17 L287 17 L287 31 L273 31 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-15">
+      <path d="M313 24 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <g id="person-16">
+      <path d="M300 47.8 L307.2 55 L300 62.2 L292.8 55 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <path d="M300 75 L300 68.5" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+    <path d="M300 64.5 L301.8 68.5 L298.2 68.5 Z" fill="#1A1A1A" stroke="none"/>
+    <circle cx="300" cy="81.5" r="5.6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="300" y="84.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle" font-weight="bold">4</text>
+  </g>
+  <g id="key-17">
+    <g id="person-18">
+      <path d="M353 18 L359 24 L353 30 L347 24 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="362" y="27" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">affected</text>
+    <g id="person-19">
+      <path d="M353 35 L359 41 L353 47 L347 41 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75"/>
+    </g>
+    <text x="362" y="40" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">sex not</text>
+    <text x="362" y="49" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">shown</text>
+    <circle cx="353" cy="65" r="5.6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="353" y="67.9" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle" font-weight="bold">1</text>
+    <text x="362" y="68" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">exome read</text>
+  </g>
+  <text x="2" y="107" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <g id="axes-20">
+    <line x1="46" y1="233.93" x2="338" y2="233.93" stroke="#D6D6D6" stroke-width="0.5"/>
+    <text x="41" y="236.83" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">1</text>
+    <line x1="46" y1="202.09" x2="338" y2="202.09" stroke="#D6D6D6" stroke-width="0.5"/>
+    <text x="41" y="204.99" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">10</text>
+    <line x1="46" y1="170.24" x2="338" y2="170.24" stroke="#D6D6D6" stroke-width="0.5"/>
+    <text x="41" y="173.14" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">100</text>
+    <line x1="46" y1="138.39" x2="338" y2="138.39" stroke="#D6D6D6" stroke-width="0.5"/>
+    <text x="41" y="141.29" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">1,000</text>
+    <line x1="46" y1="108" x2="46" y2="241" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="46" y1="241" x2="338" y2="241" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="13" y="174.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 13 174.5)">candidate genes</text>
+    <line x1="78" y1="241" x2="78" y2="244" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="53.75" y="255" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">sibling A</text>
+    <circle cx="95.75" cy="252.2" r="5.6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="95.75" y="255.1" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle" font-weight="bold">1</text>
+    <line x1="158" y1="241" x2="158" y2="244" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="119.5" y="255" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">both siblings</text>
+    <circle cx="177.5" cy="252.2" r="5.6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="177.5" y="255.1" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle" font-weight="bold">1</text>
+    <circle cx="190" cy="252.2" r="5.6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="190" y="255.1" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle" font-weight="bold">2</text>
+    <line x1="238" y1="241" x2="238" y2="244" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="209.25" y="255" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">+ patient 2</text>
+    <circle cx="260.25" cy="252.2" r="5.6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="260.25" y="255.1" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle" font-weight="bold">3</text>
+    <line x1="318" y1="241" x2="318" y2="244" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="289.25" y="255" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">+ patient 3</text>
+    <circle cx="340.25" cy="252.2" r="5.6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.5"/>
+    <text x="340.25" y="255.1" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle" font-weight="bold">4</text>
+  </g>
+  <g id="counts-before-1-21">
+    <path d="M78 117.07 L158 119.43 L238 122.75 L318 124.89" fill="none" stroke="#6E6E6E" stroke-width="1"/>
+    <circle cx="78" cy="117.07" r="3.2" fill="#FFFFFF" stroke="#6E6E6E" stroke-width="1.1"/>
+    <text x="78" y="111.07" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" text-anchor="middle">4,670</text>
+    <circle cx="158" cy="119.43" r="3.2" fill="#FFFFFF" stroke="#6E6E6E" stroke-width="1.1"/>
+    <text x="158" y="113.43" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" text-anchor="middle">3,940</text>
+    <circle cx="238" cy="122.75" r="3.2" fill="#FFFFFF" stroke="#6E6E6E" stroke-width="1.1"/>
+    <text x="238" y="116.75" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" text-anchor="middle">3,099</text>
+    <circle cx="318" cy="124.89" r="3.2" fill="#FFFFFF" stroke="#6E6E6E" stroke-width="1.1"/>
+    <text x="318" y="118.89" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" text-anchor="middle">2,654</text>
+  </g>
+  <g id="counts-before-2-22">
+    <path d="M78 123.84 L158 126.5 L238 130.18 L318 132.55" fill="none" stroke="#6E6E6E" stroke-width="1"/>
+    <circle cx="78" cy="123.84" r="3.2" fill="#6E6E6E" stroke="#6E6E6E" stroke-width="1.1"/>
+    <text x="78" y="135.34" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" text-anchor="middle">2,863</text>
+    <circle cx="158" cy="126.5" r="3.2" fill="#6E6E6E" stroke="#6E6E6E" stroke-width="1.1"/>
+    <text x="158" y="138" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" text-anchor="middle">2,362</text>
+    <circle cx="238" cy="130.18" r="3.2" fill="#6E6E6E" stroke="#6E6E6E" stroke-width="1.1"/>
+    <text x="238" y="141.68" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" text-anchor="middle">1,810</text>
+    <circle cx="318" cy="132.55" r="3.2" fill="#6E6E6E" stroke="#6E6E6E" stroke-width="1.1"/>
+    <text x="318" y="144.05" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E" text-anchor="middle">1,525</text>
+  </g>
+  <g id="counts-after-1-23">
+    <path d="M78 149.25 L158 158.84 L238 188.87 L318 205.17" fill="none" stroke="#56B4E9" stroke-width="1.4"/>
+    <circle cx="78" cy="149.25" r="3.2" fill="#FFFFFF" stroke="#3C7EA3" stroke-width="1.1"/>
+    <text x="91" y="143.25" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">456</text>
+    <circle cx="158" cy="158.84" r="3.2" fill="#FFFFFF" stroke="#3C7EA3" stroke-width="1.1"/>
+    <text x="158" y="152.84" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">228</text>
+    <circle cx="238" cy="188.87" r="3.2" fill="#FFFFFF" stroke="#3C7EA3" stroke-width="1.1"/>
+    <text x="238" y="182.87" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">26</text>
+    <circle cx="318" cy="205.17" r="3.2" fill="#FFFFFF" stroke="#3C7EA3" stroke-width="1.1"/>
+    <text x="318" y="199.17" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">8</text>
+  </g>
+  <g id="counts-after-2-24">
+    <path d="M78 186.44 L158 203.54 L238 233.93 L318 233.93" fill="none" stroke="#0072B2" stroke-width="1.4"/>
+    <circle cx="78" cy="186.44" r="3.2" fill="#0072B2" stroke="#00507D" stroke-width="1.1"/>
+    <text x="78" y="197.94" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">31</text>
+    <circle cx="158" cy="203.54" r="3.2" fill="#0072B2" stroke="#00507D" stroke-width="1.1"/>
+    <text x="158" y="215.04" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">9</text>
+    <circle cx="238" cy="233.93" r="3.2" fill="#0072B2" stroke="#00507D" stroke-width="1.1"/>
+    <text x="238" y="227.93" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">1</text>
+    <circle cx="318" cy="233.93" r="3.2" fill="#0072B2" stroke="#00507D" stroke-width="1.1"/>
+    <text x="318" y="227.93" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">1</text>
+  </g>
+  <g id="line-labels-25">
+    <text x="345" y="117.87" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">before comparison</text>
+    <text x="345" y="127.31" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6E6E6E">with databases</text>
+    <text x="345" y="182.91" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">after comparison</text>
+    <text x="345" y="192.35" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">with databases</text>
+    <circle cx="349" cy="207.46" r="3.2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.1"/>
+    <text x="357" y="210.36" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">one variant in a</text>
+    <text x="357" y="219.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">gene is enough</text>
+    <circle cx="349" cy="231.74" r="3.2" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="1.1"/>
+    <text x="357" y="234.64" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">two variants in a</text>
+    <text x="357" y="244.08" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">gene are needed</text>
+  </g>
+  <text x="2" y="273" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">c</text>
+  <g id="protein-26">
+    <rect x="24" y="312" width="372" height="12" fill="#73CAB2" stroke="#00674B" stroke-width="0.75" rx="2"/>
+    <text x="20" y="321" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">1</text>
+    <text x="400" y="321" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">395</text>
+    <text x="24" y="337" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">DHODH protein, amino acids</text>
+  </g>
+  <g id="variants-27">
+    <path d="M41.89 296.2 L41.89 302 L41.89 312" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+    <circle cx="41.89" cy="292" r="4.3" fill="#D55E00" stroke="#602A00" stroke-width="1"/>
+    <path d="M147.14 296.2 L147.14 302 L151.14 312" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+    <circle cx="147.14" cy="292" r="4.3" fill="#D55E00" stroke="#602A00" stroke-width="1"/>
+    <path d="M166.15 296.2 L166.15 302 L167.15 312" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+    <circle cx="166.15" cy="292" r="4.3" fill="#D55E00" stroke="#602A00" stroke-width="1"/>
+    <path d="M202.41 296.2 L202.41 302 L211.41 312" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+    <circle cx="202.41" cy="292" r="4.3" fill="#D55E00" stroke="#602A00" stroke-width="1"/>
+    <path d="M214.24 296.2 L214.24 302 L214.24 312" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+    <circle cx="214.24" cy="292" r="4.3" fill="#D55E00" stroke="#602A00" stroke-width="1"/>
+    <circle cx="214.24" cy="282.5" r="4.3" fill="#D55E00" stroke="#602A00" stroke-width="1"/>
+    <path d="M226.12 296.2 L226.12 302 L216.12 312" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+    <circle cx="226.12" cy="292" r="4.3" fill="url(#hatch-602A00-45-22-ECB78C)" stroke="#602A00" stroke-width="1"/>
+    <path d="M257.79 296.2 L257.79 302 L253.79 312" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+    <circle cx="257.79" cy="292" r="4.3" fill="#D55E00" stroke="#602A00" stroke-width="1"/>
+    <path d="M291.46 296.2 L291.46 302 L291.46 312" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+    <circle cx="291.46" cy="292" r="4.3" fill="#D55E00" stroke="#602A00" stroke-width="1"/>
+    <path d="M349.85 296.2 L349.85 302 L349.85 312" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+    <circle cx="349.85" cy="292" r="4.3" fill="#D55E00" stroke="#602A00" stroke-width="1"/>
+    <path d="M393.17 296.2 L393.17 302 L393.17 312" fill="none" stroke="#1A1A1A" stroke-width="0.5"/>
+    <circle cx="393.17" cy="292" r="4.3" fill="#D55E00" stroke="#602A00" stroke-width="1"/>
+    <text x="41.89" y="284.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">19</text>
+    <text x="147.14" y="284.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">135</text>
+    <text x="166.15" y="284.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">152</text>
+    <text x="202.41" y="284.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">199</text>
+    <text x="214.24" y="275" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">202</text>
+    <text x="226.12" y="284.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">204</text>
+    <text x="257.79" y="284.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">244</text>
+    <text x="291.46" y="284.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">284</text>
+    <text x="349.85" y="284.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">346</text>
+    <text x="393.17" y="284.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">392</text>
+  </g>
+  <g id="key-28">
+    <circle cx="228" cy="334" r="4.3" fill="#D55E00" stroke="#602A00" stroke-width="1"/>
+    <text x="236" y="337" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">one amino acid changed</text>
+    <circle cx="346" cy="334" r="4.3" fill="url(#hatch-602A00-45-22-ECB78C)" stroke="#602A00" stroke-width="1"/>
+    <text x="354" y="337" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">frameshift</text>
+  </g>
+</svg>

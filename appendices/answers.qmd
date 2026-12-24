@@ -2768,15 +2768,15 @@ No. The HbA comes from the donor's red cells. The blood count would also mislead
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question A1.4.** Answer A.
+**Question A1.4.** Answer B.
 
 ```{=typst}
 ]
 ```
 
-- A. The faulty protein interferes with the normal protein. Correct. Like a faulty part jamming a machine built from several parts.
-- B. One working copy makes too little protein. That is haploinsufficiency.
-- C. The protein is stuck "on". That is a gain of function.
+- A. The first, because less protein is made. Half the collagen is made, but all of it is normal.
+- B. The second, because the changed chain spoils the molecules that it joins. Correct. This is a dominant negative effect.
+- C. Neither, because one normal copy is always enough. Both conditions are dominant.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -2788,7 +2788,7 @@ No. The HbA comes from the donor's red cells. The blood count would also mislead
 ]
 ```
 
-- A. Reduced penetrance. Both developed the disease, so penetrance is not the difference here.
+- A. Reduced penetrance. Both have symptoms. Penetrance counts how many people are affected by a given age.
 - B. Germline mosaicism. Mosaicism describes a variant present in only some cells.
 - C. Variable expressivity. Correct. The variant shows differently, here in age of onset, influenced by other genes and the environment.
 
@@ -2805,6 +2805,132 @@ No. The HbA comes from the donor's red cells. The blood count would also mislead
 - A. De novo variants always run in families. A de novo variant is new, but germline mosaicism can make it appear twice.
 - B. One parent may have the variant in some of their eggs or sperm. Correct. This is germline mosaicism. The chance is low, but higher than for other families.
 - C. The first child passes it to the second. Siblings do not pass DNA to each other.
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept A1.1.** An early stop is strong evidence only if losing the protein is a known way to get the disease. For *COL1A1* it is. In *MYH7*, the known disease variants mostly change one amino acid, and nobody has shown that losing one copy causes the heart condition. The figure agrees. People in gnomAD have about 57% of the expected loss-of-function variants in *MYH7*, but only 11% in *COL1A1*. Being rare is then the main evidence that is left, and it is worth 2 points.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept A1.2.** Constraint measures selection against people who have lost **one** copy. In *HBB* and *CFTR*, the disease needs two, so people with one lost copy are common. *HBB* even has more such variants than expected, probably because one copy protects against malaria. The second sentence confuses two things. The body may need *HTT*, but this does not show how the repeat causes disease. The repeat makes a protein with a new, harmful property.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Concept A1.3.** In type 1 spinal muscular atrophy, untreated babies do not learn to sit. So 13 of 22 against 0 of 23 cannot be explained by a mild course. Huntington disease progresses slowly and at different speeds, and the outcome is a score. A difference in 12 people could partly come from who was chosen.
+
+```{=typst}
+]
+```
+
+There are still reasons for doubt. The untreated babies come from an earlier data set, so the hospitals, the years and the general care may differ. This could affect survival more than sitting. The company that makes the treatment also paid for the study.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Concept A1.4.**
+
+```{=typst}
+]
+```
+
+1. It lies only 1.4 million letters from the true variant and came with it on the same ancestral chromosome. Such neighbors are almost always inherited together. Segregation therefore points to a region, not to one variant.
+2. A crossover between the two places.
+3. An exome is read in short pieces. The loss of a whole exon leaves no wrong letter, only missing pieces, and that is easily overlooked.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem A1.1.** (Collagen by the numbers)
+
+```{=typst}
+]
+```
+
+1. Both α1 chains must be normal, so 1/2 × 1/2 = 1/4.
+2. Only one chain can be affected, so 1/2.
+3. Half the usual amount, and all of it is normal.
+4. The person moves from question 1 to question 3. The amount of normal collagen rises from one quarter to one half, and the changed molecules disappear. A severe form would be expected to become more like the mild one.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem A1.2.** (Too common to blame?)
+
+```{=typst}
+]
+```
+
+1. 1/500 × 1/2 × 0.02 ÷ 0.5 = 4.0 × 10⁻⁵, and 2.0 × 10⁻⁵ for a penetrance of 100%.
+2. About 65.
+3. The frequency is 233 ÷ 1,613,896 = 1.4 × 10⁻⁴, or 3.6 times the limit. The variant looks too common, yet it is a well-known cause of the disease. The least certain number is the penetrance. If it is lower, more healthy people have the variant (Problem A1.4).
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem A1.3.** (Time without symptoms)
+
+```{=typst}
+]
+```
+
+1. (0.82 − 0.39) ÷ (1 − 0.39) = 70%. The difference of 43% is not the answer, because it counts people who already had symptoms at 50.
+2. (0.40 − 0.13) ÷ (1 − 0.13) = 31%.
+3. If he has the variant, the prior chance is 1/2 and the chance of being healthy at 60 is 0.18, together 0.09. If he does not, the values are 1/2 and 1, together 0.5. The chance is 0.09 ÷ 0.59 = 15%.
+4. A repeat from a father often grows. A longer repeat would very likely have caused symptoms by 60, so the true chance is probably a little lower.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem A1.4.** (Penetrance without families)
+
+```{=typst}
+]
+```
+
+1. P(disease given allele) = P(disease) × P(allele given disease) ÷ P(allele).
+2. In patients, 159 ÷ 20,800 = 0.00764. With all of gnomAD, 0.00764 ÷ 543 ÷ 0.000144 = 9.8%. With the European group, 7.6%.
+3. The variant is found mostly in the European group. The other groups lower the population frequency and so raise the result. Patients and population must have the same origin.
+4. Families come to a clinic because several people are ill, and relatives also share other genes and habits. The volunteers of the UK Biobank are healthier than average, and nobody examined every heart.
+5. 1/500 × 1/2 × 0.02 ÷ 0.064 = 3.1 × 10⁻⁴, or about 504 copies in gnomAD. The 233 copies now fit. The variant is pathogenic **and** has a low penetrance.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Data A1.1.** (From 2,863 genes to one)
+
+```{=typst}
+]
+```
+
+1. 2,863 ÷ 31 = 92 times, and 31 ÷ 9 = 3.4 times.
+2. Two siblings inherit the same two alleles in about a quarter of all genes, so they share many harmless rare variants by chance. Unrelated people with the same rare disease share little except the cause.
+3. The assumption was that a computer tool recognizes every harmful variant. One of the two *DHODH* variants in the siblings was predicted to be harmless. Predictions should rank candidates, not remove them.
+4. The siblings had two recessive conditions at once. A finding that does not fit the diagnosis may have its own cause.
+5. Among so many people, some are healthy carriers of the disease allele, so it is in the database. A frequency limit must replace absence.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -2831,7 +2957,7 @@ No. The HbA comes from the donor's red cells. The blood count would also mislead
 
 1. Pathogenic.
 2. Laboratories submit the variant for different related conditions, and one variant can be linked to more than one condition or trait.
-3. Agreement between independent laboratories makes a classification more reliable, and disagreements are visible.
+3. The rule fits conditions that are rare and need one copy. Sickle cell disease needs two copies, and people with one copy are protected against malaria, so selection has kept the variant common (Chapter 7). A frequency must be judged against the inheritance pattern and the history of the population.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -2881,15 +3007,15 @@ No. The HbA comes from the donor's red cells. The blood count would also mislead
 #block(width: 100%, above: 1em, sticky: true)[
 ```
 
-**Question A2.3.** Answer A.
+**Question A2.3.** Answer B.
 
 ```{=typst}
 ]
 ```
 
-- A. Natural selection keeps them from becoming common. Correct. Carriers of a variant that causes serious early disease have fewer children on average, so the variant stays rare.
-- B. They arise less often than other variants. New variants arise at similar rates whatever their effect. Selection is what differs.
-- C. They are found only in small populations. Rare large-effect variants occur in every population.
+- A. A matters more to the people who have it, because its P value is smaller. P also depends on how many people have the allele.
+- B. B matters more to the people who have it, but few people have it. Correct. The odds ratio measures the effect. P measures the evidence.
+- C. B is a false signal, because it is rare. It passes the threshold of 5 × 10⁻⁸.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -2916,7 +3042,7 @@ No. The HbA comes from the donor's red cells. The blood count would also mislead
 ```
 
 - A. The person will develop heart disease. Many people with a high score do not develop the condition.
-- B. The person's genes are faulty. A high score reflects many common variants, each with a tiny effect, that everyone carries in some mix.
+- B. The person has one damaging variant. A high score reflects many common variants, each with a tiny effect.
 - C. The chance is higher than average, but not certain, and lifestyle can still lower it. Correct. A score describes risk, not destiny.
 
 ```{=typst}
@@ -2932,6 +3058,128 @@ No. The HbA comes from the donor's red cells. The blood count would also mislead
 - A. Diagnosis at age 60 with high body weight. This fits type 2 diabetes.
 - B. Diagnosis at age 20, with a parent and grandparent diagnosed young. Correct. Young onset and diabetes in every generation suggest a dominant single-gene cause.
 - C. Diabetes that improves with weight loss. This fits type 2 diabetes.
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept A2.1.** The variant is more common in northern than in southern Europe, and mean height also differs. If a study mixes people of different ancestry, any variant with this pattern looks associated with height. A first test is to include principal components or to match people by ancestry. In the real study, most of the signal then disappeared [@campbell2005]. A second test is to compare brothers and sisters. They have the same ancestry, and chance decided which allele each one received.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept A2.2.** The 98% comes from patients who were tested because they had diabetes. People with the variant but without diabetes were rarely referred, so the number is too high for her. Of the people with such a variant in the UK Biobank, 32% had diabetes by age 40, with a wide interval of 17 to 55%. She is already past 40 without it. Her chance is still above average, so she should discuss follow-up with a doctor. Her relatives may want advice too.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em)[
+```
+
+**Concept A2.3.** In the second region, many variants are in strong linkage disequilibrium. They almost always occur together, so the data cannot tell which one acts. More people help only if some of them carry one variant without the others. In African populations, neighboring variants are less strongly linked, which is why a GWAS there makes about twice as many independent tests. The same peak can then hold fewer candidates. Laboratory tests of single variants are another way.
+
+```{=typst}
+]
+```
+
+
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Concept A2.4.**
+
+```{=typst}
+]
+```
+
+1. The effect is the same, so the point keeps its height. In gnomAD, it would lie far to the left, at about 0.005%.
+2. Among 500,000 people with the frequency in gnomAD, about 50 have one copy, and nobody is expected to have two. The strong effect needs two copies. In Greenland, 0.17² = 2.9% of people are expected to have two, or about 75 of 2,575. A small, isolated population can therefore show what a large study elsewhere cannot.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem A2.1.** (One test in a GWAS)
+
+```{=typst}
+]
+```
+
+1. Patients have 1,743 copies of A and 2,105 of the other allele. The comparison group has 2,339 and 3,537.
+2. (1,743 × 3,537) ÷ (2,105 × 2,339) = 1.25. The logarithm is 0.225, and the standard error is √(1/1,743 + 1/2,105 + 1/2,339 + 1/3,537) = 0.042. The interval is e^(0.225\ ±\ 1.96\ ×\ 0.042)^, or 1.15 to 1.36.
+3. 0.225 ÷ 0.042 = 5.4, just short of the threshold.
+4. The signal was real, and the first sample was slightly too small. The allele raises the risk of diabetes mostly because it raises body weight.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem A2.2.** (Common and weak, or rare and strong)
+
+```{=typst}
+]
+```
+
+1. *FTO* explains 0.48 × 0.137 ÷ 23.0 = 0.29%. *GPR75* explains 0.0004 × 3.24 ÷ 23.0 = 0.006%, about 50 times less.
+2. For *FTO*, 1 − 0.6² = 64%, or 64,000 people. For *GPR75*, about 40.
+3. *FTO* is better for prediction, although 0.29% is little. *GPR75* is better for finding a medicine. It shows that losing half of one protein goes with a lower weight, and it names the gene directly. At *FTO*, even the gene is debated.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem A2.3.** (Is the test good?)
+
+```{=typst}
+]
+```
+
+1. 600 of 5,000 patients and 4,750 of 95,000 others are flagged, or 5,350 people. 600 ÷ 5,350 = 11%.
+2. 4,400 of 5,000.
+3. It is true, because (1/12) ÷ (1/42) = 3.5. But it compares the two ends and leaves out the 60% in between. Groups can differ clearly while most patients still come from the middle and most flagged people stay healthy. The score may help to choose earlier prevention for a group. It cannot replace a test for the disease.
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Problem A2.4.** (Is HDL cholesterol protective?)
+
+```{=typst}
+]
+```
+
+1. Expected, ln 0.87 ÷ 0.14 = −0.99, so 0.37. Observed, ln 0.99 ÷ 0.14 = −0.07, so 0.93.
+2. ln 0.88 ÷ 0.14 and ln 1.11 ÷ 0.14 give 0.40 to 2.1. The expected 0.37 lies just outside.
+3. ln 0.88 ÷ 0.08 = −1.6, so 0.20, a very strong effect. But the variant also changes triglycerides, so it can act on the heart by another path. This breaks the third assumption.
+4. Little or no benefit. In a trial of 15,871 patients, the medicine dalcetrapib raised HDL by 31 to 40%. The hazard ratio was 1.04 (95% CI 0.93 to 1.16) [@schwartz2012].
+
+```{=typst}
+#block(width: 100%, above: 1em, sticky: true)[
+```
+
+**Data A2.1.** (One disease, several populations)
+
+```{=typst}
+]
+```
+
+1. The odds ratios are close, from 1.27 to 1.33. The frequency differs about sevenfold.
+2. *TCF7L2* gives 0.031 in Europeans and 0.006 in East Asians. *KCNQ1* gives 0.003 and 0.030. The order is reversed, although each effect is similar.
+3. Almost nobody in the sample has the allele. Without differences between people, there is nothing to compare.
+4. It misses *PAX4*, and it gives most weight to variants that vary little in East Asia, such as *TCF7L2*. *MTNR1B* has clearly different odds ratios. The marker may be linked to the causal variant to a different degree, or the environment may change the effect.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -2960,6 +3208,7 @@ No. The HbA comes from the donor's red cells. The blood count would also mislead
 1. Intense hunger, and more severe obesity in those with two altered copies.
 2. The study chose people with severe obesity from childhood. Among them, only about 1 in 17 had an *MC4R* variant, and most obesity in the population is polygenic.
 3. The variant increases hunger, but how much a person gains also depends on the food available to them.
+4. (29 ÷ 471) ÷ (1 ÷ 336) = 21. The two studies did not define the variants in the same way, and they did not study the same population.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -2973,5 +3222,6 @@ No. The HbA comes from the donor's red cells. The blood count would also mislead
 
 1. Unlikely. The difference probably reflects how often doctors think of MODY and send samples for testing, rather than how often the variants occur.
 2. Raising awareness among doctors, and using clues such as young onset, family history and negative type 1 antibody tests to decide whom to test.
+3. About 5% in Northern Ireland (5 ÷ 108) and about 45% in South West England (49 ÷ 108).
 
 :::

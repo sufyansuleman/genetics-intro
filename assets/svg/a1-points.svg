@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425.2 198.43" width="425.2pt" height="198.43pt">
+  <text x="2" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">a</text>
+  <g id="zones-1">
+    <rect x="14" y="33" width="87.34" height="95" fill="#B8D8E9" stroke="none"/>
+    <text x="57.67" y="29" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Benign</text>
+    <rect x="101.34" y="33" width="95.28" height="95" fill="#DBEBF4" stroke="none"/>
+    <text x="148.98" y="29" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Likely benign</text>
+    <rect x="196.62" y="33" width="95.28" height="95" fill="#F2F2F2" stroke="none"/>
+    <text x="244.26" y="29" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Uncertain</text>
+    <rect x="291.9" y="33" width="63.52" height="95" fill="#F9E8DB" stroke="none"/>
+    <text x="323.66" y="19.5" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Likely</text>
+    <text x="323.66" y="29" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">pathogenic</text>
+    <rect x="355.42" y="33" width="55.58" height="95" fill="#F3D2B8" stroke="none"/>
+    <text x="383.21" y="29" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">Pathogenic</text>
+  </g>
+  <g id="axis-2">
+    <line x1="14" y1="128" x2="411" y2="128" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="14" y1="128" x2="14" y2="132" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="14" y="141" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">−12</text>
+    <line x1="29.88" y1="128" x2="29.88" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="45.76" y1="128" x2="45.76" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="61.64" y1="128" x2="61.64" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="77.52" y1="128" x2="77.52" y2="132" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="77.52" y="141" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">−8</text>
+    <line x1="93.4" y1="128" x2="93.4" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="109.28" y1="128" x2="109.28" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="125.16" y1="128" x2="125.16" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="141.04" y1="128" x2="141.04" y2="132" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="141.04" y="141" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">−4</text>
+    <line x1="156.92" y1="128" x2="156.92" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="172.8" y1="128" x2="172.8" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="188.68" y1="128" x2="188.68" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="204.56" y1="128" x2="204.56" y2="132" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="204.56" y="141" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">0</text>
+    <line x1="220.44" y1="128" x2="220.44" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="236.32" y1="128" x2="236.32" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="252.2" y1="128" x2="252.2" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="268.08" y1="128" x2="268.08" y2="132" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="268.08" y="141" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">+4</text>
+    <line x1="283.96" y1="128" x2="283.96" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="299.84" y1="128" x2="299.84" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="315.72" y1="128" x2="315.72" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="331.6" y1="128" x2="331.6" y2="132" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="331.6" y="141" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">+8</text>
+    <line x1="347.48" y1="128" x2="347.48" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="363.36" y1="128" x2="363.36" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="379.24" y1="128" x2="379.24" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <line x1="395.12" y1="128" x2="395.12" y2="132" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="395.12" y="141" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">+12</text>
+    <line x1="411" y1="128" x2="411" y2="130" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="204.56" y="153" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="middle">points</text>
+    <text x="180.56" y="153" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="end">← toward benign</text>
+    <text x="228.56" y="153" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A">toward pathogenic →</text>
+  </g>
+  <g id="variant-3">
+    <text x="192.56" y="73.5" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1A1A1A" text-anchor="end" xml:space="preserve"><tspan font-style="italic">MYH7</tspan> p.Arg663His</text>
+    <line x1="204.56" y1="57" x2="204.56" y2="84" stroke="#1A1A1A" stroke-width="0.75"/>
+  </g>
+  <g id="evidence-4">
+    <rect x="205.16" y="62" width="62.32" height="17" fill="#4A4A4A" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="236.32" y="73.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#FFFFFF" text-anchor="middle">PS4 +4</text>
+    <rect x="268.68" y="62" width="62.32" height="17" fill="#4A4A4A" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="299.84" y="73.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#FFFFFF" text-anchor="middle">PP1 +4</text>
+    <rect x="332.2" y="62" width="30.56" height="17" fill="#4A4A4A" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="347.48" y="73.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#FFFFFF" text-anchor="middle">PM1</text>
+    <text x="347.48" y="58" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">+2</text>
+    <rect x="363.96" y="62" width="30.56" height="17" fill="#4A4A4A" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="379.24" y="73.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#FFFFFF" text-anchor="middle">PM2</text>
+    <text x="379.24" y="58" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">+2</text>
+  </g>
+  <g id="sum-5">
+    <line x1="395.12" y1="48" x2="395.12" y2="62" stroke="#1A1A1A" stroke-width="0.5"/>
+    <path d="M395.12 37.5 L400.62 43 L395.12 48.5 L389.62 43 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="386.12" y="46" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1A1A1A" text-anchor="end" font-weight="bold">sum +12</text>
+  </g>
+  <g id="meanings-6">
+    <path d="M236.32 79 L236.32 85" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="236.32" y="93" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">many patients</text>
+    <path d="M299.84 79 L299.84 85" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="299.84" y="93" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">inherited with</text>
+    <text x="299.84" y="102.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">the disease</text>
+    <path d="M347.48 79 L347.48 107" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="334.78" y="115" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">region where disease</text>
+    <text x="334.78" y="124.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">variants cluster</text>
+    <path d="M379.24 79 L379.24 85" fill="none" stroke="#6E6E6E" stroke-width="0.5"/>
+    <text x="384" y="93" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">very rare</text>
+  </g>
+  <text x="2" y="175" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" font-weight="bold">b</text>
+  <g id="strengths-7">
+    <rect x="46.6" y="168" width="14.68" height="11" fill="#4A4A4A" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="53.94" y="190" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">supporting 1</text>
+    <rect x="106.48" y="168" width="30.56" height="11" fill="#4A4A4A" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="121.76" y="190" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">moderate 2</text>
+    <rect x="182.24" y="168" width="62.32" height="11" fill="#4A4A4A" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="213.4" y="190" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">strong 4</text>
+    <rect x="289.76" y="168" width="125.84" height="11" fill="#4A4A4A" stroke="#1A1A1A" stroke-width="0.75"/>
+    <text x="352.68" y="190" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1A1A1A" text-anchor="middle">very strong 8</text>
+  </g>
+</svg>

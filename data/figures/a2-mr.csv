@@ -1,0 +1,27 @@
+# Voight et al. 2012, Tables 1 (LDL) and 2 (HDL); effect of the modelled allele in mmol/L, change in
+# heart attack risk in percent with 95% CI; read 2026-12-24. LPA (LDL table) is not plotted.
+trait,gene,rsid,effect_mmol_l,change_pct,ci_low,ci_high,only_this_lipid
+LDL,SORT1,rs646776,0.2,16,12,19,
+LDL,LDLR,rs6511720,0.23,23,17,30,
+LDL,PCSK9,rs11206510,0.05,13,9,16,
+LDL,APOB,rs562338,0.14,8,4,12,
+LDL,ABCG8,rs6544713,0.13,8,4,11,
+LDL,HNF1A,rs7953249,0.07,5,3,9,
+LDL,APOE,rs10402271,0.12,4,1,7,
+LDL,HMGCR,rs3846663,0.06,4,1,7,
+LDL,TIMD4,rs1501908,0.06,3,0,6,
+HDL,LPL,rs17482753,0.08,-12,-16,-7,no
+HDL,TRIB1,rs17321515,0.02,-7,-9,-4,no
+HDL,APOA1,rs6589566,0.05,-10,-15,-5,no
+HDL,GALNT2,rs4846914,0.02,-3,-6,-1,no
+HDL,ANGPTL4,rs2967605,0.05,-5,-10,-1,no
+HDL,CETP,rs3764261,0.1,-4,-7,0,no
+HDL,LIPG,rs61755018,0.14,-6,-18,9,yes
+HDL,MLXIPL,rs17145738,0.03,-1,-4,3,no
+HDL,ABCA1,rs3890182,0.03,-1,-5,4,no
+HDL,MMAB,rs2338104,0.03,0,-3,3,yes
+HDL,TTC39B,rs471364,0.03,0,-5,5,yes
+HDL,LCAT,rs2271293,0.03,4,-1,8,yes
+HDL,FADS1,rs174547,0.03,3,-1,6,no
+HDL,LIPC,rs1800588,0.05,4,0,7,no
+HDL,HNF4A,rs16988929,0.01,31,12,54,yes
