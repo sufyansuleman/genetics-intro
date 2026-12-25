@@ -1,12 +1,12 @@
 <!-- Counts visits with GoatCounter (no cookies). The small number is shown on the first page only,
      and stays hidden until GoatCounter returns one. -->
-<script data-goatcounter="https://similaryetdifferent.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://genetics-intro.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   var offset = document.querySelector('meta[name="quarto:offset"]');
   var place = document.querySelector("#title-block-header");
   if (!place || !offset || offset.content !== "./") return;
-  fetch("https://similaryetdifferent.goatcounter.com/counter/TOTAL.json")
+  fetch("https://genetics-intro.goatcounter.com/counter/TOTAL.json")
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
       var n = d ? Number(String(d.count).replace(/[^0-9]/g, "")) : 0;

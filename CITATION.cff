@@ -6,7 +6,15 @@ authors:
     given-names: Sufyan
     orcid: "https://orcid.org/0000-0001-6612-6915"
     affiliation: "Department of Biomedicine, Faculty of Health, Aarhus University, Denmark"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25637167
+    description: "Always leads to the latest version"
+  - type: doi
+    value: 10.5281/zenodo.25637168
+    description: "Version 1.0.0"
 version: 1.0.0
+date-released: "2026-12-25"
 license: CC-BY-NC-SA-4.0
 url: "https://sufyansuleman.github.io/genetics-intro/"
 repository-code: "https://github.com/sufyansuleman/genetics-intro"
@@ -43,4 +51,5 @@ preferred-citation:
       given-names: Sufyan
       orcid: "https://orcid.org/0000-0001-6612-6915"
   year: 2026
+  doi: 10.5281/zenodo.25637167
   url: "https://sufyansuleman.github.io/genetics-intro/"
