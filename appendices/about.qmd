@@ -16,11 +16,11 @@ Every real-world number and factual claim in the book comes from a published sou
 
 Science changes, and mistakes happen.
 
-::: {.content-visible when-format="html"}
+::: {.content-visible when-format="html:js"}
 If you find an error, use the **Report an issue** link in the sidebar to report it on GitHub.
 :::
 
-::: {.content-visible unless-format="html"}
+::: {.content-visible unless-format="html:js"}
 If you find an error, please tell the author.
 :::
 

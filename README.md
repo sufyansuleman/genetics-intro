@@ -4,7 +4,7 @@
 
 A free introduction to human genetics, from DNA to families, populations and society. Written for readers with no background in biology.
 
-**Read it online:** https://sufyansuleman.github.io/genetics-intro/ (a PDF download is available on the site)
+**Read it online:** https://sufyansuleman.github.io/genetics-intro/ (PDF and EPUB downloads are available on the site)
 
 **Found a mistake?** Use the "Report an issue" link on any page.
 

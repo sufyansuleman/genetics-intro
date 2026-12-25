@@ -1,5 +1,5 @@
 -- Boxes filter: .activity (safety="...") and .practice-case (tag="Real|Hypothetical"),
--- with a nested .hint div and a nested .answer div (collapsed <details> in HTML, omitted in print formats and collected in the answer key).
+-- with a nested .hint div and a nested .answer div (collapsed <details> in HTML, omitted in print formats and EPUB and collected in the answer key).
 -- Also .exercise (#cq4-1, #pr4-1, #di4-1), with the same kind of .answer div.
 
 local ext_dir = PANDOC_SCRIPT_FILE and PANDOC_SCRIPT_FILE:match("^(.*)[/\\][^/\\]*$") or "."
@@ -27,13 +27,21 @@ end
 local S = load_strings()
 
 local function esc(s) return (tostring(s):gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"):gsub('"', "&quot;")) end
-local function is_html() return quarto.doc.is_format("html") end
+local function is_html() return quarto.doc.is_format("html:js") end
+local function is_epub() return quarto.doc.is_format("epub") end
 local function is_typst() return quarto.doc.is_format("typst") end
 
 local function typst_open(color)
   return pandoc.RawBlock("typst",
     '#block(width: 100%, inset: 10pt, radius: 2pt, stroke: (left: 3pt + rgb("' .. color
     .. '"), rest: 0.5pt + luma(150)), above: 1.2em, below: 1.2em)[#set par(first-line-indent: 0pt, spacing: 0.8em)')
+end
+
+-- In an EPUB the box keeps its div, so that the style sheet and the answer links can use it.
+local function keep_box(el, blocks)
+  if not is_epub() then return blocks end
+  el.content = blocks
+  return el
 end
 
 -- Box title. In print it stays on the same page as the first lines of the box.
@@ -68,7 +76,7 @@ local function hands_on(el)
   out:extend(el.content)
   if safety_line then out:insert(safety_line) end
   if is_typst() then out:insert(pandoc.RawBlock("typst", "]")) end
-  return out
+  return keep_box(el, out)
 end
 
 local function case_number(id)
@@ -141,7 +149,7 @@ local function practice_case(el)
   out:extend(body)
   -- Print formats: answers are collected in appendices/answers.qmd (scripts/build-answers.ts).
   if is_typst() then out:insert(pandoc.RawBlock("typst", "]")) end
-  return out
+  return keep_box(el, out)
 end
 
 -- .exercise: concept question (cq), problem (pr) or data interpretation (di).
@@ -203,7 +211,7 @@ local function exercise(el)
       .. '#show figure.where(kind: "quarto-float-tbl"): set block(breakable: ' .. tostring(rows > 12) .. ')'))
     body:insert(pandoc.RawBlock("typst", "]"))
   end
-  return body
+  return keep_box(el, body)
 end
 
 -- .hint inside a practice case: collapsed <details> in HTML, one plain line in print.

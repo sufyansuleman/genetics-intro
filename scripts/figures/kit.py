@@ -76,6 +76,8 @@ class Canvas:
     def uid(self, stem):
         """Return a new unique id."""
         self._ids += 1
+        if stem[0].isdigit():  # an XML name cannot start with a digit
+            stem = "v" + stem
         return f"{stem}-{self._ids}"
 
     def el(self, tag, **a):

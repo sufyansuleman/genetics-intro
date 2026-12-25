@@ -1,13 +1,14 @@
--- Print layout (Typst PDF only). The web version is not changed.
+-- Print layout (Typst PDF; the first point also for the EPUB). The web version is not changed.
 --  * Repeated chapter parts (Recap, Summary ...) get no number and stay out of the contents list.
 --  * Links between chapter files become plain text, because the files do not exist in the PDF.
 --  * No figure is taller than MAX_H cm.
-if not quarto.doc.is_format("typst") then return {} end
+local is_epub = quarto.doc.is_format("epub")
+if not (is_epub or quarto.doc.is_format("typst")) then return {} end
 
 local MAX_H, TEXT_W = 16, 15
 local repeated = {
   ["Introduction"] = true, ["Recap"] = true, ["Learning objectives"] = true, ["Activity"] = true,
-  ["Self-assessment"] = true, ["Common misconception"] = true, ["Common misconceptions"] = true,
+  ["Interactive model"] = true, ["Self-assessment"] = true, ["Common misconception"] = true, ["Common misconceptions"] = true,
   ["In depth"] = true, ["Practice cases"] = true, ["Summary"] = true,
   ["Concept questions"] = true, ["Problems"] = true, ["Data interpretation"] = true,
 }
@@ -40,4 +41,5 @@ local function Image(el)
   end
 end
 
+if is_epub then return { { Header = Header } } end
 return { { Header = Header, Link = Link, Image = Image } }

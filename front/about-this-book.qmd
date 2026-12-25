@@ -43,7 +43,7 @@ Most chapters open with a question from research, medicine or history, followed 
 **Interactive models** let you change a condition and observe the result.
 :::
 
-[Try each question before you open its answer.]{.content-visible when-format="html"}[Try each question before you turn to the answers at the back of the book.]{.content-visible unless-format="html"} Important terms are printed in **bold** when they are introduced and are collected in the glossary. Instructors will find lesson plans and worksheets in the [teacher guide](../appendices/teacher-guide.qmd).
+[Try each question before you open its answer.]{.content-visible when-format="html:js"}[Try each question before you turn to the answers at the back of the book.]{.content-visible unless-format="html:js"} Important terms are printed in **bold** when they are introduced and are collected in the glossary. Instructors will find lesson plans and worksheets in the [teacher guide](../appendices/teacher-guide.qmd).
 
 ## Figures, sources and limits
 

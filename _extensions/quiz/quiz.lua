@@ -138,7 +138,7 @@ function Div(el)
 
   local label = S.question .. " " .. number_label(id)
 
-  if quarto.doc.is_format("html") then
+  if quarto.doc.is_format("html:js") then
     add_dep()
     local h = {}
     h[#h + 1] = string.format(
@@ -169,7 +169,7 @@ function Div(el)
     return pandoc.RawBlock("html", table.concat(h, "\n"))
   end
 
-  -- Print formats: numbered question, lettered options, no feedback.
+  -- Print formats and EPUB: numbered question, lettered options, no feedback.
   local out = pandoc.List({})
   local q = pandoc.List(question)
   local head = pandoc.Inlines({ pandoc.Strong({ pandoc.Str(label .. ".") }), pandoc.Space() })
@@ -190,6 +190,7 @@ function Div(el)
   else
     out:extend(q)
     out:insert(list)
+    return pandoc.Div(out, pandoc.Attr(id, { "quiz" }))
   end
   return out
 end

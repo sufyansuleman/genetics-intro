@@ -26,7 +26,7 @@ These signs are typical of severe β-thalassemia, which usually appears between 
 
 ## Family history
 
-At the genetics clinic, a genetic counselor takes the family history and draws a family tree. [@fig-ch10-pedigree shows the finished tree.]{.content-visible unless-format="html"}
+At the genetics clinic, a genetic counselor takes the family history and draws a family tree. [@fig-ch10-pedigree shows the finished tree.]{.content-visible unless-format="html:js"}
 
 ::::: {.content-visible when-format="html"}
 ::: {.callout-tip title="Try it yourself"}
@@ -41,7 +41,7 @@ casePedigree()
 ```
 :::
 
-::: {.content-visible unless-format="html"}
+::: {.content-visible unless-format="html:js"}
 ![The family over four generations. A double line joins partners who are relatives.](../assets/svg/ch10-pedigree.svg){#fig-ch10-pedigree fig-alt="A four-generation pedigree. I-1 and I-2, both deceased, have two sons, II-2 and II-3. II-1 and II-2 have three children, III-2, III-3 and III-5. II-3 and II-4 have two, III-6 and III-7. III-5 and III-6 are joined by a double line and have a son, IV-3, and an affected daughter, IV-4, marked as the proband. III-1 and III-2 have a son, IV-1, labeled no HBB variant found. III-3 and III-4 have a daughter, IV-2. A double line labeled engaged joins IV-1 and IV-2. III-5, III-6 and IV-2 are carriers, shown with the left half of the symbol filled. III-7 and III-8 have two children, IV-5 and IV-6. III-8 and IV-5 are labeled early diabetes."}
 :::
 
@@ -97,7 +97,7 @@ Before the young woman was tested, the counselor explained that her result could
 
 ## Guided questions
 
-[Try each one before you open the hint or the answer.]{.content-visible when-format="html"}[The answers are in the Answers appendix.]{.content-visible unless-format="html"}
+[Try each one before you open the hint or the answer.]{.content-visible when-format="html:js"}[The answers are in the Answers appendix.]{.content-visible unless-format="html:js"}
 
 ::: {.practice-case #pc10-1 tag="Hypothetical"}
 **Step 1. How did the girl inherit thalassemia?** *(Chapter 3)*

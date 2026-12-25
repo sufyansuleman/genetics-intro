@@ -1,16 +1,20 @@
 <script>
-// Show a clear "Download PDF" button above the "On this page" contents on the right.
-// It reuses the link of Quarto's small PDF icon, so the file name always matches the build.
+// Show clear download buttons (PDF and EPUB) above the "On this page" contents on the right.
+// They reuse the links of Quarto's small download menu, so the file names always match the build.
 document.addEventListener("DOMContentLoaded", function () {
-  var icon = document.querySelector('a.quarto-navigation-tool[title="Download PDF"]');
   var margin = document.getElementById("quarto-margin-sidebar");
-  if (!icon || !margin) return;
-  var btn = document.createElement("a");
-  btn.className = "pdf-download-btn";
-  btn.href = icon.getAttribute("href");
-  btn.setAttribute("download", "");
-  btn.innerHTML = '<i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> Download the book (PDF)';
-  margin.insertBefore(btn, margin.firstChild);
+  if (!margin) return;
+  var first = margin.firstChild;
+  [["pdf", "Download the book (PDF)"], ["epub", "For e-readers (EPUB)"]].forEach(function (kind) {
+    var link = document.querySelector('#quarto-sidebar a[href$=".' + kind[0] + '"]');
+    if (!link) return;
+    var btn = document.createElement("a");
+    btn.className = "pdf-download-btn " + kind[0];
+    btn.href = link.getAttribute("href");
+    btn.setAttribute("download", "");
+    btn.innerHTML = '<i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> ' + kind[1];
+    margin.insertBefore(btn, first);
+  });
 });
 </script>
 <style>
@@ -21,6 +25,9 @@ document.addEventListener("DOMContentLoaded", function () {
   color: #fff !important; background: #0072B2; border-radius: 6px;
 }
 .pdf-download-btn:hover { background: #005a8c; text-decoration: none; }
+.pdf-download-btn.pdf:not(:last-child) { margin-bottom: .5rem; }
+.pdf-download-btn.epub { color: #0072B2 !important; background: #fff; border: 1px solid #0072B2; }
+.pdf-download-btn.epub:hover { background: #e8f2f9; }
 .pdf-download-btn:focus-visible { outline: 3px solid #E69F00; outline-offset: 2px; }
 .pdf-download-btn .bi { font-size: 1.15rem; }
 @media print { .pdf-download-btn { display: none; } }

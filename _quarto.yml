@@ -3,6 +3,8 @@ project:
   pre-render:
     - scripts/build-answers.ts
     - scripts/build-glossary.ts
+  post-render:
+    - scripts/web-labels.ts
   output-dir: _book
 
 lang: en-US
@@ -15,7 +17,7 @@ book:
   site-url: https://sufyansuleman.github.io/genetics-intro
   repo-url: https://github.com/sufyansuleman/genetics-intro-feedback
   repo-actions: [issue]
-  downloads: [pdf]
+  downloads: [pdf, epub]
   chapters:
     - index.qmd
     - front/about-this-book.qmd
@@ -63,10 +65,24 @@ format:
       text: |
         #show outline: none
     include-before-body: assets/typst/layout.typ
+  epub:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+    csl: assets/ieee.csl
+    link-citations: true
+    reference-section-title: Bibliography
+    css: assets/css/epub.css
+    epub-cover-image: assets/cover.png
+    identifier: "urn:uuid:7b1f6a52-3c0e-4d57-9a46-2f8f0c7d1e93"
+    rights: "© 2026 Sufyan Suleman. All rights reserved."
 
 filters:
   - quiz
   - boxes
   - filters/qr.lua
   - filters/print.lua
+  - filters/epub.lua
   - filters/glossary-links.lua
+  - at: post-render
+    path: filters/epub-labels.lua
