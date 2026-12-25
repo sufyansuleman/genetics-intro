@@ -1,19 +1,33 @@
 # Similar Yet Different
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25637167.svg)](https://doi.org/10.5281/zenodo.25637167)
-
 *An Introduction to Human Genetics*
 
-A free introduction to human genetics, from DNA to families, populations and society. Written for readers with no background in biology.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25637167.svg)](https://doi.org/10.5281/zenodo.25637167)
 
-**Read it online:** https://sufyansuleman.github.io/genetics-intro/ (PDF and EPUB downloads are available on the site)
+A free textbook on human genetics, from DNA and inheritance to populations, genetic testing and gene editing. It has interactive models, exercises with answers, practice cases, a glossary and a teacher guide.
 
-**Found a mistake?** Use the "Report an issue" link on any page.
+## Read the book
 
-**Build it yourself:** install [Quarto](https://quarto.org), then run `quarto preview` in this folder.
+**https://sufyansuleman.github.io/genetics-intro/**
 
-**Cite it:** Suleman, S. (2026). *Similar Yet Different: An Introduction to Human Genetics* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25637167
+You can also download it there as a PDF or as an EPUB for e-readers.
 
-**License:** © 2026 Sufyan Suleman. The text and figures are under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), see [LICENSE](LICENSE). The code is under the MIT license, see [LICENSE-CODE](LICENSE-CODE). Data from other sources (`data/figures/`, each file names its source) and the citation style `assets/ieee.csl` keep their own terms.
+## Who it is for
 
-Written by Sufyan Suleman.
+- University students in medicine, nursing, public health and the biomedical sciences
+- Health professionals, and researchers from other fields
+- Teachers, who will find lesson plans and worksheets in the teacher guide
+
+No previous course in genetics is needed.
+
+## How to cite
+
+Suleman, S. (2026). *Similar Yet Different: An Introduction to Human Genetics* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25637167
+
+## Found a mistake?
+
+Use the "Report an issue" link on any page of the book.
+
+## License
+
+© 2026 Sufyan Suleman. The book is free to read, share, translate and adapt for non-commercial use under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Please name the author and share your version under the same license. The code is under the [MIT license](LICENSE-CODE). Data from other sources keep their own terms.
