@@ -14,6 +14,8 @@ book:
   title: "Similar Yet Different"
   subtitle: "An Introduction to Human Genetics"
   author: "Sufyan Suleman"
+  cover-image: assets/cover.png
+  cover-image-alt: "Book cover. Two faces in profile look at each other, one blue and one orange. The space between them is a DNA double helix, and one of its base pairs is yellow."
   site-url: https://sufyansuleman.github.io/genetics-intro
   repo-url: https://github.com/sufyansuleman/genetics-intro-feedback
   repo-actions: [issue]
@@ -65,6 +67,8 @@ format:
     include-in-header:
       text: |
         #show outline: none
+        // The cover takes the place of the template's title band (the only block of this height).
+        #show block.where(height: 7.5cm): place(top + left, image("/assets/cover-a4.png", width: 21cm, height: 29.7cm, alt: "Book cover. Two faces in profile look at each other, one blue and one orange. The space between them is a DNA double helix, and one of its base pairs is yellow."))
     include-before-body: assets/typst/layout.typ
   epub:
     toc: true
@@ -74,7 +78,6 @@ format:
     link-citations: true
     reference-section-title: Bibliography
     css: assets/css/epub.css
-    epub-cover-image: assets/cover.png
     identifier: "urn:uuid:7b1f6a52-3c0e-4d57-9a46-2f8f0c7d1e93"
     rights: "© 2026 Sufyan Suleman. CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/"
 
