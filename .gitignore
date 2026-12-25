@@ -19,7 +19,13 @@ _freeze/
 /appendices/*.html
 _review/
 
-# Copyrighted papers, for reading only
-works/shared/papers/
+# Private work, kept on this computer only
+question-bank/
+works/
+scripts/add-refs.py
+scripts/check-pdf.py
+scripts/check-prose.py
+scripts/figures/ch03_age_curve.py
+data/figures/ch03-age-curve.csv
 
 __pycache__/

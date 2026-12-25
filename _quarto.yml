@@ -55,6 +55,7 @@ format:
     include-after-body:
       - assets/callout-a11y.html
       - assets/pdf-button.html
+      - assets/visit-count.html
     toc: true
     number-sections: false
     csl: assets/ieee.csl
