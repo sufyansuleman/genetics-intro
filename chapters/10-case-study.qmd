@@ -22,7 +22,7 @@ After this chapter, you should be able to:
 
 The girl (IV-4) is 8 months old when her parents bring her to their family doctor. Over the last few months she has become paler and more tired. She feeds poorly, and she is not gaining weight as expected.
 
-These signs are typical of severe β-thalassemia, which usually appears between 6 and 24 months of age [@galanello2010]. Chapter 2 explained why it starts then. In the months after birth, red blood cells switch from fetal hemoglobin to adult hemoglobin, which needs β-globin. A baby who cannot make β-globin is healthy at birth and becomes ill as the switch happens.
+These signs are typical of severe β-thalassemia, which usually appears between 6 and 24 months of age [@galanello2010]. Chapter 2 explained why it starts then. In the months after birth, red blood cells switch from fetal hemoglobin (HbF) to adult hemoglobin (HbA), which needs β-globin. A baby who cannot make β-globin is healthy at birth and becomes ill as the switch happens.
 
 ## Family history
 
@@ -56,7 +56,7 @@ The counselor also notes some details that are not about thalassemia:
 
 The doctor starts with a blood count. The girl has little hemoglobin, and her red blood cells are small. Two common causes of small, pale red cells are a lack of iron and thalassemia [@balcazar2024], so the next step is to separate them.
 
-**Ferritin** is a protein that stores iron, and its level in the blood is low when the stores are empty. The girl's level is not low. But ferritin also rises during an infection, so this value alone does not exclude a lack of iron [@galanello2010]. The **hemoglobin analysis** decides. It separates the kinds of hemoglobin and measures the share of each. The girl has no adult hemoglobin (HbA), and a lack of iron cannot explain this. The sample is taken before the first transfusion, because donated red cells contain HbA [@traeger2015].
+**Ferritin** is a protein that stores iron, and its level in the blood is low when the stores are empty. The girl's level is not low. But ferritin also rises during an infection, so this value alone does not exclude a lack of iron [@galanello2010]. The **hemoglobin analysis** decides. It separates the kinds of hemoglobin and measures the share of each. The girl has no HbA, and a lack of iron cannot explain this. The sample is taken before the first transfusion, because donated red cells contain HbA [@traeger2015].
 
 | Test | Result | Published values | What it means |
 |:------------------|:----------------------|:-----------------------------|:---------------------|
@@ -134,7 +134,7 @@ The girl's father (III-6) has a sister (III-7). She has a son (IV-5) and a daugh
 ::: {.practice-case #pc10-3 tag="Hypothetical"}
 **Step 3. What does the variant do?** *(Chapters 2 and 5)*
 
-The girl's DNA report says `HBB c.118C>T p.(Gln40Ter)`.
+The girl's DNA report says `HBB c.118C>T p.(Gln40Ter)`. This is the codon 39 variant of Chapter 5, written in today's notation.
 
 1. In part **c** of @fig-ch10-diagnosis, which trace belongs to the girl, and which to her mother? What would you see in a child with two *different* β⁰ variants?
 2. Why does this variant mean that no β-globin is made?
@@ -240,7 +240,7 @@ Thank you for coming to the genetics clinic with your daughter. Here is a summar
 
 **Your son.** Your son has a 2 in 3 chance of being a carrier. Being a carrier would usually not affect his health. Guidelines advise waiting with a carrier test until a child can understand it and take part in the decision. A family with an affected child may have reasons to test earlier.
 
-**Your relatives.** Your brothers and sisters each have a 1 in 2 chance of being carriers, and they may want to be tested. Offering tests to the relatives of a person with a known variant is called **cascade testing**. We enclose a letter that you can share with them if you wish. We do not normally pass one person's results on to another without permission.
+**Your relatives.** Your brothers and sisters each have a 1 in 2 chance of being carriers, and they may want to be tested. We enclose a letter that you can share with them if you wish. We do not normally pass one person's results on to another without permission.
 
 **Other family history.** You told us about diabetes at a young age in your brother-in-law and his mother, and high blood sugar in his son. This comes from his side of the family and is not related to your daughter's condition. He and his son may want to ask their own doctor about genetic testing.
 

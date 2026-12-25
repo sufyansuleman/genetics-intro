@@ -161,6 +161,9 @@
 [conditional probability]{#gl-conditional-probability}
 : The chance of something, given what we already know. It explains why an unaffected sibling of a child with a recessive condition has a 2 in 3 chance of being a carrier, not 1 in 2. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
+[confidence interval]{#gl-confidence-interval}
+: The range of values that fit the data. If a study were repeated many times, about 95 of 100 such 95% intervals would contain the true value. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
+
 [consanguinity]{#gl-consanguinity}
 : A relationship by blood between partners, for example between first cousins. Their children have a higher chance of a recessive condition, because related parents are more likely to carry the same rare recessive allele. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
@@ -352,6 +355,9 @@
 [genome]{#gl-genome}
 : One complete copy of the DNA, about 3 billion letters long in humans. A typical cell holds two copies. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
+[genome sequencing]{#gl-genome-sequencing}
+: Reading nearly the whole genome, in short or in long pieces. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
+
 [genome-wide association study]{#gl-gwas}
 : A method that scientists use to find variants that each change a trait slightly. At each SNP, it asks whether one allele is more common in people with a higher value of the trait. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
@@ -384,6 +390,9 @@
 [Hardy-Weinberg principle]{#gl-hardy-weinberg-principle}
 : A rule for working out how common each genotype is from allele frequencies, assuming a large population, no migration, no new variants, no natural selection on the gene, and that people choose partners without regard to the gene. For example, it lets you estimate how many people are carriers from how often a recessive condition occurs. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
+[hazard ratio]{#gl-hazard-ratio}
+: A number that compares how fast people in two groups become ill. A value of 1 means no difference. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
+
 [hemoglobin]{#gl-hemoglobin}
 : The protein in red blood cells that carries oxygen. In adults it is built mainly from two α-globin and two β-globin chains; before birth, fetal hemoglobin uses γ-globin instead of β-globin. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
@@ -397,7 +406,7 @@
 : The share of the differences between people in a group that comes from genetic differences between them, from 0 to 1. It describes a group, not one person. Introduced in [Chapter 6](../chapters/06-many-genes.qmd).
 
 [heteroplasmy]{#gl-heteroplasmy}
-: A mixture in one cell of normal mitochondrial DNA and copies with a variant. Introduced in [Advanced chapter A1](../advanced/a1-rare-monogenic.qmd).
+: A mixture in one cell of normal mitochondrial DNA and copies with a variant. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
 [heterozygosity]{#gl-heterozygosity}
 : The share of people in a population who are heterozygous for a gene or marker. Introduced in [Chapter 7](../chapters/07-populations.qmd).
@@ -515,6 +524,9 @@
 [meiosis]{#gl-meiosis}
 : The special kind of cell division that makes gametes. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
 
+[Mendelian randomization]{#gl-mendelian-randomization}
+: A method that uses genetic variants to test whether a risk factor causes a disease, because alleles are shuffled at random when eggs and sperm are made. Introduced in [Advanced chapter A2](../advanced/a2-rare-to-common.qmd).
+
 [messenger RNA]{#gl-messenger-rna}
 : The RNA that carries the instructions for a protein. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
@@ -611,6 +623,9 @@
 
 ## P {.unnumbered .unlisted}
 
+[P value]{#gl-p-value}
+: The chance of a result at least as extreme as the one observed, if the hypothesis being tested is true. It is not the chance that the hypothesis is true. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
+
 [PAM]{#gl-pam}
 : A short signal in the DNA that must follow the target sequence, or Cas9 does not cut. For the most common Cas9, it is any letter followed by GG. Introduced in [Chapter 9](../chapters/09-editing-life.qmd).
 
@@ -665,7 +680,7 @@
 [positive result]{#gl-positive-result}
 : A test result showing that a variant that causes disease (pathogenic or likely pathogenic) was found. Introduced in [Chapter 8](../chapters/08-genetics-in-your-life.qmd).
 
-[posterior probability]{#gl-posterior-probability}
+[posterior chance]{#gl-posterior-chance}
 : The chance of something after new information has been taken into account. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
 [predictive test]{#gl-predictive-test}
@@ -683,7 +698,7 @@
 [principal component analysis]{#gl-principal-component-analysis}
 : A method that places people in a plot so that those who share more alleles lie closer together. A plot usually shows only a small part of the variation. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
-[prior probability]{#gl-prior-probability}
+[prior chance]{#gl-prior-chance}
 : The chance of something before new information is considered. Introduced in [Chapter 4](../chapters/04-family-trees.qmd).
 
 [proband]{#gl-proband}
@@ -735,6 +750,9 @@
 
 [RNA polymerase]{#gl-rna-polymerase}
 : An enzyme that opens a short stretch of the double helix and builds an RNA strand by base pairing, using one DNA strand as a template. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
+
+[run of homozygosity]{#gl-run-of-homozygosity}
+: A long stretch of DNA in which both copies are identical, because both came from one shared ancestor. Introduced in [Chapter 7](../chapters/07-populations.qmd).
 
 ## S {.unnumbered .unlisted}
 
@@ -863,9 +881,6 @@
 [translation]{#gl-translation}
 : The step in which ribosomes read mRNA three bases at a time, from a start codon to a stop codon. Introduced in [Chapter 2](../chapters/02-gene-to-protein.qmd).
 
-[transposon]{#gl-transposon}
-: A piece of mobile DNA that can insert itself into a gene. Sometimes called a jumping gene. Introduced in [Chapter 3](../chapters/03-inheritance.qmd).
-
 [transversion]{#gl-transversion}
 : A change of a DNA letter other than between A and G or between C and T. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
@@ -933,7 +948,7 @@
 : An inherited blood disorder that develops when both copies of the *HBB* gene carry variants that reduce or stop the production of β-globin, one of the protein chains of hemoglobin. Introduced in [Chapter 0](../chapters/00-introduction.qmd).
 
 [β⁺]{#gl-beta-plus}
-: A variant of HBB that leaves a reduced amount of β-globin. Introduced in [Chapter 5](../chapters/05-variants.qmd).
+: Said "beta-plus". The name for an *HBB* variant that leaves a reduced amount of β-globin. Introduced in [Chapter 5](../chapters/05-variants.qmd).
 
 [β⁰]{#gl-beta-zero}
 : Said "beta-zero". The name for an *HBB* variant that stops the gene from making any working β-globin. Introduced in [Chapter 5](../chapters/05-variants.qmd).

@@ -243,6 +243,11 @@
   aliases: []
   def: "The chance of something, given what we already know. It explains why an unaffected sibling of a child with a recessive condition has a 2 in 3 chance of being a carrier, not 1 in 2."
   chapter: chapters/04-family-trees.qmd
+- term: confidence interval
+  slug: confidence-interval
+  aliases: [95% confidence interval]
+  def: "The range of values that fit the data. If a study were repeated many times, about 95 of 100 such 95% intervals would contain the true value."
+  chapter: chapters/04-family-trees.qmd
 - term: consanguinity
   slug: consanguinity
   aliases: [consanguineous]
@@ -548,6 +553,11 @@
   aliases: []
   def: "One complete copy of the DNA, about 3 billion letters long in humans. A typical cell holds two copies."
   chapter: chapters/00-introduction.qmd
+- term: genome sequencing
+  slug: genome-sequencing
+  aliases: ["genome sequencing, short reads", "genome sequencing, long reads"]
+  def: "Reading nearly the whole genome, in short or in long pieces."
+  chapter: chapters/08-genetics-in-your-life.qmd
 - term: genome-wide association study
   slug: gwas
   aliases: [gwas, genome-wide association study (gwas), genome-wide association studies]
@@ -598,6 +608,11 @@
   aliases: [hardy–weinberg principle]
   def: "A rule for working out how common each genotype is from allele frequencies, assuming a large population, no migration, no new variants, no natural selection on the gene, and that people choose partners without regard to the gene. For example, it lets you estimate how many people are carriers from how often a recessive condition occurs."
   chapter: chapters/07-populations.qmd
+- term: hazard ratio
+  slug: hazard-ratio
+  aliases: []
+  def: "A number that compares how fast people in two groups become ill. A value of 1 means no difference."
+  chapter: advanced/a2-rare-to-common.qmd
 - term: hemoglobin
   slug: hemoglobin
   aliases: []
@@ -622,7 +637,7 @@
   slug: heteroplasmy
   aliases: []
   def: "A mixture in one cell of normal mitochondrial DNA and copies with a variant."
-  chapter: advanced/a1-rare-monogenic.qmd
+  chapter: chapters/04-family-trees.qmd
 - term: heterozygosity
   slug: heterozygosity
   aliases: []
@@ -803,6 +818,11 @@
   aliases: []
   def: "The special kind of cell division that makes gametes."
   chapter: chapters/03-inheritance.qmd
+- term: Mendelian randomization
+  slug: mendelian-randomization
+  aliases: []
+  def: "A method that uses genetic variants to test whether a risk factor causes a disease, because alleles are shuffled at random when eggs and sperm are made."
+  chapter: advanced/a2-rare-to-common.qmd
 - term: messenger RNA
   slug: messenger-rna
   aliases: [mrna, messenger rna (mrna)]
@@ -958,6 +978,11 @@
   aliases: []
   def: "A short signal in the DNA that must follow the target sequence, or Cas9 does not cut. For the most common Cas9, it is any letter followed by GG."
   chapter: chapters/09-editing-life.qmd
+- term: P value
+  slug: p-value
+  aliases: []
+  def: "The chance of a result at least as extreme as the one observed, if the hypothesis being tested is true. It is not the chance that the hypothesis is true."
+  chapter: chapters/03-inheritance.qmd
 - term: pangenome
   slug: pangenome
   aliases: [pangenomes]
@@ -1043,9 +1068,9 @@
   aliases: [positive]
   def: "A test result showing that a variant that causes disease (pathogenic or likely pathogenic) was found."
   chapter: chapters/08-genetics-in-your-life.qmd
-- term: posterior probability
-  slug: posterior-probability
-  aliases: []
+- term: posterior chance
+  slug: posterior-chance
+  aliases: [posterior, posterior probability]
   def: "The chance of something after new information has been taken into account."
   chapter: chapters/04-family-trees.qmd
 - term: predictive test
@@ -1073,9 +1098,9 @@
   aliases: [principal components]
   def: "A method that places people in a plot so that those who share more alleles lie closer together. A plot usually shows only a small part of the variation."
   chapter: chapters/07-populations.qmd
-- term: prior probability
-  slug: prior-probability
-  aliases: []
+- term: prior chance
+  slug: prior-chance
+  aliases: [prior, prior probability]
   def: "The chance of something before new information is considered."
   chapter: chapters/04-family-trees.qmd
 - term: proband
@@ -1158,6 +1183,11 @@
   aliases: []
   def: "An enzyme that opens a short stretch of the double helix and builds an RNA strand by base pairing, using one DNA strand as a template."
   chapter: chapters/02-gene-to-protein.qmd
+- term: run of homozygosity
+  slug: run-of-homozygosity
+  aliases: [runs of homozygosity]
+  def: "A long stretch of DNA in which both copies are identical, because both came from one shared ancestor."
+  chapter: chapters/07-populations.qmd
 - term: Sanger sequencing
   slug: sanger-sequencing
   aliases: []
@@ -1363,11 +1393,6 @@
   aliases: []
   def: "The step in which ribosomes read mRNA three bases at a time, from a start codon to a stop codon."
   chapter: chapters/02-gene-to-protein.qmd
-- term: transposon
-  slug: transposon
-  aliases: []
-  def: "A piece of mobile DNA that can insert itself into a gene. Sometimes called a jumping gene."
-  chapter: chapters/03-inheritance.qmd
 - term: transversion
   slug: transversion
   aliases: [transversions]
@@ -1461,7 +1486,7 @@
 - term: β⁺
   slug: beta-plus
   aliases: [beta plus]
-  def: "A variant of HBB that leaves a reduced amount of β-globin."
+  def: "Said \"beta-plus\". The name for an *HBB* variant that leaves a reduced amount of β-globin."
   chapter: chapters/05-variants.qmd
 - term: yield
   slug: yield

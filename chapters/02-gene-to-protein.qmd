@@ -7,13 +7,13 @@ In October 1982, the US Food and Drug Administration approved a new kind of medi
 ## Recap
 
 ::: {.quiz #q2-1}
-One DNA strand reads **GGCAT**. What does its partner strand read?
+One DNA strand reads 5′-GGCAT-3′. What does its partner strand read?
 
-- [x] CCGTA
+- [x] 3′-CCGTA-5′
   : Correct. G pairs with C, C with G, A with T and T with A.
-- [ ] GGCAT
+- [ ] 3′-GGCAT-5′
   : The partner is not a copy. Each base pairs with its complementary base.
-- [ ] TTACG
+- [ ] 3′-TTACG-5′
   : This pairs G with T, which does not happen. G pairs with C, and A pairs with T.
 :::
 
@@ -36,7 +36,7 @@ After this chapter, you should be able to:
 2. Describe transcription (DNA to RNA), splicing, and translation (RNA to protein).
 3. Use a codon table to translate a short sequence.
 4. Explain how the genetic code was worked out and why it is described as nearly universal.
-5. Explain how cells with the same genome become different by switching genes on and off, and read a table of gene activity.
+5. Explain how cells with the same genome become different by switching genes on and off, and read data on gene activity.
 
 ## What a gene is
 
@@ -68,7 +68,7 @@ Copying a gene into RNA is called **transcription**. It can be described in thre
 2. **The RNA is built.** RNA polymerase opens a short stretch of the double helix. It moves along one DNA strand, the **template strand**, and adds one matching nucleotide at a time.
 3. **The RNA is released.** At the end of the gene, the RNA comes away and the double helix closes again.
 
-The two ends of a strand are not the same, and they are labeled 5′ (five prime) and 3′ (three prime). RNA always grows from its 5′ end to its 3′ end, so the polymerase reads the template strand from 3′ to 5′ (@fig-ch2-transcription).
+As Chapter 1 showed, a strand has a 5′ end and a 3′ end. RNA always grows from its 5′ end to its 3′ end, so the polymerase reads the template strand from 3′ to 5′ (@fig-ch2-transcription).
 
 Because the RNA is built against the template strand, its sequence matches the other DNA strand, the **coding strand**. The only difference is that RNA has U wherever the DNA has T. The coding strand of *HBB* contains ATGGTG, and the RNA therefore reads AUGGUG.
 
@@ -136,7 +136,7 @@ How large are the differences between cell types? The GTEx project measured RNA 
 
 Regulation also changes over a lifetime. **Hemoglobin** is built from four chains, in adults mainly two of α-globin (alpha-globin) and two of β-globin. Before birth, developing red blood cells mainly use the γ-globin (gamma-globin) genes in place of *HBB* and produce **fetal hemoglobin**. Around birth and over the first months of life, they gradually switch to *HBB* and produce adult hemoglobin [@thom2013]. In a study of 37 healthy infants born at term, fetal hemoglobin was still about half of the hemoglobin being made in the first weeks. At 16 to 20 weeks, it was about 3% (@fig-ch2-regulation) [@bard1975]. In adults, more than 95% of hemoglobin is normally the adult form [@sankaran2013]. This switch matters in medicine. Chapter 9 describes a treatment for sickle cell disease and β-thalassemia that works by switching fetal hemoglobin back on.
 
-![Gene regulation in numbers. **a** Median RNA level of seven genes in six tissues, in transcripts per million, from 226 to 755 samples per tissue [@gtex_portal]. **b** Fetal hemoglobin as a share of the hemoglobin being made in the first months of life. Points are means, lines are standard deviations, and *n* is the number of measurements. Most values were read from a published graph [@bard1975].](../assets/svg/ch02-regulation.svg){#fig-ch2-regulation fig-alt="Panel a is a heat map. Each tissue has its own strongly expressed gene, such as INS in pancreas, while ACTB is high everywhere. Panel b shows fetal hemoglobin falling from about 57% after birth to under 5% from week 16."}
+![Gene regulation in numbers. **a** Median RNA level of seven genes in six tissues, in transcripts per million, from 226 to 755 samples per tissue [@gtex_portal]. **b** Fetal hemoglobin as a share of the hemoglobin being made in the first months of life. Points are means, lines are standard deviations (a measure of spread), and *n* is the number of measurements. Most values were read from a published graph [@bard1975].](../assets/svg/ch02-regulation.svg){#fig-ch2-regulation fig-alt="Panel a is a heat map. Each tissue has its own strongly expressed gene, such as INS in pancreas, while ACTB is high everywhere. Panel b shows fetal hemoglobin falling from about 57% after birth to under 5% from week 16."}
 
 ::: {.content-visible when-format="html"}
 ## Interactive model

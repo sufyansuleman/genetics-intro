@@ -61,7 +61,7 @@ A **screening test** checks many people who have no symptoms, to find the few wh
 
 ## How the tests read DNA
 
-A test finds only what it is built to see. Some methods read one short stretch letter by letter, and others search the whole genome for missing or extra pieces. Part **a** of @fig-ch8-methods shows which DNA each method reads, and @tbl-ch8-methods lists what it can miss.
+A test finds only what it is built to see. Some methods read one short stretch letter by letter, and others search the whole genome for missing or extra pieces. Part **a** of @fig-ch8-methods shows which DNA each method reads, and @tbl-ch8-methods lists what it can miss. One kind of variant in the table, the repeat expansion, is a short repeated sequence that has grown longer, as in Huntington disease (Advanced chapter A1).
 
 | Method | What it reads | What it can miss |
 |:------------------|:-----------------------------|:--------------------------------|
@@ -119,13 +119,13 @@ The result is often summed up in one of three ways:
 - **Negative.** No such variant was found. This does not always mean "no risk". No test finds every possible variant, and a test looks only at the genes it was designed to check.
 - **Variant of uncertain significance (VUS).** A variant was found, but there is not yet enough evidence to say whether it causes disease. A VUS should not be treated as if it were harmful.
 
-Uncertain variants are often settled later, as more evidence builds up. In a study of one large laboratory's hereditary cancer tests, 7.7% of the uncertain variants it had found were reclassified over about ten years. Of those, 91% turned out to be benign or likely benign [@mersch2018]. Advanced chapter A1 explains how laboratories weigh the evidence.
+Some uncertain variants are settled later, as more evidence builds up. In a study of one large laboratory's hereditary cancer tests, 7.7% of the uncertain variants it had found were reclassified over about ten years. Of those, 91% turned out to be benign or likely benign [@mersch2018]. Advanced chapter A1 explains how laboratories weigh the evidence.
 
 ![A fictional report of a carrier test. The notes in the margin explain each part.](../assets/svg/ch08-report.svg){#fig-ch8-report fig-alt="A fictional laboratory report in six parts, marked for learning. A woman of 29 whose brother has β-thalassemia had the whole HBB gene sequenced, with a check for large deletions. A table gives the result, HBB c.118C>T, p.(Gln40Ter), exon 2, one copy, autosomal recessive, pathogenic. She is a carrier. The report names what the test cannot find and recommends counseling and testing of her partner."}
 
-Health results from direct-to-consumer tests need extra care. Some companies let customers download their raw data. When one clinical laboratory checked variants that 49 people had found in such data, 40% of the variants were not really there [@tandyconnor2018]. This was a small group of people referred for checking, so the share does not apply to all such tests. In contrast, when a research laboratory checked more than 5,800 of its own sequencing results by a second method, 99.965% were confirmed [@beck2016]. No one should act on a result like this until a clinical laboratory has confirmed it.
+Health results from direct-to-consumer tests need extra care. Some companies let customers download their raw data. When one clinical laboratory checked variants that 49 people had found in such data, 40% of the variants were not really there [@tandyconnor2018]. This was a small group of people referred for checking, so the share does not apply to all such tests. In contrast, when a research laboratory checked more than 5,800 of its own sequencing results by a second method, 99.965% were confirmed [@beck2016]. No one should act on a result from raw data until a clinical laboratory has confirmed it.
 
-Sequencing all genes can also show something that nobody looked for. A **secondary finding** is a disease-causing variant that has nothing to do with the reason for the test, but for which something can be done. Of almost 50,000 people in the UK Biobank, 2% had such a variant [@vanhout2020]. The American College of Medical Genetics and Genomics publishes a list of genes to check. It recommends that people can decide beforehand not to receive these results [@miller2021policy].
+Sequencing all genes can also show something that nobody looked for. A **secondary finding** is a disease-causing variant that has nothing to do with the reason for the test, but for which something can be done. The UK Biobank is a study of about half a million volunteers. Of the first 50,000 whose exomes were read, 2% had such a variant [@vanhout2020]. The American College of Medical Genetics and Genomics publishes a list of genes to check. It recommends that people can decide beforehand not to receive these results [@miller2021policy].
 
 ## Genetic counseling
 

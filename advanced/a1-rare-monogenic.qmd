@@ -219,7 +219,7 @@ Two free public databases are central. **gnomAD** collects sequence data to show
 :::
 
 ::: {.callout-note title="Homozygosity mapping, and a trap" collapse="true"}
-A child of related parents can receive the same stretch of DNA from one ancestor twice. A recessive variant then lies in a long stretch in which both copies are the same. In 1987, it was shown that one affected child of first cousins can give as much information about the position of a gene as a family with three affected children [@lander1987]. The method that uses this is **homozygosity mapping**. Families in which relatives married have helped to find many genes for recessive conditions by taking part in research.
+A child of related parents can receive the same stretch of DNA from one ancestor twice. A recessive variant then lies in a long stretch in which both copies are the same (a run of homozygosity, Chapter 7). In 1987, it was shown that one affected child of first cousins can give as much information about the position of a gene as a family with three affected children [@lander1987]. The method that uses this is **homozygosity mapping**. Families in which relatives married have helped to find many genes for recessive conditions by taking part in research.
 
 The method can mislead. In a large family with a rare eye and hair condition, 10 affected relatives shared one stretch of 7.2 million letters with 298 genes. Exome sequencing found a missense variant there, in the gene *FHOD1*, that looked harmful. But a mouse with the same change was healthy. Genome sequencing then found the cause, a loss of 1,800 letters in *CDH3*, 1.4 million letters away [@saeidian2019].
 :::
@@ -441,7 +441,7 @@ These four variants in *MYH7* were reported in people with a disease of the hear
 1. **Predict.** Sort the four from most to least likely to cause disease, and give each a tier. Do not calculate yet.
 2. **Score** each variant with the table below, which is a short form of the panel's rules [@kelly2018].
 3. **Compare** the sums and tiers with your prediction. Which kind of evidence did you overrate?
-4. **Look up** each variant in ClinVar (VCV000043012, VCV000042950, VCV000042900, VCV000043085), or use the Answers. Which one once had a different tier?
+4. **Look up** each variant in ClinVar (VCV000043012, VCV000042950, VCV000042900, VCV000043085), or use the answer key in the Teacher guide. Which one once had a different tier?
 5. **Argue.** What new finding would move variant D out of its tier, in each direction?
 
 | Evidence | Points |
@@ -500,7 +500,7 @@ Look up ClinVar record VCV000015333, the sickle cell variant, `NM_000518.5(HBB):
 ::: {.practice-case #pca1-3 tag="Real"}
 **When the database is not diverse**
 
-Hypertrophic cardiomyopathy is an inherited thickening of the heart muscle. Researchers re-examined variants that had been reported to patients as pathogenic for it. Patients of African or unspecified ancestry had received positive reports, but all of the reported variants were later reclassified as benign. These variants were more common among Black Americans than among white Americans. Simulations showed that including even small numbers of Black Americans in the reference groups would probably have prevented the misclassifications [@manrai2016].
+Researchers re-examined variants that had been reported to patients as pathogenic for hypertrophic cardiomyopathy. Patients of African or unspecified ancestry had received positive reports, but all of the reported variants were later reclassified as benign. These variants were more common among Black Americans than among white Americans. Simulations showed that including even small numbers of Black Americans in the reference groups would probably have prevented the misclassifications [@manrai2016].
 
 1. Which kind of evidence was misleading, and why?
 2. How could the mistake have harmed patients and their relatives?

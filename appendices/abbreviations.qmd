@@ -7,23 +7,33 @@ Abbreviations used in this book, in alphabetical order. Gene names, such as *HBB
 | ACMG | American College of Medical Genetics and Genomics |
 | AMP | Association for Molecular Pathology |
 | BMI | Body mass index |
+| CI | Confidence interval |
+| cM | Centimorgan |
 | CRISPR | Clustered regularly interspaced short palindromic repeats |
 | DNA | Deoxyribonucleic acid |
 | EU | European Union |
 | GINA | Genetic Information Nondiscrimination Act |
 | GWAS | Genome-wide association study |
 | HbA | Adult hemoglobin |
+| HbA~2~ | A minor hemoglobin of adults, with δ-globin in place of β-globin |
 | HbF | Fetal hemoglobin |
+| HDL | High-density lipoprotein |
 | HGVS | Human Genome Variation Society (the standard system for naming variants) |
 | HIV | Human immunodeficiency virus |
 | IVF | In vitro fertilization |
 | LDL | Low-density lipoprotein |
+| LOEUF | Loss-of-function observed over expected upper bound fraction |
+| MCV | Mean cell volume |
 | MODY | Maturity-onset diabetes of the young |
 | mRNA | Messenger RNA |
+| PAM | Protospacer adjacent motif |
 | PKU | Phenylketonuria |
+| PPV | Positive predictive value |
 | RNA | Ribonucleic acid |
+| SD | Standard deviation |
 | SNP | Single-nucleotide polymorphism |
 | SNV | Single-nucleotide variant |
+| TPM | Transcripts per million |
 | tRNA | Transfer RNA |
 | UK | United Kingdom |
 | US | United States |

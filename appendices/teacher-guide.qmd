@@ -4,13 +4,13 @@ This guide is for instructors who use the book in a university course. Each chap
 
 ## How to use this book in class {.unnumbered}
 
-The book has one core path, Chapters 0 to 10, which moves from DNA to disease and ends with an integrative case study. The two chapters of the advanced track (A1 and A2) are optional. They follow the case study and assume students have finished Chapters 3 to 9. Every chapter has a short quiz, practice cases and an activity.
+The book has one core path, Chapters 0 to 10, which moves from DNA to disease and ends with an integrative case study. The two chapters of the advanced track (A1 and A2) are optional. They follow the case study and assume students have finished Chapters 3 to 9. Every chapter has a short quiz, concept questions, problems, a data interpretation, an activity and practice cases.
 
-One hypothetical family links two chapters. Its family tree is introduced in Chapter 4, and it returns in the case study in Chapter 10, where students can apply what they have learned since. The answers to the quizzes and practice cases are collected in an appendix, and each chapter section below ends with worksheet answers. Keep these to yourself if students are to work without them.
+One hypothetical family links two chapters. Its family tree is introduced in Chapter 4, and it returns in the case study in Chapter 10, where students can apply what they have learned since. The answers to all of these except the activities are collected in an appendix, and each chapter section below ends with worksheet answers. Keep these to yourself if students are to work without them.
 
 ## Pacing {.unnumbered}
 
-Session counts assume sessions of 45 minutes and are suggestions. Shorten them by setting the practice cases as independent work.
+Session counts assume sessions of 45 minutes and are suggestions. Shorten them by setting the practice cases, concept questions, problems and data interpretation as independent work.
 
 | Chapter | Title | Suggested sessions | Activity |
 |:--|:----------------------|:--:|:------------------|
@@ -91,7 +91,7 @@ Step 4: Two random sequences match at about 1 position in 4, so about 5 of 20. T
 ### Objectives
 
 1. Trace the levels of organization from the body to cells, the nucleus, chromosomes, DNA and base pairs.
-2. Describe the structure of DNA: four bases, two strands, and the base-pairing rules.
+2. Describe the structure of DNA, with its four bases, two strands and base-pairing rules.
 3. Describe the human chromosome set and how DNA is packed into chromosomes.
 4. Explain why the bases pair as they do, and how this allows DNA to be copied accurately.
 5. Describe how mitochondrial DNA differs from the DNA in the nucleus.
@@ -171,7 +171,7 @@ The detergent breaks open the cell and nuclear membranes. The salt helps the DNA
 2. Describe transcription (DNA to RNA), splicing, and translation (RNA to protein).
 3. Use a codon table to translate a short sequence.
 4. Explain how the genetic code was worked out and why it is described as nearly universal.
-5. Explain how cells with the same genome become different by switching genes on and off, and read a table of gene activity.
+5. Explain how cells with the same genome become different by switching genes on and off, and read data on gene activity.
 
 ### Timing
 
@@ -444,7 +444,7 @@ Each coin adds a variance of 1/4. The genetic variance is therefore 2.5, the env
 2. Describe how mutation, natural selection, genetic drift and migration change allele frequencies.
 3. Explain lactase persistence and protection against malaria as examples of natural selection.
 4. Explain why chance changes allele frequencies faster in small populations, calculate how fast drift removes variation, and explain founder effects.
-5. Explain why most human genetic variation lies within populations, and what ancestry tests can and cannot tell you.
+5. Explain why most human genetic variation lies within populations, what *F*~ST~ and principal components show, and what ancestry tests can and cannot tell you.
 6. Explain what haplotypes and linkage disequilibrium are.
 
 ### Timing
@@ -678,7 +678,7 @@ Possible replies to the two questions:
 
 ### Timing
 
-- Reading: 25 minutes
+- Reading: 40 minutes
 - Activity: 30 minutes
 - Quiz and practice cases: 20 minutes (the three practice cases may need a further session)
 - Concept questions, problems and data interpretation: 75 minutes, or as homework
@@ -740,7 +740,7 @@ For step 5, one more patient with a new variant, or enough affected relatives, w
 
 ### Timing
 
-- Reading: 25 minutes
+- Reading: 40 minutes
 - Activity: 30 minutes
 - Quiz and practice cases: 20 minutes (the three practice cases may need a further session)
 - Concept questions, problems and data interpretation: 75 minutes, or as homework

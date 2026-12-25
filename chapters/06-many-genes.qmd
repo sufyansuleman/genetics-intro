@@ -163,7 +163,7 @@ heightSim({genes: 1})
 ## Common misconception
 
 ::: {.callout-warning title="“There is a gene for X”"}
-Headlines often announce "the gene for" height, intelligence or a common disease. For most traits, no such gene exists. Height is shaped by thousands of variants, each with only a tiny effect, and many change height by less than a millimeter [@wood2014]. A study of 5.4 million people found more than 12,000 of them [@yengo2022].
+Headlines often announce "the gene for" height, intelligence or a common disease. For most traits, no such gene exists. Height is shaped by thousands of variants [@yengo2022]. Each has only a tiny effect, and many change height by less than a millimeter [@wood2014].
 
 "Gene for" thinking also makes traits seem fixed and set at birth. This way of thinking, **genetic essentialism**, leads people to overrate genetic explanations even when the evidence is weak [@darnimrod2011].
 

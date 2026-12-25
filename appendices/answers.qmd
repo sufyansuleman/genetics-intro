@@ -432,9 +432,9 @@ In the online version, each quiz question gives instant feedback on every option
 ]
 ```
 
-- A. CCGTA. Correct. G pairs with C, C with G, A with T and T with A.
-- B. GGCAT. The partner is not a copy. Each base pairs with its complementary base.
-- C. TTACG. This pairs G with T, which does not happen. G pairs with C, and A pairs with T.
+- A. 3′-CCGTA-5′. Correct. G pairs with C, C with G, A with T and T with A.
+- B. 3′-GGCAT-5′. The partner is not a copy. Each base pairs with its complementary base.
+- C. 3′-TTACG-5′. This pairs G with T, which does not happen. G pairs with C, and A pairs with T.
 
 ```{=typst}
 #block(width: 100%, above: 1em, sticky: true)[
@@ -771,7 +771,7 @@ In the online version, each quiz question gives instant feedback on every option
 #block(width: 100%, above: 1em)[
 ```
 
-**Concept 3.2.** Wider. Siblings would then share or not share whole chromosomes, which is only 44 large coin tosses (22 autosomes from each of two parents). Crossing over cuts the chromosomes into more and smaller blocks, so the result lies closer to 50%. A calculation with real chromosome lengths gives a standard deviation of about 8 percentage points without crossing over. The study measured 3.6.
+**Concept 3.2.** Wider. Siblings would then share or not share whole chromosomes, which is only 44 large coin tosses (22 autosomes from each of two parents). Crossing over cuts the chromosomes into more and smaller blocks, so the result lies closer to 50%. A calculation with real chromosome lengths gives a standard deviation (a measure of spread) of about 8 percentage points without crossing over. The study measured 3.6.
 
 ```{=typst}
 ]
@@ -1096,7 +1096,7 @@ In the online version, each quiz question gives instant feedback on every option
 ```
 
 1. Each had an affected son, and each had a daughter whose son was affected. An unaffected woman with an affected son must have passed him an X carrying the variant.
-2. Not to a son, who receives his father's Y chromosome. Every daughter receives his X, so every daughter is a carrier. His daughter Alice was a carrier, and her son Rupert was affected.
+2. Not to a son, who receives his father's Y chromosome. Every daughter receives his X, so every daughter is a carrier. His daughter, also named Alice, was a carrier, and her son Rupert was affected.
 3. 1 in 2 for each son. Alix was a carrier, so each son had an equal chance of receiving her X with the variant or her X without it. Her only son, Alexei, was affected. DNA from the family's remains later confirmed the pattern. Alexandra (Alix) carried one copy of the *F9* variant, and Alexei carried only the variant copy [@rogaev2009].
 4. They had 20 sons, of whom 12 had hemophilia (60%). The expected share is 50%, or 10 sons. Twelve or more of 20 happens by chance in 25% of cases, so the difference may be chance. There is also a bias. A woman is known to be a carrier mostly because she had an affected son or grandson, so carriers with only healthy sons are missing.
 

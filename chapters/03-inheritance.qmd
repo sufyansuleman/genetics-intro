@@ -182,7 +182,7 @@ Huntington disease is caused by a dominant allele, yet it affects only about 6 i
 
 4. Compare the sum, 0.26, with a limit. The limit depends on the **degrees of freedom**, here the number of classes minus one. For one degree of freedom it is 3.84, a value that chance alone exceeds in 5% of experiments.
 
-The sum is far below the limit, so the counts fit 3:1. A deviation this large or larger would arise by chance in 61% of such experiments (P = 0.61). This is not the chance that 3:1 is true. Large samples can detect small departures from a ratio, and small samples can miss large ones.
+The sum is far below the limit, so the counts fit 3:1. A deviation this large or larger would arise by chance in 61% of such experiments. This share is the **P value** (P = 0.61). It is not the chance that 3:1 is true. Large samples can detect small departures from a ratio, and small samples can miss large ones.
 
 **The binomial formula.** The chance of exactly *k* affected children among *n* is *n*! ÷ (*k*! × (*n* − *k*)!) × *p*^*k*^ × (1 − *p*)^*n*−*k*^. For one affected child among four, with *p* = 1/4, this is 4 × 1/4 × (3/4)³ = 0.42.
 
@@ -260,7 +260,7 @@ Meiosis II resembles mitosis, because sister chromatids separate. Meiosis I halv
 The share of DNA that two siblings received as the same copies ranged from 37% to 62% in the study described in this chapter [@visscher2006]. If there were no crossing over, would the range be wider or narrower? Explain.
 
 ::: answer
-Wider. Siblings would then share or not share whole chromosomes, which is only 44 large coin tosses (22 autosomes from each of two parents). Crossing over cuts the chromosomes into more and smaller blocks, so the result lies closer to 50%. A calculation with real chromosome lengths gives a standard deviation of about 8 percentage points without crossing over. The study measured 3.6.
+Wider. Siblings would then share or not share whole chromosomes, which is only 44 large coin tosses (22 autosomes from each of two parents). Crossing over cuts the chromosomes into more and smaller blocks, so the result lies closer to 50%. A calculation with real chromosome lengths gives a standard deviation (a measure of spread) of about 8 percentage points without crossing over. The study measured 3.6.
 :::
 :::
 
