@@ -26,4 +26,6 @@ If you find an error, please tell the author.
 
 ## Copyright
 
-© 2026 Sufyan Suleman. All rights reserved. No part of this book may be copied, shared or adapted without the written permission of the author.
+© 2026 Sufyan Suleman. The text and figures of this book are available under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). You may copy, share, translate and adapt them, also for teaching, under three conditions. Name the author and the book, and say what you changed. Do not use the material for commercial purposes. Share your own version under the same license.
+
+Data from other sources, which are cited in the captions, keep their own terms.

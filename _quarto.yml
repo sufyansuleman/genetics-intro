@@ -76,7 +76,7 @@ format:
     css: assets/css/epub.css
     epub-cover-image: assets/cover.png
     identifier: "urn:uuid:7b1f6a52-3c0e-4d57-9a46-2f8f0c7d1e93"
-    rights: "© 2026 Sufyan Suleman. All rights reserved."
+    rights: "© 2026 Sufyan Suleman. CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/"
 
 filters:
   - quiz

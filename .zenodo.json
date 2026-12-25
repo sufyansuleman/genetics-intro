@@ -1,0 +1,41 @@
+{
+  "title": "Similar Yet Different: An Introduction to Human Genetics",
+  "description": "A free introduction to human genetics at university level, written for readers with no background in biology. It explains what DNA is, how cells use it, how variants arise and are inherited, and how genes and environment together shape traits and disease. It then covers family trees, population genetics, genetic testing and counseling, gene editing and its ethics, and a case study of one family at the genetics clinic. Two advanced chapters treat rare monogenic disorders and the genetics of common complex disorders. The book has interactive models, exercises with answers, practice cases, a glossary and a teacher guide.",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "access_right": "open",
+  "license": "cc-by-nc-sa-4.0",
+  "language": "eng",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Suleman, Sufyan",
+      "orcid": "0000-0001-6612-6915",
+      "affiliation": "Department of Biomedicine, Faculty of Health, Aarhus University, Denmark"
+    }
+  ],
+  "keywords": [
+    "human genetics",
+    "medical genetics",
+    "genetics education",
+    "open textbook",
+    "DNA",
+    "inheritance",
+    "pedigree analysis",
+    "genetic variants",
+    "population genetics",
+    "complex traits",
+    "polygenic scores",
+    "genetic testing",
+    "genetic counseling",
+    "gene editing",
+    "rare diseases"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://sufyansuleman.github.io/genetics-intro/",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}

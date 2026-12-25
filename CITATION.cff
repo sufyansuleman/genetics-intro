@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "Similar Yet Different: An Introduction to Human Genetics"
+message: "If you use this book, please cite it as below."
+authors:
+  - family-names: Suleman
+    given-names: Sufyan
+    orcid: "https://orcid.org/0000-0001-6612-6915"
+    affiliation: "Department of Biomedicine, Faculty of Health, Aarhus University, Denmark"
+version: 1.0.0
+license: CC-BY-NC-SA-4.0
+url: "https://sufyansuleman.github.io/genetics-intro/"
+repository-code: "https://github.com/sufyansuleman/genetics-intro"
+abstract: >-
+  A free introduction to human genetics at university level, written for readers with no
+  background in biology. It explains what DNA is, how cells use it, how variants arise and
+  are inherited, and how genes and environment together shape traits and disease. It then
+  covers family trees, population genetics, genetic testing and counseling, gene editing
+  and its ethics, and a case study of one family at the genetics clinic. Two advanced
+  chapters treat rare monogenic disorders and the genetics of common complex disorders.
+  The book has interactive models, exercises with answers, practice cases, a glossary and
+  a teacher guide.
+keywords:
+  - human genetics
+  - medical genetics
+  - genetics education
+  - open textbook
+  - DNA
+  - inheritance
+  - pedigree analysis
+  - genetic variants
+  - population genetics
+  - complex traits
+  - polygenic scores
+  - genetic testing
+  - genetic counseling
+  - gene editing
+  - rare diseases
+preferred-citation:
+  type: book
+  title: "Similar Yet Different: An Introduction to Human Genetics"
+  authors:
+    - family-names: Suleman
+      given-names: Sufyan
+      orcid: "https://orcid.org/0000-0001-6612-6915"
+  year: 2026
+  url: "https://sufyansuleman.github.io/genetics-intro/"

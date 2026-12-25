@@ -84,7 +84,7 @@
   #v(1fr)
   _Similar Yet Different: An Introduction to Human Genetics_
 
-  © 2026 Sufyan Suleman. All rights reserved. No part of this book may be copied, shared or adapted without the written permission of the author.
+  © 2026 Sufyan Suleman. The text and figures of this book are available under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license (CC BY-NC-SA 4.0), #link("https://creativecommons.org/licenses/by-nc-sa/4.0/")[creativecommons.org/licenses/by-nc-sa/4.0]. Data from other sources keep their own terms.
 
   This book is for education only. It is not medical advice.
 ]
