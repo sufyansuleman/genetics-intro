@@ -1,10 +1,10 @@
-<!-- Counts visits with GoatCounter (no cookies). The small number is shown on the first page only,
+<!-- Counts visits with GoatCounter (no cookies). The small number is shown in the footer of the first page only,
      and stays hidden until GoatCounter returns one. -->
 <script data-goatcounter="https://genetics-intro.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   var offset = document.querySelector('meta[name="quarto:offset"]');
-  var place = document.querySelector("#title-block-header");
+  var place = document.querySelector("footer .nav-footer-center");
   if (!place || !offset || offset.content !== "./") return;
   fetch("https://genetics-intro.goatcounter.com/counter/TOTAL.json")
     .then(function (r) { return r.ok ? r.json() : null; })
@@ -13,10 +13,10 @@ document.addEventListener("DOMContentLoaded", function () {
       if (!n) return;
       var p = document.createElement("p");
       p.className = "visit-count";
-      p.textContent = n.toLocaleString("en-US") + (n === 1 ? " reader visit" : " reader visits");
+      p.textContent = "Readers: " + n.toLocaleString("en-US");
       place.appendChild(p);
     })
     .catch(function () {});
 });
 </script>
-<style>.visit-count { margin: .75rem 0 0; font-size: .85rem; color: #555f69; }</style>
+<style>.visit-count { margin: 0; text-align: center; font-size: .85rem; color: #555f69; }</style>
