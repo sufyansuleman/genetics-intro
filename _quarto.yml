@@ -17,7 +17,7 @@ book:
   cover-image: assets/cover.png
   cover-image-alt: "Book cover. Two faces in profile look at each other, one blue and one orange. The space between them is a DNA double helix, and one of its base pairs is yellow."
   site-url: https://sufyansuleman.github.io/genetics-intro
-  repo-url: https://github.com/sufyansuleman/genetics-intro-feedback
+  repo-url: https://github.com/sufyansuleman/genetics-intro
   repo-actions: [issue]
   downloads: [pdf, epub]
   chapters:
