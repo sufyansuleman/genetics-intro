@@ -2,7 +2,7 @@
 
 ## Who this book is for
 
-This book is written for university students in medicine, nursing, public health and the biomedical sciences. It assumes no previous course in genetics. School biology is helpful, but technical terms are explained when they are first used. Most calculations need only fractions, percentages and simple probabilities, and the answers show each step.
+This book is written for university students in the health sciences, including medicine, nursing, public health and the biomedical sciences. It assumes no previous course in genetics. School biology is helpful, but technical terms are explained when they are first used. Most calculations need only fractions, percentages and simple probabilities, and the answers show each step.
 
 The book also suits health professionals and researchers from other fields. It explains how genetic results are obtained and how far they can be trusted.
 

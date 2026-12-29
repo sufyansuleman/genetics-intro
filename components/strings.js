@@ -742,7 +742,7 @@ export const strings =
       }
     ]
   },
-  "courseName": "Similar Yet Different: An Introduction to Human Genetics",
+  "courseName": "Similar Yet Different: Human Genetics for Students and Researchers",
   "casePedigree": {
     "title": "Build the family tree",
     "intro": "Build the family tree of the girl (IV-4) one step at a time. Read the family history, then answer the question. The drawing grows when you choose the right answer.",

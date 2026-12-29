@@ -26,7 +26,7 @@ If you find an error, please tell the author.
 
 ## How to cite this book
 
-Suleman, S. (2026). *Similar Yet Different: An Introduction to Human Genetics* (Version 1.0.0). Zenodo. <https://doi.org/10.5281/zenodo.25637167>
+Suleman, S. (2026). *Similar Yet Different: Human Genetics for Students and Researchers* (Version 1.0.0). Zenodo. <https://doi.org/10.5281/zenodo.25637167>
 
 This DOI always leads to the newest version of the book.
 

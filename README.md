@@ -1,10 +1,10 @@
 # Similar Yet Different
 
-*An Introduction to Human Genetics*
+*Human Genetics for Students and Researchers*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25637167.svg)](https://doi.org/10.5281/zenodo.25637167)
 
-A free textbook on human genetics, from DNA and inheritance to populations, genetic testing and gene editing. It has interactive models, exercises with answers, practice cases, a glossary and a teacher guide.
+A free textbook on human genetics, from DNA and inheritance to populations, genetic testing and gene editing. It is written for first-year students in the health sciences, and for researchers from other fields who need human genetics. It has interactive models, exercises with answers, practice cases, a glossary and a teacher guide.
 
 ## Read the book
 
@@ -22,7 +22,7 @@ No previous course in genetics is needed.
 
 ## How to cite
 
-Suleman, S. (2026). *Similar Yet Different: An Introduction to Human Genetics* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25637167
+Suleman, S. (2026). *Similar Yet Different: Human Genetics for Students and Researchers* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25637167
 
 ## Found a mistake?
 

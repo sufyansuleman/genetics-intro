@@ -23,6 +23,12 @@ $link-color: $oi-blue;
 figcaption, .figure-caption { color: #555f69; }
 .citation a[role="doc-biblioref"] { text-decoration: underline; text-underline-offset: 2px; }
 
+// The answers to the cover: small pictures with text.
+.cover-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 1.25rem 1rem; margin: 1.5rem 0; }
+.cover-grid .pair p { margin: 0 0 .15rem; font-size: .9rem; line-height: 1.35; }
+.cover-grid .pair img { border-radius: 4px; }
+.cover-grid .cover-note { grid-column: 1 / -1; }
+
 // Tables must fit narrow phone screens.
 @media (max-width: 480px) {
   main table th, main table td { padding: .3rem .25rem; overflow-wrap: anywhere; hyphens: auto; }

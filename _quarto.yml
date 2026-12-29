@@ -12,16 +12,17 @@ from: markdown-implicit_header_references
 
 book:
   title: "Similar Yet Different"
-  subtitle: "An Introduction to Human Genetics"
+  subtitle: "Human Genetics for Students and Researchers"
   author: "Sufyan Suleman"
   cover-image: assets/cover.png
-  cover-image-alt: "Book cover. Two faces in profile look at each other, one blue and one orange. The space between them is a DNA double helix, and one of its base pairs is yellow."
+  cover-image-alt: "Book cover. Small painted people from many parts of the world stand in 23 numbered pairs, from tall adults to small children, like a chart of human chromosomes. Both people in a pair wear the same striped clothes, and one small difference is hidden in each pair."
   site-url: https://sufyansuleman.github.io/genetics-intro
   repo-url: https://github.com/sufyansuleman/genetics-intro
   repo-actions: [issue]
   downloads: [pdf, epub]
   chapters:
     - index.qmd
+    - front/cover-answers.qmd
     - front/about-this-book.qmd
     - chapters/00-introduction.qmd
     - chapters/01-dna.qmd
@@ -45,6 +46,7 @@ book:
     - appendices/answers.qmd
     - appendices/teacher-guide.qmd
     - appendices/about.qmd
+    - appendices/cover-sources.qmd
 
 bibliography: references.bib
 
@@ -68,7 +70,7 @@ format:
       text: |
         #show outline: none
         // The cover takes the place of the template's title band (the only block of this height).
-        #show block.where(height: 7.5cm): place(top + left, image("/assets/cover-a4.png", width: 21cm, height: 29.7cm, alt: "Book cover. Two faces in profile look at each other, one blue and one orange. The space between them is a DNA double helix, and one of its base pairs is yellow."))
+        #show block.where(height: 7.5cm): place(top + left, image("/assets/cover-a4.png", width: 21cm, height: 29.7cm, alt: "Book cover. Small painted people from many parts of the world stand in 23 numbered pairs, from tall adults to small children, like a chart of human chromosomes. Both people in a pair wear the same striped clothes, and one small difference is hidden in each pair."))
     include-before-body: assets/typst/layout.typ
   epub:
     toc: true
@@ -88,5 +90,6 @@ filters:
   - filters/print.lua
   - filters/epub.lua
   - filters/glossary-links.lua
+  - filters/cover.lua
   - at: post-render
     path: filters/epub-labels.lua
