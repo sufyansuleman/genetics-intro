@@ -22,7 +22,7 @@ Can digest milk as an adult, or not
 ::: {.pair}
 ![](../assets/cover-pairs/pair-03.jpg){width="100%" fig-alt="Pair 3 on the cover"}
 
-**3** *FOXL2*
+**3** *SOX2*, *FOXL2*
 
 Thick or thin eyebrows
 :::
@@ -30,9 +30,9 @@ Thick or thin eyebrows
 ::: {.pair}
 ![](../assets/cover-pairs/pair-04.jpg){width="100%" fig-alt="Pair 4 on the cover"}
 
-**4** *LNX1*
+**4** *ABCG2*
 
-Thick or thin beard
+Risk of gout (a sore big toe)
 :::
 
 ::: {.pair}
@@ -46,9 +46,9 @@ A broader body
 ::: {.pair}
 ![](../assets/cover-pairs/pair-06.jpg){width="100%" fig-alt="Pair 6 on the cover"}
 
-**6** *PDE10A*
+**6** *HLA-DQB1*
 
-A larger spleen, which helps divers (goggles)
+Risk of type 1 diabetes (sensor on the arm)
 :::
 
 ::: {.pair}
@@ -56,7 +56,7 @@ A larger spleen, which helps divers (goggles)
 
 **7** *TAS2R38*
 
-Bitter taste, strong or weak (broccoli)
+Bitter taste, strong or weak (grapefruit)
 :::
 
 ::: {.pair}
@@ -78,7 +78,7 @@ Blond or black hair
 ::: {.pair}
 ![](../assets/cover-pairs/pair-10.jpg){width="100%" fig-alt="Pair 10 on the cover"}
 
-**10** *ARMS2*
+**10** *ARMS2*, *HTRA1*
 
 Risk of losing sight in old age (magnifying glass)
 :::
@@ -86,7 +86,7 @@ Risk of losing sight in old age (magnifying glass)
 ::: {.pair}
 ![](../assets/cover-pairs/pair-11.jpg){width="100%" fig-alt="Pair 11 on the cover"}
 
-**11** *FADS1*, *FADS2*
+**11** *CPT1A*, *FADS2*
 
 Living on a diet rich in sea fat (fish)
 :::
@@ -134,7 +134,7 @@ Red or brown hair
 ::: {.pair}
 ![](../assets/cover-pairs/pair-17.jpg){width="100%" fig-alt="Pair 17 on the cover"}
 
-**17** *ORMDL3*
+**17** *GSDMB*
 
 Risk of childhood asthma (inhaler)
 :::
@@ -160,15 +160,15 @@ More red blood cells (medal)
 
 **20** *ASIP*
 
-Freckles
+Freckles and sun spots
 :::
 
 ::: {.pair}
 ![](../assets/cover-pairs/pair-21.jpg){width="100%" fig-alt="Pair 21 on the cover"}
 
-**21** *UBASH3A*
+**21** *IFNAR2*
 
-Risk of type 1 diabetes (sensor on the arm)
+Risk of severe COVID-19 (mask)
 :::
 
 ::: {.pair}

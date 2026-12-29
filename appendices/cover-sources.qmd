@@ -1,33 +1,31 @@
 # Sources for the cover {.unnumbered}
 
-The cover hides one real difference in each pair of people, as explained in [The answers to the cover](../front/cover-answers.qmd). Each difference comes from a published study. The numbers in brackets refer to the bibliography.
+The cover hides one real difference in each pair of people, as explained in [The answers to the cover](../front/cover-answers.qmd). For each difference, the table gives a strong and recent study. An older paper is used only where no better new one was found. The numbers in brackets refer to the bibliography.
 
 | Pair | Gene | Paper | DOI |
 |---|------|---------|----------|
-| 1 | *TCHH* | Medland et al., 2009 [@medland2009] | [10.1016/j.ajhg.2009.10.009](https://doi.org/10.1016/j.ajhg.2009.10.009) |
-| 2 | *LCT*, *MCM6* | Tishkoff et al., 2007 [@tishkoff2007] | [10.1038/ng1946](https://doi.org/10.1038/ng1946) |
-| 3 | *FOXL2* | Adhikari et al., 2016 [@adhikari2016] | [10.1038/ncomms10815](https://doi.org/10.1038/ncomms10815) |
-| 4 | *LNX1* | Adhikari et al., 2016 [@adhikari2016] | [10.1038/ncomms10815](https://doi.org/10.1038/ncomms10815) |
-| 5 | *CREBRF* | Minster et al., 2016 [@minster2016] | [10.1038/ng.3620](https://doi.org/10.1038/ng.3620) |
-| 6 | *PDE10A* | Ilardo et al., 2018 [@ilardo2018] | [10.1016/j.cell.2018.03.054](https://doi.org/10.1016/j.cell.2018.03.054) |
-| 7 | *TAS2R38* | Kim et al., 2003 [@kim2003] | [10.1126/science.1080190](https://doi.org/10.1126/science.1080190) |
-| 8 | *NAT2* | Sabbagh et al., 2011 [@sabbagh2011] | [10.1371/journal.pone.0018507](https://doi.org/10.1371/journal.pone.0018507) |
+| 1 | *TCHH* | Liu et al., 2018 [@liu2018] | [10.1093/hmg/ddx416](https://doi.org/10.1093/hmg/ddx416) |
+| 2 | *LCT*, *MCM6* | Hollfelder et al., 2021 [@hollfelder2021] | [10.1093/gbe/evab065](https://doi.org/10.1093/gbe/evab065) |
+| 3 | *SOX2*, *FOXL2* | Wu et al., 2018 [@wu2018] | [10.1371/journal.pgen.1007640](https://doi.org/10.1371/journal.pgen.1007640) |
+| 4 | *ABCG2* | Major et al., 2024 [@major2024] | [10.1038/s41588-024-01921-5](https://doi.org/10.1038/s41588-024-01921-5) |
+| 5 | *CREBRF* | Zhang et al., 2023 [@zhang2023] | [10.1002/gepi.22508](https://doi.org/10.1002/gepi.22508) |
+| 6 | *HLA-DQB1* | Michalek et al., 2026 [@michalek2026] | [10.1007/s00125-025-06563-8](https://doi.org/10.1007/s00125-025-06563-8) |
+| 7 | *TAS2R38* | Brito Nunes et al., 2025 [@britonunes2025] | [10.1007/s00394-025-03718-6](https://doi.org/10.1007/s00394-025-03718-6) |
+| 8 | *NAT2* | Zhang et al., 2026 [@zhang2026] | [10.3389/fphar.2026.1991727](https://doi.org/10.3389/fphar.2026.1991727) |
 | 9 | *TYRP1* | Kenny et al., 2012 [@kenny2012] | [10.1126/science.1217849](https://doi.org/10.1126/science.1217849) |
-| 10 | *ARMS2* | Rivera et al., 2005 [@rivera2005] | [10.1093/hmg/ddi353](https://doi.org/10.1093/hmg/ddi353) |
-| 11 | *FADS1*, *FADS2* | Fumagalli et al., 2015 [@fumagalli2015] | [10.1126/science.aab2319](https://doi.org/10.1126/science.aab2319) |
-| 12 | *ALDH2* | Brooks et al., 2009 [@brooks2009] | [10.1371/journal.pmed.1000050](https://doi.org/10.1371/journal.pmed.1000050) |
-| 13 | *GJB2* | Brobby et al., 1998 [@brobby1998] | [10.1056/nejm199802193380813](https://doi.org/10.1056/nejm199802193380813) |
-| 14 | *PAX9* | Stockton et al., 2000 [@stockton2000] | [10.1038/71634](https://doi.org/10.1038/71634) |
-| 15 | *HERC2*, *OCA2* | Eiberg et al., 2008 [@eiberg2008] | [10.1007/s00439-007-0460-x](https://doi.org/10.1007/s00439-007-0460-x) |
-| 16 | *MC1R* | Valverde et al., 1995 [@valverde1995] | [10.1038/ng1195-328](https://doi.org/10.1038/ng1195-328) |
-| 17 | *ORMDL3* | Moffatt et al., 2007 [@moffatt2007] | [10.1038/nature06014](https://doi.org/10.1038/nature06014) |
-| 18 | *MC4R* | Chambers et al., 2008 [@chambers2008] and Farooqi et al., 2003 [@farooqi2003] | [10.1038/ng.156](https://doi.org/10.1038/ng.156) and [10.1056/nejmoa022050](https://doi.org/10.1056/nejmoa022050) |
-| 19 | *EPOR* | de la Chapelle et al., 1993 [@delachapelle1993] | [10.1073/pnas.90.10.4495](https://doi.org/10.1073/pnas.90.10.4495) |
-| 20 | *ASIP* | Sulem et al., 2008 [@sulem2008] | [10.1038/ng.160](https://doi.org/10.1038/ng.160) |
-| 21 | *UBASH3A* | Concannon et al., 2008 [@concannon2008] | [10.2337/db08-0753](https://doi.org/10.2337/db08-0753) |
-| 22 | *PLA2G6* | Falchi et al., 2009 [@falchi2009] | [10.1038/ng.410](https://doi.org/10.1038/ng.410) |
-| X, Y | *OPN1LW*, *OPN1MW* | Nathans et al., 1986 [@nathans1986] | [10.1126/science.3485310](https://doi.org/10.1126/science.3485310) |
-
-In the paper for pair 10, *ARMS2* has its earlier name, LOC387715.
+| 10 | *ARMS2*, *HTRA1* | Gorman et al., 2024 [@gorman2024] | [10.1038/s41588-024-01764-0](https://doi.org/10.1038/s41588-024-01764-0) |
+| 11 | *CPT1A*, *FADS2* | Stæger et al., 2025 [@staeger2025] | [10.1038/s41586-024-08516-4](https://doi.org/10.1038/s41586-024-08516-4) |
+| 12 | *ALDH2* | Cho et al., 2023 [@cho2023] | [10.1186/s12864-023-09721-7](https://doi.org/10.1186/s12864-023-09721-7) |
+| 13 | *GJB2* | Bukuru et al., 2026 [@bukuru2026] | [10.1186/s12920-026-02490-8](https://doi.org/10.1186/s12920-026-02490-8) |
+| 14 | *PAX9* | Fallea et al., 2025 [@fallea2025] | [10.3390/ijms262110485](https://doi.org/10.3390/ijms262110485) |
+| 15 | *HERC2*, *OCA2* | Simcoe et al., 2021 [@simcoe2021] | [10.1126/sciadv.abd1239](https://doi.org/10.1126/sciadv.abd1239) |
+| 16 | *MC1R* | Morgan et al., 2018 [@morgan2018] | [10.1038/s41467-018-07691-z](https://doi.org/10.1038/s41467-018-07691-z) |
+| 17 | *GSDMB* | Jakwerth et al., 2024 [@jakwerth2024] | [10.1164/rccm.202305-0934OC](https://doi.org/10.1164/rccm.202305-0934OC) |
+| 18 | *MC4R* | Kentistou et al., 2026 [@kentistou2026] and Farooqi et al., 2003 [@farooqi2003] | [10.1038/s41588-026-02772-y](https://doi.org/10.1038/s41588-026-02772-y) and [10.1056/nejmoa022050](https://doi.org/10.1056/nejmoa022050) |
+| 19 | *EPOR* | Luna et al., 2024 [@luna2024] | [10.1038/s41551-024-01222-6](https://doi.org/10.1038/s41551-024-01222-6) |
+| 20 | *ASIP* | Jacobs et al., 2015 [@jacobs2015] and Sulem et al., 2008 [@sulem2008] | [10.1038/jid.2015.62](https://doi.org/10.1038/jid.2015.62) and [10.1038/ng.160](https://doi.org/10.1038/ng.160) |
+| 21 | *IFNAR2* | COVID-19 Host Genetics Initiative, 2023 [@covid19hgi2023] | [10.1038/s41586-023-06355-3](https://doi.org/10.1038/s41586-023-06355-3) |
+| 22 | *PLA2G6* | Jayasinghe et al., 2026 [@jayasinghe2026] | [10.1038/s41467-026-70368-5](https://doi.org/10.1038/s41467-026-70368-5) |
+| X, Y | *OPN1LW*, *OPN1MW* | Arnegard et al., 2022 [@arnegard2022] | [10.1111/aos.15103](https://doi.org/10.1111/aos.15103) |
 
 The stripes follow the G-bands of each chromosome at the 400-band level. The band data come from Ideogram.js, version 1.53.0 (CC0). The chromosome lengths come from the human genome assembly GRCh38.

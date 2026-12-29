@@ -4,7 +4,6 @@ CLAUDE.md
 .githooks/
 
 # Planning notes — local only
-course-build-spec.md
 docs/
 _book/
 .quarto/
@@ -21,7 +20,6 @@ _review/
 
 # Private work, kept on this computer only
 question-bank/
-works/
 scripts/add-refs.py
 scripts/check-pdf.py
 scripts/check-prose.py
